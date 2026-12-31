@@ -1,0 +1,436 @@
+|t:|1798353329
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353329
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353330
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Rillaboom|Fake Out|p2a: Avalugg
+|-resisted|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|194/202
+|-damage|p2a: Avalugg|194/202
+|move|p1b: Dragonite|Dragon Pulse|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353330
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|turn|2
+|
+|t:|1798353332
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2b: Pyroar|Fire Blast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|106/160
+|-damage|p1a: Armarouge|106/160
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Ampharos|Dragon Pulse|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|ModifyDamage handler suppressed by Mold Breaker
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|split|p1
+|-heal|p1a: Armarouge|116/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|116/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353332
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353334
+|move|p1b: Furfrou|Snarl|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|165/175
+|-damage|p2a: Ampharos|165/175
+|split|p2
+|-damage|p2b: Pyroar|147/162
+|-damage|p2b: Pyroar|147/162
+|-unboost|p2a: Ampharos|spa|1
+|-unboost|p2b: Pyroar|spa|1
+|move|p2b: Pyroar|Fire Blast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|81/160
+|-damage|p1a: Armarouge|81/160
+|move|p1a: Armarouge|Psychic|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|12/162
+|-damage|p2b: Pyroar|12/162
+|move|p2a: Ampharos|Dragon Pulse|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|split|p2
+|-heal|p2b: Pyroar|22/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|22/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|175/175|[from] Grassy Terrain
+|-heal|p2a: Ampharos|175/175|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353334
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353335
+|move|p1a: Rillaboom|Grassy Glide|p2b: Pyroar
+|debug|grassy terrain boost
+|-resisted|p2b: Pyroar
+|-crit|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|move|p1b: Furfrou|Snarl|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|160/175
+|-damage|p2a: Ampharos|160/175
+|-unboost|p2a: Ampharos|spa|1
+|move|p2a: Ampharos|Dragon Pulse|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|132/199
+|-damage|p1a: Rillaboom|132/199
+|
+|split|p1
+|-heal|p1a: Rillaboom|144/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|144/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|170/175|[from] Grassy Terrain
+|-heal|p2a: Ampharos|170/175|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353335
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353337
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1b: Furfrou|Snarl|p2a: Ampharos|[spread] p2a
+|-activate|p2b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|159/175
+|-damage|p2a: Ampharos|159/175
+|-unboost|p2a: Ampharos|spa|1
+|move|p1a: Rillaboom|Wood Hammer|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p2a: Ampharos|Dragon Pulse|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|92/199
+|-damage|p1a: Rillaboom|92/199
+|
+|split|p1
+|-heal|p1a: Rillaboom|104/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|104/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|169/175|[from] Grassy Terrain
+|-heal|p2a: Ampharos|169/175|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353339
+|move|p1b: Furfrou|Thunder Wave|p2b: Basculegion
+|-status|p2b: Basculegion|par
+|move|p1a: Rillaboom|Wood Hammer|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|split|p1
+|-damage|p1a: Rillaboom|39/199|[from] Recoil
+|-damage|p1a: Rillaboom|39/199|[from] Recoil
+|move|p2a: Ampharos|Dragon Pulse|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353341
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|2
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|137/182
+|-damage|p1b: Furfrou|137/182
+|
+|split|p1
+|-heal|p1b: Furfrou|148/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|148/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353343
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|2
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|96/182
+|-damage|p1b: Furfrou|96/182
+|
+|split|p1
+|-heal|p1b: Furfrou|107/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|107/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353345
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|2
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|58/182
+|-damage|p1b: Furfrou|58/182
+|
+|split|p1
+|-heal|p1b: Furfrou|69/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|69/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353346
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|80/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|80/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353348
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|35/182
+|-damage|p1b: Furfrou|35/182
+|
+|split|p1
+|-heal|p1b: Furfrou|46/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|46/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353349
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|57/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|57/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353350
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|6/182
+|-damage|p1b: Furfrou|6/182
+|
+|split|p1
+|-heal|p1b: Furfrou|17/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|17/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353350
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Ampharos|Dragon Pulse|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|28/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|28/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353351
+|move|p1b: Furfrou|Charm|p2a: Ampharos
+|-unboost|p2a: Ampharos|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|
+|win|p2

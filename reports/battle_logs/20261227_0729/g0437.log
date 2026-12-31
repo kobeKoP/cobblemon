@@ -1,0 +1,233 @@
+|t:|1798353644
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353644
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Armarouge|atk|1
+|-unboost|p2b: Luxray|atk|1
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Armarouge|atk|1
+|-unboost|p1b: Luxray|atk|1
+|turn|1
+|
+|t:|1798353646
+|move|p2a: Armarouge|Armor Cannon|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|51/187
+|-damage|p1b: Luxray|51/187
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|move|p1a: Armarouge|Armor Cannon|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|55/187
+|-damage|p2b: Luxray|55/187
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p1b: Luxray|Superpower|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|2/187
+|-damage|p2b: Luxray|2/187
+|-unboost|p1b: Luxray|atk|1
+|-unboost|p1b: Luxray|def|1
+|split|p1
+|-damage|p1b: Luxray|33/187|[from] item: Life Orb
+|-damage|p1b: Luxray|33/187|[from] item: Life Orb
+|move|p2b: Luxray|Superpower|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|faint|p1b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt|[from] item: Life Orb
+|-damage|p2b: Luxray|0 fnt|[from] item: Life Orb
+|faint|p2b: Luxray
+|
+|upkeep
+|
+|t:|1798353646
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|turn|2
+|
+|t:|1798353649
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|68/197
+|-damage|p1b: Ampharos|68/197
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|move|p2b: Ampharos|Dragon Pulse|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|
+|upkeep
+|
+|t:|1798353649
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353650
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Pyroar|Hyper Voice|p2a: Armarouge|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Ampharos|124/175
+|-damage|p2b: Ampharos|124/175
+|move|p1a: Armarouge|Armor Cannon|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Ampharos|Dragon Pulse|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|
+|upkeep
+|turn|4
+|
+|t:|1798353652
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p1b: Pyroar|Hyper Voice|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|83/162
+|-damage|p2a: Pyroar|83/162
+|split|p2
+|-damage|p2b: Ampharos|73/175
+|-damage|p2b: Ampharos|73/175
+|move|p2b: Ampharos|Dragon Pulse|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|upkeep
+|turn|5
+|
+|t:|1798353653
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p1b: Pyroar|Hyper Voice|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|90/160
+|-damage|p2b: Armarouge|90/160
+|faint|p2a: Pyroar
+|
+|upkeep
+|
+|t:|1798353653
+|split|p2
+|switch|p2a: Ampharos|Ampharos-Mega, L50, F|73/175
+|switch|p2a: Ampharos|Ampharos-Mega, L50, F|73/175
+|-ability|p2a: Ampharos|Mold Breaker
+|turn|6
+|
+|t:|1798353654
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Pyroar|Hyper Voice|p2b: Armarouge|[spread] p2b
+|-activate|p2a: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Armarouge|26/160
+|-damage|p2b: Armarouge|26/160
+|move|p2b: Armarouge|Psychic|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353655
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1b: Pyroar|Hyper Voice|p2a: Ampharos|[spread] 
+|-activate|p2a: Ampharos|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|move|p2a: Ampharos|Thunderbolt|p1b: Pyroar
+|-crit|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|win|p2

@@ -1,0 +1,317 @@
+|t:|1798353463
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798353463
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798353465
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p2a: Raichu|Fake Out|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798353467
+|move|p1b: Kingambit|Sucker Punch|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|4/196
+|-damage|p2b: Basculegion|4/196
+|move|p2a: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|11/156
+|-damage|p1a: Sneasler|11/156
+|-status|p1a: Sneasler|par
+|move|p2b: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|faint|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798353467
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353469
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Raichu|Focus Blast|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353471
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Raichu|Zap Cannon|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|52/182
+|-damage|p1a: Furfrou|52/182
+|-status|p1a: Furfrou|par
+|move|p2b: Armarouge|Armor Cannon|p1b: Pyroar
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|73/162
+|-damage|p1b: Pyroar|73/162
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1a: Furfrou|Thunder Wave|p2b: Armarouge
+|-status|p2b: Armarouge|par
+|
+|split|p1
+|-heal|p1a: Furfrou|63/182 par|[from] item: Leftovers
+|-heal|p1a: Furfrou|63/182 par|[from] item: Leftovers
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353473
+|move|p1b: Pyroar|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160 par
+|-damage|p2b: Armarouge|1/160 par
+|move|p2a: Raichu|Focus Blast|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Furfrou|Snarl|p2a: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Raichu|152/167
+|-damage|p2a: Raichu|152/167
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|-unboost|p2a: Raichu|spa|1
+|faint|p2b: Armarouge
+|
+|split|p1
+|-heal|p1a: Furfrou|74/182 par|[from] item: Leftovers
+|-heal|p1a: Furfrou|74/182 par|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353473
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353474
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Raichu|Focus Blast|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|104/197
+|-damage|p2b: Ampharos|104/197
+|move|p2b: Ampharos|Thunderbolt|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|99/207
+|-damage|p1b: Kingambit|99/207
+|
+|split|p1
+|-heal|p1a: Furfrou|85/182 par|[from] item: Leftovers
+|-heal|p1a: Furfrou|85/182 par|[from] item: Leftovers
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353476
+|cant|p1a: Furfrou|par
+|move|p2a: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p2b: Ampharos|Thunderbolt|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

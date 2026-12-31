@@ -1,0 +1,974 @@
+|t:|1798279715
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Farfetch’d, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Garbodor, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798279715
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798279719
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Sneasler|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|128/167
+|-damage|p1b: Raichu|128/167
+|cant|p1b: Raichu|flinch
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Raichu|138/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|138/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279719
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798279722
+|move|p1b: Raichu|Zap Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|20/156
+|-damage|p2a: Sneasler|20/156
+|-status|p2a: Sneasler|par
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|83/160
+|-damage|p1a: Armarouge|83/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1b: Raichu|148/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|148/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|93/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|93/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279722
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|turn|3
+|
+|t:|1798279725
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p2a: Froslass|Protect|p2a: Froslass
+|-singleturn|p2a: Froslass|Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Froslass
+|-activate|p2a: Froslass|move: Protect
+|move|p2b: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Armarouge|Armor Cannon|p2a: Froslass
+|-activate|p2a: Froslass|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1a: Armarouge|103/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|103/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279725
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|turn|4
+|
+|t:|1798279729
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Froslass|Blizzard|p1b: Furfrou|[spread] p1a
+|-activate|p1b: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|64/160
+|-damage|p1a: Armarouge|64/160
+|move|p1a: Armarouge|Armor Cannon|p2a: Froslass
+|-supereffective|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|0 fnt
+|-damage|p2a: Froslass|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Froslass
+|detailschange|p2: Froslass|Froslass, L50, F|[silent]
+|move|p2b: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1a: Armarouge|74/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|74/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279729
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798279733
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1b: Furfrou|Snarl|p2b: Armarouge|[spread] 
+|-activate|p2a: Alcremie|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Armarouge|[spread] p1b
+|-activate|p1a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Furfrou|137/182
+|-damage|p1b: Furfrou|137/182
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Furfrou|148/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|148/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|159/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|159/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Armarouge|84/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|84/160|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798279738
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Snarl|p2b: Armarouge|[spread] p2b
+|-activate|p2a: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|98/160
+|-damage|p2b: Armarouge|98/160
+|-unboost|p2b: Armarouge|spa|1
+|move|p2b: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|18/160
+|-damage|p1a: Armarouge|18/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1a: Armarouge|Armor Cannon|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Armarouge
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Furfrou|170/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|170/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279751
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Alcremie
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p1b: Furfrou|Thunder Wave|p2a: Alcremie
+|-status|p2a: Alcremie|par
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279761
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|move|p1a: Armarouge|Armor Cannon|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279773
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|166/172 par
+|-damage|p2a: Alcremie|166/172 par
+|-unboost|p2a: Alcremie|spa|1
+|move|p1a: Armarouge|Armor Cannon|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|58/172 par
+|-damage|p2a: Alcremie|58/172 par
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|-enditem|p2a: Alcremie|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Alcremie|101/172 par|[from] item: Sitrus Berry
+|-heal|p2a: Alcremie|101/172 par|[from] item: Sitrus Berry
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|split|p1
+|-damage|p1b: Furfrou|151/182
+|-damage|p1b: Furfrou|151/182
+|faint|p1a: Armarouge
+|
+|split|p1
+|-heal|p1b: Furfrou|162/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|162/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279779
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Alcremie|Protect||[still]
+|-fail|p2a: Alcremie
+|
+|split|p1
+|-heal|p1b: Furfrou|173/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|173/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798279786
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798279795
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Alcremie
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|95/172 par
+|-damage|p2a: Alcremie|95/172 par
+|-unboost|p2a: Alcremie|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798279801
+|cant|p2a: Alcremie|par
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|89/172 par
+|-damage|p2a: Alcremie|89/172 par
+|-unboost|p2a: Alcremie|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798279806
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|2
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|158/182
+|-damage|p1b: Furfrou|158/182
+|
+|split|p1
+|-heal|p1b: Furfrou|169/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|169/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798279811
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|180/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|180/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798279817
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|83/172 par
+|-damage|p2a: Alcremie|83/172 par
+|-unboost|p2a: Alcremie|spa|1
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|161/182
+|-damage|p1b: Furfrou|161/182
+|
+|split|p1
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798279821
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|77/172 par
+|-damage|p2a: Alcremie|77/172 par
+|-unboost|p2a: Alcremie|spa|1
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|156/182
+|-damage|p1b: Furfrou|156/182
+|
+|split|p1
+|-heal|p1b: Furfrou|167/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|167/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|18
+|
+|t:|1798279825
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|2
+|cant|p2a: Alcremie|par
+|
+|split|p1
+|-heal|p1b: Furfrou|178/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|178/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|19
+|
+|t:|1798279830
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|20
+|
+|t:|1798279835
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|2
+|cant|p2a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|21
+|
+|t:|1798279839
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|166/182
+|-damage|p1b: Furfrou|166/182
+|
+|split|p1
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|22
+|
+|t:|1798279843
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|23
+|
+|t:|1798279848
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|166/182
+|-damage|p1b: Furfrou|166/182
+|
+|split|p1
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|24
+|
+|t:|1798279852
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|25
+|
+|t:|1798279857
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|71/172 par
+|-damage|p2a: Alcremie|71/172 par
+|-unboost|p2a: Alcremie|spa|1
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|166/182
+|-damage|p1b: Furfrou|166/182
+|
+|split|p1
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|26
+|
+|t:|1798279861
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|161/182
+|-damage|p1b: Furfrou|161/182
+|
+|split|p1
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|27
+|
+|t:|1798279865
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|28
+|
+|t:|1798279869
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|166/182
+|-damage|p1b: Furfrou|166/182
+|
+|split|p1
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|177/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|29
+|
+|t:|1798279873
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|162/182
+|-damage|p1b: Furfrou|162/182
+|
+|split|p1
+|-heal|p1b: Furfrou|173/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|173/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|30
+|
+|t:|1798279877
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|157/182
+|-damage|p1b: Furfrou|157/182
+|
+|split|p1
+|-heal|p1b: Furfrou|168/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|168/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|31
+|
+|t:|1798279881
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|split|p1
+|-heal|p1b: Furfrou|179/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|179/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|32
+|
+|t:|1798279885
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|65/172 par
+|-damage|p2a: Alcremie|65/172 par
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|164/182
+|-damage|p1b: Furfrou|164/182
+|
+|split|p1
+|-heal|p1b: Furfrou|175/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|175/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|33
+|
+|t:|1798279887
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|34
+|
+|t:|1798279890
+|cant|p2a: Alcremie|par
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|35
+|
+|t:|1798279891
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|36
+|
+|t:|1798279894
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Alcremie
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|37
+|
+|t:|1798279896
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|38
+|
+|t:|1798279899
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|debug|Success chance: 33%
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|39
+|
+|t:|1798279902
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p2a: Alcremie
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|40
+|
+|t:|1798279903
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|41
+|
+|t:|1798279906
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|debug|Success chance: 33%
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|42
+|
+|t:|1798279910
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p2a: Alcremie
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|43
+|
+|t:|1798279911
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|44
+|
+|t:|1798279915
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|45
+|
+|t:|1798279920
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|46
+|
+|t:|1798279924
+|move|p1b: Furfrou|Charm|p2a: Alcremie
+|-unboost|p2a: Alcremie|atk|0
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Decorate|p1b: Furfrou
+|-boost|p1b: Furfrou|atk|2
+|-boost|p1b: Furfrou|spa|2
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|47
+|
+|t:|1798279928
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|53/172 par
+|-damage|p2a: Alcremie|53/172 par
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|48
+|
+|t:|1798279931
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|42/172 par
+|-damage|p2a: Alcremie|42/172 par
+|debug|move failed because it did nothing
+|cant|p2a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|49
+|
+|t:|1798279934
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|31/172 par
+|-damage|p2a: Alcremie|31/172 par
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Decorate|p1b: Furfrou
+|-boost|p1b: Furfrou|atk|2
+|-boost|p1b: Furfrou|spa|2
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|50
+|
+|t:|1798279936
+|move|p1b: Furfrou|Snarl|p2a: Alcremie|[miss]
+|-miss|p1b: Furfrou|p2a: Alcremie
+|move|p2a: Alcremie|Decorate|p1b: Furfrou
+|-boost|p1b: Furfrou|atk|2
+|-boost|p1b: Furfrou|spa|2
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|51
+|
+|t:|1798279938
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|9/172 par
+|-damage|p2a: Alcremie|9/172 par
+|debug|move failed because it did nothing
+|move|p2a: Alcremie|Decorate|p1b: Furfrou
+|-boost|p1b: Furfrou|atk|0
+|-boost|p1b: Furfrou|spa|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|52
+|
+|t:|1798279939
+|move|p1b: Furfrou|Snarl|p2a: Alcremie
+|-resisted|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|
+|win|p1

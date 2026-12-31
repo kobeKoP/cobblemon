@@ -1,0 +1,411 @@
+|t:|1798279504
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798279504
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Kingambit|atk|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|turn|1
+|
+|t:|1798279508
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1a: Basculegion|Last Respects|p2b: Indeedee
+|-immune|p2b: Indeedee
+|
+|upkeep
+|turn|2
+|
+|t:|1798279511
+|move|p2b: Indeedee|Helping Hand|p2a: Salamence
+|-singleturn|p2a: Salamence|Helping Hand|[of] p2b: Indeedee
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Salamence|Hyper Voice|p1b: Kingambit|[spread] p1b
+|-activate|p1a: Basculegion|move: Protect
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|137/207
+|-damage|p1b: Kingambit|137/207
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Kingambit|103/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Kingambit|103/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798279511
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279517
+|move|p2a: Salamence|Hyper Voice|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1a: Basculegion|94/196
+|-damage|p1a: Basculegion|94/196
+|split|p1
+|-damage|p1b: Kingambit|59/207
+|-damage|p1b: Kingambit|59/207
+|move|p1a: Basculegion|Last Respects|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|123/157
+|-damage|p2b: Toxapex|123/157
+|split|p1
+|-damage|p1a: Basculegion|75/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|75/196|[from] item: Life Orb
+|move|p2b: Toxapex|Infestation|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|51/207
+|-damage|p1b: Kingambit|51/207
+|-activate|p1b: Kingambit|move: Infestation|[of] p2b: Toxapex
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|65/171
+|-damage|p2a: Salamence|65/171
+|
+|split|p2
+|-heal|p2b: Toxapex|132/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|132/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Kingambit|26/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|26/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279520
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Salamence|Tailwind||[still]
+|-fail|p2a: Salamence
+|debug|move failed because it did nothing
+|move|p1a: Basculegion|Last Respects|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|21/171
+|-damage|p2a: Salamence|21/171
+|split|p1
+|-damage|p1a: Basculegion|56/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|56/196|[from] item: Life Orb
+|move|p2b: Toxapex|Toxic|p1a: Basculegion
+|-status|p1a: Basculegion|tox
+|
+|split|p2
+|-heal|p2b: Toxapex|141/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|141/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Basculegion|44/196 tox|[from] psn
+|-damage|p1a: Basculegion|44/196 tox|[from] psn
+|split|p1
+|-damage|p1b: Kingambit|1/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|1/207|[from] move: Infestation|[partiallytrapped]
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279522
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2b: Toxapex|Infestation|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|
+|split|p2
+|-heal|p2b: Toxapex|150/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|150/157|[from] item: Leftovers
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798279522
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|44/196 tox
+|switch|p1b: Basculegion|Basculegion, L50, M|44/196 tox
+|turn|6
+|
+|t:|1798279525
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1b: Basculegion|Aqua Jet|p2a: Salamence
+|-resisted|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|split|p1
+|-damage|p1b: Basculegion|25/196 tox|[from] item: Life Orb
+|-damage|p1b: Basculegion|25/196 tox|[from] item: Life Orb
+|move|p1a: Ampharos|Agility|p1a: Ampharos
+|-boost|p1a: Ampharos|spe|2
+|
+|split|p2
+|-heal|p2b: Toxapex|157/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|157/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Basculegion|13/196 tox|[from] psn
+|-damage|p1b: Basculegion|13/196 tox|[from] psn
+|upkeep
+|
+|t:|1798279525
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|7
+|
+|t:|1798279528
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p2b: Toxapex|Toxic|p1a: Ampharos
+|-status|p1a: Ampharos|tox
+|
+|split|p1
+|-damage|p1a: Ampharos|165/175 tox|[from] psn
+|-damage|p1a: Ampharos|165/175 tox|[from] psn
+|upkeep
+|turn|8
+|
+|t:|1798279532
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Basculegion|Last Respects|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Toxapex|Toxic|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798279532
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|13/196 tox
+|switch|p1a: Basculegion|Basculegion, L50, M|13/196 tox
+|turn|9
+|
+|t:|1798279535
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Furfrou|Thunder Wave|p2a: Basculegion
+|-status|p2a: Basculegion|par
+|move|p2b: Toxapex|Infestation|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|176/182
+|-damage|p1b: Furfrou|176/182
+|-activate|p1b: Furfrou|move: Infestation|[of] p2b: Toxapex
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Basculegion|1/196 tox|[from] psn
+|-damage|p1a: Basculegion|1/196 tox|[from] psn
+|split|p1
+|-damage|p1b: Furfrou|160/182|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Furfrou|160/182|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|10
+|
+|t:|1798279538
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Furfrou|Thunder Wave|p2b: Toxapex
+|-status|p2b: Toxapex|par
+|move|p1a: Basculegion|Last Respects|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p2b: Toxapex|Infestation|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|split|p1
+|-heal|p1b: Furfrou|171/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|171/182|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|149/182|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Furfrou|149/182|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|11
+|
+|t:|1798279548
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|cant|p2a: Basculegion|par
+|move|p2b: Toxapex|Toxic|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|160/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|160/182|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|138/182|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Furfrou|138/182|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|12
+|
+|t:|1798279559
+|move|p1b: Furfrou|Snarl|p2b: Toxapex|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|147/196 par
+|-damage|p2a: Basculegion|147/196 par
+|split|p2
+|-damage|p2b: Toxapex|150/157 par
+|-damage|p2b: Toxapex|150/157 par
+|-unboost|p2a: Basculegion|spa|1
+|-unboost|p2b: Toxapex|spa|1
+|move|p2a: Basculegion|Wave Crash|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|5/182
+|-damage|p1b: Furfrou|5/182
+|split|p2
+|-damage|p2a: Basculegion|103/196 par|[from] Recoil
+|-damage|p2a: Basculegion|103/196 par|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|84/196 par|[from] item: Life Orb
+|-damage|p2a: Basculegion|84/196 par|[from] item: Life Orb
+|move|p2b: Toxapex|Toxic|p1b: Furfrou
+|-status|p1b: Furfrou|tox
+|
+|split|p1
+|-heal|p1b: Furfrou|16/182 tox|[from] item: Leftovers
+|-heal|p1b: Furfrou|16/182 tox|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Toxapex|157/157 par|[from] item: Leftovers
+|-heal|p2b: Toxapex|157/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|5/182 tox|[from] psn
+|-damage|p1b: Furfrou|5/182 tox|[from] psn
+|split|p1
+|-damage|p1b: Furfrou|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Furfrou|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Furfrou
+|
+|win|p2

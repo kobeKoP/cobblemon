@@ -1,0 +1,194 @@
+|t:|1798353089
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Castform, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798353090
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798353091
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|146/167
+|-damage|p2b: Raichu|146/167
+|cant|p2b: Raichu|flinch
+|move|p1a: Basculegion|Last Respects|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353091
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798353093
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|move|p1b: Raichu|Zap Cannon|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|30/160
+|-damage|p2a: Armarouge|30/160
+|-status|p2a: Armarouge|par
+|move|p2a: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|34/167
+|-damage|p1b: Raichu|34/167
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|
+|upkeep
+|
+|t:|1798353094
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353095
+|cant|p2a: Armarouge|par
+|move|p1a: Pyroar|Hyper Voice|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Raichu|79/167
+|-damage|p2b: Raichu|79/167
+|faint|p2a: Armarouge
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353095
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353095
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Alcremie|Protect||[still]
+|-fail|p2a: Alcremie
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353095
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353096
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Alcremie
+|move|p1a: Ampharos|Thunderbolt|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|93/172
+|-damage|p2a: Alcremie|93/172
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353096
+|move|p1b: Raichu|Zap Cannon|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Alcremie
+|
+|win|p1

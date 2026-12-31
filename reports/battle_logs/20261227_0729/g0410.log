@@ -1,0 +1,218 @@
+|t:|1798353603
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Dragonite, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353603
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798353605
+|move|p1a: Sneasler|Fake Out|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|166/199
+|-damage|p2b: Rillaboom|166/199
+|cant|p2b: Rillaboom|flinch
+|move|p2a: Armarouge|Expanding Force|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Avalugg|Mountain Gale|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|
+|upkeep
+|
+|t:|1798353605
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|2
+|
+|t:|1798353608
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Ampharos|Dragon Pulse|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|95/197
+|-damage|p2b: Ampharos|95/197
+|move|p2b: Ampharos|Thunderbolt|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|move|p1b: Avalugg|Rock Slide|p2b: Ampharos|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Ampharos|26/197
+|-damage|p2b: Ampharos|26/197
+|
+|split|p2
+|-heal|p2b: Ampharos|38/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|38/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p1b: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353609
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Armarouge|Expanding Force|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Ampharos|50/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|50/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Avalugg|25/202|[from] Grassy Terrain
+|-heal|p1b: Avalugg|25/202|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353610
+|move|p2a: Armarouge|Expanding Force|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|move|p1a: Ampharos|Dragon Pulse|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|
+|upkeep
+|
+|t:|1798353610
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|turn|5
+|
+|t:|1798353611
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Dragonite|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|7/175
+|-damage|p1a: Ampharos|7/175
+|move|p2a: Armarouge|Armor Cannon|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|debug|ModifyDamage handler suppressed by Mold Breaker
+|split|p2
+|-damage|p2b: Dragonite|5/167
+|-damage|p2b: Dragonite|5/167
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Ampharos|17/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|17/175|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353613
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p2a: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Kingambit
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353613
+|move|p2a: Armarouge|Armor Cannon|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p2

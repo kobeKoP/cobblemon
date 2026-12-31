@@ -1,0 +1,217 @@
+|t:|1798279254
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Gliscor, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Dragonite, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798279254
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, F|182/182
+|switch|p1b: Gliscor|Gliscor, L50, F|182/182
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Armarouge|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|turn|1
+|
+|t:|1798279258
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Gliscor|High Horsepower|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|8/160
+|-damage|p2a: Armarouge|8/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p2a: Armarouge|Expanding Force|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|82/182
+|-damage|p1b: Gliscor|82/182
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|
+|upkeep
+|turn|2
+|
+|t:|1798279261
+|move|p1b: Gliscor|Protect|p1b: Gliscor
+|-singleturn|p1b: Gliscor|Protect
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Salamence|Hyper Voice|p2b: Dragonite|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Dragonite|move: Wide Guard
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279261
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|turn|3
+|
+|t:|1798279264
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|move|p1a: Kingambit|Sucker Punch|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|move|p2b: Dragonite|Heat Wave|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1a: Kingambit|83/207
+|-damage|p1a: Kingambit|83/207
+|split|p1
+|-damage|p1b: Toxapex|142/157
+|-damage|p1b: Toxapex|142/157
+|
+|split|p1
+|-heal|p1b: Toxapex|151/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|151/157|[from] item: Leftovers
+|upkeep
+|
+|t:|1798279264
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|turn|4
+|
+|t:|1798279268
+|move|p2b: Dragonite|Heat Wave|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|split|p1
+|-damage|p1b: Toxapex|133/157
+|-damage|p1b: Toxapex|133/157
+|-status|p1b: Toxapex|brn
+|faint|p1a: Kingambit
+|move|p2a: Ampharos|Thunderbolt|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|1/157 brn
+|-damage|p1b: Toxapex|1/157 brn
+|move|p1b: Toxapex|Toxic|p2a: Ampharos
+|-status|p2a: Ampharos|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|10/157 brn|[from] item: Leftovers
+|-heal|p1b: Toxapex|10/157 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Ampharos|185/197 tox|[from] psn
+|-damage|p2a: Ampharos|185/197 tox|[from] psn
+|split|p1
+|-damage|p1b: Toxapex|1/157 brn|[from] brn
+|-damage|p1b: Toxapex|1/157 brn|[from] brn
+|-sideend|p1: p1|move: Tailwind
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798279268
+|split|p1
+|switch|p1a: Gliscor|Gliscor, L50, F|82/182
+|switch|p1a: Gliscor|Gliscor, L50, F|82/182
+|turn|5
+|
+|t:|1798279271
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p2b: Dragonite|Heat Wave|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1a: Gliscor|12/182
+|-damage|p1a: Gliscor|12/182
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|move|p1a: Gliscor|Tailwind|p1a: Gliscor
+|-sidestart|p1: p1|move: Tailwind
+|
+|split|p2
+|-damage|p2a: Ampharos|161/197 tox|[from] psn
+|-damage|p2a: Ampharos|161/197 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279272
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|move|p1a: Gliscor|High Horsepower|p2a: Rillaboom|[miss]
+|-miss|p1a: Gliscor|p2a: Rillaboom
+|move|p2b: Dragonite|Dragon Pulse|p1a: Gliscor
+|split|p1
+|-damage|p1a: Gliscor|0 fnt
+|-damage|p1a: Gliscor|0 fnt
+|faint|p1a: Gliscor
+|
+|win|p2

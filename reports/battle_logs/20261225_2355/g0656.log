@@ -1,0 +1,190 @@
+|t:|1798276024
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Politoed, L50, M|
+|poke|p2|Scovillain, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|teampreview|4
+|
+|t:|1798276025
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798276027
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, F
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p2a: Basculegion|Aqua Jet|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|78/156
+|-damage|p1a: Sneasler|78/156
+|move|p1b: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Sneasler|Dire Claw|p2b: Scovillain
+|-supereffective|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|4/172
+|-damage|p2b: Scovillain|4/172
+|-status|p2b: Scovillain|slp
+|-status|p1a: Sneasler|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|cant|p2b: Scovillain|slp
+|
+|split|p1
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|14/172 slp|[from] Grassy Terrain
+|-heal|p2b: Scovillain|14/172 slp|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|upkeep
+|
+|t:|1798276027
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, F|138/138
+|switch|p2a: Heliolisk|Heliolisk, L50, F|138/138
+|turn|2
+|
+|t:|1798276030
+|move|p2a: Heliolisk|Protect|p2a: Heliolisk
+|-singleturn|p2a: Heliolisk|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|move|p1a: Sneasler|Close Combat|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|-curestatus|p2b: Scovillain|slp|[msg]
+|move|p2b: Scovillain|Overheat|p1a: Sneasler|[miss]
+|-miss|p2b: Scovillain|p1a: Sneasler
+|
+|split|p1
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|24/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|24/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|upkeep
+|turn|3
+|
+|t:|1798276032
+|move|p2a: Heliolisk|Protect|p2a: Heliolisk
+|debug|Success chance: 33%
+|-singleturn|p2a: Heliolisk|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|move|p1a: Sneasler|Close Combat|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|move|p2b: Scovillain|Overheat|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|-unboost|p2b: Scovillain|spa|2
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2b: Scovillain|34/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|34/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798276032
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|4
+|
+|t:|1798276035
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2a: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Heliolisk|0 fnt
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|move|p1a: Floette|Moonblast|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|
+|split|p2
+|-heal|p2b: Scovillain|44/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|44/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798276035
+|split|p2
+|switch|p2a: Politoed|Politoed, L50, M|171/171
+|switch|p2a: Politoed|Politoed, L50, M|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Politoed
+|turn|5
+|
+|t:|1798276038
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|move|p1b: Rillaboom|Grassy Glide|p2a: Politoed
+|debug|natural status immunity
+|debug|grassy terrain boost
+|-supereffective|p2a: Politoed
+|split|p2
+|-damage|p2a: Politoed|0 fnt
+|-damage|p2a: Politoed|0 fnt
+|faint|p2a: Politoed
+|move|p1a: Floette|Moonblast|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|-resisted|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|0 fnt
+|-damage|p2b: Scovillain|0 fnt
+|-status|p1a: Floette|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|faint|p2b: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, F|[silent]
+|
+|win|p1

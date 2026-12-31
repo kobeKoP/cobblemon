@@ -1,0 +1,241 @@
+|t:|1798240088
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798240088
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798240090
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|move|p2b: Sneasler|Fake Out|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|132/160
+|-damage|p1b: Armarouge|132/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1a: Rillaboom|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|118/156
+|-damage|p2b: Sneasler|118/156
+|cant|p1b: Armarouge|flinch
+|
+|split|p1
+|-heal|p1b: Armarouge|142/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|142/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Sneasler|127/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|127/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240091
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|move|p2b: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|5/199
+|-damage|p1a: Rillaboom|5/199
+|-status|p1a: Rillaboom|par
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|97/197
+|-damage|p1b: Ampharos|97/197
+|move|p1a: Rillaboom|Wood Hammer|p2b: Sneasler
+|debug|grassy terrain boost
+|-resisted|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Ampharos|109/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|109/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240091
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|142/160
+|switch|p1a: Armarouge|Armarouge, L50, F|142/160
+|-ability|p2b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798240092
+|split|p1
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|move|p2a: Kingambit|Sucker Punch|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|34/197
+|-damage|p1b: Ampharos|34/197
+|move|p2b: Pyroar|Hyper Voice|p1a: Alakazam|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|85/143
+|-damage|p1a: Alakazam|85/143
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|
+|split|p1
+|-heal|p1a: Alakazam|93/143|[from] Grassy Terrain
+|-heal|p1a: Alakazam|93/143|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240092
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|142/160
+|switch|p1b: Armarouge|Armarouge, L50, F|142/160
+|turn|4
+|
+|t:|1798240093
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|detailschange|p1a: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1a: Alakazam|Alakazam|Alakazite
+|-ability|p1a: Alakazam|Defiant|Trace|[from] ability: Trace|[of] p2a: Kingambit
+|move|p1a: Alakazam|Protect|p1a: Alakazam
+|-singleturn|p1a: Alakazam|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p1b: Armarouge|Armor Cannon|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Kingambit
+|
+|split|p1
+|-heal|p1a: Alakazam|101/143|[from] Grassy Terrain
+|-heal|p1a: Alakazam|101/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|152/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|152/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240093
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798240094
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Rillaboom|Grassy Glide|p1a: Alakazam
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Alakazam|0 fnt
+|-damage|p1a: Alakazam|0 fnt
+|faint|p1a: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240096
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|12/160
+|-damage|p1b: Armarouge|12/160
+|move|p1b: Armarouge|Armor Cannon|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Rillaboom
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798240096
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|win|p2

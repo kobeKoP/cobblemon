@@ -1,0 +1,258 @@
+|t:|1798353989
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kommo-o, L50, M|
+|poke|p2|Sandaconda, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, M|
+|teampreview|4
+|
+|t:|1798353989
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798353992
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p1b: Rillaboom|Wood Hammer|p2b: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|split|p1
+|-damage|p1b: Rillaboom|144/199|[from] Recoil
+|-damage|p1b: Rillaboom|144/199|[from] Recoil
+|move|p2a: Rillaboom|High Horsepower|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|split|p1
+|-heal|p1b: Rillaboom|156/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|156/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353992
+|split|p2
+|switch|p2b: Kommo-o|Kommo-o, L50, M|177/177
+|switch|p2b: Kommo-o|Kommo-o, L50, M|177/177
+|turn|2
+|
+|t:|1798353993
+|move|p1b: Rillaboom|Grassy Glide|p2a: Rillaboom
+|debug|grassy terrain boost
+|-resisted|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|152/199
+|-damage|p2a: Rillaboom|152/199
+|move|p1a: Sneasler|Dire Claw|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|-crit|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p2b: Kommo-o|Flamethrower|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|split|p2
+|-damage|p2b: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p2b: Kommo-o|160/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2b: Kommo-o|171/177|[from] Grassy Terrain
+|-heal|p2b: Kommo-o|171/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353993
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798353996
+|move|p2b: Kommo-o|Protect|p2b: Kommo-o
+|-singleturn|p2b: Kommo-o|Protect
+|move|p1a: Sneasler|Dire Claw|p2b: Kommo-o
+|-activate|p2b: Kommo-o|move: Protect
+|move|p1b: Armarouge|Psychic|p2b: Kommo-o
+|-activate|p2b: Kommo-o|move: Protect
+|move|p2a: Ampharos|Thunderbolt|p1a: Sneasler
+|-crit|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2b: Kommo-o|177/177|[from] Grassy Terrain
+|-heal|p2b: Kommo-o|177/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353996
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|turn|4
+|
+|t:|1798353998
+|move|p1b: Armarouge|Psychic|p2b: Kommo-o
+|-supereffective|p2b: Kommo-o
+|split|p2
+|-damage|p2b: Kommo-o|7/177
+|-damage|p2b: Kommo-o|7/177
+|move|p2b: Kommo-o|Aura Sphere|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|107/160
+|-damage|p1b: Armarouge|107/160
+|split|p2
+|-damage|p2b: Kommo-o|0 fnt|[from] item: Life Orb
+|-damage|p2b: Kommo-o|0 fnt|[from] item: Life Orb
+|faint|p2b: Kommo-o
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|140/197
+|-damage|p2a: Ampharos|140/197
+|move|p2a: Ampharos|Thunderbolt|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|split|p2
+|-heal|p2a: Ampharos|152/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|152/197|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353999
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2a: Ampharos|164/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|164/197|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798354000
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p2a: Ampharos|Dragon Pulse|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798354001
+|move|p2a: Ampharos|Thunderbolt|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|137/197
+|-damage|p1a: Ampharos|137/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Ampharos
+|-resisted|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|104/197
+|-damage|p2a: Ampharos|104/197
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798354001
+|move|p2a: Ampharos|Thunderbolt|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|86/197
+|-damage|p1a: Ampharos|86/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Ampharos
+|-resisted|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|47/197
+|-damage|p2a: Ampharos|47/197
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798354001
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|
+|win|p1

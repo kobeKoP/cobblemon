@@ -1,0 +1,322 @@
+|t:|1798278511
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Hippowdon, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798278512
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798278514
+|move|p1b: Sylveon|Detect|p1b: Sylveon
+|-singleturn|p1b: Sylveon|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2b: Ampharos|Cotton Guard|p2b: Ampharos
+|-boost|p2b: Ampharos|def|3
+|
+|upkeep
+|
+|t:|1798278514
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|turn|2
+|
+|t:|1798278517
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1a: Charizard|Heat Wave|p2a: Rillaboom|[spread] p2a
+|-activate|p2b: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p1b: Sylveon|Hyper Voice|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278517
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278520
+|split|p2
+|switch|p2b: Skarmory|Skarmory, L50, F|171/171
+|switch|p2b: Skarmory|Skarmory, L50, F|171/171
+|move|p1a: Charizard|Protect|p1a: Charizard
+|-singleturn|p1a: Charizard|Protect
+|move|p2a: Pyroar|Heat Wave|p1a: Charizard|[spread] p1b
+|-activate|p1a: Charizard|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1b: Sylveon|119/189
+|-damage|p1b: Sylveon|119/189
+|move|p1b: Sylveon|Hyper Beam|p2b: Skarmory
+|-resisted|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|91/171
+|-damage|p2b: Skarmory|91/171
+|-mustrecharge|p1b: Sylveon
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Sylveon|130/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|130/189|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|4
+|
+|t:|1798278522
+|move|p2a: Pyroar|Heat Wave|p1b: Sylveon|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Charizard
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Charizard|145/185
+|-damage|p1a: Charizard|145/185
+|split|p1
+|-damage|p1b: Sylveon|57/189
+|-damage|p1b: Sylveon|57/189
+|move|p1a: Charizard|Heat Wave|p2a: Pyroar|[spread] 
+|-miss|p1a: Charizard|p2a: Pyroar
+|-miss|p1a: Charizard|p2b: Skarmory
+|cant|p1b: Sylveon|recharge
+|move|p2b: Skarmory|Tailwind|p2b: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Sylveon|68/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|68/189|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798278525
+|move|p2a: Pyroar|Heat Wave|p1a: Charizard|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Charizard
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Charizard|106/185
+|-damage|p1a: Charizard|106/185
+|split|p1
+|-damage|p1b: Sylveon|0 fnt
+|-damage|p1b: Sylveon|0 fnt
+|faint|p1b: Sylveon
+|move|p2b: Skarmory|Brave Bird|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|43/185
+|-damage|p1a: Charizard|43/185
+|split|p2
+|-damage|p2b: Skarmory|70/171|[from] Recoil
+|-damage|p2b: Skarmory|70/171|[from] Recoil
+|move|p1a: Charizard|Heat Wave|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2a: Pyroar
+|-crit|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2b: Skarmory
+|split|p2
+|-damage|p2a: Pyroar|37/162
+|-damage|p2a: Pyroar|37/162
+|split|p2
+|-damage|p2b: Skarmory|0 fnt
+|-damage|p2b: Skarmory|0 fnt
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|faint|p2b: Skarmory
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2a: Pyroar|47/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|47/162|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798278525
+|split|p1
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Hippowdon
+|turn|6
+|
+|t:|1798278527
+|move|p1a: Charizard|Protect|p1a: Charizard
+|-singleturn|p1a: Charizard|Protect
+|move|p2a: Pyroar|Heat Wave|p1a: Charizard|[spread] p1b
+|-activate|p1a: Charizard|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Hippowdon|166/215
+|-damage|p1b: Hippowdon|166/215
+|move|p2b: Ampharos|Cotton Guard|p2b: Ampharos
+|-boost|p2b: Ampharos|def|3
+|move|p1b: Hippowdon|High Horsepower|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|split|p1
+|-damage|p1a: Charizard|32/185|[from] Sandstorm
+|-damage|p1a: Charizard|32/185|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Hippowdon|179/215|[from] item: Leftovers
+|-heal|p1b: Hippowdon|179/215|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278543
+|move|p2b: Ampharos|Dragon Pulse|p1a: Charizard
+|-crit|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|move|p1b: Hippowdon|High Horsepower|p2b: Ampharos
+|-supereffective|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|119/197
+|-damage|p2b: Ampharos|119/197
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Ampharos|107/197|[from] Sandstorm
+|-damage|p2b: Ampharos|107/197|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Hippowdon|192/215|[from] item: Leftovers
+|-heal|p1b: Hippowdon|192/215|[from] item: Leftovers
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278553
+|move|p1b: Hippowdon|High Horsepower|p2b: Ampharos
+|-supereffective|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|47/197
+|-damage|p2b: Ampharos|47/197
+|move|p2b: Ampharos|Dragon Pulse|p1b: Hippowdon
+|-crit|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|119/215
+|-damage|p1b: Hippowdon|119/215
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Ampharos|35/197|[from] Sandstorm
+|-damage|p2b: Ampharos|35/197|[from] Sandstorm
+|split|p1
+|-heal|p1b: Hippowdon|132/215|[from] item: Leftovers
+|-heal|p1b: Hippowdon|132/215|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798278556
+|move|p1b: Hippowdon|High Horsepower|p2b: Ampharos
+|-supereffective|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|
+|win|p1

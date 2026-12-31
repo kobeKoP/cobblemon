@@ -1,0 +1,269 @@
+|t:|1798238954
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Castform, L50, M|
+|poke|p2|Golisopod, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798238954
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Basculegion|atk|1
+|turn|1
+|
+|t:|1798238955
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Raichu|Zap Cannon|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p1b: Basculegion|Last Respects|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p2b: Luxray|Supercell Slam|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798238955
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|2
+|
+|t:|1798238956
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p2b: Luxray|Superpower|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|145/196
+|-damage|p2a: Basculegion|145/196
+|split|p2
+|-damage|p2b: Luxray|139/187
+|-damage|p2b: Luxray|139/187
+|
+|upkeep
+|turn|3
+|
+|t:|1798238957
+|move|p2a: Basculegion|Aqua Jet|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|73/167
+|-damage|p1a: Raichu|73/167
+|split|p2
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|move|p1a: Raichu|Zap Cannon|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|move|p2b: Luxray|Superpower|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|75/187
+|-damage|p2b: Luxray|75/187
+|
+|upkeep
+|
+|t:|1798238957
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|turn|4
+|
+|t:|1798238958
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p1a: Lopunny|Fake Out|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|176/182
+|-damage|p2a: Golisopod|176/182
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Golisopod
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Golisopod|160/182
+|-damage|p2a: Golisopod|160/182
+|split|p2
+|-damage|p2b: Pyroar|135/162
+|-damage|p2b: Pyroar|135/162
+|cant|p2a: Golisopod|flinch
+|
+|upkeep
+|turn|5
+|
+|t:|1798238960
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Pyroar|Heat Wave|p1b: Alcremie|[spread] p1a
+|-activate|p1b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Lopunny|96/153
+|-damage|p1a: Lopunny|96/153
+|move|p1a: Lopunny|U-turn|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|121/162
+|-damage|p2b: Pyroar|121/162
+|move|p2a: Golisopod|Iron Head|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|
+|split|p1
+|-heal|p1a: Lopunny|105/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|105/153|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798238961
+|move|p1a: Lopunny|Helping Hand|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Helping Hand|[of] p1a: Lopunny
+|move|p2b: Pyroar|Heat Wave|p1b: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Lopunny|56/153
+|-damage|p1a: Lopunny|56/153
+|split|p1
+|-damage|p1b: Alcremie|124/172
+|-damage|p1b: Alcremie|124/172
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Pyroar|[spread] p2a,p2b
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Golisopod
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Golisopod|135/182
+|-damage|p2a: Golisopod|135/182
+|split|p2
+|-damage|p2b: Pyroar|82/162
+|-damage|p2b: Pyroar|82/162
+|move|p2a: Golisopod|Iron Head|p1b: Alcremie
+|-supereffective|p1b: Alcremie
+|-crit|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|debug|move failed because it did nothing
+|split|p2
+|-damage|p2a: Golisopod|105/182|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2a: Golisopod|105/182|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|faint|p1b: Alcremie
+|
+|split|p1
+|-heal|p1a: Lopunny|65/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|65/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798238961
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|75/187
+|switch|p2b: Luxray|Luxray, L50, F|75/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Lopunny|atk|1
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Golisopod|Iron Head|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1a: Lopunny|74/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|74/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798238961
+|move|p1a: Lopunny|Helping Hand|p1: Alcremie|[notarget]
+|-fail|p1a: Lopunny
+|move|p2b: Luxray|Superpower|p1a: Lopunny
+|-supereffective|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|faint|p1a: Lopunny
+|
+|win|p2

@@ -1,0 +1,203 @@
+|t:|1798278408
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798278408
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798278411
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2b: Raichu|Fake Out|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|167/189
+|-damage|p1a: Sylveon|167/189
+|move|p2a: Basculegion|Wave Crash|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|
+|upkeep
+|
+|t:|1798278412
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|turn|2
+|
+|t:|1798278414
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|debug|Success chance: 33%
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p1a: Charizard|Solar Beam||[still]
+|-prepare|p1a: Charizard|Solar Beam
+|-anim|p1a: Charizard|Solar Beam|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798278414
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798278417
+|move|p1a: Charizard|Protect|p1a: Charizard
+|-singleturn|p1a: Charizard|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|24/156
+|-damage|p1b: Sneasler|24/156
+|-status|p1b: Sneasler|par
+|move|p2a: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798278417
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|turn|4
+|
+|t:|1798278420
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|-singleturn|p1b: Houndoom|Protect
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Houndoom
+|-activate|p1b: Houndoom|move: Protect
+|debug|BP: 100
+|move|p1a: Charizard|Weather Ball|p2b: Raichu
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798278420
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Charizard|atk|1
+|-unboost|p1b: Houndoom|atk|1
+|turn|5
+|
+|t:|1798278424
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|debug|Success chance: 33%
+|-singleturn|p1b: Houndoom|Protect
+|move|p2a: Armarouge|Psychic|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|109/185
+|-damage|p1a: Charizard|109/185
+|debug|BP: 100
+|move|p1a: Charizard|Weather Ball|p2b: Luxray
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278432
+|move|p1b: Houndoom|Dark Pulse|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|move|p2a: Armarouge|Psychic|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|30/185
+|-damage|p1a: Charizard|30/185
+|debug|BP: 100
+|move|p1a: Charizard|Weather Ball|p2a: Armarouge
+|debug|Sunny Day fire boost
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|
+|win|p1

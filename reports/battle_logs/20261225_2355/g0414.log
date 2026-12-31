@@ -1,0 +1,202 @@
+|t:|1798240051
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798240051
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798240052
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|31/199
+|-damage|p1a: Rillaboom|31/199
+|move|p1a: Rillaboom|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Indeedee|Psychic|p1a: Rillaboom
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798240052
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798240054
+|move|p1a: Pyroar|Heat Wave|p2b: Indeedee|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|128/197
+|-damage|p2a: Ampharos|128/197
+|split|p2
+|-damage|p2b: Indeedee|126/177
+|-damage|p2b: Indeedee|126/177
+|move|p2b: Indeedee|Psychic|p1a: Pyroar
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Pyroar|62/162
+|-damage|p1a: Pyroar|62/162
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|move|p2a: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Pyroar
+|
+|upkeep
+|
+|t:|1798240054
+|split|p1
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|turn|3
+|
+|t:|1798240055
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Defiant|Trace|[from] ability: Trace|[of] p1b: Kingambit
+|move|p2b: Alakazam|Protect|p2b: Alakazam
+|-singleturn|p2b: Alakazam|Protect
+|move|p1a: Avalugg|Protect|p1a: Avalugg
+|-singleturn|p1a: Avalugg|Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Alakazam
+|-activate|p2b: Alakazam|move: Protect
+|move|p2a: Ampharos|Thunderbolt|p1a: Avalugg
+|-activate|p1a: Avalugg|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798240056
+|move|p1a: Avalugg|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Avalugg
+|move|p2b: Alakazam|Psychic|p1a: Avalugg
+|debug|psychic terrain boost
+|-ability|p1a: Avalugg|Sturdy
+|split|p1
+|-damage|p1a: Avalugg|1/202
+|-damage|p1a: Avalugg|1/202
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Alakazam
+|-supereffective|p2b: Alakazam
+|split|p2
+|-damage|p2b: Alakazam|0 fnt
+|-damage|p2b: Alakazam|0 fnt
+|faint|p2b: Alakazam
+|detailschange|p2: Alakazam|Alakazam, L50, M|[silent]
+|move|p2a: Ampharos|Thunderbolt|p1a: Avalugg
+|split|p1
+|-damage|p1a: Avalugg|0 fnt
+|-damage|p1a: Avalugg|0 fnt
+|faint|p1a: Avalugg
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798240058
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|34/197
+|-damage|p2a: Ampharos|34/197
+|move|p2a: Ampharos|Thunderbolt|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|52/207
+|-damage|p1b: Kingambit|52/207
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240059
+|move|p1b: Kingambit|Sucker Punch|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|
+|win|p1

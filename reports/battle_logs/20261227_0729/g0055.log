@@ -1,0 +1,270 @@
+|t:|1798353027
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353027
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353029
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|move|p2a: Rillaboom|Grassy Glide|p1b: Kingambit
+|debug|grassy terrain boost
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|174/207
+|-damage|p1b: Kingambit|174/207
+|move|p2b: Pyroar|Hyper Voice|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1a: Armarouge|88/160
+|-damage|p1a: Armarouge|88/160
+|split|p1
+|-damage|p1b: Kingambit|144/207
+|-damage|p1b: Kingambit|144/207
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1a: Armarouge|98/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|98/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|156/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|156/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353029
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798353031
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Floette|Dazzling Gleam|p1a: Armarouge|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Kingambit|move: Wide Guard
+|move|p1b: Kingambit|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|47/181
+|-damage|p2a: Floette|47/181
+|
+|split|p1
+|-heal|p1a: Armarouge|108/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|108/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|58/181|[from] Grassy Terrain
+|-heal|p2a: Floette|58/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|168/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|168/207|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353032
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p2b: Kingambit|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Kingambit|Iron Head|p2a: Pyroar
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|111/162
+|-damage|p2a: Pyroar|111/162
+|
+|split|p2
+|-heal|p2a: Pyroar|121/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|121/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|180/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|180/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353032
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|turn|4
+|
+|t:|1798353034
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Pyroar|Fire Blast|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|123/216
+|-damage|p1a: Stunfisk|123/216
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|18/216
+|-damage|p1a: Stunfisk|18/216
+|-status|p2b: Kingambit|par|[from] ability: Static|[of] p1a: Stunfisk
+|move|p1a: Stunfisk|Earth Power|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-enditem|p1a: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Stunfisk|72/216|[from] item: Sitrus Berry
+|-heal|p1a: Stunfisk|72/216|[from] item: Sitrus Berry
+|faint|p2a: Pyroar
+|
+|split|p1
+|-heal|p1b: Kingambit|192/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|192/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|85/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|85/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353034
+|split|p2
+|switch|p2a: Floette|Floette-Mega, L50, F|58/181
+|switch|p2a: Floette|Floette-Mega, L50, F|58/181
+|-ability|p2a: Floette|Fairy Aura
+|turn|5
+|
+|t:|1798353036
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1a: Stunfisk|Protect|p1a: Stunfisk
+|-singleturn|p1a: Stunfisk|Protect
+|move|p1b: Kingambit|Iron Head|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Stunfisk
+|-activate|p1a: Stunfisk|move: Protect
+|
+|split|p2
+|-heal|p2a: Floette|69/181|[from] Grassy Terrain
+|-heal|p2a: Floette|69/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|204/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|204/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|98/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|98/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353038
+|move|p1a: Stunfisk|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Stunfisk
+|move|p2a: Floette|Moonblast|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|faint|p1a: Stunfisk
+|move|p1b: Kingambit|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|167/207
+|-damage|p1b: Kingambit|167/207
+|
+|upkeep
+|
+|t:|1798353038
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353039
+|move|p1b: Kingambit|Sucker Punch|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|179/207 par
+|-damage|p2b: Kingambit|179/207 par
+|move|p1a: Pyroar|Fire Blast|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|win|p1

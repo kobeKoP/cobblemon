@@ -1,0 +1,217 @@
+|t:|1798353585
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798353585
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353586
+|move|p2a: Rillaboom|Grassy Glide|p1a: Rampardos
+|debug|grassy terrain boost
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|move|p2b: Kingambit|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|16/160
+|-damage|p1b: Armarouge|16/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Armor Cannon|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Kingambit
+|
+|split|p1
+|-heal|p1b: Armarouge|26/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|26/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353586
+|split|p1
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353587
+|detailschange|p1a: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1a: Alakazam|Alakazam|Alakazite
+|-ability|p1a: Alakazam|Unnerve|Trace|[from] ability: Trace|[of] p2b: Pyroar
+|-ability|p1a: Alakazam|Unnerve
+|move|p1a: Alakazam|Protect|p1a: Alakazam
+|-singleturn|p1a: Alakazam|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Alakazam
+|-activate|p1a: Alakazam|move: Protect
+|move|p2b: Pyroar|Heat Wave|p1b: Armarouge|[spread] 
+|-activate|p1a: Alakazam|move: Protect
+|-miss|p2b: Pyroar|p1b: Armarouge
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Armarouge|36/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|36/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353587
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|3
+|
+|t:|1798353588
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|move|p2b: Pyroar|Heat Wave|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|86/143
+|-damage|p1a: Alakazam|86/143
+|split|p1
+|-damage|p1b: Ampharos|128/197
+|-damage|p1b: Ampharos|128/197
+|move|p1a: Alakazam|Psychic|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|move|p2a: Avalugg|Rock Slide|p1a: Alakazam|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|4/143
+|-damage|p1a: Alakazam|4/143
+|split|p1
+|-damage|p1b: Ampharos|67/197
+|-damage|p1b: Ampharos|67/197
+|
+|split|p1
+|-heal|p1a: Alakazam|12/143|[from] Grassy Terrain
+|-heal|p1a: Alakazam|12/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|79/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|79/197|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353589
+|move|p2b: Pyroar|Heat Wave|p1a: Alakazam|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|0 fnt
+|-damage|p1a: Alakazam|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|12/197
+|-damage|p1b: Ampharos|12/197
+|-status|p1b: Ampharos|brn
+|faint|p1a: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p1b: Ampharos|Thunderbolt|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|21/162
+|-damage|p2b: Pyroar|21/162
+|move|p2a: Avalugg|Rock Slide|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Ampharos
+|
+|split|p2
+|-heal|p2b: Pyroar|31/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|31/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353589
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|36/160
+|switch|p1b: Armarouge|Armarouge, L50, M|36/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353590
+|move|p2b: Pyroar|Heat Wave|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|win|p2

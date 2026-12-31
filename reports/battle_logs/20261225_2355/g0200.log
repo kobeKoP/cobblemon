@@ -1,0 +1,203 @@
+|t:|1798239626
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Skarmory, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Hippowdon, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798239626
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239627
+|move|p2a: Sneasler|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|169/199
+|-damage|p1a: Rillaboom|169/199
+|cant|p1a: Rillaboom|flinch
+|move|p2b: Basculegion|Wave Crash|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|20/171
+|-damage|p1b: Skarmory|20/171
+|split|p2
+|-damage|p2b: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|-damage|p2b: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|split|p2
+|-damage|p2b: Basculegion|114/196|[from] Recoil
+|-damage|p2b: Basculegion|114/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|95/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|95/196|[from] item: Life Orb
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|split|p1
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Basculegion|107/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|107/196|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239628
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p1b: Skarmory|Brave Bird|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|faint|p1b: Skarmory
+|
+|split|p1
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Basculegion|119/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|119/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239628
+|split|p2
+|switch|p2a: Hippowdon|Hippowdon, L50, F|215/215
+|switch|p2a: Hippowdon|Hippowdon, L50, F|215/215
+|split|p1
+|switch|p1b: Absol|Absol, L50, M|140/140
+|switch|p1b: Absol|Absol, L50, M|140/140
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Hippowdon
+|turn|3
+|
+|t:|1798239628
+|move|p2a: Hippowdon|Protect|p2a: Hippowdon
+|-singleturn|p2a: Hippowdon|Protect
+|move|p1b: Absol|Night Slash|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|-crit|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p1a: Rillaboom|Wood Hammer|p2a: Hippowdon
+|-activate|p2a: Hippowdon|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Absol|132/140|[from] Sandstorm
+|-damage|p1b: Absol|132/140|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rillaboom|181/199|[from] Sandstorm
+|-damage|p1a: Rillaboom|181/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Absol|140/140|[from] Grassy Terrain
+|-heal|p1b: Absol|140/140|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239628
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|turn|4
+|
+|t:|1798239629
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2a: Hippowdon|Protect|p2a: Hippowdon
+|debug|Success chance: 33%
+|-singleturn|p2a: Hippowdon|Protect
+|move|p1b: Absol|Stone Edge|p2b: Charizard
+|-supereffective|p2b: Charizard
+|-crit|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|move|p1a: Rillaboom|Wood Hammer|p2a: Hippowdon
+|-activate|p2a: Hippowdon|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239630
+|move|p1b: Absol|Night Slash|p2a: Hippowdon
+|-crit|p2a: Hippowdon
+|split|p2
+|-damage|p2a: Hippowdon|128/215
+|-damage|p2a: Hippowdon|128/215
+|move|p1a: Rillaboom|Wood Hammer|p2a: Hippowdon
+|debug|grassy terrain boost
+|-supereffective|p2a: Hippowdon
+|split|p2
+|-damage|p2a: Hippowdon|0 fnt
+|-damage|p2a: Hippowdon|0 fnt
+|faint|p2a: Hippowdon
+|split|p1
+|-damage|p1a: Rillaboom|157/199|[from] Recoil
+|-damage|p1a: Rillaboom|157/199|[from] Recoil
+|
+|win|p1

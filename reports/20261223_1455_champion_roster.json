@@ -1,0 +1,128 @@
+{
+ "roster": [
+  "Mega Salamence",
+  "Sneasler",
+  "Kingambit",
+  "Rillaboom",
+  "Armarouge",
+  "Mega Ampharos",
+  "Avalugg-Hisui",
+  "Pyroar",
+  "Pinsir",
+  "Stunfisk"
+ ],
+ "league": [
+  {
+   "name": "Ladder-meta 4",
+   "elo": 1698.6270472588487,
+   "win": 0.78125,
+   "ci": [
+    0.7110115967895942,
+    0.8382994450947623
+   ],
+   "games": 160
+  },
+  {
+   "name": "Iter1 best",
+   "elo": 1664.5584399833667,
+   "win": 0.7375,
+   "ci": [
+    0.6643280015812724,
+    0.7995346560099622
+   ],
+   "games": 160
+  },
+  {
+   "name": "Ladder-meta 2",
+   "elo": 1436.4258209318602,
+   "win": 0.40625,
+   "ci": [
+    0.33321177488472786,
+    0.48368454448715315
+   ],
+   "games": 160
+  },
+  {
+   "name": "Ladder-meta 3",
+   "elo": 1419.428312642652,
+   "win": 0.38125,
+   "ci": [
+    0.3096107383060811,
+    0.4584579328983015
+   ],
+   "games": 160
+  },
+  {
+   "name": "Ladder-meta 1",
+   "elo": 1280.9603791832726,
+   "win": 0.19375,
+   "ci": [
+    0.1399860458395876,
+    0.26187526410855744
+   ],
+   "games": 160
+  }
+ ],
+ "population": {
+  "Ladder-meta 1": [
+   "Sneasler",
+   "Kingambit",
+   "Rillaboom",
+   "Incineroar",
+   "Armarouge",
+   "Toxapex",
+   "Avalugg-Hisui",
+   "Ampharos",
+   "Pyroar",
+   "Pinsir"
+  ],
+  "Ladder-meta 2": [
+   "Sneasler",
+   "Rillaboom",
+   "Kingambit",
+   "Incineroar",
+   "Armarouge",
+   "Mega Ampharos",
+   "Luxray",
+   "Avalugg-Hisui",
+   "Pyroar",
+   "Pinsir"
+  ],
+  "Ladder-meta 3": [
+   "Mega Charizard Y",
+   "Sneasler",
+   "Kingambit",
+   "Rillaboom",
+   "Armarouge",
+   "Luxray",
+   "Avalugg-Hisui",
+   "Ampharos",
+   "Pyroar",
+   "Pinsir"
+  ],
+  "Ladder-meta 4": [
+   "Mega Salamence",
+   "Sneasler",
+   "Kingambit",
+   "Rillaboom",
+   "Armarouge",
+   "Mega Ampharos",
+   "Avalugg-Hisui",
+   "Pyroar",
+   "Pinsir",
+   "Stunfisk"
+  ],
+  "Iter1 best": [
+   "Sneasler",
+   "Mega Salamence",
+   "Rillaboom",
+   "Kingambit",
+   "Armarouge",
+   "Simipour",
+   "Glalie",
+   "Lopunny",
+   "Camerupt",
+   "Avalugg-Hisui"
+  ]
+ }
+}

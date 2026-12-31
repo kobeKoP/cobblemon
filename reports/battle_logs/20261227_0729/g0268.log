@@ -1,0 +1,267 @@
+|t:|1798353380
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353380
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|-ability|p2a: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798353382
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Pyroar|Hyper Voice|p1a: Sneasler|[spread] p1a
+|-activate|p1b: Dragonite|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|89/156
+|-damage|p1a: Sneasler|89/156
+|move|p1a: Sneasler|Close Combat|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Pyroar
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2b: Avalugg|Mountain Gale|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798353382
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353385
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2a: Raichu|Fake Out|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|160/167
+|-damage|p1b: Dragonite|160/167
+|move|p1a: Furfrou|Thunder Wave|p2b: Avalugg
+|-status|p2b: Avalugg|par
+|cant|p1b: Dragonite|flinch
+|move|p2b: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353385
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353387
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|68/167
+|-damage|p2a: Raichu|68/167
+|move|p2a: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|49/207
+|-damage|p1b: Kingambit|49/207
+|move|p2b: Avalugg|Rock Slide|p1b: Kingambit|[spread] p1b
+|-activate|p1a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|26/207
+|-damage|p1b: Kingambit|26/207
+|
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353389
+|move|p1b: Kingambit|Sucker Punch|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Furfrou|Snarl|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|170/202 par
+|-damage|p2b: Avalugg|170/202 par
+|-unboost|p2b: Avalugg|spa|1
+|move|p2b: Avalugg|Mountain Gale|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|
+|upkeep
+|
+|t:|1798353389
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, M|187/187
+|switch|p2a: Luxray|Luxray, L50, M|187/187
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Furfrou|atk|1
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353391
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Luxray|Superpower|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|cant|p2b: Avalugg|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353393
+|move|p1a: Furfrou|Snarl|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Luxray|172/187
+|-damage|p2a: Luxray|172/187
+|split|p2
+|-damage|p2b: Avalugg|147/202 par
+|-damage|p2b: Avalugg|147/202 par
+|-unboost|p2a: Luxray|spa|1
+|-unboost|p2b: Avalugg|spa|1
+|move|p2a: Luxray|Superpower|p1a: Furfrou
+|-supereffective|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|65/182
+|-damage|p1a: Furfrou|65/182
+|-unboost|p2a: Luxray|atk|1
+|-unboost|p2a: Luxray|def|1
+|split|p2
+|-damage|p2a: Luxray|154/187|[from] item: Life Orb
+|-damage|p2a: Luxray|154/187|[from] item: Life Orb
+|move|p2b: Avalugg|Mountain Gale|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

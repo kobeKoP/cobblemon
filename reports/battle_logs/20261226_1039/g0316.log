@@ -1,0 +1,269 @@
+|t:|1798279329
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798279329
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|1
+|
+|t:|1798279333
+|move|p2a: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|113/156
+|-damage|p1a: Sneasler|113/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Gliscor|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Avalugg|Mountain Gale|p1b: Gliscor
+|-supereffective|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|0 fnt
+|-damage|p1b: Gliscor|0 fnt
+|faint|p1b: Gliscor
+|
+|upkeep
+|
+|t:|1798279333
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|150/150
+|switch|p1b: Houndoom|Houndoom, L50, F|150/150
+|turn|2
+|
+|t:|1798279336
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, F
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p1b: Houndoom|Heat Wave|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|124/197
+|-damage|p2a: Ampharos|124/197
+|split|p2
+|-damage|p2b: Avalugg|64/202
+|-damage|p2b: Avalugg|64/202
+|move|p1a: Sneasler|Close Combat|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Ampharos
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2b: Avalugg|Mountain Gale|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798279336
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798279340
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1b: Houndoom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Toxapex|124/157
+|-damage|p1a: Toxapex|124/157
+|split|p1
+|-damage|p1b: Houndoom|95/150
+|-damage|p1b: Houndoom|95/150
+|move|p1b: Houndoom|Heat Wave|p2b: Avalugg|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|move|p1a: Toxapex|Toxic|p2a: Pyroar
+|-status|p2a: Pyroar|tox
+|
+|split|p1
+|-heal|p1a: Toxapex|133/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|133/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pyroar|152/162 tox|[from] psn
+|-damage|p2a: Pyroar|152/162 tox|[from] psn
+|upkeep
+|turn|4
+|
+|t:|1798279343
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|debug|Success chance: 33%
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Pyroar|Hyper Voice|p1a: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Toxapex|99/157
+|-damage|p1a: Toxapex|99/157
+|split|p1
+|-damage|p1b: Houndoom|37/150
+|-damage|p1b: Houndoom|37/150
+|move|p1b: Houndoom|Dark Pulse|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|move|p1a: Toxapex|Infestation|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|
+|split|p1
+|-heal|p1a: Toxapex|108/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|108/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pyroar|132/162 tox|[from] psn
+|-damage|p2a: Pyroar|132/162 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798279344
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1a: Toxapex|[spread] 
+|-activate|p1a: Toxapex|move: Wide Guard
+|-activate|p1b: Houndoom|move: Wide Guard
+|move|p1b: Houndoom|Heat Wave|p2b: Avalugg|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|split|p1
+|-heal|p1a: Toxapex|117/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|117/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pyroar|102/162 tox|[from] psn
+|-damage|p2a: Pyroar|102/162 tox|[from] psn
+|upkeep
+|turn|6
+|
+|t:|1798279347
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|-singleturn|p1b: Houndoom|Protect
+|move|p2a: Pyroar|Hyper Voice|p1a: Toxapex|[spread] p1a
+|-activate|p1b: Houndoom|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Toxapex|81/157
+|-damage|p1a: Toxapex|81/157
+|move|p1a: Toxapex|Toxic|p2b: Avalugg
+|-status|p2b: Avalugg|tox
+|move|p2b: Avalugg|Mountain Gale|p1a: Toxapex
+|-resisted|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|50/157
+|-damage|p1a: Toxapex|50/157
+|
+|split|p1
+|-heal|p1a: Toxapex|59/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|59/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pyroar|62/162 tox|[from] psn
+|-damage|p2a: Pyroar|62/162 tox|[from] psn
+|split|p2
+|-damage|p2b: Avalugg|52/202 tox|[from] psn
+|-damage|p2b: Avalugg|52/202 tox|[from] psn
+|upkeep
+|turn|7
+|
+|t:|1798279348
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1b: Houndoom|[spread] 
+|-activate|p1a: Toxapex|move: Wide Guard
+|-activate|p1b: Houndoom|move: Wide Guard
+|move|p1b: Houndoom|Heat Wave|p2b: Avalugg|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|split|p1
+|-heal|p1a: Toxapex|68/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|68/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pyroar|12/162 tox|[from] psn
+|-damage|p2a: Pyroar|12/162 tox|[from] psn
+|split|p2
+|-damage|p2b: Avalugg|28/202 tox|[from] psn
+|-damage|p2b: Avalugg|28/202 tox|[from] psn
+|upkeep
+|turn|8
+|
+|t:|1798279349
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1a: Toxapex|[spread] 
+|-activate|p1a: Toxapex|move: Wide Guard
+|-activate|p1b: Houndoom|move: Wide Guard
+|move|p1b: Houndoom|Heat Wave|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Pyroar
+|faint|p2b: Avalugg
+|
+|win|p1

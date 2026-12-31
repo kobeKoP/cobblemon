@@ -1,0 +1,379 @@
+|t:|1798279962
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Scrafty, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, M|
+|teampreview|4
+|
+|t:|1798279962
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2a: Scrafty|Scrafty, L50, F|172/172
+|switch|p2a: Scrafty|Scrafty, L50, F|172/172
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|-ability|p2a: Scrafty|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279967
+|detailschange|p2a: Scrafty|Scrafty-Mega, L50, F
+|-mega|p2a: Scrafty|Scrafty|Scraftinite
+|-ability|p2a: Scrafty|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|move|p1a: Sneasler|Close Combat|p2a: Scrafty
+|-supereffective|p2a: Scrafty
+|split|p2
+|-damage|p2a: Scrafty|32/172
+|-damage|p2a: Scrafty|32/172
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|move|p2a: Scrafty|Close Combat|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|-unboost|p2a: Scrafty|def|1
+|-unboost|p2a: Scrafty|spd|1
+|move|p2b: Rampardos|Rock Slide|p1a: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Sneasler
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1a: Sneasler|26/156
+|-damage|p1a: Sneasler|26/156
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|upkeep
+|
+|t:|1798279967
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|2
+|
+|t:|1798279969
+|move|p2b: Rampardos|Protect|p2b: Rampardos
+|-singleturn|p2b: Rampardos|Protect
+|move|p1a: Sneasler|Dire Claw|p2a: Scrafty
+|split|p2
+|-damage|p2a: Scrafty|0 fnt
+|-damage|p2a: Scrafty|0 fnt
+|faint|p2a: Scrafty
+|detailschange|p2: Scrafty|Scrafty, L50, F|[silent]
+|move|p1b: Kingambit|Iron Head|p2b: Rampardos
+|-activate|p2b: Rampardos|move: Protect
+|
+|upkeep
+|
+|t:|1798279970
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798279972
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|split|p2
+|switch|p2b: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p2b: Pidgeot|Pidgeot, L50, M|158/158
+|move|p1a: Sneasler|Close Combat|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|50/158
+|-damage|p2b: Pidgeot|50/158
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|move|p2a: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798279972
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279975
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2b: Pidgeot|Tailwind|p2b: Pidgeot
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Armarouge|Armor Cannon|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p1b: Toxapex|Toxic|p2a: Armarouge
+|-status|p2a: Armarouge|tox
+|
+|split|p2
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279978
+|move|p1a: Kingambit|Sucker Punch|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|4/160 tox
+|-damage|p2a: Armarouge|4/160 tox
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p2a: Armarouge|Armor Cannon|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Kingambit
+|move|p2b: Pidgeot|Heat Wave|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|144/157
+|-damage|p1b: Toxapex|144/157
+|move|p1b: Toxapex|Toxic|p2b: Pidgeot
+|-status|p2b: Pidgeot|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|153/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|153/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Armarouge|0 fnt|[from] psn
+|-damage|p2a: Armarouge|0 fnt|[from] psn
+|faint|p2a: Armarouge
+|split|p2
+|-damage|p2b: Pidgeot|41/158 tox|[from] psn
+|-damage|p2b: Pidgeot|41/158 tox|[from] psn
+|upkeep
+|
+|t:|1798279978
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279985
+|move|p2b: Pidgeot|Hurricane|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|110/157
+|-damage|p1b: Toxapex|110/157
+|move|p2a: Rampardos|Head Smash|p1b: Toxapex|[miss]
+|-miss|p2a: Rampardos|p1b: Toxapex
+|move|p1b: Toxapex|Toxic|p2a: Rampardos
+|-status|p2a: Rampardos|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|119/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|119/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Pidgeot|23/158 tox|[from] psn
+|-damage|p2b: Pidgeot|23/158 tox|[from] psn
+|split|p2
+|-damage|p2a: Rampardos|192/204 tox|[from] psn
+|-damage|p2a: Rampardos|192/204 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279990
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2b: Pidgeot|Hurricane|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2a: Rampardos|Head Smash|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1b: Toxapex|128/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|128/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Pidgeot|0 fnt|[from] psn
+|-damage|p2b: Pidgeot|0 fnt|[from] psn
+|faint|p2b: Pidgeot
+|split|p2
+|-damage|p2a: Rampardos|168/204 tox|[from] psn
+|-damage|p2a: Rampardos|168/204 tox|[from] psn
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279995
+|move|p2a: Rampardos|Rock Slide|p1b: Toxapex|[miss]
+|-miss|p2a: Rampardos|p1b: Toxapex
+|move|p1b: Toxapex|Infestation|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|159/204 tox
+|-damage|p2a: Rampardos|159/204 tox
+|-activate|p2a: Rampardos|move: Infestation|[of] p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|137/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|137/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Rampardos|123/204 tox|[from] psn
+|-damage|p2a: Rampardos|123/204 tox|[from] psn
+|split|p2
+|-damage|p2a: Rampardos|98/204 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Rampardos|98/204 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279997
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Rampardos|Head Smash|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1b: Toxapex|146/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|146/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Rampardos|50/204 tox|[from] psn
+|-damage|p2a: Rampardos|50/204 tox|[from] psn
+|split|p2
+|-damage|p2a: Rampardos|25/204 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Rampardos|25/204 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279999
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Rampardos|Head Smash|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|split|p2
+|-damage|p2a: Rampardos|0 fnt|[from] Recoil
+|-damage|p2a: Rampardos|0 fnt|[from] Recoil
+|faint|p2a: Rampardos
+|
+|win|p2

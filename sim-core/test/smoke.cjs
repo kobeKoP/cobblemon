@@ -1,0 +1,13 @@
+const { runBattle } = require('../src/runner.cjs');
+const fmt = 'gen9doublescustomgame@@@Standard NatDex,Picked Team Size=4,Adjust Level=50,Item Clause=1,Terastal Clause';
+const A = `Floette-Eternal @ Floettite\nAbility: Flower Veil\nEVs: 252 HP / 252 SpA\nModest Nature\n- Moonblast\n- Protect\n- Dazzling Gleam\n- Calm Mind\n\nIncineroar @ Sitrus Berry\nAbility: Intimidate\nEVs: 252 HP / 252 Atk\n- Fake Out\n- Flare Blitz\n- Parting Shot\n- Knock Off\n\nWhimsicott @ Focus Sash\nAbility: Prankster\nEVs: 252 HP / 252 Spe\n- Tailwind\n- Moonblast\n- Encore\n- Protect\n\nGarchomp @ Life Orb\nAbility: Rough Skin\nEVs: 252 Atk / 252 Spe\nJolly Nature\n- Earthquake\n- Dragon Claw\n- Rock Slide\n- Protect\n\nSinistcha @ Leftovers\nAbility: Hospitality\nEVs: 252 HP / 252 SpA\n- Matcha Gotcha\n- Rage Powder\n- Trick Room\n- Protect\n\nPelipper @ Damp Rock\nAbility: Drizzle\nEVs: 252 HP / 252 SpA\n- Hurricane\n- Hydro Pump\n- Tailwind\n- Protect`;
+const B = `Metagross @ Metagrossite\nAbility: Clear Body\nEVs: 252 Atk / 252 Spe\nJolly Nature\n- Iron Head\n- Zen Headbutt\n- Bullet Punch\n- Protect\n\nKingambit @ Black Glasses\nAbility: Defiant\nEVs: 252 HP / 252 Atk\nAdamant Nature\n- Kowtow Cleave\n- Sucker Punch\n- Iron Head\n- Protect\n\nRillaboom @ Miracle Seed\nAbility: Grassy Surge\nEVs: 252 HP / 252 Atk\n- Fake Out\n- Grassy Glide\n- Wood Hammer\n- U-turn\n\nFarigiraf @ Electric Seed\nAbility: Armor Tail\nEVs: 252 HP / 252 SpA\nQuiet Nature\n- Trick Room\n- Psychic\n- Hyper Voice\n- Protect\n\nTyranitar @ Assault Vest\nAbility: Sand Stream\nEVs: 252 HP / 252 Atk\n- Rock Slide\n- Knock Off\n- Low Kick\n- Tera Blast\n\nTalonflame @ Covert Cloak\nAbility: Gale Wings\nEVs: 252 Atk / 252 Spe\n- Brave Bird\n- Flare Blitz\n- Tailwind\n- Protect`;
+const n = +process.argv[2] || 200; const ag = process.argv[3] || 'random'; const bg = process.argv[4] || ag;
+let w = { a: 0, b: 0, tie: 0 }, turns = 0, errs = 0, megaA = 0; const t0 = Date.now();
+for (let i = 0; i < n; i++) {
+  const r = runBattle({ format: fmt, teamA: A, teamB: B, agentA: ag, agentB: bg, seed: i + 1, swapSides: i % 2 === 1, keepLog: i === 0 });
+  w[r.winner]++; turns += r.turns; if (r.errors) { errs++; if (errs < 4) console.log(r.errors); } if (r.brought.a.megaUsed) megaA++;
+  if (i === 0) { const megaLine = r.log.find(l => l.startsWith('|detailschange|') || l.startsWith('|-mega|')); console.log('mega log:', megaLine); }
+}
+const dt = (Date.now() - t0) / 1000;
+console.log({ agents: `${ag} vs ${bg}`, ...w, avgTurns: (turns / n).toFixed(1), battlesWithErrors: errs, megaUsedA: megaA, gamesPerSec: (n / dt).toFixed(1) });

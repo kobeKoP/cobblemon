@@ -1,0 +1,215 @@
+|t:|1798239601
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Absol, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798239601
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798239602
+|split|p2
+|switch|p2a: Absol|Absol, L50, M|140/140
+|switch|p2a: Absol|Absol, L50, M|140/140
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|134/156
+|-damage|p1a: Sneasler|134/156
+|cant|p1a: Sneasler|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239603
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Absol|Psycho Cut|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798239603
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|turn|3
+|
+|t:|1798239604
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|move|p2a: Absol|Psycho Cut|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|134/185
+|-damage|p1a: Charizard|134/185
+|move|p2b: Raichu|Zap Cannon|p1a: Charizard
+|-supereffective|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Charizard
+|move|p1b: Houndoom|Heat Wave|p2a: Absol|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Absol|59/140
+|-damage|p2a: Absol|59/140
+|split|p2
+|-damage|p2b: Raichu|100/167
+|-damage|p2b: Raichu|100/167
+|
+|upkeep
+|
+|t:|1798239604
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|134/156
+|switch|p1a: Sneasler|Sneasler, L50, F|134/156
+|turn|4
+|
+|t:|1798239605
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|move|p1a: Sneasler|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|59/167
+|-damage|p2b: Raichu|59/167
+|cant|p2b: Raichu|flinch
+|move|p1b: Houndoom|Heat Wave|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|160/196
+|-damage|p2a: Basculegion|160/196
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239605
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|59/140
+|switch|p2b: Absol|Absol, L50, M|59/140
+|turn|5
+|
+|t:|1798239606
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|-enditem|p1b: Houndoom|Focus Sash
+|split|p1
+|-damage|p1b: Houndoom|1/151
+|-damage|p1b: Houndoom|1/151
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|141/196|[from] item: Life Orb
+|move|p2b: Absol|Psycho Cut|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|-crit|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Houndoom|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798239606
+|split|p2
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239608
+|move|p2b: Absol|Psycho Cut|p1b: Houndoom
+|-immune|p1b: Houndoom
+|move|p1b: Houndoom|Heat Wave|p2b: Absol|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Skarmory
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Skarmory|73/171
+|-damage|p2a: Skarmory|73/171
+|split|p2
+|-damage|p2b: Absol|0 fnt
+|-damage|p2b: Absol|0 fnt
+|faint|p2b: Absol
+|move|p2a: Skarmory|Brave Bird|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|split|p2
+|-damage|p2a: Skarmory|72/171|[from] Recoil
+|-damage|p2a: Skarmory|72/171|[from] Recoil
+|
+|win|p2

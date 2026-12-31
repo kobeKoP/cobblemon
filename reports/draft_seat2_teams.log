@@ -1,0 +1,44 @@
+     1s draft state: seat 2, mine: Mega Raichu Y, Rillaboom, Incineroar, 
+Farigiraf; taken by others: 25
+     1s 1. one optimised roster per archetype
+  1716s   trickroom: Farigiraf, Indeedee-Male, Mega Raichu Y, Rillaboom, 
+Incineroar, Sandaconda, Avalugg, Pangoro, Garbodor, Pinsir
+┌───────────────────── Traceback (most recent call last) ─────────────────────┐
+│ C:\Cobblemon\app\cobbledraft\cli.py:439 in teams                            │
+│                                                                             │
+│   436 │   │   │   │   lines = {e.line for e in must}                        │
+│   437 │   │   │   │   must = list(must) + [m for m in mine if m.line not in │
+│       lines]                                                                │
+│   438 │   │   │   │   return RosterOptimiser(rules, entries, ev, seed=11,   │
+│       must_have=must, exclude=others, log=lambda m: None)                   │
+│ > 439 │   │   │   for aid, r in archetype_rosters(factory, entries, lib,    │
+│       log=log, candidates=candidates, exclude=others):                      │
+│   440 │   │   │   │   add(f"{aid} build", f"optimised around {aid}", r)     │
+│   441 │   │   log(f"[bold]2. draftable variants from seat {seat0 + 1}")     │
+│   442 │   │   for label, src, r in list(cands):                             │
+│                                                                             │
+│ C:\Cobblemon\app\cobbledraft\teams\catalogue.py:91 in archetype_rosters     │
+│                                                                             │
+│    88 │   │   │   if second:                                                │
+│    89 │   │   │   │   must.append(second)                                   │
+│    90 │   │   opt = opt_factory(must)                                       │
+│ >  91 │   │   best = opt.run(n_candidates=candidates, rounds=[(6, 10,       │
+│       "lite_v1"), (2, 24, "lite_v1")])                                      │
+│    92 │   │   if best:                                                      │
+│    93 │   │   │   log(f"  {aid}: {', '.join(e.name for e in                 │
+│       best[0].roster)}")                                                    │
+│    94 │   │   │   out.append((aid, best[0].roster))                         │
+│                                                                             │
+│ C:\Cobblemon\app\cobbledraft\optimise\roster.py:174 in run                  │
+│                                                                             │
+│   171 │   │   │   │   │   │   │   prep(c)                                   │
+│   172 │   │   │   │   │   │   │   cands[c.key] = c                          │
+│   173 │   │   │   pool_sorted = sorted(cands.values(), key=lambda c:        │
+│       -c.static)                                                            │
+│ > 174 │   │   │   self.log(f"static search gen {gen + 1}: best              │
+│       {pool_sorted[0].static:.3f} ({len(cands)} rosters)")                  │
+│   175 │   │                                                                 │
+│   176 │   │   survivors = pool_sorted[:rounds[0][0] * 2]                    │
+│   177 │   │   for rnd, (keep, games, agent) in enumerate(rounds):           │
+└─────────────────────────────────────────────────────────────────────────────┘
+IndexError: list index out of range

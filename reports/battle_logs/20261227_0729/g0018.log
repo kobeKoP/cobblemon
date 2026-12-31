@@ -1,0 +1,297 @@
+|t:|1798352968
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798352968
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798352971
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Rillaboom|High Horsepower|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|32/160
+|-damage|p1a: Armarouge|32/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|split|p1
+|-heal|p1a: Armarouge|42/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|42/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798352973
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p2b: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|37/207
+|-damage|p1b: Kingambit|37/207
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|52/167
+|-damage|p2b: Raichu|52/167
+|
+|split|p1
+|-heal|p1a: Armarouge|52/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|52/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|62/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|62/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|49/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|49/207|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798352974
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|106/199
+|-damage|p2a: Rillaboom|106/199
+|
+|split|p2
+|-heal|p2b: Raichu|72/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|72/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|118/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|118/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|61/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|61/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352974
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|turn|4
+|
+|t:|1798352976
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|move|p1b: Kingambit|Sucker Punch|p2b: Raichu
+|-activate|p2b: Raichu|move: Psychic Terrain
+|move|p2b: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p1a: Sneasler|Close Combat|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|65/177
+|-damage|p2a: Indeedee|65/177
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|split|p1
+|-damage|p1a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|
+|upkeep
+|
+|t:|1798352976
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|175/175
+|switch|p1b: Ampharos|Ampharos, L50, M|175/175
+|turn|5
+|
+|t:|1798352977
+|detailschange|p1b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1b: Ampharos|Ampharos|Ampharosite
+|-ability|p1b: Ampharos|Mold Breaker
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2a: Indeedee|Psychic|p1b: Ampharos
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1b: Ampharos|111/175
+|-damage|p1b: Ampharos|111/175
+|move|p1b: Ampharos|Thunderbolt|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|faint|p2a: Indeedee
+|
+|upkeep
+|
+|t:|1798352977
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|118/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|118/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|6
+|
+|t:|1798352978
+|move|p2a: Rillaboom|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|91/156
+|-damage|p1a: Sneasler|91/156
+|cant|p1a: Sneasler|flinch
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sneasler
+|move|p1b: Ampharos|Dragon Pulse|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Raichu|82/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|82/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|121/175|[from] Grassy Terrain
+|-heal|p1b: Ampharos|121/175|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352978
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798352979
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p2a: Pyroar|Fire Blast|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|92/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|92/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|131/175|[from] Grassy Terrain
+|-heal|p1b: Ampharos|131/175|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798352981
+|move|p1b: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Ampharos
+|move|p2a: Pyroar|Fire Blast|p1b: Ampharos|[miss]
+|-miss|p2a: Pyroar|p1b: Ampharos
+|move|p2b: Raichu|Focus Blast|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|62/175
+|-damage|p1b: Ampharos|62/175
+|
+|split|p2
+|-heal|p2b: Raichu|102/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|102/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|72/175|[from] Grassy Terrain
+|-heal|p1b: Ampharos|72/175|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798352982
+|move|p2a: Pyroar|Fire Blast|p1b: Ampharos
+|-resisted|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|32/175
+|-damage|p1b: Ampharos|32/175
+|-status|p1b: Ampharos|brn
+|move|p2b: Raichu|Focus Blast|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p2

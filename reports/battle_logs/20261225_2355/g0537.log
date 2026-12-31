@@ -1,0 +1,200 @@
+|t:|1798275367
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Castform, L50, M|
+|teampreview|4
+|
+|t:|1798275367
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798275368
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Sneasler|Fake Out|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798275368
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1a: Lycanroc|Lycanroc, L50, F|150/150
+|turn|2
+|
+|t:|1798275369
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|move|p2b: Sneasler|Dire Claw|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|81/160
+|-damage|p1b: Armarouge|81/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Psychic|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|
+|split|p1
+|-heal|p1b: Armarouge|91/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|91/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275369
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798275371
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p2a: Rillaboom|Grassy Glide|p1a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p1a: Lycanroc
+|-enditem|p1a: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1a: Lycanroc|1/150
+|-damage|p1a: Lycanroc|1/150
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p1a: Lycanroc|Rock Slide|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|117/181
+|-damage|p2b: Floette|117/181
+|move|p2b: Floette|Dazzling Gleam|p1a: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|split|p1
+|-damage|p1b: Armarouge|19/160
+|-damage|p1b: Armarouge|19/160
+|faint|p1a: Lycanroc
+|
+|split|p1
+|-heal|p1b: Armarouge|29/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|29/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Floette|128/181|[from] Grassy Terrain
+|-heal|p2b: Floette|128/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275371
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|split|p2
+|switch|p2a: Castform|Castform, L50, M|146/146
+|switch|p2a: Castform|Castform, L50, M|146/146
+|turn|4
+|
+|t:|1798275371
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Castform|Swift|p1a: Ampharos|[spread] 
+|-activate|p1a: Ampharos|move: Wide Guard
+|-activate|p1b: Armarouge|move: Wide Guard
+|move|p2b: Floette|Moonblast|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Ampharos|Thunderbolt|p2a: Castform
+|split|p2
+|-damage|p2a: Castform|14/146
+|-damage|p2a: Castform|14/146
+|
+|split|p2
+|-heal|p2a: Castform|23/146|[from] Grassy Terrain
+|-heal|p2a: Castform|23/146|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Floette|139/181|[from] Grassy Terrain
+|-heal|p2b: Floette|139/181|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798275373
+|move|p2a: Castform|Swift|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|142/175
+|-damage|p1a: Ampharos|142/175
+|move|p2b: Floette|Moonblast|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p2

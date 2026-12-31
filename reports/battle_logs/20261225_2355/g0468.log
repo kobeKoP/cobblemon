@@ -1,0 +1,204 @@
+|t:|1798240150
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Pidgeot, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798240150
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Hatterene|Hatterene, L50, F|164/164
+|switch|p2b: Hatterene|Hatterene, L50, F|164/164
+|turn|1
+|
+|t:|1798275181
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Rampardos|Fire Punch|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Hatterene|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Hatterene|148/164|[from] item: Life Orb
+|-damage|p2b: Hatterene|148/164|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798275182
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|turn|2
+|
+|t:|1798275183
+|move|p2a: Sneasler|Close Combat|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|-enditem|p1a: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1a: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1a: Kingambit|19/207
+|-damage|p1a: Kingambit|19/207
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Rampardos|Rock Slide|p2b: Hatterene|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|70/156
+|-damage|p2a: Sneasler|70/156
+|split|p2
+|-damage|p2b: Hatterene|39/164
+|-damage|p2b: Hatterene|39/164
+|move|p1a: Kingambit|Iron Head|p2b: Hatterene
+|-supereffective|p2b: Hatterene
+|split|p2
+|-damage|p2b: Hatterene|0 fnt
+|-damage|p2b: Hatterene|0 fnt
+|faint|p2b: Hatterene
+|
+|upkeep
+|
+|t:|1798275183
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|3
+|
+|t:|1798275184
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2b: Lycanroc|Rock Slide|p1b: Rampardos|[spread] p1b
+|-activate|p1a: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Rampardos|135/204
+|-damage|p1b: Rampardos|135/204
+|move|p1b: Rampardos|Rock Slide|p2b: Lycanroc|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Lycanroc|14/160
+|-damage|p2b: Lycanroc|14/160
+|
+|upkeep
+|turn|4
+|
+|t:|1798275185
+|move|p1a: Kingambit|Sucker Punch|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|faint|p2b: Lycanroc
+|move|p2a: Sneasler|Close Combat|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Rampardos
+|
+|upkeep
+|
+|t:|1798275185
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|-ability|p2b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798275186
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p1a: Kingambit|Sucker Punch|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|56/160
+|-damage|p1b: Armarouge|56/160
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275187
+|move|p1a: Kingambit|Sucker Punch|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|65/162
+|-damage|p2b: Pyroar|65/162
+|move|p2b: Pyroar|Dark Pulse|p1a: Kingambit
+|-resisted|p1a: Kingambit
+|-crit|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|faint|p1a: Kingambit
+|move|p1b: Armarouge|Psychic|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|win|p1

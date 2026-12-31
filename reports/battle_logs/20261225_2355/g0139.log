@@ -1,0 +1,249 @@
+|t:|1798239532
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798239532
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239533
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Raichu|Focus Blast|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|104/199
+|-damage|p1a: Rillaboom|104/199
+|
+|split|p1
+|-heal|p1a: Rillaboom|116/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|116/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239533
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798239535
+|move|p2a: Lopunny|Protect|p2a: Lopunny
+|-singleturn|p2a: Lopunny|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Lopunny
+|-activate|p2a: Lopunny|move: Protect
+|move|p2b: Raichu|Focus Blast|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|16/199
+|-damage|p1a: Rillaboom|16/199
+|move|p1a: Rillaboom|Wood Hammer|p2a: Lopunny
+|-activate|p2a: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1a: Rillaboom|28/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|28/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798239536
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p1b: Raichu|Focus Blast|p2a: Lopunny
+|-supereffective|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|23/153
+|-damage|p2a: Lopunny|23/153
+|move|p2a: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|t:|1798239536
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162|[from] U-turn
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162|[from] U-turn
+|-ability|p2a: Pyroar|Unnerve
+|
+|upkeep
+|
+|t:|1798239536
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798239537
+|move|p1a: Pyroar|Dark Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|118/167
+|-damage|p2b: Raichu|118/167
+|move|p2a: Pyroar|Fire Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|55/167
+|-damage|p1b: Raichu|55/167
+|move|p2b: Raichu|Focus Blast|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|move|p1b: Raichu|Focus Blast|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|
+|split|p1
+|-heal|p1b: Raichu|65/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|65/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|128/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|128/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239537
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|23/153
+|switch|p2a: Lopunny|Lopunny, L50, M|23/153
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|5
+|
+|t:|1798239538
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Lopunny
+|-supereffective|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|move|p2b: Raichu|Focus Blast|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|138/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|138/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|75/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|75/167|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239541
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Lycanroc|Stone Edge|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239544
+|move|p2b: Raichu|Focus Blast|p1a: Lycanroc
+|-supereffective|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|55/167
+|-damage|p2b: Raichu|55/167
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239545
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239546
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|win|p2

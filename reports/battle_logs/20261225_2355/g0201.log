@@ -1,0 +1,196 @@
+|t:|1798239627
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Hippowdon, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, F|
+|teampreview|4
+|
+|t:|1798239628
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Absol|Absol, L50, F|140/140
+|switch|p2b: Absol|Absol, L50, F|140/140
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239628
+|move|p1a: Sneasler|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|169/199
+|-damage|p2a: Rillaboom|169/199
+|cant|p2a: Rillaboom|flinch
+|move|p2b: Absol|Night Slash|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|-crit|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|split|p2
+|-heal|p2a: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|181/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239628
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|turn|2
+|
+|t:|1798239629
+|split|p2
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p1a: Sneasler|Close Combat|p2b: Absol
+|-supereffective|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|0 fnt
+|-damage|p2b: Absol|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Absol
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Charizard|Heat Wave|p2a: Skarmory
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Skarmory
+|-ability|p2a: Skarmory|Sturdy
+|split|p2
+|-damage|p2a: Skarmory|1/171
+|-damage|p2a: Skarmory|1/171
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239629
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798239630
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|move|p1a: Sneasler|Dire Claw|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|move|p1b: Charizard|Heat Wave|p2a: Skarmory|[spread] p2a
+|-activate|p2b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Skarmory
+|split|p2
+|-damage|p2a: Skarmory|0 fnt
+|-damage|p2a: Skarmory|0 fnt
+|faint|p2a: Skarmory
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239630
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|181/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|181/199
+|turn|4
+|
+|t:|1798239632
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|move|p2a: Rillaboom|Grassy Glide|p1a: Sylveon
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Sylveon|62/189
+|-damage|p1a: Sylveon|62/189
+|move|p2b: Floette|Moonblast|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|move|p1b: Charizard|Heat Wave|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Floette|96/181
+|-damage|p2b: Floette|96/181
+|faint|p2a: Rillaboom
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2b: Floette|107/181|[from] Grassy Terrain
+|-heal|p2b: Floette|107/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239632
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239633
+|move|p1a: Sneasler|Dire Claw|p2b: Floette
+|-supereffective|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p1

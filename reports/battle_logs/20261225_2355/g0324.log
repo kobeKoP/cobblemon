@@ -1,0 +1,246 @@
+|t:|1798239845
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Glalie, L50, M|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798239845
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798239846
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Sneasler|Fake Out|p1b: Camerupt
+|-crit|p1b: Camerupt
+|split|p1
+|-damage|p1b: Camerupt|124/177
+|-damage|p1b: Camerupt|124/177
+|cant|p1b: Camerupt|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239847
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Dragonite|Dragon Pulse|p1b: Camerupt
+|-crit|p1b: Camerupt
+|split|p1
+|-damage|p1b: Camerupt|0 fnt
+|-damage|p1b: Camerupt|0 fnt
+|faint|p1b: Camerupt
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798239847
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|3
+|
+|t:|1798239848
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p2b: Dragonite|Heat Wave|p1a: Armarouge|[spread] p1a
+|-activate|p1b: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|128/160
+|-damage|p1a: Armarouge|128/160
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798239848
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|turn|4
+|
+|t:|1798239849
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|move|p2b: Dragonite|Dragon Pulse|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|move|p2a: Kingambit|Iron Head|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|upkeep
+|
+|t:|1798239849
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|128/160
+|switch|p1b: Armarouge|Armarouge, L50, M|128/160
+|turn|5
+|
+|t:|1798239850
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Raichu|Fake Out|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|160/167
+|-damage|p2b: Dragonite|160/167
+|cant|p2b: Dragonite|flinch
+|move|p1b: Armarouge|Psychic|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|93/167
+|-damage|p2b: Dragonite|93/167
+|
+|upkeep
+|turn|6
+|
+|t:|1798239851
+|move|p2a: Kingambit|Sucker Punch|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|67/167
+|-damage|p1a: Raichu|67/167
+|move|p1a: Raichu|Zap Cannon|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|3/167
+|-damage|p2b: Dragonite|3/167
+|-status|p2b: Dragonite|par
+|move|p1b: Armarouge|Armor Cannon|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Kingambit
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|
+|upkeep
+|
+|t:|1798239851
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239853
+|cant|p2b: Dragonite|par
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Furfrou|Snarl|p1b: Armarouge|[spread] p1a
+|-activate|p1b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Raichu|53/167
+|-damage|p1a: Raichu|53/167
+|-unboost|p1a: Raichu|spa|1
+|move|p1a: Raichu|Focus Blast|p2b: Dragonite
+|-resisted|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239857
+|move|p2a: Furfrou|Snarl|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1a: Raichu|39/167
+|-damage|p1a: Raichu|39/167
+|split|p1
+|-damage|p1b: Armarouge|86/160
+|-damage|p1b: Armarouge|86/160
+|-unboost|p1a: Raichu|spa|1
+|-unboost|p1b: Armarouge|spa|1
+|move|p1a: Raichu|Focus Blast|p2a: Furfrou
+|-supereffective|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|96/182
+|-damage|p2a: Furfrou|96/182
+|-unboost|p2a: Furfrou|spd|1
+|move|p1b: Armarouge|Armor Cannon|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Furfrou
+|
+|win|p1

@@ -1,0 +1,130 @@
+|t:|1798353264
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798353265
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353266
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Raichu|Fake Out|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|146/160
+|-damage|p1b: Armarouge|146/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|cant|p1b: Armarouge|flinch
+|move|p2a: Rillaboom|High Horsepower|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798353267
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353268
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|move|p2a: Rillaboom|Grassy Glide|p1a: Raichu
+|debug|grassy terrain boost
+|-crit|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p2b: Raichu|Focus Blast|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|upkeep
+|
+|t:|1798353268
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|3
+|
+|t:|1798353268
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|
+|win|p2

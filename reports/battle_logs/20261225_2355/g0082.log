@@ -1,0 +1,269 @@
+|t:|1798239432
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798239433
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798239434
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|135/156
+|-damage|p1a: Sneasler|135/156
+|cant|p1a: Sneasler|flinch
+|move|p2a: Basculegion|Wave Crash|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|split|p2
+|-damage|p2a: Basculegion|143/196|[from] Recoil
+|-damage|p2a: Basculegion|143/196|[from] Recoil
+|
+|upkeep
+|
+|t:|1798239434
+|split|p1
+|switch|p1b: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1b: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Tyranitar
+|turn|2
+|
+|t:|1798239434
+|detailschange|p1b: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Tyranitar
+|-supereffective|p1b: Tyranitar
+|split|p1
+|-damage|p1b: Tyranitar|0 fnt
+|-damage|p1b: Tyranitar|0 fnt
+|faint|p1b: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, M|[silent]
+|split|p2
+|-damage|p2a: Basculegion|79/196|[from] Recoil
+|-damage|p2a: Basculegion|79/196|[from] Recoil
+|move|p1a: Sneasler|Dire Claw|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|26/196
+|-damage|p2a: Basculegion|26/196
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Basculegion|14/196|[from] Sandstorm
+|-damage|p2a: Basculegion|14/196|[from] Sandstorm
+|split|p2
+|-damage|p2b: Raichu|157/167|[from] Sandstorm
+|-damage|p2b: Raichu|157/167|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sneasler|126/156|[from] Sandstorm
+|-damage|p1a: Sneasler|126/156|[from] Sandstorm
+|upkeep
+|
+|t:|1798239434
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239435
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2b: Raichu|Focus Blast|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p1b: Furfrou|Snarl|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Raichu|144/167
+|-damage|p2b: Raichu|144/167
+|-unboost|p2b: Raichu|spa|1
+|faint|p2a: Basculegion
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Raichu|134/167|[from] Sandstorm
+|-damage|p2b: Raichu|134/167|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sneasler|117/156|[from] Sandstorm
+|-damage|p1a: Sneasler|117/156|[from] Sandstorm
+|split|p1
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239435
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239436
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Sneasler|Close Combat|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p1b: Furfrou|Thunder Wave|p2a: Armarouge
+|-status|p2a: Armarouge|par
+|cant|p2a: Armarouge|par
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Raichu|124/167|[from] Sandstorm
+|-damage|p2b: Raichu|124/167|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sneasler|108/156|[from] Sandstorm
+|-damage|p1a: Sneasler|108/156|[from] Sandstorm
+|split|p1
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|150/160 par|[from] Sandstorm
+|-damage|p2a: Armarouge|150/160 par|[from] Sandstorm
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239437
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|move|p1a: Sneasler|Close Combat|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|58/197
+|-damage|p2b: Ampharos|58/197
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Furfrou|Charm|p2a: Armarouge
+|-unboost|p2a: Armarouge|atk|2
+|move|p2a: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|split|p2
+|-damage|p2b: Ampharos|46/197|[from] Sandstorm
+|-damage|p2b: Ampharos|46/197|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|140/160 par|[from] Sandstorm
+|-damage|p2a: Armarouge|140/160 par|[from] Sandstorm
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|
+|t:|1798239438
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Ampharos|Cotton Guard|p2b: Ampharos
+|-boost|p2b: Ampharos|def|3
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|
+|t:|1798239439
+|move|p1b: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Furfrou
+|move|p2b: Ampharos|Dragon Pulse|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|126/182
+|-damage|p1b: Furfrou|126/182
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Furfrou
+|
+|win|p2

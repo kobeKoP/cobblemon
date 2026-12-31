@@ -1,0 +1,233 @@
+|t:|1798275377
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798275377
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|1
+|
+|t:|1798275378
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|150/150
+|switch|p1b: Houndoom|Houndoom, L50, F|150/150
+|move|p2b: Sneasler|Dire Claw|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|17/150
+|-damage|p1b: Houndoom|17/150
+|-status|p1b: Houndoom|slp
+|move|p2a: Rillaboom|Wood Hammer|p1b: Houndoom
+|-resisted|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|split|p2
+|-damage|p2a: Rillaboom|193/199|[from] Recoil
+|-damage|p2a: Rillaboom|193/199|[from] Recoil
+|move|p1a: Indeedee|Psychic|p2b: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|
+|upkeep
+|
+|t:|1798275378
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798275379
+|move|p1a: Indeedee|Helping Hand|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Helping Hand|[of] p1a: Indeedee
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Basculegion|Wave Crash|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Rillaboom|Wood Hammer|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|split|p2
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|
+|upkeep
+|
+|t:|1798275379
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275381
+|move|p2a: Rillaboom|Wood Hammer|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|32/177
+|-damage|p1a: Indeedee|32/177
+|split|p2
+|-damage|p2a: Rillaboom|95/199|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2a: Rillaboom|95/199|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|split|p2
+|-damage|p2a: Rillaboom|47/199|[from] Recoil
+|-damage|p2a: Rillaboom|47/199|[from] Recoil
+|move|p1a: Indeedee|Psychic|p2a: Rillaboom
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Indeedee
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|move|p1b: Toxapex|Toxic|p2b: Kingambit
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2b: Kingambit
+|debug|move failed because it did nothing
+|
+|upkeep
+|
+|t:|1798275381
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|debug|natural status immunity
+|
+|t:|1798275386
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p2a: Froslass|Shadow Ball|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|112/157
+|-damage|p1b: Toxapex|112/157
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|63/157
+|-damage|p1b: Toxapex|63/157
+|move|p1b: Toxapex|Toxic|p2a: Froslass
+|-status|p2a: Froslass|tox
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Toxapex|72/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|72/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Froslass|166/177 tox|[from] psn
+|-damage|p2a: Froslass|166/177 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|debug|natural status immunity
+|
+|t:|1798275389
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Froslass|Shadow Ball|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Toxapex|81/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|81/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Froslass|144/177 tox|[from] psn
+|-damage|p2a: Froslass|144/177 tox|[from] psn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|
+|t:|1798275393
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Froslass|Shadow Ball|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|35/157
+|-damage|p1b: Toxapex|35/157
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|win|p2

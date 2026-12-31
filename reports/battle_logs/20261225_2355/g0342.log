@@ -1,0 +1,273 @@
+|t:|1798239910
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798239910
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239911
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Raichu|Fake Out|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798239911
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|turn|2
+|
+|t:|1798239913
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|146/167
+|-damage|p2b: Raichu|146/167
+|cant|p2b: Raichu|flinch
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Raichu|156/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|156/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239913
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239914
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p1a: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p2b: Raichu|Focus Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|72/167
+|-damage|p1a: Raichu|72/167
+|
+|split|p1
+|-heal|p1a: Raichu|82/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|82/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|166/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|166/167|[from] Grassy Terrain
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239916
+|move|p1b: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Armarouge
+|move|p1a: Raichu|Focus Blast|p2a: Furfrou
+|-supereffective|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|20/182
+|-damage|p2a: Furfrou|20/182
+|move|p2b: Raichu|Focus Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p2a: Furfrou|Snarl|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|112/160
+|-damage|p1b: Armarouge|112/160
+|-unboost|p1b: Armarouge|spa|1
+|
+|split|p2
+|-heal|p2b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|31/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|31/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|42/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|42/182|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Armarouge|122/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|122/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239916
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239917
+|move|p2b: Raichu|Zap Cannon|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Armarouge
+|move|p1a: Furfrou|Thunder Wave|p2a: Furfrou
+|-status|p2a: Furfrou|par
+|move|p2a: Furfrou|Thunder Wave|p1a: Furfrou
+|-status|p1a: Furfrou|par
+|
+|split|p2
+|-heal|p2a: Furfrou|53/182 par|[from] Grassy Terrain
+|-heal|p2a: Furfrou|53/182 par|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|64/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|64/182 par|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239917
+|move|p2b: Raichu|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p2b: Raichu
+|move|p2a: Furfrou|Charm|p1a: Furfrou
+|-unboost|p1a: Furfrou|atk|2
+|move|p1a: Furfrou|Charm|p2a: Furfrou
+|-unboost|p2a: Furfrou|atk|2
+|
+|split|p2
+|-heal|p2a: Furfrou|75/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|75/182 par|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239918
+|cant|p2a: Furfrou|par
+|move|p2b: Raichu|Focus Blast|p1a: Furfrou
+|-supereffective|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|14/182 par
+|-damage|p1a: Furfrou|14/182 par
+|move|p1a: Furfrou|Charm|p2b: Raichu
+|-unboost|p2b: Raichu|atk|2
+|
+|split|p2
+|-heal|p2a: Furfrou|86/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|86/182 par|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Furfrou|25/182 par|[from] item: Leftovers
+|-heal|p1a: Furfrou|25/182 par|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239918
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Raichu|Focus Blast|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p2a: Furfrou|Snarl|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|36/182 par|[from] item: Leftovers
+|-heal|p1a: Furfrou|36/182 par|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Furfrou|97/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|97/182 par|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239918
+|move|p2b: Raichu|Focus Blast|p1a: Furfrou
+|-supereffective|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

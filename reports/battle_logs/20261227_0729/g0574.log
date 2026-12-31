@@ -1,0 +1,225 @@
+|t:|1798353920
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|teampreview|4
+|
+|t:|1798353920
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|turn|1
+|
+|t:|1798353922
+|move|p2a: Sneasler|Fake Out|p1b: Avalugg
+|-resisted|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|194/202
+|-damage|p1b: Avalugg|194/202
+|move|p1a: Sneasler|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|116/156
+|-damage|p2a: Sneasler|116/156
+|move|p2b: Gliscor|High Horsepower|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|cant|p1b: Avalugg|flinch
+|
+|upkeep
+|
+|t:|1798353923
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|turn|2
+|
+|t:|1798353924
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Avalugg
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Gliscor|High Horsepower|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|35/197
+|-damage|p1a: Ampharos|35/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|4/156
+|-damage|p2a: Sneasler|4/156
+|-status|p2a: Sneasler|par
+|
+|upkeep
+|
+|t:|1798353924
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|turn|3
+|
+|t:|1798353926
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p2b: Gliscor|High Horsepower|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p1b: Toxapex|Toxic|p2b: Gliscor
+|-status|p2b: Gliscor|tox
+|
+|split|p2
+|-damage|p2b: Gliscor|171/182 tox|[from] psn
+|-damage|p2b: Gliscor|171/182 tox|[from] psn
+|upkeep
+|turn|4
+|
+|t:|1798353927
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|move|p1a: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Ampharos
+|move|p2b: Gliscor|High Horsepower|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|move|p1b: Toxapex|Infestation|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|143/150
+|-damage|p2a: Houndoom|143/150
+|-activate|p2a: Houndoom|move: Infestation|[of] p1b: Toxapex
+|
+|split|p2
+|-damage|p2b: Gliscor|149/182 tox|[from] psn
+|-damage|p2b: Gliscor|149/182 tox|[from] psn
+|split|p2
+|-damage|p2a: Houndoom|125/150|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Houndoom|125/150|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353928
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p2a: Houndoom|Dark Pulse|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|103/157
+|-damage|p1b: Toxapex|103/157
+|move|p2b: Gliscor|High Horsepower|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|7/157
+|-damage|p1b: Toxapex|7/157
+|move|p1b: Toxapex|Toxic|p2a: Houndoom
+|-status|p2a: Houndoom|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|16/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|16/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Houndoom|116/150 tox|[from] psn
+|-damage|p2a: Houndoom|116/150 tox|[from] psn
+|split|p2
+|-damage|p2b: Gliscor|116/182 tox|[from] psn
+|-damage|p2b: Gliscor|116/182 tox|[from] psn
+|split|p2
+|-damage|p2a: Houndoom|98/150 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Houndoom|98/150 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353928
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Houndoom|Dark Pulse|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2b: Gliscor|Acrobatics|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1b: Toxapex|25/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|25/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Houndoom|80/150 tox|[from] psn
+|-damage|p2a: Houndoom|80/150 tox|[from] psn
+|split|p2
+|-damage|p2b: Gliscor|72/182 tox|[from] psn
+|-damage|p2b: Gliscor|72/182 tox|[from] psn
+|split|p2
+|-damage|p2a: Houndoom|62/150 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Houndoom|62/150 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353929
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Houndoom|Dark Pulse|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|win|p2

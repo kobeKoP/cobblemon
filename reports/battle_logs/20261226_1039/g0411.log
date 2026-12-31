@@ -1,0 +1,158 @@
+|t:|1798279950
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Camerupt, L50, F|
+|teampreview|4
+|
+|t:|1798279950
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279954
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1a: Sneasler|Fake Out|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|140/177
+|-damage|p2b: Camerupt|140/177
+|move|p2a: Salamence|Hyper Voice|p1b: Avalugg|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Sneasler
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Avalugg
+|-crit|p1b: Avalugg
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|split|p1
+|-damage|p1b: Avalugg|67/202
+|-damage|p1b: Avalugg|67/202
+|faint|p1a: Sneasler
+|cant|p2b: Camerupt|flinch
+|move|p1b: Avalugg|Mountain Gale|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279954
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798279957
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p2a: Armarouge|Psychic|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|move|p2b: Camerupt|Earth Power|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|
+|upkeep
+|
+|t:|1798279957
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798279961
+|move|p1a: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Toxapex
+|move|p2a: Armarouge|Psychic|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|47/157
+|-damage|p1a: Toxapex|47/157
+|move|p2b: Camerupt|Earth Power|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|move|p1b: Ampharos|Thunderbolt|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|40/160
+|-damage|p2a: Armarouge|40/160
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798279962
+|move|p2a: Armarouge|Armor Cannon|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|65/197
+|-damage|p1b: Ampharos|65/197
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|move|p2b: Camerupt|Earth Power|p1b: Ampharos
+|-supereffective|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|
+|win|p2

@@ -1,0 +1,4 @@
+# CSV FullName -> Showdown species id, for names the automatic mapper can't resolve.
+# Mega Meowstic exists as a Male and a Female mega in the engine; the CSV doesn't say which.
+# League confirmed either is allowed; Male chosen.
+"Mega Meowstic": meowsticmmega

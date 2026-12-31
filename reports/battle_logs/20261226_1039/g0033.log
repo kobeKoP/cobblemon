@@ -1,0 +1,168 @@
+|t:|1798278103
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Pelipper, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, M|
+|teampreview|4
+|
+|t:|1798278103
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798278107
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Sneasler|Fake Out|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|move|p1a: Rillaboom|High Horsepower|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2a: Basculegion|138/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|138/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278107
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|turn|2
+|
+|t:|1798278110
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Stunfisk|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|
+|split|p2
+|-heal|p2a: Basculegion|150/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|150/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278110
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278113
+|move|p2a: Basculegion|Aqua Jet|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|-crit|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|131/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|131/196|[from] item: Life Orb
+|move|p2b: Armarouge|Psychic|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|129/216
+|-damage|p1b: Stunfisk|129/216
+|move|p1b: Stunfisk|Thunderbolt|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|split|p2
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|142/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|142/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278113
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798278114
+|move|p2a: Alcremie|Helping Hand|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Helping Hand|[of] p2a: Alcremie
+|move|p2b: Armarouge|Armor Cannon|p1b: Stunfisk
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Stunfisk|0 fnt
+|-damage|p1b: Stunfisk|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Stunfisk
+|
+|win|p2

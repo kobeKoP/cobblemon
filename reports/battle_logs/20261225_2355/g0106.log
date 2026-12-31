@@ -1,0 +1,282 @@
+|t:|1798239473
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Pelipper, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Castform, L50, F|
+|teampreview|4
+|
+|t:|1798239473
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pelipper|Pelipper, L50, F|135/135
+|switch|p2b: Pelipper|Pelipper, L50, F|135/135
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Pelipper
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Pelipper|atk|1
+|turn|1
+|
+|t:|1798239474
+|split|p1
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|move|p1a: Basculegion|Wave Crash|p2b: Pelipper
+|debug|rain water boost
+|-resisted|p2b: Pelipper
+|split|p2
+|-damage|p2b: Pelipper|8/135
+|-damage|p2b: Pelipper|8/135
+|-enditem|p2b: Pelipper|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Pelipper|41/135|[from] item: Sitrus Berry
+|-heal|p2b: Pelipper|41/135|[from] item: Sitrus Berry
+|split|p1
+|-damage|p1a: Basculegion|154/196|[from] Recoil
+|-damage|p1a: Basculegion|154/196|[from] Recoil
+|move|p2a: Basculegion|Last Respects|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Pelipper|Tailwind|p2b: Pelipper
+|-sidestart|p2: p2|move: Tailwind
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239474
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Pelipper|atk|1
+|turn|2
+|
+|t:|1798239475
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|detailschange|p1b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p1b: Golisopod|Golisopod|Golisopite
+|move|p2a: Basculegion|Wave Crash|p1a: Luxray
+|debug|rain water boost
+|split|p1
+|-damage|p1a: Luxray|36/187
+|-damage|p1a: Luxray|36/187
+|split|p2
+|-damage|p2a: Basculegion|127/196|[from] Recoil
+|-damage|p2a: Basculegion|127/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|108/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|108/196|[from] item: Life Orb
+|move|p1a: Luxray|Supercell Slam|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|split|p1
+|-damage|p1a: Luxray|18/187|[from] item: Life Orb
+|-damage|p1a: Luxray|18/187|[from] item: Life Orb
+|move|p1b: Golisopod|Leech Life|p2b: Floette
+|-resisted|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|138/181
+|-damage|p2b: Floette|138/181
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239475
+|split|p2
+|switch|p2a: Pelipper|Pelipper, L50, F|41/135
+|switch|p2a: Pelipper|Pelipper, L50, F|41/135
+|turn|3
+|
+|t:|1798239476
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1b: Golisopod|Sucker Punch||[still]
+|-fail|p1b: Golisopod
+|move|p2b: Floette|Dazzling Gleam|p1a: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Pyroar|111/162
+|-damage|p1a: Pyroar|111/162
+|split|p1
+|-damage|p1b: Golisopod|146/182
+|-damage|p1b: Golisopod|146/182
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|turn|4
+|
+|t:|1798239477
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Floette|[spread] p2a
+|-activate|p2b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Alcremie|129/172
+|-damage|p2a: Alcremie|129/172
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Golisopod|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Pyroar|71/162
+|-damage|p1a: Pyroar|71/162
+|split|p1
+|-damage|p1b: Golisopod|123/182
+|-damage|p1b: Golisopod|123/182
+|move|p1b: Golisopod|Iron Head|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798239478
+|move|p1b: Golisopod|Protect|p1b: Golisopod
+|-singleturn|p1b: Golisopod|Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Alcremie|87/172
+|-damage|p2a: Alcremie|87/172
+|split|p2
+|-damage|p2b: Floette|95/181
+|-damage|p2b: Floette|95/181
+|move|p2b: Floette|Calm Mind|p2b: Floette
+|-boost|p2b: Floette|spa|1
+|-boost|p2b: Floette|spd|1
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Golisopod|[spread] p1a
+|-activate|p1b: Golisopod|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|33/162
+|-damage|p1a: Pyroar|33/162
+|
+|-weather|none
+|upkeep
+|turn|6
+|
+|t:|1798239479
+|move|p1b: Golisopod|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Golisopod
+|move|p1a: Pyroar|Hyper Voice|p2a: Alcremie|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Alcremie|38/172
+|-damage|p2a: Alcremie|38/172
+|split|p2
+|-damage|p2b: Floette|70/181
+|-damage|p2b: Floette|70/181
+|move|p2b: Floette|Dazzling Gleam|p1a: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Golisopod|72/182
+|-damage|p1b: Golisopod|72/182
+|faint|p1a: Pyroar
+|-activate|p1b: Golisopod|ability: Emergency Exit
+|
+|t:|1798239479
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|18/187
+|switch|p1b: Luxray|Luxray, L50, F|18/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Alcremie|atk|1
+|-unboost|p2b: Floette|atk|1
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|
+|upkeep
+|
+|t:|1798239479
+|split|p1
+|switch|p1b: Golisopod|Golisopod-Mega, L50, F|72/182
+|switch|p1b: Golisopod|Golisopod-Mega, L50, F|72/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239480
+|move|p2b: Floette|Moonblast|p1b: Golisopod
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|0 fnt
+|-damage|p1b: Golisopod|0 fnt
+|faint|p1b: Golisopod
+|detailschange|p1: Golisopod|Golisopod, L50, F|[silent]
+|
+|win|p2

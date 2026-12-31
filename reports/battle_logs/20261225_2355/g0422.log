@@ -1,0 +1,198 @@
+|t:|1798240061
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798240062
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Hatterene|Hatterene, L50, F|164/164
+|switch|p1b: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798240063
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1b: Hatterene|Protect|p1b: Hatterene
+|-singleturn|p1b: Hatterene|Protect
+|move|p2a: Raichu|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|181/199
+|-damage|p1a: Rillaboom|181/199
+|cant|p1a: Rillaboom|flinch
+|move|p2b: Basculegion|Wave Crash|p1b: Hatterene
+|-activate|p1b: Hatterene|move: Protect
+|
+|split|p1
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240064
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p2a: Raichu|Zap Cannon|p1b: Hatterene
+|split|p1
+|-damage|p1b: Hatterene|52/164
+|-damage|p1b: Hatterene|52/164
+|-status|p1b: Hatterene|par
+|cant|p1b: Hatterene|par
+|
+|split|p1
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Hatterene|62/164 par|[from] Grassy Terrain
+|-heal|p1b: Hatterene|62/164 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240064
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798240065
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|move|p2b: Pyroar|Fire Blast|p1b: Hatterene
+|split|p1
+|-damage|p1b: Hatterene|0 fnt
+|-damage|p1b: Hatterene|0 fnt
+|faint|p1b: Hatterene
+|move|p2a: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|33/156
+|-damage|p1a: Sneasler|33/156
+|-status|p1a: Sneasler|par
+|
+|split|p1
+|-heal|p1a: Sneasler|42/156 par|[from] Grassy Terrain
+|-heal|p1a: Sneasler|42/156 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240065
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|turn|4
+|
+|t:|1798240066
+|move|p1b: Rillaboom|Fake Out|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|127/167
+|-damage|p2a: Raichu|127/167
+|move|p2b: Pyroar|Fire Blast|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|cant|p2a: Raichu|flinch
+|move|p1a: Sneasler|Close Combat|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Pyroar
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|
+|split|p2
+|-heal|p2a: Raichu|137/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|137/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Sneasler|51/156 par|[from] Grassy Terrain
+|-heal|p1a: Sneasler|51/156 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240066
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|5
+|
+|t:|1798240067
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|cant|p1a: Sneasler|par
+|move|p1b: Lycanroc|Stone Edge|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|move|p2b: Ampharos|Dragon Pulse|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2a: Raichu|147/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|147/167|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240069
+|move|p2a: Raichu|Focus Blast|p1b: Lycanroc
+|-supereffective|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|win|p2

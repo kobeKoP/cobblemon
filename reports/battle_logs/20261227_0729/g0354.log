@@ -1,0 +1,179 @@
+|t:|1798353531
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798353531
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|1
+|
+|t:|1798353533
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p1a: Sneasler|Dire Claw|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|142/196
+|-damage|p2a: Basculegion|142/196
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|91/196|[from] Recoil
+|-damage|p2a: Basculegion|91/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|72/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|72/196|[from] item: Life Orb
+|move|p1b: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2a
+|-activate|p2b: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798353533
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798353535
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2b: Avalugg|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Avalugg
+|move|p2a: Floette|Dazzling Gleam|p1b: Rampardos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-crit|p1a: Indeedee
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|57/177
+|-damage|p1a: Indeedee|57/177
+|split|p1
+|-damage|p1b: Rampardos|81/204
+|-damage|p1b: Rampardos|81/204
+|move|p1a: Indeedee|Psychic|p2b: Avalugg
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2b: Avalugg|63/202
+|-damage|p2b: Avalugg|63/202
+|move|p1b: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2a: Floette|78/181
+|-damage|p2a: Floette|78/181
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|
+|upkeep
+|
+|t:|1798353535
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353536
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2b: Pyroar|Fire Blast|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p2a: Floette|Dazzling Gleam|p1a: Indeedee|[spread] p1a
+|-activate|p1b: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|faint|p1a: Indeedee
+|
+|upkeep
+|
+|t:|1798353536
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|turn|4
+|
+|t:|1798353538
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p2b: Pyroar|Fire Blast|p1b: Rampardos
+|-resisted|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|9/204
+|-damage|p1b: Rampardos|9/204
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Rampardos|Rock Slide|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|faint|p2b: Pyroar
+|
+|win|p1

@@ -1,0 +1,232 @@
+|t:|1798353099
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Absol, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Castform, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798353099
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798353101
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p1b: Pyroar|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|94/196
+|-damage|p2a: Basculegion|94/196
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p2a: Basculegion|Last Respects|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798353103
+|move|p1b: Pyroar|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798353103
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|turn|3
+|
+|t:|1798353105
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|move|p1a: Lopunny|Fake Out|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|141/160
+|-damage|p2a: Armarouge|141/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|cant|p2a: Armarouge|flinch
+|
+|upkeep
+|turn|4
+|
+|t:|1798353108
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2b: Alcremie|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Alcremie
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Armarouge|Psychic|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|move|p1b: Floette|Calm Mind|p1b: Floette
+|-boost|p1b: Floette|spa|1
+|-boost|p1b: Floette|spd|1
+|
+|upkeep
+|turn|5
+|
+|t:|1798353110
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|move|p2b: Alcremie|Protect|p2b: Alcremie
+|-singleturn|p2b: Alcremie|Protect
+|move|p2a: Armarouge|Psychic|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|32/162
+|-damage|p1a: Pyroar|32/162
+|move|p1b: Floette|Dazzling Gleam|p2a: Armarouge|[spread] p2a
+|-activate|p2b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|73/160
+|-damage|p2a: Armarouge|73/160
+|
+|upkeep
+|turn|6
+|
+|t:|1798353112
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Pyroar|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1b: Floette|Moonblast|p2b: Alcremie
+|split|p2
+|-damage|p2b: Alcremie|7/172
+|-damage|p2b: Alcremie|7/172
+|move|p2b: Alcremie|Dazzling Gleam|p1b: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Floette|157/181
+|-damage|p1b: Floette|157/181
+|faint|p1a: Pyroar
+|
+|upkeep
+|
+|t:|1798353112
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|turn|7
+|
+|t:|1798353113
+|move|p2b: Alcremie|Protect|p2b: Alcremie
+|-singleturn|p2b: Alcremie|Protect
+|move|p1a: Lopunny|Fake Out|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|45/160
+|-damage|p2a: Armarouge|45/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|cant|p2a: Armarouge|flinch
+|move|p1b: Floette|Dazzling Gleam|p2a: Armarouge|[spread] p2a
+|-activate|p2b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|
+|upkeep
+|
+|t:|1798353113
+|split|p2
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, M|167/167
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, M|167/167
+|turn|8
+|
+|t:|1798353114
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Raichu|Fake Out|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2a: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-crit|p2a: Raichu
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|split|p2
+|-damage|p2b: Alcremie|0 fnt
+|-damage|p2b: Alcremie|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|faint|p2b: Alcremie
+|
+|win|p1

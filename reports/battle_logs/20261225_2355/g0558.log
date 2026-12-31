@@ -1,0 +1,573 @@
+|t:|1798275419
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Glalie, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798275419
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Incineroar|Incineroar, L50, F|202/202
+|switch|p2a: Incineroar|Incineroar, L50, F|202/202
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-ability|p2a: Incineroar|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Raichu|atk|1
+|turn|1
+|
+|t:|1798275421
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Salamence|Salamence-Mega, L50, M
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2b: Salamence|Protect|p2b: Salamence
+|-singleturn|p2b: Salamence|Protect
+|move|p1a: Rillaboom|Fake Out|p2b: Salamence
+|-activate|p2b: Salamence|move: Protect
+|move|p2a: Incineroar|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|140/167
+|-damage|p1b: Raichu|140/167
+|cant|p1b: Raichu|flinch
+|
+|split|p1
+|-heal|p1b: Raichu|150/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|150/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798275422
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|move|p1b: Raichu|Focus Blast|p2a: Incineroar
+|-supereffective|p2a: Incineroar
+|split|p2
+|-damage|p2a: Incineroar|66/202
+|-damage|p2a: Incineroar|66/202
+|-unboost|p2a: Incineroar|spd|1
+|-enditem|p2a: Incineroar|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Incineroar|116/202|[from] item: Sitrus Berry
+|-heal|p2a: Incineroar|116/202|[from] item: Sitrus Berry
+|move|p2b: Salamence|Draco Meteor|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2b: Salamence|spa|2
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Incineroar|Flare Blitz|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|122/182
+|-damage|p1a: Furfrou|122/182
+|split|p2
+|-damage|p2a: Incineroar|96/202|[from] Recoil
+|-damage|p2a: Incineroar|96/202|[from] Recoil
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Furfrou|133/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|133/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|144/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|144/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Incineroar|108/202|[from] Grassy Terrain
+|-heal|p2a: Incineroar|108/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275422
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|turn|3
+|
+|t:|1798275423
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Incineroar|Parting Shot|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p1b: Rillaboom|High Horsepower|p2a: Incineroar
+|-supereffective|p2a: Incineroar
+|split|p2
+|-damage|p2a: Incineroar|0 fnt
+|-damage|p2a: Incineroar|0 fnt
+|faint|p2a: Incineroar
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Furfrou|155/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|155/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|166/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|166/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275423
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|4
+|
+|t:|1798275426
+|split|p1
+|switch|p1b: Glalie|Glalie, L50, M|187/187
+|switch|p1b: Glalie|Glalie, L50, M|187/187
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|move|p2b: Salamence|Hyper Voice|p1b: Glalie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Negating (sp)atk boost/penalty.
+|debug|Spread modifier: 0.75
+|-crit|p1b: Glalie
+|split|p1
+|-damage|p1a: Furfrou|124/182
+|-damage|p1a: Furfrou|124/182
+|split|p1
+|-damage|p1b: Glalie|34/187
+|-damage|p1b: Glalie|34/187
+|move|p1a: Furfrou|Thunder Wave|p2a: Indeedee
+|-status|p2a: Indeedee|par
+|
+|split|p1
+|-heal|p1a: Furfrou|135/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|135/182|[from] item: Leftovers
+|-ability|p1b: Glalie|Moody|boost
+|-boost|p1b: Glalie|spa|2
+|-unboost|p1b: Glalie|atk|1
+|upkeep
+|turn|5
+|
+|t:|1798275427
+|move|p2b: Salamence|Draco Meteor|p1b: Glalie
+|split|p1
+|-damage|p1b: Glalie|0 fnt
+|-damage|p1b: Glalie|0 fnt
+|-unboost|p2b: Salamence|spa|2
+|faint|p1b: Glalie
+|move|p1a: Furfrou|Snarl|p2a: Indeedee|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Indeedee
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Indeedee|155/177 par
+|-damage|p2a: Indeedee|155/177 par
+|split|p2
+|-damage|p2b: Salamence|159/171
+|-damage|p2b: Salamence|159/171
+|-unboost|p2a: Indeedee|spa|1
+|-unboost|p2b: Salamence|spa|1
+|move|p2a: Indeedee|Trick Room|p2a: Indeedee
+|-fieldstart|move: Trick Room|[of] p2a: Indeedee
+|
+|split|p1
+|-heal|p1a: Furfrou|146/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|146/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275427
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|6
+|
+|t:|1798275428
+|move|p1b: Rillaboom|Fake Out|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|136/171
+|-damage|p2b: Salamence|136/171
+|move|p1a: Furfrou|Thunder Wave|p2b: Salamence
+|-status|p2b: Salamence|par
+|cant|p2b: Salamence|flinch
+|move|p2a: Indeedee|Trick Room|p2a: Indeedee
+|-fieldend|move: Trick Room
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Furfrou|157/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|157/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|168/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|168/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Indeedee|166/177 par|[from] Grassy Terrain
+|-heal|p2a: Indeedee|166/177 par|[from] Grassy Terrain
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|7
+|
+|t:|1798275429
+|move|p1a: Furfrou|Snarl|p2a: Indeedee|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Indeedee
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Indeedee|146/177 par
+|-damage|p2a: Indeedee|146/177 par
+|split|p2
+|-damage|p2b: Salamence|124/171 par
+|-damage|p2b: Salamence|124/171 par
+|-unboost|p2a: Indeedee|spa|1
+|-unboost|p2b: Salamence|spa|1
+|move|p1b: Rillaboom|Wood Hammer|p2a: Indeedee
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|faint|p2a: Indeedee
+|split|p1
+|-damage|p1b: Rillaboom|118/199|[from] Recoil
+|-damage|p1b: Rillaboom|118/199|[from] Recoil
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Furfrou|179/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|179/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|182/182|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Rillaboom|130/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|130/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275429
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|8
+|
+|t:|1798275431
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|cant|p2b: Salamence|par
+|move|p1b: Rillaboom|Wood Hammer|p2a: Toxapex
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Toxapex|37/157
+|-damage|p2a: Toxapex|37/157
+|split|p1
+|-damage|p1b: Rillaboom|90/199|[from] Recoil
+|-damage|p1b: Rillaboom|90/199|[from] Recoil
+|move|p2a: Toxapex|Toxic|p1b: Rillaboom
+|-status|p1b: Rillaboom|tox
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|102/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|102/199 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|46/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|46/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|55/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|55/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rillaboom|90/199 tox|[from] psn
+|-damage|p1b: Rillaboom|90/199 tox|[from] psn
+|upkeep
+|turn|9
+|
+|t:|1798275432
+|move|p1a: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Furfrou
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|cant|p2b: Salamence|par
+|move|p1b: Rillaboom|Wood Hammer|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|102/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|102/199 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|64/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|64/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|73/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|73/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rillaboom|78/199 tox|[from] psn
+|-damage|p1b: Rillaboom|78/199 tox|[from] psn
+|upkeep
+|turn|10
+|
+|t:|1798275433
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|debug|Success chance: 33%
+|-singleturn|p2a: Toxapex|move: Protect
+|cant|p2b: Salamence|par
+|move|p1a: Furfrou|Snarl|p2a: Toxapex|[spread] p2b
+|-activate|p2a: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Salamence|111/171 par
+|-damage|p2b: Salamence|111/171 par
+|debug|move failed because it did nothing
+|move|p1b: Rillaboom|Wood Hammer|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|90/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|90/199 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|82/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|82/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|91/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|91/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rillaboom|54/199 tox|[from] psn
+|-damage|p1b: Rillaboom|54/199 tox|[from] psn
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|11
+|
+|t:|1798275435
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p1b: Rillaboom|Wood Hammer|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|1/157
+|-damage|p2a: Toxapex|1/157
+|split|p1
+|-damage|p1b: Rillaboom|24/199 tox|[from] Recoil
+|-damage|p1b: Rillaboom|24/199 tox|[from] Recoil
+|move|p2b: Salamence|Hyper Voice|p1b: Rillaboom|[spread] p1b
+|-activate|p1a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p2a: Toxapex|Toxic|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|10/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|10/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798275469
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1a: Furfrou|Snarl|p2b: Salamence|[spread] p2b
+|-activate|p2a: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Salamence|100/171 par
+|-damage|p2b: Salamence|100/171 par
+|debug|move failed because it did nothing
+|cant|p2b: Salamence|par
+|
+|split|p2
+|-heal|p2a: Toxapex|19/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|19/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798275501
+|move|p1a: Furfrou|Snarl|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Toxapex|12/157
+|-damage|p2a: Toxapex|12/157
+|split|p2
+|-damage|p2b: Salamence|89/171 par
+|-damage|p2b: Salamence|89/171 par
+|-unboost|p2a: Toxapex|spa|1
+|debug|move failed because it did nothing
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Toxapex|Toxic|p1a: Furfrou
+|-status|p1a: Furfrou|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|21/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|21/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Furfrou|171/182 tox|[from] psn
+|-damage|p1a: Furfrou|171/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798275522
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Salamence|Draco Meteor|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|135/182 tox
+|-damage|p1a: Furfrou|135/182 tox
+|debug|move failed because it did nothing
+|move|p1a: Furfrou|Snarl|p2a: Toxapex|[spread] 
+|-activate|p2a: Toxapex|move: Wide Guard
+|-activate|p2b: Salamence|move: Wide Guard
+|
+|split|p1
+|-heal|p1a: Furfrou|146/182 tox|[from] item: Leftovers
+|-heal|p1a: Furfrou|146/182 tox|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|30/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|30/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Furfrou|124/182 tox|[from] psn
+|-damage|p1a: Furfrou|124/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798275537
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Salamence|Draco Meteor|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|88/182 tox
+|-damage|p1a: Furfrou|88/182 tox
+|debug|move failed because it did nothing
+|move|p1a: Furfrou|Thunder Wave|p2a: Toxapex
+|-status|p2a: Toxapex|par
+|
+|split|p1
+|-heal|p1a: Furfrou|99/182 tox|[from] item: Leftovers
+|-heal|p1a: Furfrou|99/182 tox|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|39/157 par|[from] item: Leftovers
+|-heal|p2a: Toxapex|39/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Furfrou|66/182 tox|[from] psn
+|-damage|p1a: Furfrou|66/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798275546
+|cant|p2a: Toxapex|par
+|move|p2b: Salamence|Draco Meteor|p1a: Furfrou|[miss]
+|-miss|p2b: Salamence|p1a: Furfrou
+|move|p1a: Furfrou|Snarl|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Toxapex|32/157 par
+|-damage|p2a: Toxapex|32/157 par
+|split|p2
+|-damage|p2b: Salamence|77/171 par
+|-damage|p2b: Salamence|77/171 par
+|-unboost|p2a: Toxapex|spa|1
+|debug|move failed because it did nothing
+|
+|split|p1
+|-heal|p1a: Furfrou|77/182 tox|[from] item: Leftovers
+|-heal|p1a: Furfrou|77/182 tox|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|41/157 par|[from] item: Leftovers
+|-heal|p2a: Toxapex|41/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Furfrou|33/182 tox|[from] psn
+|-damage|p1a: Furfrou|33/182 tox|[from] psn
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798275549
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Salamence|Draco Meteor|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|44/182 tox|[from] item: Leftovers
+|-heal|p1a: Furfrou|44/182 tox|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|50/157 par|[from] item: Leftovers
+|-heal|p2a: Toxapex|50/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Furfrou|0 fnt|[from] psn
+|-damage|p1a: Furfrou|0 fnt|[from] psn
+|faint|p1a: Furfrou
+|
+|win|p2

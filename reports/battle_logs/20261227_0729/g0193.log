@@ -1,0 +1,186 @@
+|t:|1798353255
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Absol, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798353255
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798353258
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Pyroar|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|48/160
+|-damage|p2b: Armarouge|48/160
+|cant|p2b: Armarouge|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798353259
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|move|p1b: Pyroar|Dark Pulse|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|146/167
+|-damage|p2b: Dragonite|146/167
+|move|p1a: Sneasler|Close Combat|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|58/156
+|-damage|p2a: Sneasler|58/156
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2a: Sneasler|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|upkeep
+|
+|t:|1798353259
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798353260
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2b: Dragonite|Protect|p2b: Dragonite
+|-singleturn|p2b: Dragonite|Protect
+|move|p1a: Sneasler|Dire Claw|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p1b: Floette|Moonblast|p2b: Dragonite
+|-activate|p2b: Dragonite|move: Protect
+|
+|upkeep
+|
+|t:|1798353260
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|turn|4
+|
+|t:|1798353262
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2b: Dragonite|Dragon Pulse|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p1b: Floette|Moonblast|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p2a: Kingambit|Iron Head|p1b: Floette
+|-supereffective|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|31/181
+|-damage|p1b: Floette|31/181
+|
+|upkeep
+|
+|t:|1798353262
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|48/160
+|switch|p2b: Armarouge|Armarouge, L50, M|48/160
+|turn|5
+|
+|t:|1798353264
+|move|p1a: Sneasler|Close Combat|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|-enditem|p2a: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p2a: Kingambit|Chople Berry|[weaken]
+|split|p2
+|-damage|p2a: Kingambit|7/207
+|-damage|p2a: Kingambit|7/207
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Floette|Dazzling Gleam|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2a: Kingambit
+|faint|p2b: Armarouge
+|
+|win|p1

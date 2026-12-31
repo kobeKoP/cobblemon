@@ -1,0 +1,238 @@
+|t:|1798275546
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798275546
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798275551
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|130/160
+|-damage|p2b: Armarouge|130/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p1b: Rillaboom|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|169/199
+|-damage|p2a: Rillaboom|169/199
+|cant|p2a: Rillaboom|flinch
+|cant|p2b: Armarouge|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|140/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|140/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|181/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275554
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Armarouge|124/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|124/160|[from] item: Life Orb
+|move|p2a: Rillaboom|High Horsepower|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|28/160
+|-damage|p1b: Armarouge|28/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|
+|split|p1
+|-heal|p1b: Armarouge|38/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|38/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|134/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|134/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|193/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275554
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798275557
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Floette
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Floette|106/181
+|-damage|p1a: Floette|106/181
+|move|p2b: Armarouge|Psychic|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Floette|Dazzling Gleam|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Rillaboom|97/199
+|-damage|p2a: Rillaboom|97/199
+|split|p2
+|-damage|p2b: Armarouge|92/160
+|-damage|p2b: Armarouge|92/160
+|
+|split|p2
+|-heal|p2b: Armarouge|102/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|102/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|48/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|48/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|117/181|[from] Grassy Terrain
+|-heal|p1a: Floette|117/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|109/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|109/199|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798275560
+|move|p1b: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Armarouge
+|move|p2a: Rillaboom|Grassy Glide|p1b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2b: Armarouge|Armor Cannon|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|4/181
+|-damage|p1a: Floette|4/181
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|split|p2
+|-damage|p2b: Armarouge|86/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|86/160|[from] item: Life Orb
+|move|p1a: Floette|Moonblast|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Armarouge|96/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|96/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|15/181|[from] Grassy Terrain
+|-heal|p1a: Floette|15/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275560
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|turn|5
+|
+|t:|1798275563
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Dragonite|Heat Wave|p1b: Rillaboom|[spread] p1a
+|-miss|p2a: Dragonite|p1b: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p1b: Rillaboom|Wood Hammer|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|106/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|106/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275564
+|move|p2b: Armarouge|Armor Cannon|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Rillaboom
+|split|p2
+|-damage|p2b: Armarouge|90/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|90/160|[from] item: Life Orb
+|
+|win|p2

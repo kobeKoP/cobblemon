@@ -1,0 +1,160 @@
+|t:|1798353199
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Chimecho, L50, M|
+|poke|p1|Absol, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798353199
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798353201
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Kingambit
+|
+|upkeep
+|
+|t:|1798353201
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353202
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|move|p1a: Basculegion|Aqua Jet|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Armarouge|Psychic|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|88/182
+|-damage|p2a: Furfrou|88/182
+|
+|split|p2
+|-heal|p2a: Furfrou|99/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|99/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353202
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|turn|3
+|
+|t:|1798353204
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2b: Sneasler|Dire Claw|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|123/196
+|-damage|p1a: Basculegion|123/196
+|-status|p1a: Basculegion|psn
+|move|p2a: Furfrou|Snarl|p1b: Armarouge|[spread] 
+|-activate|p1a: Basculegion|move: Wide Guard
+|-activate|p1b: Armarouge|move: Wide Guard
+|move|p1a: Basculegion|Wave Crash|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|faint|p2a: Furfrou
+|split|p1
+|-damage|p1a: Basculegion|90/196 psn|[from] Recoil
+|-damage|p1a: Basculegion|90/196 psn|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|71/196 psn|[from] item: Life Orb
+|-damage|p1a: Basculegion|71/196 psn|[from] item: Life Orb
+|
+|split|p1
+|-damage|p1a: Basculegion|47/196 psn|[from] psn
+|-damage|p1a: Basculegion|47/196 psn|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353205
+|move|p1a: Basculegion|Aqua Jet|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|57/156
+|-damage|p2b: Sneasler|57/156
+|split|p1
+|-damage|p1a: Basculegion|28/196 psn|[from] item: Life Orb
+|-damage|p1a: Basculegion|28/196 psn|[from] item: Life Orb
+|move|p2b: Sneasler|Dire Claw|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Armarouge|Psychic|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|
+|win|p1

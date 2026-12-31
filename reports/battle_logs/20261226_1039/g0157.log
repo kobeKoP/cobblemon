@@ -1,0 +1,200 @@
+|t:|1798278580
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798278580
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798278584
+|move|p1a: Sneasler|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|114/156
+|-damage|p2a: Sneasler|114/156
+|cant|p2a: Sneasler|flinch
+|move|p2b: Rillaboom|High Horsepower|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Avalugg|Mountain Gale|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|
+|split|p2
+|-heal|p2a: Sneasler|123/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|123/156|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278585
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|2
+|
+|t:|1798278588
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2a: Dragonite|116/167
+|-damage|p2a: Dragonite|116/167
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|3
+|
+|t:|1798278592
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Dragonite|Heat Wave|p1a: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Ampharos|143/197
+|-damage|p1a: Ampharos|143/197
+|split|p1
+|-damage|p1b: Avalugg|96/202
+|-damage|p1b: Avalugg|96/202
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|move|p1a: Ampharos|Thunderbolt|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|90/207
+|-damage|p2b: Kingambit|90/207
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|102/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|102/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|155/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|155/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278592
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|turn|4
+|
+|t:|1798278594
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Dragonite|Tailwind|p2a: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|move|p2b: Kingambit|Iron Head|p1b: Floette
+|-supereffective|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|41/181
+|-damage|p1b: Floette|41/181
+|move|p1b: Floette|Dazzling Gleam|p2a: Dragonite|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Dragonite
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Dragonite|0 fnt
+|-damage|p2a: Dragonite|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|5/207
+|-damage|p2b: Kingambit|5/207
+|faint|p2a: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p1a: Ampharos|Thunderbolt|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|split|p1
+|-heal|p1b: Floette|52/181|[from] Grassy Terrain
+|-heal|p1b: Floette|52/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|167/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|167/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278595
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|123/156
+|switch|p2a: Sneasler|Sneasler, L50, F|123/156
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278604
+|move|p2a: Sneasler|Dire Claw|p1a: Ampharos
+|-crit|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|35/197
+|-damage|p1a: Ampharos|35/197
+|move|p1b: Floette|Dazzling Gleam|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|win|p1

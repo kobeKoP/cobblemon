@@ -1,0 +1,288 @@
+|t:|1798239789
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798239789
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, M|202/202
+|switch|p1b: Incineroar|Incineroar, L50, M|202/202
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|turn|1
+|
+|t:|1798239790
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Rillaboom|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|159/171
+|-damage|p1a: Salamence|159/171
+|move|p1b: Incineroar|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|177/199
+|-damage|p2a: Rillaboom|177/199
+|cant|p1a: Salamence|flinch
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|189/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|189/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239791
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798239792
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Rillaboom|High Horsepower|p1b: Incineroar
+|-supereffective|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|142/202
+|-damage|p1b: Incineroar|142/202
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p1b: Incineroar|Throat Chop|p2b: Dragonite
+|-crit|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|132/167
+|-damage|p2b: Dragonite|132/167
+|-start|p2b: Dragonite|Throat Chop|[silent]
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Incineroar|154/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|154/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239792
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|turn|3
+|
+|t:|1798239793
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|move|p2a: Lycanroc|Rock Slide|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|split|p1
+|-damage|p1b: Indeedee|126/177
+|-damage|p1b: Indeedee|126/177
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p2b: Dragonite|Dragon Pulse|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|38/177
+|-damage|p1b: Indeedee|38/177
+|move|p1a: Armarouge|Expanding Force|p2a: Lycanroc|[spread] p2a,p2b
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/150
+|-damage|p2a: Lycanroc|1/150
+|split|p2
+|-damage|p2b: Dragonite|36/167
+|-damage|p2b: Dragonite|36/167
+|
+|-end|p2b: Dragonite|Throat Chop|[silent]
+|upkeep
+|turn|4
+|
+|t:|1798239794
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Lycanroc|Rock Slide|p1b: Indeedee|[spread] p1b
+|-activate|p1a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798239794
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, M|154/202
+|switch|p1b: Incineroar|Incineroar, L50, M|154/202
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Lycanroc|atk|1
+|-unboost|p2b: Furfrou|atk|1
+|turn|5
+|
+|t:|1798239795
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2b: Furfrou|Snarl|p1b: Incineroar|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Incineroar|move: Wide Guard
+|move|p2a: Lycanroc|Close Combat|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|-unboost|p2a: Lycanroc|def|1
+|-unboost|p2a: Lycanroc|spd|1
+|faint|p1a: Armarouge
+|move|p1b: Incineroar|Flare Blitz|p2a: Lycanroc
+|-resisted|p2a: Lycanroc
+|-crit|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|split|p1
+|-damage|p1b: Incineroar|153/202|[from] Recoil
+|-damage|p1b: Incineroar|153/202|[from] Recoil
+|
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798239795
+|split|p2
+|switch|p2a: Dragonite|Dragonite-Mega, L50, F|36/167
+|switch|p2a: Dragonite|Dragonite-Mega, L50, F|36/167
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239805
+|move|p2b: Furfrou|Charm|p1b: Incineroar
+|-unboost|p1b: Incineroar|atk|2
+|move|p2a: Dragonite|Dragon Pulse|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|53/202
+|-damage|p1b: Incineroar|53/202
+|-enditem|p1b: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Incineroar|103/202|[from] item: Sitrus Berry
+|-heal|p1b: Incineroar|103/202|[from] item: Sitrus Berry
+|move|p1b: Incineroar|Throat Chop|p2a: Dragonite
+|split|p2
+|-damage|p2a: Dragonite|12/167
+|-damage|p2a: Dragonite|12/167
+|-start|p2a: Dragonite|Throat Chop|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239810
+|move|p2b: Furfrou|Thunder Wave|p1b: Incineroar
+|-status|p1b: Incineroar|par
+|move|p2a: Dragonite|Dragon Pulse|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|9/202 par
+|-damage|p1b: Incineroar|9/202 par
+|move|p1b: Incineroar|Flare Blitz|p2a: Dragonite
+|-resisted|p2a: Dragonite
+|split|p2
+|-damage|p2a: Dragonite|0 fnt
+|-damage|p2a: Dragonite|0 fnt
+|faint|p2a: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|split|p1
+|-damage|p1b: Incineroar|5/202 par|[from] Recoil
+|-damage|p1b: Incineroar|5/202 par|[from] Recoil
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239812
+|move|p2b: Furfrou|Snarl|p1b: Incineroar
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|0 fnt
+|-damage|p1b: Incineroar|0 fnt
+|faint|p1b: Incineroar
+|
+|win|p2

@@ -1,0 +1,262 @@
+|t:|1798238970
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798238970
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798238971
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798238971
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798238972
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|debug|Success chance: 33%
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|111/181
+|-damage|p2a: Floette|111/181
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2a: Floette|Moonblast|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2a: Floette|122/181|[from] Grassy Terrain
+|-heal|p2a: Floette|122/181|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798238973
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|107/160
+|-damage|p2b: Armarouge|107/160
+|move|p1a: Sneasler|Dire Claw|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2b: Armarouge|117/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|117/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|133/181|[from] Grassy Terrain
+|-heal|p2a: Floette|133/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238973
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|turn|4
+|
+|t:|1798238974
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|63/181
+|-damage|p2a: Floette|63/181
+|move|p2b: Armarouge|Armor Cannon|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p2a: Floette|Moonblast|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|127/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|127/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|74/181|[from] Grassy Terrain
+|-heal|p2a: Floette|74/181|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798238975
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|debug|Success chance: 33%
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|5/181
+|-damage|p2a: Floette|5/181
+|move|p2b: Armarouge|Armor Cannon|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p2a: Floette|Moonblast|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|137/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|137/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|16/181|[from] Grassy Terrain
+|-heal|p2a: Floette|16/181|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798238976
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|33/162
+|-damage|p1b: Pyroar|33/162
+|move|p1a: Ampharos|Cotton Guard|p1a: Ampharos
+|-boost|p1a: Ampharos|def|3
+|
+|upkeep
+|turn|7
+|
+|t:|1798238976
+|move|p1b: Pyroar|Fire Blast|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2b: Armarouge|Psychic|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Ampharos|Thunderbolt|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|14/160
+|-damage|p2b: Armarouge|14/160
+|
+|upkeep
+|
+|t:|1798238976
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|turn|8
+|
+|t:|1798238977
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2b: Armarouge|Armor Cannon|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|62/197
+|-damage|p1a: Ampharos|62/197
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1b: Floette|Dazzling Gleam|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Kingambit|116/207
+|-damage|p2a: Kingambit|116/207
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|23/197
+|-damage|p1a: Ampharos|23/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|4/207
+|-damage|p2a: Kingambit|4/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798238977
+|move|p2a: Kingambit|Sucker Punch|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|move|p1b: Floette|Moonblast|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|faint|p2a: Kingambit
+|
+|win|p1

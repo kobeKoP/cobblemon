@@ -1,0 +1,244 @@
+|t:|1798275744
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Camerupt, L50, F|
+|teampreview|4
+|
+|t:|1798275744
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798275748
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p2a: Salamence|Draco Meteor|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|-unboost|p2a: Salamence|spa|2
+|move|p2b: Armarouge|Psychic|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|upkeep
+|
+|t:|1798275748
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|turn|2
+|
+|t:|1798275753
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|30/160
+|-damage|p2b: Armarouge|30/160
+|
+|upkeep
+|turn|3
+|
+|t:|1798275756
+|move|p1b: Sneasler|Dire Claw|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1a: Ampharos|Dragon Pulse|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|63/171
+|-damage|p2a: Salamence|63/171
+|
+|upkeep
+|
+|t:|1798275756
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|turn|4
+|
+|t:|1798275759
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|move|p2b: Camerupt|Earth Power|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|55/157
+|-damage|p1b: Toxapex|55/157
+|-unboost|p1b: Toxapex|spd|1
+|move|p1a: Ampharos|Dragon Pulse|p2a: Kingambit
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|176/207
+|-damage|p2a: Kingambit|176/207
+|
+|split|p1
+|-heal|p1b: Toxapex|64/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|64/157|[from] item: Leftovers
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275762
+|split|p2
+|switch|p2a: Salamence|Salamence-Mega, L50, M|63/171
+|switch|p2a: Salamence|Salamence-Mega, L50, M|63/171
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2b: Camerupt|Earth Power|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|107/177
+|-damage|p2b: Camerupt|107/177
+|
+|split|p1
+|-heal|p1b: Toxapex|73/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|73/157|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798275765
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|debug|Success chance: 33%
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Salamence|Hyper Voice|p1a: Ampharos|[spread] p1a
+|-activate|p1b: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|155/197
+|-damage|p1a: Ampharos|155/197
+|move|p2b: Camerupt|Earth Power|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|
+|split|p1
+|-heal|p1b: Toxapex|82/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|82/157|[from] item: Leftovers
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798275765
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|turn|7
+|
+|t:|1798275767
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p1a: Sneasler|Close Combat|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Camerupt
+|move|p2a: Salamence|Draco Meteor|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|-unboost|p2a: Salamence|spa|2
+|faint|p1b: Toxapex
+|
+|upkeep
+|
+|t:|1798275767
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|176/207
+|switch|p2b: Kingambit|Kingambit, L50, M|176/207
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275772
+|move|p1a: Sneasler|Close Combat|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|-enditem|p2b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p2b: Kingambit|Chople Berry|[weaken]
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Kingambit
+|move|p2a: Salamence|Hyper Voice|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|win|p2

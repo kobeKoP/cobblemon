@@ -1,0 +1,142 @@
+|t:|1798353116
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Absol, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798353116
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|140/140
+|switch|p2b: Absol|Absol, L50, M|140/140
+|turn|1
+|
+|t:|1798353117
+|split|p1
+|switch|p1a: Golisopod|Golisopod, L50, M|182/182
+|switch|p1a: Golisopod|Golisopod, L50, M|182/182
+|move|p2b: Absol|Night Slash|p1a: Golisopod
+|-crit|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|112/182
+|-damage|p1a: Golisopod|112/182
+|move|p2a: Basculegion|Wave Crash|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|split|p2
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353117
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798353119
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p1a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p1a: Golisopod|Golisopod|Golisopite
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p1a: Golisopod|Sucker Punch||[still]
+|-fail|p1a: Golisopod
+|move|p2b: Absol|Night Slash|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798353120
+|move|p1a: Golisopod|Protect|p1a: Golisopod
+|-singleturn|p1a: Golisopod|Protect
+|move|p2b: Absol|Night Slash|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|-crit|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p2a: Armarouge|Armor Cannon|p1a: Golisopod
+|-activate|p1a: Golisopod|move: Protect
+|
+|upkeep
+|
+|t:|1798353120
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353122
+|move|p1b: Pyroar|Fire Blast|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|16/140
+|-damage|p2b: Absol|16/140
+|move|p2b: Absol|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2b: Absol|def|1
+|-unboost|p2b: Absol|spd|1
+|faint|p1b: Pyroar
+|move|p2a: Armarouge|Armor Cannon|p1a: Golisopod
+|-supereffective|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|0 fnt
+|-damage|p1a: Golisopod|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Golisopod
+|detailschange|p1: Golisopod|Golisopod, L50, M|[silent]
+|
+|win|p2

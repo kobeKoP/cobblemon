@@ -1,0 +1,816 @@
+|t:|1798239504
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798239504
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239505
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|132/156
+|-damage|p2b: Sneasler|132/156
+|cant|p2b: Sneasler|flinch
+|move|p2a: Rillaboom|High Horsepower|p1b: Raichu
+|-supereffective|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Sneasler|141/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|141/156|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239505
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|2
+|
+|t:|1798239506
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Tyranitar
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Sneasler|Dire Claw|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Alcremie|162/172|[from] Sandstorm
+|-damage|p1b: Alcremie|162/172|[from] Sandstorm
+|split|p1
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|172/172|[from] Grassy Terrain
+|-heal|p1b: Alcremie|172/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239507
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|turn|3
+|
+|t:|1798239508
+|detailschange|p2a: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2a: Tyranitar|Tyranitar|Tyranitarite
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Furfrou|Thunder Wave|p1b: Alcremie
+|-status|p1b: Alcremie|par
+|move|p2a: Tyranitar|Knock Off|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Tyranitar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Tyranitar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Tyranitar|145/193
+|-damage|p2a: Tyranitar|145/193
+|split|p2
+|-damage|p2b: Furfrou|140/182
+|-damage|p2b: Furfrou|140/182
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|129/182|[from] Sandstorm
+|-damage|p2b: Furfrou|129/182|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|162/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|162/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|140/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|140/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|151/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|151/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Tyranitar|157/193|[from] Grassy Terrain
+|-heal|p2a: Tyranitar|157/193|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|172/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|172/172 par|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239510
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p2a: Tyranitar|Knock Off|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|128/172 par
+|-damage|p1b: Alcremie|128/172 par
+|-enditem|p1b: Alcremie|Sitrus Berry|[from] move: Knock Off|[of] p2a: Tyranitar
+|move|p1a: Armarouge|Armor Cannon|p2a: Tyranitar
+|-resisted|p2a: Tyranitar
+|split|p2
+|-damage|p2a: Tyranitar|123/193
+|-damage|p2a: Tyranitar|123/193
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou|[spread] p2a
+|-activate|p2b: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Tyranitar
+|split|p2
+|-damage|p2a: Tyranitar|81/193
+|-damage|p2a: Tyranitar|81/193
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|140/182|[from] Sandstorm
+|-damage|p2b: Furfrou|140/182|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|118/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|118/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|151/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|151/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|162/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|162/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Tyranitar|93/193|[from] Grassy Terrain
+|-heal|p2a: Tyranitar|93/193|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|128/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|128/172 par|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798239511
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2b: Furfrou|Snarl|p1b: Alcremie|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Alcremie|move: Wide Guard
+|move|p2a: Tyranitar|Knock Off|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Tyranitar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Tyranitar
+|debug|Spread modifier: 0.75
+|-crit|p2b: Furfrou
+|split|p2
+|-damage|p2a: Tyranitar|43/193
+|-damage|p2a: Tyranitar|43/193
+|split|p2
+|-damage|p2b: Furfrou|101/182
+|-damage|p2b: Furfrou|101/182
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Armarouge|0 fnt|[from] Sandstorm
+|-damage|p1a: Armarouge|0 fnt|[from] Sandstorm
+|split|p2
+|-damage|p2b: Furfrou|90/182|[from] Sandstorm
+|-damage|p2b: Furfrou|90/182|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Alcremie|118/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|118/172 par|[from] Sandstorm
+|faint|p1a: Armarouge
+|split|p2
+|-heal|p2b: Furfrou|101/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|101/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|112/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|112/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Tyranitar|55/193|[from] Grassy Terrain
+|-heal|p2a: Tyranitar|55/193|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|128/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|128/172 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239511
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|6
+|
+|t:|1798239512
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|move|p1b: Alcremie|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Alcremie
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Rillaboom
+|debug|Boosting from Helping Hand: 1.5
+|-resisted|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|38/199
+|-damage|p2a: Rillaboom|38/199
+|split|p1
+|-damage|p1a: Basculegion|143/196|[from] Recoil
+|-damage|p1a: Basculegion|143/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|124/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|124/196|[from] item: Life Orb
+|
+|-weather|none
+|split|p2
+|-heal|p2b: Furfrou|123/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|123/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|134/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|134/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Basculegion|136/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|136/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|50/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|50/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|138/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|138/172 par|[from] Grassy Terrain
+|upkeep
+|turn|7
+|
+|t:|1798239513
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Furfrou|Thunder Wave|p1a: Basculegion
+|-status|p1a: Basculegion|par
+|move|p2a: Rillaboom|Wood Hammer|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|move|p1a: Basculegion|Last Respects|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|split|p1
+|-damage|p1a: Basculegion|117/196 par|[from] item: Life Orb
+|-damage|p1a: Basculegion|117/196 par|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2b: Furfrou|145/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|145/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|156/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|156/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Basculegion|129/196 par|[from] Grassy Terrain
+|-heal|p1a: Basculegion|129/196 par|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|148/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|148/172 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239513
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar-Mega, L50, F|55/193
+|switch|p2a: Tyranitar|Tyranitar-Mega, L50, F|55/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Tyranitar
+|turn|8
+|
+|t:|1798239514
+|move|p1b: Alcremie|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Alcremie
+|move|p1a: Basculegion|Aqua Jet|p2a: Tyranitar
+|debug|Boosting from Helping Hand: 1.5
+|-supereffective|p2a: Tyranitar
+|split|p2
+|-damage|p2a: Tyranitar|0 fnt
+|-damage|p2a: Tyranitar|0 fnt
+|faint|p2a: Tyranitar
+|detailschange|p2: Tyranitar|Tyranitar, L50, F|[silent]
+|split|p1
+|-damage|p1a: Basculegion|110/196 par|[from] item: Life Orb
+|-damage|p1a: Basculegion|110/196 par|[from] item: Life Orb
+|move|p2b: Furfrou|Snarl|p1b: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1a: Basculegion|80/196 par
+|-damage|p1a: Basculegion|80/196 par
+|split|p1
+|-damage|p1b: Alcremie|144/172 par
+|-damage|p1b: Alcremie|144/172 par
+|-unboost|p1a: Basculegion|spa|1
+|-unboost|p1b: Alcremie|spa|1
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|145/182|[from] Sandstorm
+|-damage|p2b: Furfrou|145/182|[from] Sandstorm
+|split|p1
+|-damage|p1a: Basculegion|68/196 par|[from] Sandstorm
+|-damage|p1a: Basculegion|68/196 par|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|156/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|156/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|167/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|167/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Basculegion|80/196 par|[from] Grassy Terrain
+|-heal|p1a: Basculegion|80/196 par|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239521
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|156/182|[from] Sandstorm
+|-damage|p2b: Furfrou|156/182|[from] Sandstorm
+|split|p1
+|-damage|p1a: Basculegion|68/196 par|[from] Sandstorm
+|-damage|p1a: Basculegion|68/196 par|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|167/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|167/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|178/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|178/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Basculegion|80/196 par|[from] Grassy Terrain
+|-heal|p1a: Basculegion|80/196 par|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239529
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Furfrou|Snarl|p1b: Alcremie|[spread] p1a
+|-activate|p1b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|52/196 par
+|-damage|p1a: Basculegion|52/196 par
+|-unboost|p1a: Basculegion|spa|1
+|move|p1a: Basculegion|Wave Crash|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|35/182
+|-damage|p2b: Furfrou|35/182
+|split|p1
+|-damage|p1a: Basculegion|5/196 par|[from] Recoil
+|-damage|p1a: Basculegion|5/196 par|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p1a: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p1a: Basculegion
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|24/182|[from] Sandstorm
+|-damage|p2b: Furfrou|24/182|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|134/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|35/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|35/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|46/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|46/182|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|144/172 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239533
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|138/172 par
+|-damage|p1b: Alcremie|138/172 par
+|-unboost|p1b: Alcremie|spa|1
+|move|p1b: Alcremie|Decorate|p2b: Furfrou
+|-boost|p2b: Furfrou|atk|2
+|-boost|p2b: Furfrou|spa|2
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|35/182|[from] Sandstorm
+|-damage|p2b: Furfrou|35/182|[from] Sandstorm
+|split|p1
+|-damage|p1b: Alcremie|128/172 par|[from] Sandstorm
+|-damage|p1b: Alcremie|128/172 par|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|46/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|46/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239538
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Furfrou|Charm|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|
+|-weather|none
+|split|p2
+|-heal|p2b: Furfrou|57/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|57/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798239545
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|116/172 par
+|-damage|p1b: Alcremie|116/172 par
+|-unboost|p1b: Alcremie|spa|1
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|32/182
+|-damage|p2b: Furfrou|32/182
+|
+|split|p2
+|-heal|p2b: Furfrou|43/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|43/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798239550
+|cant|p1b: Alcremie|par
+|move|p2b: Furfrou|Charm|p1b: Alcremie
+|-unboost|p1b: Alcremie|atk|2
+|
+|split|p2
+|-heal|p2b: Furfrou|54/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|54/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798239556
+|move|p1b: Alcremie|Helping Hand|p1: Basculegion|[notarget]
+|-fail|p1b: Alcremie
+|move|p2b: Furfrou|Protect||[still]
+|-fail|p2b: Furfrou
+|
+|split|p2
+|-heal|p2b: Furfrou|65/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|65/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798239562
+|move|p1b: Alcremie|Helping Hand|p1: Basculegion|[notarget]
+|-fail|p1b: Alcremie
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|105/172 par
+|-damage|p1b: Alcremie|105/172 par
+|-unboost|p1b: Alcremie|spa|1
+|
+|split|p2
+|-heal|p2b: Furfrou|76/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|76/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798239567
+|move|p2b: Furfrou|Charm|p1b: Alcremie
+|-unboost|p1b: Alcremie|atk|2
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|55/182
+|-damage|p2b: Furfrou|55/182
+|
+|split|p2
+|-heal|p2b: Furfrou|66/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|66/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|18
+|
+|t:|1798239572
+|cant|p1b: Alcremie|par
+|move|p2b: Furfrou|Charm|p1b: Alcremie
+|-unboost|p1b: Alcremie|atk|2
+|
+|split|p2
+|-heal|p2b: Furfrou|77/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|77/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|19
+|
+|t:|1798239578
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|88/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|88/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|20
+|
+|t:|1798239585
+|cant|p1b: Alcremie|par
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|93/172 par
+|-damage|p1b: Alcremie|93/172 par
+|-unboost|p1b: Alcremie|spa|1
+|
+|split|p2
+|-heal|p2b: Furfrou|99/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|99/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|21
+|
+|t:|1798239591
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|81/172 par
+|-damage|p1b: Alcremie|81/172 par
+|-unboost|p1b: Alcremie|spa|1
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|83/182
+|-damage|p2b: Furfrou|83/182
+|
+|split|p2
+|-heal|p2b: Furfrou|94/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|94/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|22
+|
+|t:|1798239595
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|69/172 par
+|-damage|p1b: Alcremie|69/172 par
+|debug|move failed because it did nothing
+|cant|p1b: Alcremie|par
+|
+|split|p2
+|-heal|p2b: Furfrou|105/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|105/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|23
+|
+|t:|1798239599
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|57/172 par
+|-damage|p1b: Alcremie|57/172 par
+|debug|move failed because it did nothing
+|cant|p1b: Alcremie|par
+|
+|split|p2
+|-heal|p2b: Furfrou|116/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|116/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|24
+|
+|t:|1798239602
+|move|p2b: Furfrou|Snarl|p1b: Alcremie|[miss]
+|-miss|p2b: Furfrou|p1b: Alcremie
+|cant|p1b: Alcremie|par
+|
+|split|p2
+|-heal|p2b: Furfrou|127/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|127/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|25
+|
+|t:|1798239606
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|45/172 par
+|-damage|p1b: Alcremie|45/172 par
+|debug|move failed because it did nothing
+|move|p1b: Alcremie|Decorate|p2b: Furfrou
+|-boost|p2b: Furfrou|atk|2
+|-boost|p2b: Furfrou|spa|2
+|
+|split|p2
+|-heal|p2b: Furfrou|138/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|138/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|26
+|
+|t:|1798239608
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|28/172 par
+|-damage|p1b: Alcremie|28/172 par
+|debug|move failed because it did nothing
+|move|p1b: Alcremie|Decorate|p2b: Furfrou
+|-boost|p2b: Furfrou|atk|2
+|-boost|p2b: Furfrou|spa|2
+|
+|split|p2
+|-heal|p2b: Furfrou|149/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|149/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|27
+|
+|t:|1798239611
+|cant|p1b: Alcremie|par
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|3/172 par
+|-damage|p1b: Alcremie|3/172 par
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2b: Furfrou|160/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|160/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|28
+|
+|t:|1798239612
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|171/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|171/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|29
+|
+|t:|1798239614
+|move|p2b: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|win|p2

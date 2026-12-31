@@ -1,0 +1,214 @@
+|t:|1798353963
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Lopunny, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Glalie, L50, M|
+|teampreview|4
+|
+|t:|1798353963
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Raichu|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798353965
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Raichu|Zap Cannon|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|56/171
+|-damage|p1a: Salamence|56/171
+|-status|p1a: Salamence|par
+|move|p2b: Rillaboom|Wood Hammer|p1b: Rampardos
+|debug|grassy terrain boost
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2b: Rillaboom|132/199|[from] Recoil
+|-damage|p2b: Rillaboom|132/199|[from] Recoil
+|cant|p1a: Salamence|par
+|
+|split|p2
+|-heal|p2b: Rillaboom|144/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|144/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353965
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, M|153/153
+|switch|p1b: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798353967
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Glalie|Glalie, L50, M|187/187
+|switch|p2b: Glalie|Glalie, L50, M|187/187
+|move|p2a: Raichu|Zap Cannon|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spe|2
+|-unboost|p2b: Glalie|atk|1
+|upkeep
+|
+|t:|1798353967
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798353969
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1a: Lopunny|Fake Out|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2b: Glalie|Frost Breath|p1a: Lopunny
+|-crit|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|108/153
+|-damage|p1a: Lopunny|108/153
+|
+|split|p1
+|-heal|p1a: Lopunny|117/153|[from] Grassy Terrain
+|-heal|p1a: Lopunny|117/153|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Lopunny|126/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|126/153|[from] item: Leftovers
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spe|2
+|-unboost|p2b: Glalie|atk|1
+|upkeep
+|turn|4
+|
+|t:|1798353971
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2b: Glalie|Frost Breath|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|move|p2a: Raichu|Zap Cannon|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|24/160
+|-damage|p1b: Armarouge|24/160
+|-status|p1b: Armarouge|par
+|
+|split|p1
+|-heal|p1a: Lopunny|135/153|[from] Grassy Terrain
+|-heal|p1a: Lopunny|135/153|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Lopunny|144/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|144/153|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Armarouge|34/160 par|[from] Grassy Terrain
+|-heal|p1b: Armarouge|34/160 par|[from] Grassy Terrain
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|def|2
+|-unboost|p2b: Glalie|spe|1
+|upkeep
+|turn|5
+|
+|t:|1798353972
+|move|p1a: Lopunny|Helping Hand|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Helping Hand|[of] p1a: Lopunny
+|move|p2b: Glalie|Frost Breath|p1a: Lopunny
+|-crit|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|102/153
+|-damage|p1a: Lopunny|102/153
+|move|p2a: Raichu|Focus Blast|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|split|p1
+|-heal|p1a: Lopunny|111/153|[from] Grassy Terrain
+|-heal|p1a: Lopunny|111/153|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Lopunny|120/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|120/153|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|atk|2
+|-unboost|p2b: Glalie|def|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353972
+|move|p2b: Glalie|Frost Breath|p1a: Lopunny
+|-crit|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|77/153
+|-damage|p1a: Lopunny|77/153
+|move|p2a: Raichu|Focus Blast|p1a: Lopunny
+|-supereffective|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|faint|p1a: Lopunny
+|
+|win|p2

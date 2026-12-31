@@ -1,0 +1,172 @@
+|t:|1798353155
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Skarmory, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Absol, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Sandaconda, L50, F|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353155
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798353157
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Sneasler|Fake Out|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|156/181
+|-damage|p1b: Floette|156/181
+|move|p2b: Kingambit|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|cant|p1b: Floette|flinch
+|
+|upkeep
+|
+|t:|1798353157
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353158
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Kingambit|[spread] p2a
+|-activate|p2b: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|86/156
+|-damage|p2a: Sneasler|86/156
+|move|p2a: Sneasler|Close Combat|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Floette|Dazzling Gleam|p2b: Kingambit|[spread] p2a
+|-activate|p2b: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798353158
+|split|p1
+|switch|p1a: Skarmory|Skarmory, L50, M|171/171
+|switch|p1a: Skarmory|Skarmory, L50, M|171/171
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Tyranitar
+|turn|3
+|
+|t:|1798353161
+|detailschange|p2a: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2a: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Tyranitar|Rock Slide|p1b: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Skarmory|126/171
+|-damage|p1a: Skarmory|126/171
+|split|p1
+|-damage|p1b: Floette|107/181
+|-damage|p1b: Floette|107/181
+|move|p1b: Floette|Moonblast|p2a: Tyranitar
+|-supereffective|p2a: Tyranitar
+|split|p2
+|-damage|p2a: Tyranitar|61/193
+|-damage|p2a: Tyranitar|61/193
+|move|p1a: Skarmory|Tailwind|p1a: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Kingambit|Iron Head|p1b: Floette
+|-supereffective|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|0 fnt
+|-damage|p1b: Floette|0 fnt
+|faint|p1b: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|debug|natural status immunity
+|debug|weather immunity
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353162
+|move|p2a: Tyranitar|Knock Off|p1a: Skarmory
+|split|p1
+|-damage|p1a: Skarmory|47/171
+|-damage|p1a: Skarmory|47/171
+|split|p2
+|-damage|p2a: Tyranitar|29/193|[from] item: Rocky Helmet|[of] p1a: Skarmory
+|-damage|p2a: Tyranitar|29/193|[from] item: Rocky Helmet|[of] p1a: Skarmory
+|-enditem|p1a: Skarmory|Rocky Helmet|[from] move: Knock Off|[of] p2a: Tyranitar
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Skarmory
+|split|p1
+|-damage|p1a: Skarmory|0 fnt
+|-damage|p1a: Skarmory|0 fnt
+|faint|p1a: Skarmory
+|
+|win|p2

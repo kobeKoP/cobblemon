@@ -1,0 +1,287 @@
+|t:|1798280080
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Politoed, L50, M|
+|poke|p1|Scovillain, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Vaporeon, L50, M|
+|poke|p1|Meganium, L50, M|
+|poke|p1|Heliolisk, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798280080
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Scovillain|Scovillain, L50, F|172/172
+|switch|p1b: Scovillain|Scovillain, L50, F|172/172
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798280084
+|detailschange|p1b: Scovillain|Scovillain-Mega, L50, F
+|-mega|p1b: Scovillain|Scovillain|Scovillainite
+|move|p1a: Basculegion|Aqua Jet|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|80/156
+|-damage|p2b: Sneasler|80/156
+|move|p2b: Sneasler|Dire Claw|p1b: Scovillain
+|-supereffective|p1b: Scovillain
+|split|p1
+|-damage|p1b: Scovillain|16/172
+|-damage|p1b: Scovillain|16/172
+|-status|p1b: Scovillain|par
+|-status|p2b: Sneasler|brn|[from] ability: Spicy Spray|[of] p1b: Scovillain
+|move|p2a: Rillaboom|Wood Hammer|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|move|p1b: Scovillain|Overheat|p2a: Rillaboom|[miss]
+|-miss|p1b: Scovillain|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|146/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|146/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Scovillain|26/172 par|[from] Grassy Terrain
+|-heal|p1b: Scovillain|26/172 par|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|upkeep
+|
+|t:|1798280084
+|split|p1
+|switch|p1a: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p1a: Heliolisk|Heliolisk, L50, M|138/138
+|turn|2
+|
+|t:|1798280086
+|move|p1a: Heliolisk|Protect|p1a: Heliolisk
+|-singleturn|p1a: Heliolisk|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Heliolisk
+|-activate|p1a: Heliolisk|move: Protect
+|move|p2b: Sneasler|Close Combat|p1a: Heliolisk
+|-activate|p1a: Heliolisk|move: Protect
+|cant|p1b: Scovillain|par
+|
+|split|p2
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|158/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|158/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Scovillain|36/172 par|[from] Grassy Terrain
+|-heal|p1b: Scovillain|36/172 par|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|upkeep
+|turn|3
+|
+|t:|1798280088
+|move|p1a: Heliolisk|Protect|p1a: Heliolisk
+|debug|Success chance: 33%
+|-singleturn|p1a: Heliolisk|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Heliolisk
+|-activate|p1a: Heliolisk|move: Protect
+|move|p2b: Sneasler|Close Combat|p1a: Heliolisk
+|-activate|p1a: Heliolisk|move: Protect
+|move|p1b: Scovillain|Overheat|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Scovillain|spa|2
+|faint|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|-heal|p2b: Sneasler|89/156 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Scovillain|46/172 par|[from] Grassy Terrain
+|-heal|p1b: Scovillain|46/172 par|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|-damage|p2b: Sneasler|80/156 brn|[from] brn
+|upkeep
+|
+|t:|1798280088
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798280091
+|split|p1
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Politoed
+|move|p2a: Pyroar|Hyper Voice|p1a: Heliolisk|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Heliolisk|81/138
+|-damage|p1a: Heliolisk|81/138
+|split|p1
+|-damage|p1b: Politoed|113/171
+|-damage|p1b: Politoed|113/171
+|move|p1a: Heliolisk|Hyper Voice|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|59/162
+|-damage|p2a: Pyroar|59/162
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1a: Heliolisk|68/138|[from] item: Life Orb
+|-damage|p1a: Heliolisk|68/138|[from] item: Life Orb
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Heliolisk|85/138|[from] ability: Dry Skin
+|-heal|p1a: Heliolisk|85/138|[from] ability: Dry Skin
+|split|p2
+|-heal|p2a: Pyroar|69/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|69/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Heliolisk|93/138|[from] Grassy Terrain
+|-heal|p1a: Heliolisk|93/138|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Politoed|123/171|[from] Grassy Terrain
+|-heal|p1b: Politoed|123/171|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798280091
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|turn|5
+|
+|t:|1798280094
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p2a: Pyroar|Hyper Voice|p1a: Heliolisk|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Heliolisk|30/138
+|-damage|p1a: Heliolisk|30/138
+|split|p1
+|-damage|p1b: Politoed|63/171
+|-damage|p1b: Politoed|63/171
+|move|p1a: Heliolisk|Hyper Voice|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p2
+|-damage|p2b: Ampharos|104/175
+|-damage|p2b: Ampharos|104/175
+|-enditem|p1b: Politoed|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Politoed|105/171|[from] item: Sitrus Berry
+|-heal|p1b: Politoed|105/171|[from] item: Sitrus Berry
+|faint|p2a: Pyroar
+|split|p1
+|-damage|p1a: Heliolisk|17/138|[from] item: Life Orb
+|-damage|p1a: Heliolisk|17/138|[from] item: Life Orb
+|move|p1b: Politoed|Muddy Water|p2b: Ampharos
+|debug|rain water boost
+|-resisted|p2b: Ampharos
+|-crit|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|26/175
+|-damage|p2b: Ampharos|26/175
+|move|p2b: Ampharos|Thunderbolt|p1b: Politoed
+|-supereffective|p1b: Politoed
+|split|p1
+|-damage|p1b: Politoed|0 fnt
+|-damage|p1b: Politoed|0 fnt
+|faint|p1b: Politoed
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Heliolisk|34/138|[from] ability: Dry Skin
+|-heal|p1a: Heliolisk|34/138|[from] ability: Dry Skin
+|split|p1
+|-heal|p1a: Heliolisk|42/138|[from] Grassy Terrain
+|-heal|p1a: Heliolisk|42/138|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|36/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|36/175|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798280094
+|split|p1
+|switch|p1b: Scovillain|Scovillain-Mega, L50, F|46/172 par
+|switch|p1b: Scovillain|Scovillain-Mega, L50, F|46/172 par
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798280099
+|debug|BP: 100
+|move|p1a: Heliolisk|Weather Ball|p2b: Ampharos
+|debug|rain water boost
+|-resisted|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, F|[silent]
+|split|p1
+|-damage|p1a: Heliolisk|29/138|[from] item: Life Orb
+|-damage|p1a: Heliolisk|29/138|[from] item: Life Orb
+|
+|win|p1

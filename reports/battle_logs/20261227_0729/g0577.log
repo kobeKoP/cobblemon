@@ -1,0 +1,232 @@
+|t:|1798353925
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798353925
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Kommo-o|Kommo-o, L50, F|177/177
+|switch|p2a: Kommo-o|Kommo-o, L50, F|177/177
+|split|p2
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353927
+|move|p2a: Kommo-o|Protect|p2a: Kommo-o
+|-singleturn|p2a: Kommo-o|Protect
+|move|p1a: Rillaboom|Fake Out|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|123/158
+|-damage|p2b: Pidgeot|123/158
+|cant|p2b: Pidgeot|flinch
+|move|p1b: Armarouge|Psychic|p2a: Kommo-o
+|-activate|p2a: Kommo-o|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798353929
+|move|p2b: Pidgeot|Tailwind|p2b: Pidgeot
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Kommo-o|Clanging Scales|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|73/199
+|-damage|p1a: Rillaboom|73/199
+|split|p1
+|-damage|p1b: Armarouge|55/160
+|-damage|p1b: Armarouge|55/160
+|-unboost|p2a: Kommo-o|def|1
+|split|p2
+|-damage|p2a: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p2a: Kommo-o|160/177|[from] item: Life Orb
+|move|p1b: Armarouge|Psychic|p2a: Kommo-o
+|-supereffective|p2a: Kommo-o
+|split|p2
+|-damage|p2a: Kommo-o|0 fnt
+|-damage|p2a: Kommo-o|0 fnt
+|faint|p2a: Kommo-o
+|split|p1
+|-damage|p1b: Armarouge|39/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|39/160|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2b: Pidgeot
+|debug|grassy terrain boost
+|-resisted|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|14/158
+|-damage|p2b: Pidgeot|14/158
+|split|p1
+|-damage|p1a: Rillaboom|37/199|[from] Recoil
+|-damage|p1a: Rillaboom|37/199|[from] Recoil
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Armarouge|49/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|49/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|49/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|49/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353929
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798353931
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Pidgeot
+|debug|grassy terrain boost
+|-resisted|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|0 fnt
+|-damage|p2b: Pidgeot|0 fnt
+|faint|p2b: Pidgeot
+|move|p2a: Ampharos|Thunderbolt|p1a: Rillaboom
+|-resisted|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Armarouge|59/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|59/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353931
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|turn|4
+|
+|t:|1798353934
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Raichu|Fake Out|p1a: Dragonite
+|-activate|p1a: Dragonite|move: Protect
+|move|p2a: Ampharos|Dragon Pulse|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353934
+|split|p1
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|turn|5
+|
+|t:|1798353936
+|move|p2b: Raichu|Zap Cannon|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|78/172
+|-damage|p1b: Pinsir|78/172
+|-status|p1b: Pinsir|par
+|move|p1a: Dragonite|Dragon Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|44/167
+|-damage|p2b: Raichu|44/167
+|move|p2a: Ampharos|Thunderbolt|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|0 fnt
+|-damage|p1b: Pinsir|0 fnt
+|faint|p1b: Pinsir
+|
+|split|p2
+|-heal|p2b: Raichu|54/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|54/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353938
+|move|p2b: Raichu|Zap Cannon|p1a: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Dragonite|122/167
+|-damage|p1a: Dragonite|122/167
+|-status|p1a: Dragonite|par
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Ampharos|Dragon Pulse|p1a: Dragonite
+|-supereffective|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|26/167 par
+|-damage|p1a: Dragonite|26/167 par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353938
+|move|p2b: Raichu|Focus Blast|p1a: Dragonite
+|-resisted|p1a: Dragonite
+|-crit|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|win|p2

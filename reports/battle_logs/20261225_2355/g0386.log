@@ -1,0 +1,211 @@
+|t:|1798240004
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798240004
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798240005
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|146/167
+|-damage|p1b: Raichu|146/167
+|cant|p1b: Raichu|flinch
+|move|p1a: Basculegion|Last Respects|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798240005
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240007
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Pyroar
+|
+|upkeep
+|
+|t:|1798240007
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240009
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-supereffective|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|6/182
+|-damage|p2a: Furfrou|6/182
+|move|p2b: Raichu|Zap Cannon|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|move|p2a: Furfrou|Snarl|p1b: Raichu|[spread] p1b
+|-activate|p1a: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Raichu|132/167
+|-damage|p1b: Raichu|132/167
+|-unboost|p1b: Raichu|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|17/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|17/182|[from] item: Leftovers
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240010
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|move|p1b: Raichu|Focus Blast|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|139/197
+|-damage|p2a: Ampharos|139/197
+|-unboost|p2a: Ampharos|spd|1
+|move|p2b: Raichu|Zap Cannon|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|-crit|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Toxapex
+|
+|upkeep
+|
+|t:|1798240010
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|177/196
+|switch|p1a: Basculegion|Basculegion, L50, M|177/196
+|turn|5
+|
+|t:|1798240011
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|upkeep
+|turn|6
+|
+|t:|1798240012
+|move|p1b: Raichu|Focus Blast|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|61/197
+|-damage|p2a: Ampharos|61/197
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|move|p2a: Ampharos|Dragon Pulse|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|63/167
+|-damage|p1b: Raichu|63/167
+|
+|upkeep
+|turn|7
+|
+|t:|1798240013
+|move|p1b: Raichu|Focus Blast|p2a: Ampharos
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|move|p2b: Raichu|Zap Cannon|p1b: Raichu
+|-resisted|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|win|p2

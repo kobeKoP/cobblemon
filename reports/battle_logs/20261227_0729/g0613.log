@@ -1,0 +1,278 @@
+|t:|1798354004
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798354004
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, M|202/202
+|switch|p1b: Incineroar|Incineroar, L50, M|202/202
+|split|p2
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Hatterene|atk|1
+|-unboost|p2b: Raichu|atk|1
+|turn|1
+|
+|t:|1798354006
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|141/156
+|-damage|p1a: Sneasler|141/156
+|cant|p1a: Sneasler|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798354009
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|43/207
+|-damage|p1b: Kingambit|43/207
+|move|p1a: Sneasler|Dire Claw|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|50/167
+|-damage|p2b: Raichu|50/167
+|move|p1b: Kingambit|Iron Head|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798354011
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Sneasler|Close Combat|p2a: Lycanroc
+|-supereffective|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/160
+|-damage|p2a: Lycanroc|1/160
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2a: Lycanroc|Iron Tail|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|55/156
+|-damage|p1a: Sneasler|55/156
+|-unboost|p1a: Sneasler|def|1
+|
+|upkeep
+|turn|4
+|
+|t:|1798354012
+|split|p1
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|-ability|p1a: Incineroar|Intimidate|boost
+|-unboost|p2a: Lycanroc|atk|1
+|-unboost|p2b: Raichu|atk|1
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|
+|upkeep
+|
+|t:|1798354012
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798354014
+|split|p2
+|switch|p2b: Hatterene|Hatterene, L50, F|164/164
+|switch|p2b: Hatterene|Hatterene, L50, F|164/164
+|move|p1b: Kingambit|Sucker Punch|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|74/162
+|-damage|p2a: Pyroar|74/162
+|move|p2a: Pyroar|Heat Wave|p1b: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Incineroar
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1a: Incineroar|175/202
+|-damage|p1a: Incineroar|175/202
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p1a: Incineroar|Flare Blitz|p2b: Hatterene
+|split|p2
+|-damage|p2b: Hatterene|76/164
+|-damage|p2b: Hatterene|76/164
+|split|p1
+|-damage|p1a: Incineroar|146/202|[from] Recoil
+|-damage|p1a: Incineroar|146/202|[from] Recoil
+|
+|upkeep
+|
+|t:|1798354014
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|turn|6
+|
+|t:|1798354015
+|move|p2b: Hatterene|Protect|p2b: Hatterene
+|-singleturn|p2b: Hatterene|Protect
+|move|p2a: Pyroar|Heat Wave|p1a: Incineroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Incineroar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Incineroar|120/202
+|-damage|p1a: Incineroar|120/202
+|split|p1
+|-damage|p1b: Ampharos|134/197
+|-damage|p1b: Ampharos|134/197
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|move|p1a: Incineroar|Flare Blitz|p2b: Hatterene
+|-activate|p2b: Hatterene|move: Protect
+|move|p1b: Ampharos|Thunderbolt|p2b: Hatterene
+|-activate|p2b: Hatterene|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798354016
+|move|p2b: Hatterene|Protect|p2b: Hatterene
+|debug|Success chance: 33%
+|-singleturn|p2b: Hatterene|Protect
+|move|p2a: Pyroar|Heat Wave|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Incineroar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Incineroar|91/202
+|-damage|p1a: Incineroar|91/202
+|split|p1
+|-damage|p1b: Ampharos|76/197
+|-damage|p1b: Ampharos|76/197
+|move|p1a: Incineroar|Flare Blitz|p2b: Hatterene
+|-activate|p2b: Hatterene|move: Protect
+|move|p1b: Ampharos|Thunderbolt|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-enditem|p1a: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Incineroar|141/202|[from] item: Sitrus Berry
+|-heal|p1a: Incineroar|141/202|[from] item: Sitrus Berry
+|faint|p2a: Pyroar
+|
+|upkeep
+|
+|t:|1798354016
+|split|p2
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, M|50/167
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, M|50/167
+|turn|8
+|
+|t:|1798354018
+|move|p2a: Raichu|Focus Blast|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|move|p1a: Incineroar|Flare Blitz|p2b: Hatterene
+|split|p2
+|-damage|p2b: Hatterene|0 fnt
+|-damage|p2b: Hatterene|0 fnt
+|faint|p2b: Hatterene
+|split|p1
+|-damage|p1a: Incineroar|116/202|[from] Recoil
+|-damage|p1a: Incineroar|116/202|[from] Recoil
+|
+|upkeep
+|
+|t:|1798354018
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|55/156
+|switch|p1b: Sneasler|Sneasler, L50, M|55/156
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798354019
+|move|p2a: Raichu|Focus Blast|p1a: Incineroar
+|-supereffective|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|0 fnt
+|-damage|p1a: Incineroar|0 fnt
+|faint|p1a: Incineroar
+|move|p1b: Sneasler|Dire Claw|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|win|p1

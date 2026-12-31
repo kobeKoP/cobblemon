@@ -1,0 +1,190 @@
+|t:|1798239775
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798239775
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239776
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|135/167
+|-damage|p2b: Dragonite|135/167
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p1b: Avalugg|Mountain Gale|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239776
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798239777
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Sneasler|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Pyroar
+|move|p1a: Indeedee|Psychic|p2a: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Indeedee
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|19/177
+|-damage|p1a: Indeedee|19/177
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|
+|upkeep
+|
+|t:|1798239777
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|3
+|
+|t:|1798239778
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Furfrou|Snarl|p1a: Indeedee|[spread] p1a
+|-activate|p1b: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|faint|p1a: Indeedee
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798239782
+|move|p2a: Furfrou|Thunder Wave|p1b: Avalugg
+|-status|p1b: Avalugg|par
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202 par
+|-damage|p1b: Avalugg|1/202 par
+|move|p1b: Avalugg|Mountain Gale|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|110/182
+|-damage|p2a: Furfrou|110/182
+|
+|split|p2
+|-heal|p2a: Furfrou|121/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|121/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239784
+|move|p2a: Furfrou|Snarl|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|win|p2

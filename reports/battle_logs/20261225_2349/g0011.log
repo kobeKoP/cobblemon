@@ -1,0 +1,343 @@
+|t:|1798238955
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798238955
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798238956
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p1b: Armarouge|Psychic|p2b: Tyranitar
+|-immune|p2b: Tyranitar
+|move|p2a: Rillaboom|Wood Hammer|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Raichu|157/167|[from] Sandstorm
+|-damage|p1a: Raichu|157/167|[from] Sandstorm
+|split|p1
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|split|p1
+|-heal|p1a: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|167/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798238957
+|split|p1
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|detailschange|p2b: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2b: Tyranitar|Knock Off|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Armor Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|20/156
+|-damage|p2a: Sneasler|20/156
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Armarouge|0 fnt|[from] Sandstorm
+|-damage|p1b: Armarouge|0 fnt|[from] Sandstorm
+|split|p2
+|-damage|p2a: Sneasler|11/156|[from] Sandstorm
+|-damage|p2a: Sneasler|11/156|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|faint|p1b: Armarouge
+|split|p2
+|-heal|p2a: Sneasler|20/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|20/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238957
+|split|p1
+|switch|p1b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|switch|p1b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|turn|3
+|
+|t:|1798238958
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|move|p1b: Raichu|Fake Out|p2b: Tyranitar
+|-resisted|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|187/193
+|-damage|p2b: Tyranitar|187/193
+|cant|p2b: Tyranitar|flinch
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Drain Punch|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|165/199
+|-damage|p2a: Rillaboom|165/199
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2a: Rillaboom|153/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|153/199|[from] Sandstorm
+|split|p1
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Tyranitar|193/193|[from] Grassy Terrain
+|-heal|p2b: Tyranitar|193/193|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|165/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|165/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798238960
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|20/156
+|switch|p2b: Sneasler|Sneasler, L50, M|20/156
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Rillaboom|Wood Hammer|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Gunk Shot|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|3/199
+|-damage|p2a: Rillaboom|3/199
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|split|p2
+|-damage|p2b: Sneasler|11/156|[from] Sandstorm
+|-damage|p2b: Sneasler|11/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt|[from] Sandstorm
+|-damage|p2a: Rillaboom|0 fnt|[from] Sandstorm
+|split|p1
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|-damage|p1a: Garbodor|176/187|[from] Sandstorm
+|faint|p2a: Rillaboom
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Sneasler|20/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|20/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|187/187|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238960
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar-Mega, L50, F|193/193
+|switch|p2a: Tyranitar|Tyranitar-Mega, L50, F|193/193
+|turn|5
+|
+|t:|1798238961
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|-singleturn|p1a: Garbodor|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Sneasler
+|-resisted|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p2a: Tyranitar|Knock Off|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|74/167
+|-damage|p1b: Raichu|74/167
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798238961
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|turn|6
+|
+|t:|1798238962
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p2a: Tyranitar|Protect|p2a: Tyranitar
+|-singleturn|p2a: Tyranitar|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Tyranitar
+|-activate|p2a: Tyranitar|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798238963
+|move|p1a: Alcremie|Helping Hand|p1b: Raichu
+|-singleturn|p1b: Raichu|Helping Hand|[of] p1a: Alcremie
+|move|p2a: Tyranitar|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Tyranitar
+|move|p1b: Raichu|Focus Blast|p2a: Tyranitar
+|debug|Boosting from Helping Hand: 1.5
+|-supereffective|p2a: Tyranitar
+|split|p2
+|-damage|p2a: Tyranitar|0 fnt
+|-damage|p2a: Tyranitar|0 fnt
+|faint|p2a: Tyranitar
+|detailschange|p2: Tyranitar|Tyranitar, L50, F|[silent]
+|move|p2b: Furfrou|Thunder Wave|p1a: Alcremie
+|-status|p1a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798238963
+|move|p1b: Raichu|Focus Blast|p2b: Furfrou
+|-supereffective|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|34/182
+|-damage|p2b: Furfrou|34/182
+|-unboost|p2b: Furfrou|spd|1
+|move|p2b: Furfrou|Charm|p1b: Raichu
+|-unboost|p1b: Raichu|atk|2
+|move|p1a: Alcremie|Decorate|p2b: Furfrou
+|-boost|p2b: Furfrou|atk|2
+|-boost|p2b: Furfrou|spa|2
+|
+|split|p2
+|-heal|p2b: Furfrou|45/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|45/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798238964
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|cant|p1a: Alcremie|par
+|
+|split|p2
+|-heal|p2b: Furfrou|56/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|56/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798238964
+|move|p1b: Raichu|Focus Blast|p2b: Furfrou
+|-supereffective|p2b: Furfrou
+|-crit|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|
+|win|p1

@@ -1,0 +1,176 @@
+|t:|1798278018
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Camerupt, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798278018
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|140/140
+|switch|p2b: Absol|Absol, L50, M|140/140
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Absol|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798278021
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1a: Rillaboom|Wood Hammer|p2b: Absol
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Absol|0 fnt
+|-damage|p2b: Absol|0 fnt
+|faint|p2b: Absol
+|split|p1
+|-damage|p1a: Rillaboom|153/199|[from] Recoil
+|-damage|p1a: Rillaboom|153/199|[from] Recoil
+|move|p2a: Basculegion|Last Respects|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|39/199
+|-damage|p1a: Rillaboom|39/199
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|51/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|51/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Basculegion|189/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|189/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278021
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798278024
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|move|p1b: Salamence|Hyper Voice|p2a: Basculegion|[spread] p2a
+|-activate|p2b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|86/196
+|-damage|p2a: Basculegion|86/196
+|move|p1a: Rillaboom|Wood Hammer|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|move|p2a: Basculegion|Last Respects|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|split|p2
+|-damage|p2a: Basculegion|67/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|67/196|[from] item: Life Orb
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|79/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|79/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278024
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|turn|3
+|
+|t:|1798278027
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p1b: Salamence|Hyper Voice|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|56/162
+|-damage|p2a: Pyroar|56/162
+|split|p2
+|-damage|p2b: Floette|124/181
+|-damage|p2b: Floette|124/181
+|move|p1a: Kingambit|Iron Head|p2b: Floette
+|-supereffective|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Pyroar|66/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|66/162|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278027
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|79/196
+|switch|p2b: Basculegion|Basculegion, L50, M|79/196
+|turn|4
+|
+|t:|1798278028
+|move|p1a: Kingambit|Sucker Punch|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p1b: Salamence|Hyper Voice|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|
+|win|p1

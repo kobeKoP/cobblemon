@@ -1,0 +1,302 @@
+{
+ "seat": 3,
+ "catalogue": "2026-12-26T20:19",
+ "games": 30,
+ "agent": {
+  "name": "search",
+  "k": 6,
+  "kOpp": 5,
+  "tactical": true,
+  "depth": 1,
+  "maxExtra": 6,
+  "maxExtraOpp": 4,
+  "endgame": true
+ },
+ "started": "2026-12-26 22:47",
+ "predraft": {
+  "options": [
+   {
+    "id": "c28",
+    "name": "Mega Raichu Y Trick Room",
+    "roster": [
+     "Rillaboom",
+     "Indeedee-Female",
+     "Mega Raichu Y",
+     "Mega Golisopod",
+     "Pyroar",
+     "Avalugg-Hisui",
+     "Houndoom",
+     "Lycanroc-Midnight",
+     "Castform",
+     "Hatterene"
+    ],
+    "kept": [
+     "Rillaboom",
+     "Indeedee-Female",
+     "Mega Raichu Y",
+     "Mega Golisopod",
+     "Pyroar",
+     "Avalugg-Hisui",
+     "Houndoom",
+     "Lycanroc-Midnight",
+     "Castform",
+     "Hatterene"
+    ],
+    "win": 0.7055555555555556,
+    "ci": [
+     0.6352330894336574,
+     0.7672873411979299
+    ],
+    "games": 180,
+    "bo": 0.807162633744856
+   },
+   {
+    "id": "c21",
+    "name": "Mega Raichu Y Fake Out Balance",
+    "roster": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Luxray",
+     "Mega Golisopod",
+     "Avalugg-Hisui",
+     "Ampharos",
+     "Pinsir",
+     "Houndoom",
+     "Mega Floette"
+    ],
+    "kept": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Luxray",
+     "Mega Golisopod",
+     "Avalugg-Hisui",
+     "Ampharos",
+     "Pinsir"
+    ],
+    "win": 0.6722222222222223,
+    "ci": [
+     0.6006732896009437,
+     0.7365735576849808
+    ],
+    "games": 180,
+    "bo": 0.7344154732510288
+   },
+   {
+    "id": "c26",
+    "name": "Mega Raichu Y Tailwind Offense",
+    "roster": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Mega Golisopod",
+     "Skarmory",
+     "Pyroar",
+     "Lopunny",
+     "Chimecho",
+     "Absol",
+     "Mega Gardevoir"
+    ],
+    "kept": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Mega Golisopod",
+     "Skarmory",
+     "Pyroar",
+     "Lopunny",
+     "Chimecho",
+     "Absol"
+    ],
+    "win": 0.6444444444444445,
+    "ci": [
+     0.5721643517485409,
+     0.7106878427493313
+    ],
+    "games": 180,
+    "bo": 0.7085627983539095
+   },
+   {
+    "id": "c5",
+    "name": "Mega Floette Setup Sweep",
+    "roster": [
+     "Mega Floette",
+     "Armarouge",
+     "Avalugg-Hisui",
+     "Pyroar",
+     "Skarmory",
+     "Absol",
+     "Chimecho",
+     "Rillaboom",
+     "Basculegion-Male",
+     "Sneasler"
+    ],
+    "kept": [
+     "Mega Floette",
+     "Armarouge",
+     "Avalugg-Hisui",
+     "Pyroar",
+     "Skarmory",
+     "Absol",
+     "Chimecho",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "win": 0.6222222222222222,
+    "ci": [
+     0.5495367065379416,
+     0.6897997657294886
+    ],
+    "games": 180,
+    "bo": 0.669968806584362
+   },
+   {
+    "id": "c1",
+    "name": "Mega Salamence Tailwind Offense",
+    "roster": [
+     "Mega Salamence",
+     "Armarouge",
+     "Avalugg-Hisui",
+     "Glalie",
+     "Lopunny",
+     "Camerupt",
+     "Simipour",
+     "Rillaboom",
+     "Basculegion-Male",
+     "Sneasler"
+    ],
+    "kept": [
+     "Mega Salamence",
+     "Armarouge",
+     "Avalugg-Hisui",
+     "Glalie",
+     "Lopunny",
+     "Camerupt",
+     "Simipour",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "win": 0.6166666666666667,
+    "ci": [
+     0.5439039202563112,
+     0.6845536214535086
+    ],
+    "games": 180,
+    "bo": 0.6463051851851852
+   },
+   {
+    "id": "c30",
+    "name": "Mega Raichu Y Rain",
+    "roster": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Pelipper",
+     "Lopunny",
+     "Garbodor",
+     "Alcremie",
+     "Emolga",
+     "Castform",
+     "Mega Gardevoir"
+    ],
+    "kept": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Pelipper",
+     "Lopunny",
+     "Garbodor",
+     "Alcremie",
+     "Emolga",
+     "Castform"
+    ],
+    "win": 0.6,
+    "ci": [
+     0.5270621817586989,
+     0.6687585682782895
+    ],
+    "games": 180,
+    "bo": 0.638997037037037
+   },
+   {
+    "id": "c33",
+    "name": "Mega Raichu Y Balance",
+    "roster": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Mega Froslass",
+     "Avalugg-Hisui",
+     "Pinsir",
+     "Garbodor",
+     "Alcremie",
+     "Castform",
+     "Aegislash"
+    ],
+    "kept": [
+     "Basculegion-Male",
+     "Armarouge",
+     "Mega Raichu Y",
+     "Mega Froslass",
+     "Avalugg-Hisui",
+     "Pinsir",
+     "Garbodor",
+     "Alcremie",
+     "Castform"
+    ],
+    "win": 0.5833333333333334,
+    "ci": [
+     0.5103039582942271,
+     0.6528800000699299
+    ],
+    "games": 180,
+    "bo": 0.6666666666666666
+   },
+   {
+    "id": "c0",
+    "name": "Mega Salamence + Sneasler Tailwind Offense",
+    "roster": [
+     "Mega Salamence",
+     "Armarouge",
+     "Mega Ampharos",
+     "Avalugg-Hisui",
+     "Pyroar",
+     "Pinsir",
+     "Stunfisk",
+     "Rillaboom",
+     "Basculegion-Male",
+     "Sneasler"
+    ],
+    "kept": [
+     "Mega Salamence",
+     "Armarouge",
+     "Mega Ampharos",
+     "Avalugg-Hisui",
+     "Pyroar",
+     "Pinsir",
+     "Stunfisk",
+     "Rillaboom",
+     "Sneasler"
+    ],
+    "win": 0.5666666666666667,
+    "ci": [
+     0.4936277117723227,
+     0.6369194549190029
+    ],
+    "games": 180,
+    "bo": 0.6089375308641974
+   }
+  ],
+  "field": [
+   "Seat 1 (projected)",
+   "Seat 2 (projected)",
+   "Seat 4 (projected)",
+   "Seat 5 (projected)",
+   "Seat 6 (projected)",
+   "Seat 7 (projected)"
+  ]
+ },
+ "teams": {},
+ "updated": "2026-12-27 04:14"
+}

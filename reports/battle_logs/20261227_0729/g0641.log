@@ -1,0 +1,196 @@
+|t:|1798354052
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Pidgeot, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798354052
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Salamence|atk|1
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Rampardos|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798354053
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Close Combat|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Rampardos
+|move|p1a: Salamence|Draco Meteor|p2b: Salamence
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798354054
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798354055
+|move|p2a: Sneasler|Dire Claw|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|73/160
+|-damage|p1b: Armarouge|73/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Psychic|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|69/177
+|-damage|p2b: Camerupt|69/177
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|10/156
+|-damage|p2a: Sneasler|10/156
+|split|p2
+|-damage|p2b: Camerupt|17/177
+|-damage|p2b: Camerupt|17/177
+|move|p2b: Camerupt|Earth Power|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798354055
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|turn|3
+|
+|t:|1798354056
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Lopunny|Fake Out|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1a: Salamence|Hyper Voice|p2b: Camerupt|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|faint|p2b: Camerupt
+|
+|upkeep
+|
+|t:|1798354056
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|4
+|
+|t:|1798354057
+|move|p1b: Lopunny|Protect|p1b: Lopunny
+|-singleturn|p1b: Lopunny|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|108/171
+|-damage|p1a: Salamence|108/171
+|-status|p1a: Salamence|psn
+|move|p1a: Salamence|Hyper Voice|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Avalugg
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Avalugg|160/202
+|-damage|p2b: Avalugg|160/202
+|faint|p2a: Sneasler
+|move|p2b: Avalugg|Mountain Gale|p1a: Salamence|[miss]
+|-miss|p2b: Avalugg|p1a: Salamence
+|
+|split|p1
+|-damage|p1a: Salamence|87/171 psn|[from] psn
+|-damage|p1a: Salamence|87/171 psn|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798354059
+|move|p1b: Lopunny|Helping Hand|p1a: Salamence
+|-singleturn|p1a: Salamence|Helping Hand|[of] p1b: Lopunny
+|move|p1a: Salamence|Draco Meteor|p2b: Avalugg
+|debug|Boosting from Helping Hand: 1.5
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2b: Avalugg
+|
+|win|p1

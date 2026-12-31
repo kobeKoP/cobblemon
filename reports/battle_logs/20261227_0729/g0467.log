@@ -1,0 +1,281 @@
+|t:|1798353696
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798353696
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353697
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Sneasler|Close Combat|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|54/177
+|-damage|p2b: Indeedee|54/177
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|split|p1
+|-damage|p1a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2b: Indeedee|Psychic|p1a: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Avalugg|Mountain Gale|p2b: Indeedee
+|-crit|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798353698
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353699
+|move|p2a: Basculegion|Wave Crash|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|41/207
+|-damage|p1a: Kingambit|41/207
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|move|p1a: Kingambit|Kowtow Cleave|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Toxapex|Toxic|p1b: Avalugg
+|-status|p1b: Avalugg|tox
+|move|p1b: Avalugg|Rock Slide|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|108/157
+|-damage|p2b: Toxapex|108/157
+|
+|split|p2
+|-heal|p2b: Toxapex|117/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|117/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Avalugg|190/202 tox|[from] psn
+|-damage|p1b: Avalugg|190/202 tox|[from] psn
+|upkeep
+|
+|t:|1798353699
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353701
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p2b: Toxapex|Infestation|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|169/175
+|-damage|p1a: Ampharos|169/175
+|-activate|p1a: Ampharos|move: Infestation|[of] p2b: Toxapex
+|move|p1b: Avalugg|Rock Slide|p2a: Houndoom|[spread] p2b
+|-activate|p2a: Houndoom|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Toxapex|83/157
+|-damage|p2b: Toxapex|83/157
+|
+|split|p2
+|-heal|p2b: Toxapex|92/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|92/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Avalugg|166/202 tox|[from] psn
+|-damage|p1b: Avalugg|166/202 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|148/175|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Ampharos|148/175|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|4
+|
+|t:|1798353703
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Houndoom|Dark Pulse|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2b: Toxapex|101/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|101/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Avalugg|130/202 tox|[from] psn
+|-damage|p1b: Avalugg|130/202 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|127/175|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Ampharos|127/175|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|5
+|
+|t:|1798353705
+|move|p2b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Toxapex
+|move|p1b: Avalugg|Wide Guard|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Wide Guard
+|move|p2a: Houndoom|Heat Wave|p1b: Avalugg|[spread] 
+|-activate|p1a: Ampharos|move: Wide Guard
+|-activate|p1b: Avalugg|move: Wide Guard
+|move|p1a: Ampharos|Thunderbolt|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|split|p1
+|-damage|p1b: Avalugg|82/202 tox|[from] psn
+|-damage|p1b: Avalugg|82/202 tox|[from] psn
+|-end|p1a: Ampharos|Infestation|[partiallytrapped]|[silent]
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353706
+|move|p1b: Avalugg|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p1b: Avalugg
+|move|p2a: Houndoom|Dark Pulse|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|move|p1a: Ampharos|Thunderbolt|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|39/150
+|-damage|p2a: Houndoom|39/150
+|
+|upkeep
+|
+|t:|1798353706
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|41/207
+|switch|p1b: Kingambit|Kingambit, L50, F|41/207
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353706
+|move|p2a: Houndoom|Dark Pulse|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p1a: Ampharos|Dragon Pulse|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|faint|p2a: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, F|[silent]
+|
+|win|p1

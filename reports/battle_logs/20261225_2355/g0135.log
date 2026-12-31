@@ -1,0 +1,256 @@
+|t:|1798239526
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Garbodor, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798239526
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239527
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|144/160
+|-damage|p2b: Armarouge|144/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p1a: Rillaboom|Grassy Glide|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|40/167
+|-damage|p2a: Raichu|40/167
+|-status|p1a: Rillaboom|par|[from] ability: Static|[of] p2a: Raichu
+|cant|p2b: Armarouge|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|154/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|154/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Raichu|50/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|50/167|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239528
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Raichu|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|143/167
+|-damage|p1b: Raichu|143/167
+|move|p1a: Rillaboom|Grassy Glide|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|cant|p1b: Raichu|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|153/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|153/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239528
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|3
+|
+|t:|1798239530
+|move|p1a: Rillaboom|Grassy Glide|p2a: Alcremie
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Alcremie|99/172
+|-damage|p2a: Alcremie|99/172
+|move|p2b: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|11/167
+|-damage|p1b: Raichu|11/167
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1b: Raichu|Zap Cannon|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|-status|p2b: Armarouge|par
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|147/199 par
+|-damage|p1a: Rillaboom|147/199 par
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Armarouge|11/160 par|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160 par|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Alcremie|109/172|[from] Grassy Terrain
+|-heal|p2a: Alcremie|109/172|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|159/199 par|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|159/199 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239530
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|turn|4
+|
+|t:|1798239530
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p2
+|-heal|p2a: Alcremie|119/172|[from] Grassy Terrain
+|-heal|p2a: Alcremie|119/172|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|171/199 par|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|171/199 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239530
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798239532
+|move|p2a: Alcremie|Helping Hand|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Helping Hand|[of] p2a: Alcremie
+|move|p2b: Basculegion|Aqua Jet|p1b: Pyroar
+|debug|Boosting from Helping Hand: 1.5
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|-crit|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|split|p2
+|-heal|p2a: Alcremie|129/172|[from] Grassy Terrain
+|-heal|p2a: Alcremie|129/172|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|183/199 par|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|183/199 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239532
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|turn|6
+|
+|t:|1798239534
+|move|p1b: Lycanroc|Iron Tail|p2a: Alcremie
+|-supereffective|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|33/172
+|-damage|p2a: Alcremie|33/172
+|-enditem|p2a: Alcremie|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Alcremie|76/172|[from] item: Sitrus Berry
+|-heal|p2a: Alcremie|76/172|[from] item: Sitrus Berry
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|129/199 par
+|-damage|p1a: Rillaboom|129/199 par
+|split|p1
+|-damage|p1b: Lycanroc|108/160
+|-damage|p1b: Lycanroc|108/160
+|move|p1a: Rillaboom|Wood Hammer|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|split|p1
+|-damage|p1a: Rillaboom|104/199 par|[from] Recoil
+|-damage|p1a: Rillaboom|104/199 par|[from] Recoil
+|
+|win|p1

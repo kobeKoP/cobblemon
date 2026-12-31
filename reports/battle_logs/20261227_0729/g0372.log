@@ -1,0 +1,256 @@
+|t:|1798353551
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798353551
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Rampardos|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353552
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|34/196
+|-damage|p2b: Basculegion|34/196
+|move|p2a: Salamence|Hyper Voice|p1b: Rampardos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Rampardos
+|split|p1
+|-damage|p1a: Rillaboom|5/199
+|-damage|p1a: Rillaboom|5/199
+|split|p1
+|-damage|p1b: Rampardos|135/204
+|-damage|p1b: Rampardos|135/204
+|move|p2b: Basculegion|Wave Crash|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|faint|p2b: Basculegion
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|17/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|17/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353552
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|turn|2
+|
+|t:|1798353554
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1a: Rillaboom|Wood Hammer|p2b: Avalugg
+|debug|grassy terrain boost
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|40/202
+|-damage|p2b: Avalugg|40/202
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|faint|p1a: Rillaboom
+|move|p2b: Avalugg|Rock Slide|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|103/197
+|-damage|p1b: Ampharos|103/197
+|move|p1b: Ampharos|Dragon Pulse|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|45/171
+|-damage|p2a: Salamence|45/171
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Avalugg|52/202|[from] Grassy Terrain
+|-heal|p2b: Avalugg|52/202|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|115/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|115/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353554
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|turn|3
+|
+|t:|1798353555
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Salamence|Draco Meteor|p1b: Ampharos
+|-crit|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|-unboost|p2a: Salamence|spa|2
+|faint|p1b: Ampharos
+|move|p1a: Dragonite|Heat Wave|p2a: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Salamence
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Salamence|16/171
+|-damage|p2a: Salamence|16/171
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353555
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353557
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p2b: Pyroar|Heat Wave|p1a: Dragonite
+|-resisted|p1a: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Dragonite|151/167
+|-damage|p1a: Dragonite|151/167
+|move|p1a: Dragonite|Dragon Pulse|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353558
+|move|p2b: Pyroar|Heat Wave|p1a: Dragonite
+|-resisted|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|118/167
+|-damage|p1a: Dragonite|118/167
+|move|p2a: Salamence|Draco Meteor|p1a: Dragonite
+|-supereffective|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|2/167
+|-damage|p1a: Dragonite|2/167
+|-unboost|p2a: Salamence|spa|2
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353559
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Pyroar|Heat Wave|p1a: Dragonite
+|-activate|p1a: Dragonite|move: Protect
+|move|p2a: Salamence|Hyper Voice|p1a: Dragonite
+|-activate|p1a: Dragonite|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353559
+|move|p1a: Dragonite|Heat Wave|p2b: Pyroar|[spread] p2b
+|-miss|p1a: Dragonite|p2a: Salamence
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|123/162
+|-damage|p2b: Pyroar|123/162
+|move|p2b: Pyroar|Heat Wave|p1a: Dragonite|[miss]
+|-miss|p2b: Pyroar|p1a: Dragonite
+|move|p2a: Salamence|Hyper Voice|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|win|p2

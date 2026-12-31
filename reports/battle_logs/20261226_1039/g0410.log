@@ -1,0 +1,286 @@
+|t:|1798279943
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Camerupt, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798279943
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Avalugg|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279947
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Hyper Voice|p2b: Avalugg|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|124/202
+|-damage|p2b: Avalugg|124/202
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Avalugg|Mountain Gale|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279947
+|split|p1
+|switch|p1a: Camerupt|Camerupt, L50, M|177/177
+|switch|p1a: Camerupt|Camerupt, L50, M|177/177
+|turn|2
+|
+|t:|1798279951
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Camerupt
+|split|p1
+|-damage|p1a: Camerupt|0 fnt
+|-damage|p1a: Camerupt|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Camerupt
+|
+|upkeep
+|
+|t:|1798279951
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798279954
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798279954
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279958
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Toxapex|Toxic|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279961
+|move|p2a: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Ampharos
+|move|p1a: Armarouge|Armor Cannon|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|77/197
+|-damage|p2a: Ampharos|77/197
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|move|p2b: Toxapex|Toxic|p1a: Armarouge
+|-status|p1a: Armarouge|tox
+|
+|split|p1
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|upkeep
+|
+|t:|1798279961
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|124/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|124/202
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279964
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|49/157
+|-damage|p2b: Toxapex|49/157
+|move|p1b: Kingambit|Iron Head|p2a: Avalugg
+|-supereffective|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|move|p2b: Toxapex|Infestation|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|141/160 tox
+|-damage|p1a: Armarouge|141/160 tox
+|-activate|p1a: Armarouge|move: Infestation|[of] p2b: Toxapex
+|
+|split|p2
+|-heal|p2b: Toxapex|58/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|58/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Armarouge|121/160 tox|[from] psn
+|-damage|p1a: Armarouge|121/160 tox|[from] psn
+|split|p1
+|-damage|p1a: Armarouge|101/160 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Armarouge|101/160 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279969
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p2
+|-heal|p2b: Toxapex|67/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|67/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Armarouge|71/160 tox|[from] psn
+|-damage|p1a: Armarouge|71/160 tox|[from] psn
+|split|p1
+|-damage|p1a: Armarouge|51/160 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Armarouge|51/160 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279976
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

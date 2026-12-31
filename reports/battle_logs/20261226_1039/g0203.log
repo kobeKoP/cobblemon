@@ -1,0 +1,202 @@
+|t:|1798278828
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798278828
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798278831
+|move|p1b: Indeedee|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Indeedee
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Rillaboom|Wood Hammer|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|
+|upkeep
+|
+|t:|1798278831
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798278833
+|move|p1b: Indeedee|Helping Hand|p1a: Pyroar
+|-singleturn|p1a: Pyroar|Helping Hand|[of] p1b: Indeedee
+|move|p1a: Pyroar|Heat Wave|p2a: Rillaboom|[spread] p2a,p2b
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|21/207
+|-damage|p2b: Kingambit|21/207
+|debug|move failed because it did nothing
+|faint|p2a: Rillaboom
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|41/162
+|-damage|p1a: Pyroar|41/162
+|
+|upkeep
+|
+|t:|1798278834
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278836
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Indeedee|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Indeedee|120/177
+|-damage|p1b: Indeedee|120/177
+|faint|p1a: Pyroar
+|move|p1b: Indeedee|Trick Room|p1b: Indeedee
+|-fieldstart|move: Trick Room|[of] p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798278836
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|turn|4
+|
+|t:|1798278839
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|faint|p2b: Kingambit
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|67/175
+|-damage|p2a: Ampharos|67/175
+|
+|upkeep
+|
+|t:|1798278839
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278846
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Pyroar|Hyper Voice|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|109/175
+|-damage|p1a: Ampharos|109/175
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278851
+|move|p2a: Ampharos|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p2

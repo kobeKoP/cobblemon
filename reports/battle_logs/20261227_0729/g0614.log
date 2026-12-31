@@ -1,0 +1,173 @@
+|t:|1798354004
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798354004
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798354006
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|134/156
+|-damage|p2a: Sneasler|134/156
+|cant|p2a: Sneasler|flinch
+|move|p2b: Kingambit|Iron Head|p1a: Hatterene
+|-supereffective|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|6/164
+|-damage|p1a: Hatterene|6/164
+|move|p1a: Hatterene|Expanding Force|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Hatterene|0 fnt|[from] item: Life Orb
+|-damage|p1a: Hatterene|0 fnt|[from] item: Life Orb
+|faint|p1a: Hatterene
+|
+|upkeep
+|
+|t:|1798354007
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798354008
+|move|p2b: Kingambit|Sucker Punch|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|75/162
+|-damage|p1a: Pyroar|75/162
+|move|p1a: Pyroar|Fire Blast|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|100/197
+|-damage|p2a: Ampharos|100/197
+|-status|p2a: Ampharos|brn
+|move|p1b: Raichu|Focus Blast|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|move|p2a: Ampharos|Thunderbolt|p1a: Pyroar
+|-crit|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|split|p2
+|-damage|p2a: Ampharos|88/197 brn|[from] brn
+|-damage|p2a: Ampharos|88/197 brn|[from] brn
+|upkeep
+|
+|t:|1798354008
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|
+|t:|1798354010
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|5/157
+|-damage|p2b: Toxapex|5/157
+|-status|p2b: Toxapex|par
+|move|p1a: Lycanroc|Stone Edge|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Toxapex|Toxic|p1a: Lycanroc
+|-status|p1a: Lycanroc|tox
+|
+|split|p2
+|-heal|p2b: Toxapex|14/157 par|[from] item: Leftovers
+|-heal|p2b: Toxapex|14/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Lycanroc|150/160 tox|[from] psn
+|-damage|p1a: Lycanroc|150/160 tox|[from] psn
+|split|p2
+|-damage|p2a: Ampharos|76/197 brn|[from] brn
+|-damage|p2a: Ampharos|76/197 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798354011
+|move|p1b: Raichu|Zap Cannon|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Toxapex
+|move|p1a: Lycanroc|Rock Slide|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|4/197 brn
+|-damage|p2a: Ampharos|4/197 brn
+|cant|p2a: Ampharos|flinch
+|
+|split|p1
+|-damage|p1a: Lycanroc|130/160 tox|[from] psn
+|-damage|p1a: Lycanroc|130/160 tox|[from] psn
+|split|p2
+|-damage|p2a: Ampharos|0 fnt|[from] brn
+|-damage|p2a: Ampharos|0 fnt|[from] brn
+|faint|p2a: Ampharos
+|
+|win|p1

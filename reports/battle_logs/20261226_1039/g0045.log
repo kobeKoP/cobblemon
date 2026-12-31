@@ -1,0 +1,200 @@
+|t:|1798278147
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Absol, L50, F|
+|poke|p2|Tyranitar, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798278147
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798278150
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798278151
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798278155
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2a: Sneasler|Dire Claw|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|37/181
+|-damage|p1a: Floette|37/181
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p1a: Floette|Moonblast|p2b: Tyranitar
+|-supereffective|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|29/193
+|-damage|p2b: Tyranitar|29/193
+|-unboost|p2b: Tyranitar|spa|1
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Floette|26/181|[from] Sandstorm
+|-damage|p1a: Floette|26/181|[from] Sandstorm
+|upkeep
+|
+|t:|1798278155
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|turn|3
+|
+|t:|1798278157
+|detailschange|p2b: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p2b: Tyranitar|Tyranitar|Tyranitarite
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Kingambit|Sucker Punch|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2b: Tyranitar|Dragon Dance|p2b: Tyranitar
+|-boost|p2b: Tyranitar|atk|1
+|-boost|p2b: Tyranitar|spe|1
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Armarouge|140/160|[from] Sandstorm
+|-damage|p1b: Armarouge|140/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798278157
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798278160
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Pyroar|Fire Blast|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|move|p2b: Tyranitar|Rock Slide|p1a: Pyroar|[spread] p1a
+|-miss|p2b: Tyranitar|p1b: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Pyroar
+|move|p1b: Armarouge|Armor Cannon|p2b: Tyranitar
+|-resisted|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|0 fnt
+|-damage|p2b: Tyranitar|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Tyranitar
+|detailschange|p2: Tyranitar|Tyranitar, L50, M|[silent]
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Armarouge|130/160|[from] Sandstorm
+|-damage|p1b: Armarouge|130/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798278160
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278166
+|move|p2a: Kingambit|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|win|p2

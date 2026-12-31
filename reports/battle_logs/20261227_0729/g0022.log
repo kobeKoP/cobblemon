@@ -1,0 +1,260 @@
+|t:|1798352975
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Camerupt, L50, M|
+|teampreview|4
+|
+|t:|1798352975
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Armarouge|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798352976
+|detailschange|p2b: Salamence|Salamence-Mega, L50, M
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Rillaboom|Fake Out|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|132/160
+|-damage|p1b: Armarouge|132/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|cant|p1b: Armarouge|flinch
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Armarouge|142/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|142/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798352979
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Salamence|Draco Meteor|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p2a: Rillaboom|Wood Hammer|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|-damage|p2a: Rillaboom|134/199|[from] Recoil
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Armarouge|152/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|152/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|146/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|146/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352979
+|split|p1
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|turn|3
+|
+|t:|1798352980
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|move|p2b: Salamence|Draco Meteor|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|14/160
+|-damage|p1b: Armarouge|14/160
+|-unboost|p2b: Salamence|spa|2
+|move|p1b: Armarouge|Armor Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|23/156
+|-damage|p2a: Sneasler|23/156
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Gunk Shot|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Armarouge|24/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|24/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352980
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, M|177/177
+|switch|p2a: Camerupt|Camerupt, L50, M|177/177
+|turn|4
+|
+|t:|1798352982
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|-singleturn|p1a: Garbodor|Protect
+|move|p2b: Salamence|Hyper Voice|p1a: Garbodor|[spread] p1b
+|-activate|p1a: Garbodor|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2a: Camerupt|Earthquake|p1a: Garbodor|[spread] 
+|-activate|p1a: Garbodor|move: Protect
+|-immune|p2b: Salamence
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798352982
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|turn|5
+|
+|t:|1798352985
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Camerupt
+|split|p2
+|-damage|p2a: Camerupt|158/177
+|-damage|p2a: Camerupt|158/177
+|move|p2b: Salamence|Draco Meteor|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|92/167
+|-damage|p1b: Raichu|92/167
+|-unboost|p2b: Salamence|spa|2
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Gunk Shot|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|111/171
+|-damage|p2b: Salamence|111/171
+|cant|p2a: Camerupt|flinch
+|
+|split|p1
+|-heal|p1b: Raichu|102/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|102/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Camerupt|169/177|[from] Grassy Terrain
+|-heal|p2a: Camerupt|169/177|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798352985
+|move|p2b: Salamence|Protect|p2b: Salamence
+|-singleturn|p2b: Salamence|Protect
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|-singleturn|p1a: Garbodor|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Salamence
+|-activate|p2b: Salamence|move: Protect
+|move|p2a: Camerupt|Earthquake|p1b: Raichu|[spread] p1b
+|-activate|p2b: Salamence|move: Protect
+|-activate|p1a: Garbodor|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798352986
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|debug|Success chance: 33%
+|-singleturn|p1a: Garbodor|Protect
+|move|p2b: Salamence|Hyper Voice|p1a: Garbodor
+|-activate|p1a: Garbodor|move: Protect
+|move|p2a: Camerupt|Earthquake|p1a: Garbodor|[spread] 
+|-activate|p1a: Garbodor|move: Protect
+|-immune|p2b: Salamence
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798352987
+|move|p1a: Garbodor|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p1a: Garbodor
+|move|p2b: Salamence|Draco Meteor|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|154/187
+|-damage|p1a: Garbodor|154/187
+|-unboost|p2b: Salamence|spa|2
+|move|p2a: Camerupt|Earthquake|p1a: Garbodor|[spread] p1a
+|-immune|p2b: Salamence
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Garbodor
+|-crit|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|0 fnt
+|-damage|p1a: Garbodor|0 fnt
+|faint|p1a: Garbodor
+|
+|win|p2

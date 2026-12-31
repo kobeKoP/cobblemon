@@ -1,0 +1,309 @@
+|t:|1798279523
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Glalie, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798279524
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|-ability|p1a: Incineroar|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279528
+|move|p2b: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|32/196
+|-damage|p1b: Basculegion|32/196
+|move|p2a: Sneasler|Close Combat|p1a: Incineroar
+|-supereffective|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|0 fnt
+|-damage|p1a: Incineroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Incineroar
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798279528
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|2
+|
+|t:|1798279531
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p2b: Rillaboom|Grassy Glide|p1a: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|133/160
+|-damage|p1a: Armarouge|133/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Armor Cannon|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Rillaboom
+|move|p2a: Froslass|Shadow Ball|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Furfrou|Thunder Wave|p2a: Froslass
+|-status|p2a: Froslass|par
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798279531
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|3
+|
+|t:|1798279559
+|move|p2b: Alcremie|Helping Hand|p2a: Froslass
+|-singleturn|p2a: Froslass|Helping Hand|[of] p2b: Alcremie
+|move|p1b: Furfrou|Snarl|p2a: Froslass|[spread] p2a
+|-miss|p1b: Furfrou|p2b: Alcremie
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|153/177 par
+|-damage|p2a: Froslass|153/177 par
+|-unboost|p2a: Froslass|spa|1
+|move|p2a: Froslass|Blizzard|p1b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Furfrou|80/182
+|-damage|p1b: Furfrou|80/182
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Furfrou|91/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|91/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|102/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|102/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Froslass|164/177 par|[from] Grassy Terrain
+|-heal|p2a: Froslass|164/177 par|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798279577
+|move|p1b: Furfrou|Thunder Wave|p2b: Alcremie
+|-status|p2b: Alcremie|par
+|cant|p2a: Froslass|par
+|cant|p2b: Alcremie|par
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Furfrou|113/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|113/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|124/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|124/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Froslass|175/177 par|[from] Grassy Terrain
+|-heal|p2a: Froslass|175/177 par|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798279603
+|move|p2b: Alcremie|Protect|p2b: Alcremie
+|-singleturn|p2b: Alcremie|Protect
+|move|p1b: Furfrou|Snarl|p2b: Alcremie|[spread] p2a
+|-activate|p2b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|153/177 par
+|-damage|p2a: Froslass|153/177 par
+|-unboost|p2a: Froslass|spa|1
+|move|p2a: Froslass|Blizzard|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|75/182
+|-damage|p1b: Furfrou|75/182
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Furfrou|86/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|86/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|97/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|97/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Froslass|164/177 par|[from] Grassy Terrain
+|-heal|p2a: Froslass|164/177 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279624
+|move|p1b: Furfrou|Snarl|p2a: Froslass|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Froslass
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Alcremie
+|split|p2
+|-damage|p2a: Froslass|142/177 par
+|-damage|p2a: Froslass|142/177 par
+|split|p2
+|-damage|p2b: Alcremie|168/172 par
+|-damage|p2b: Alcremie|168/172 par
+|-unboost|p2a: Froslass|spa|1
+|-unboost|p2b: Alcremie|spa|1
+|cant|p2a: Froslass|par
+|move|p2b: Alcremie|Dazzling Gleam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|61/182
+|-damage|p1b: Furfrou|61/182
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Furfrou|72/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|72/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279643
+|move|p2b: Alcremie|Helping Hand|p2a: Froslass
+|-singleturn|p2a: Froslass|Helping Hand|[of] p2b: Alcremie
+|move|p1b: Furfrou|Snarl|p2b: Alcremie|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Froslass
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Alcremie
+|split|p2
+|-damage|p2a: Froslass|118/177 par
+|-damage|p2a: Froslass|118/177 par
+|split|p2
+|-damage|p2b: Alcremie|163/172 par
+|-damage|p2b: Alcremie|163/172 par
+|-unboost|p2a: Froslass|spa|1
+|-unboost|p2b: Alcremie|spa|1
+|move|p2a: Froslass|Blizzard|p1b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Furfrou|18/182
+|-damage|p1b: Furfrou|18/182
+|
+|split|p1
+|-heal|p1b: Furfrou|29/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|29/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279655
+|move|p1b: Furfrou|Snarl|p2a: Froslass|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Froslass
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Alcremie
+|split|p2
+|-damage|p2a: Froslass|96/177 par
+|-damage|p2a: Froslass|96/177 par
+|split|p2
+|-damage|p2b: Alcremie|159/172 par
+|-damage|p2b: Alcremie|159/172 par
+|-unboost|p2a: Froslass|spa|1
+|-unboost|p2b: Alcremie|spa|1
+|move|p2a: Froslass|Blizzard|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|
+|win|p2

@@ -1,0 +1,251 @@
+|t:|1798353438
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353438
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, M|216/216
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798353440
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Stunfisk|Protect|p1b: Stunfisk
+|-singleturn|p1b: Stunfisk|Protect
+|move|p2b: Raichu|Fake Out|p1b: Stunfisk
+|-activate|p1b: Stunfisk|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|split|p2
+|-damage|p2a: Basculegion|134/196|[from] Recoil
+|-damage|p2a: Basculegion|134/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|115/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|115/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353440
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|turn|2
+|
+|t:|1798353441
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|0 fnt
+|-damage|p1b: Stunfisk|0 fnt
+|-status|p2a: Basculegion|par|[from] ability: Static|[of] p1b: Stunfisk
+|faint|p1b: Stunfisk
+|split|p2
+|-damage|p2a: Basculegion|44/196 par|[from] Recoil
+|-damage|p2a: Basculegion|44/196 par|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|25/196 par|[from] item: Life Orb
+|-damage|p2a: Basculegion|25/196 par|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353441
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798353443
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p2b: Raichu|Zap Cannon|p1b: Charizard
+|-supereffective|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|3/185
+|-damage|p1b: Charizard|3/185
+|-status|p1b: Charizard|par
+|move|p1a: Houndoom|Heat Wave|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Raichu|62/167
+|-damage|p2b: Raichu|62/167
+|faint|p2a: Basculegion
+|move|p1b: Charizard|Solar Beam||[still]
+|-prepare|p1b: Charizard|Solar Beam
+|-anim|p1b: Charizard|Solar Beam|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798353443
+|split|p2
+|switch|p2b: Skarmory|Skarmory, L50, M|171/171
+|switch|p2b: Skarmory|Skarmory, L50, M|171/171
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|4
+|
+|t:|1798353445
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Charizard|Protect|p1b: Charizard
+|-singleturn|p1b: Charizard|Protect
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Skarmory|Brave Bird|p1b: Charizard
+|-activate|p1b: Charizard|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|5
+|
+|t:|1798353448
+|move|p2a: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Armarouge
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|move|p2b: Skarmory|Brave Bird|p1b: Charizard
+|-crit|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|0 fnt
+|-damage|p1b: Charizard|0 fnt
+|faint|p1b: Charizard
+|detailschange|p1: Charizard|Charizard, L50, M|[silent]
+|split|p2
+|-damage|p2b: Skarmory|170/171|[from] Recoil
+|-damage|p2b: Skarmory|170/171|[from] Recoil
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353450
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Skarmory|Roost|p2b: Skarmory
+|split|p2
+|-heal|p2b: Skarmory|171/171
+|-heal|p2b: Skarmory|171/171
+|-singleturn|p2b: Skarmory|move: Roost
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353452
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|move|p2b: Skarmory|Tailwind|p2b: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353453
+|move|p2b: Skarmory|Brave Bird|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|58/151
+|-damage|p1a: Houndoom|58/151
+|split|p2
+|-damage|p2b: Skarmory|140/171|[from] Recoil
+|-damage|p2b: Skarmory|140/171|[from] Recoil
+|move|p1a: Houndoom|Heat Wave|p2b: Skarmory
+|-supereffective|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|0 fnt
+|-damage|p2b: Skarmory|0 fnt
+|faint|p2b: Skarmory
+|
+|win|p1

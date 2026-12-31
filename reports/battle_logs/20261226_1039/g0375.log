@@ -1,0 +1,357 @@
+|t:|1798279678
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, F|
+|teampreview|4
+|
+|t:|1798279678
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279683
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Garbodor|Protect|p1b: Garbodor
+|-singleturn|p1b: Garbodor|Protect
+|move|p2b: Armarouge|Psychic|p1b: Garbodor
+|-activate|p1b: Garbodor|move: Protect
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279686
+|move|p2a: Sneasler|Close Combat|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|110/187
+|-damage|p1b: Garbodor|110/187
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|split|p2
+|-damage|p2a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|-damage|p2a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Armarouge|Psychic|p1b: Garbodor
+|-supereffective|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|0 fnt
+|-damage|p1b: Garbodor|0 fnt
+|faint|p1b: Garbodor
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798279687
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|3
+|
+|t:|1798279694
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1a: Armarouge|Armor Cannon|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|99/181
+|-damage|p2a: Floette|99/181
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2a: Floette|Dazzling Gleam|p1a: Armarouge|[spread] p1a
+|-activate|p1b: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|96/160
+|-damage|p1a: Armarouge|96/160
+|
+|upkeep
+|turn|4
+|
+|t:|1798279698
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2b: Armarouge|Psychic|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|91/172
+|-damage|p1b: Alcremie|91/172
+|move|p2a: Floette|Moonblast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Floette|60/181
+|-damage|p2a: Floette|60/181
+|split|p2
+|-damage|p2b: Armarouge|127/160
+|-damage|p2b: Armarouge|127/160
+|
+|upkeep
+|
+|t:|1798279698
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|turn|5
+|
+|t:|1798279700
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|detailschange|p1a: Froslass|Froslass-Mega, L50, F
+|-mega|p1a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p1a: Froslass|Aurora Veil|p1a: Froslass
+|-sidestart|p1: p1|move: Aurora Veil
+|move|p2a: Floette|Moonblast|p1b: Alcremie
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Alcremie|23/172
+|-damage|p1b: Alcremie|23/172
+|-enditem|p1b: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Alcremie|66/172|[from] item: Sitrus Berry
+|-heal|p1b: Alcremie|66/172|[from] item: Sitrus Berry
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Garbodor|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Garbodor
+|split|p2
+|-damage|p2a: Floette|21/181
+|-damage|p2a: Floette|21/181
+|split|p2
+|-damage|p2b: Garbodor|164/187
+|-damage|p2b: Garbodor|164/187
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|6
+|
+|t:|1798279703
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p1a: Froslass|Shadow Ball|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|7
+|
+|t:|1798279706
+|move|p1b: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Alcremie
+|move|p1a: Froslass|Shadow Ball|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1b: Alcremie
+|-supereffective|p1b: Alcremie
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798279706
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|127/160
+|switch|p2a: Armarouge|Armarouge, L50, F|127/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279719
+|move|p1a: Froslass|Protect|p1a: Froslass
+|-singleturn|p1a: Froslass|Protect
+|move|p2b: Garbodor|Protect|p2b: Garbodor
+|-singleturn|p2b: Garbodor|Protect
+|move|p2a: Armarouge|Armor Cannon|p1a: Froslass
+|-activate|p1a: Froslass|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279734
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Froslass|Shadow Ball|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Garbodor|Toxic|p1a: Froslass
+|-status|p1a: Froslass|tox
+|
+|-weather|none
+|split|p1
+|-damage|p1a: Froslass|166/177 tox|[from] psn
+|-damage|p1a: Froslass|166/177 tox|[from] psn
+|-sideend|p1: p1|move: Aurora Veil
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279744
+|move|p1a: Froslass|Shadow Ball|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Froslass
+|-resisted|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|114/177 tox
+|-damage|p1a: Froslass|114/177 tox
+|
+|split|p1
+|-damage|p1a: Froslass|92/177 tox|[from] psn
+|-damage|p1a: Froslass|92/177 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798279748
+|move|p1a: Froslass|Blizzard|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|92/187
+|-damage|p2b: Garbodor|92/187
+|-status|p2b: Garbodor|frz
+|-curestatus|p2b: Garbodor|frz|[msg]
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Froslass|[miss]
+|-miss|p2b: Garbodor|p1a: Froslass
+|
+|split|p1
+|-damage|p1a: Froslass|59/177 tox|[from] psn
+|-damage|p1a: Froslass|59/177 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798279751
+|move|p1a: Froslass|Shadow Ball|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|32/187
+|-damage|p2b: Garbodor|32/187
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Froslass
+|-resisted|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|12/177 tox
+|-damage|p1a: Froslass|12/177 tox
+|
+|split|p1
+|-damage|p1a: Froslass|0 fnt|[from] psn
+|-damage|p1a: Froslass|0 fnt|[from] psn
+|faint|p1a: Froslass
+|detailschange|p1: Froslass|Froslass, L50, F|[silent]
+|
+|win|p2

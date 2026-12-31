@@ -1,0 +1,279 @@
+|t:|1798239514
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798239514
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239516
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2a: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|70/167
+|-damage|p1b: Raichu|70/167
+|move|p2b: Luxray|Superpower|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|faint|p1b: Raichu
+|split|p2
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|split|p1
+|-damage|p1a: Rillaboom|144/199|[from] Recoil
+|-damage|p1a: Rillaboom|144/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Luxray|180/187|[from] Grassy Terrain
+|-heal|p2b: Luxray|180/187|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|156/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|156/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239516
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|-ability|p1b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798239517
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Pyroar|atk|1
+|move|p1a: Rillaboom|Grassy Glide|p2b: Incineroar
+|debug|grassy terrain boost
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|178/202
+|-damage|p2b: Incineroar|178/202
+|move|p1b: Pyroar|Hyper Voice|p2b: Incineroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|94/160
+|-damage|p2a: Armarouge|94/160
+|split|p2
+|-damage|p2b: Incineroar|123/202
+|-damage|p2b: Incineroar|123/202
+|move|p2a: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2a: Armarouge|104/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|104/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Incineroar|135/202|[from] Grassy Terrain
+|-heal|p2b: Incineroar|135/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239517
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|3
+|
+|t:|1798239518
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, F|180/187
+|switch|p2a: Luxray|Luxray, L50, F|180/187
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Lycanroc|atk|1
+|-unboost|p1b: Pyroar|atk|1
+|move|p2b: Incineroar|Fake Out|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|139/162
+|-damage|p1b: Pyroar|139/162
+|cant|p1b: Pyroar|flinch
+|move|p1a: Lycanroc|Rock Slide|p2b: Incineroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Incineroar
+|split|p2
+|-damage|p2a: Luxray|141/187
+|-damage|p2a: Luxray|141/187
+|split|p2
+|-damage|p2b: Incineroar|51/202
+|-damage|p2b: Incineroar|51/202
+|
+|split|p1
+|-heal|p1b: Pyroar|149/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|149/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Luxray|152/187|[from] Grassy Terrain
+|-heal|p2a: Luxray|152/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Incineroar|63/202|[from] Grassy Terrain
+|-heal|p2b: Incineroar|63/202|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239518
+|move|p1b: Pyroar|Hyper Voice|p2b: Incineroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Luxray|89/187
+|-damage|p2a: Luxray|89/187
+|split|p2
+|-damage|p2b: Incineroar|6/202
+|-damage|p2b: Incineroar|6/202
+|move|p1a: Lycanroc|Iron Tail|p2a: Luxray
+|-resisted|p2a: Luxray
+|split|p2
+|-damage|p2a: Luxray|68/187
+|-damage|p2a: Luxray|68/187
+|move|p2a: Luxray|Superpower|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Luxray|atk|1
+|-unboost|p2a: Luxray|def|1
+|-enditem|p2b: Incineroar|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Incineroar|56/202|[from] item: Sitrus Berry
+|-heal|p2b: Incineroar|56/202|[from] item: Sitrus Berry
+|faint|p1b: Pyroar
+|split|p2
+|-damage|p2a: Luxray|50/187|[from] item: Life Orb
+|-damage|p2a: Luxray|50/187|[from] item: Life Orb
+|move|p2b: Incineroar|Throat Chop|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|91/160
+|-damage|p1a: Lycanroc|91/160
+|-start|p1a: Lycanroc|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1a: Lycanroc|101/160|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|101/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Luxray|61/187|[from] Grassy Terrain
+|-heal|p2a: Luxray|61/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Incineroar|68/202|[from] Grassy Terrain
+|-heal|p2b: Incineroar|68/202|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239519
+|move|p1a: Lycanroc|Rock Slide|p2b: Incineroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Incineroar
+|split|p2
+|-damage|p2a: Luxray|0 fnt
+|-damage|p2a: Luxray|0 fnt
+|split|p2
+|-damage|p2b: Incineroar|0 fnt
+|-damage|p2b: Incineroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Luxray
+|faint|p2b: Incineroar
+|
+|split|p1
+|-heal|p1a: Lycanroc|111/160|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|111/160|[from] Grassy Terrain
+|-end|p1a: Lycanroc|Throat Chop|[silent]
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239519
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|104/160
+|switch|p2b: Armarouge|Armarouge, L50, M|104/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239520
+|move|p1a: Lycanroc|Stone Edge|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|win|p1

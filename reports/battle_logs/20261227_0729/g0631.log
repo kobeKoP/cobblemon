@@ -1,0 +1,246 @@
+|t:|1798354038
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798354038
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Hatterene|atk|1
+|-unboost|p2b: Raichu|atk|1
+|turn|1
+|
+|t:|1798354040
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Hatterene|Dazzling Gleam|p1b: Rampardos|[spread] p1a
+|-activate|p1b: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|split|p2
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798354041
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|2
+|
+|t:|1798354043
+|move|p1a: Lopunny|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|137/167
+|-damage|p2b: Raichu|137/167
+|cant|p2b: Raichu|flinch
+|move|p1b: Rampardos|Rock Slide|p2a: Hatterene|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Hatterene|35/164
+|-damage|p2a: Hatterene|35/164
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Hatterene|Psychic|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|9/204
+|-damage|p1b: Rampardos|9/204
+|split|p2
+|-damage|p2a: Hatterene|19/164|[from] item: Life Orb
+|-damage|p2a: Hatterene|19/164|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798354043
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798354044
+|split|p1
+|switch|p1b: Pinsir|Pinsir, L50, M|172/172
+|switch|p1b: Pinsir|Pinsir, L50, M|172/172
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|move|p1a: Lopunny|U-turn|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|108/151
+|-damage|p2a: Houndoom|108/151
+|
+|t:|1798354044
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|9/204|[from] U-turn
+|switch|p1a: Rampardos|Rampardos, L50, F|9/204|[from] U-turn
+|move|p2b: Pyroar|Hyper Voice|p1b: Pinsir|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Rampardos
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|split|p1
+|-damage|p1b: Pinsir|127/172
+|-damage|p1b: Pinsir|127/172
+|faint|p1a: Rampardos
+|
+|upkeep
+|
+|t:|1798354044
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|4
+|
+|t:|1798354046
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p2b: Pyroar|Hyper Voice|p1b: Pinsir|[spread] p1b
+|-activate|p1a: Lopunny|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Pinsir|78/172
+|-damage|p1b: Pinsir|78/172
+|move|p1b: Pinsir|Rock Slide|p2b: Pyroar|[spread] p2b
+|-activate|p2a: Houndoom|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|68/162
+|-damage|p2b: Pyroar|68/162
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798354047
+|move|p1a: Lopunny|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Lopunny
+|move|p2b: Pyroar|Hyper Voice|p1b: Pinsir|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Lopunny|104/153
+|-damage|p1a: Lopunny|104/153
+|split|p1
+|-damage|p1b: Pinsir|29/172
+|-damage|p1b: Pinsir|29/172
+|move|p2a: Houndoom|Dark Pulse|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|0 fnt
+|-damage|p1b: Pinsir|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Pinsir
+|
+|split|p1
+|-heal|p1a: Lopunny|113/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|113/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798354047
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2b: Pyroar|Hyper Voice|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|move|p2a: Houndoom|Heat Wave|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1a: Lopunny|122/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|122/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798354047
+|move|p1a: Lopunny|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Lopunny
+|move|p2b: Pyroar|Hyper Voice|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|59/153
+|-damage|p1a: Lopunny|59/153
+|move|p2a: Houndoom|Dark Pulse|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|faint|p1a: Lopunny
+|
+|win|p2

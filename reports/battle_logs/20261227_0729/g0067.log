@@ -1,0 +1,211 @@
+|t:|1798353046
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353046
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353048
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|move|p1a: Rillaboom|Grassy Glide|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|46/167
+|-damage|p2a: Raichu|46/167
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Stunfisk|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|
+|split|p2
+|-heal|p2a: Raichu|56/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|56/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353048
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|turn|2
+|
+|t:|1798353050
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Raichu|Fake Out|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|199/216
+|-damage|p1b: Stunfisk|199/216
+|debug|natural status immunity
+|debug|immune to status
+|move|p2b: Armarouge|Psychic|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|99/175
+|-damage|p1a: Ampharos|99/175
+|move|p1a: Ampharos|Agility|p1a: Ampharos
+|-boost|p1a: Ampharos|spe|2
+|cant|p1b: Stunfisk|flinch
+|
+|split|p2
+|-heal|p2a: Raichu|66/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|66/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|109/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|109/175|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|212/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|212/216|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353051
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1a: Ampharos|Dragon Pulse|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|move|p2b: Armarouge|Psychic|p1a: Ampharos
+|-crit|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|move|p1b: Stunfisk|Earth Power|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2a: Raichu|76/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|76/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|31/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|31/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|216/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|216/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353051
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353052
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Armarouge|[spread] p2a
+|-activate|p2b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|1/167
+|-damage|p2a: Raichu|1/167
+|move|p2a: Raichu|Focus Blast|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|move|p1b: Stunfisk|Earth Power|p2a: Raichu
+|-supereffective|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Armarouge|41/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|41/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353052
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353053
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Basculegion|Wave Crash|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|0 fnt
+|-damage|p1b: Stunfisk|0 fnt
+|faint|p1b: Stunfisk
+|split|p2
+|-damage|p2a: Basculegion|125/196|[from] Recoil
+|-damage|p2a: Basculegion|125/196|[from] Recoil
+|
+|win|p2

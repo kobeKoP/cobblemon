@@ -1,0 +1,252 @@
+|t:|1798279616
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798279616
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279619
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2b: Salamence|Protect|p2b: Salamence
+|-singleturn|p2b: Salamence|Protect
+|move|p1b: Sneasler|Fake Out|p2b: Salamence
+|-activate|p2b: Salamence|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|138/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|138/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279619
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798279623
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2b: Salamence|Hyper Voice|p1a: Armarouge|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Floette|move: Wide Guard
+|move|p2a: Basculegion|Wave Crash|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|9/181
+|-damage|p1b: Floette|9/181
+|split|p2
+|-damage|p2a: Basculegion|81/196|[from] Recoil
+|-damage|p2a: Basculegion|81/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|62/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|62/196|[from] item: Life Orb
+|move|p1b: Floette|Moonblast|p2b: Salamence
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Basculegion|74/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|74/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Floette|20/181|[from] Grassy Terrain
+|-heal|p1b: Floette|20/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279623
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|turn|3
+|
+|t:|1798279626
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|0 fnt
+|-damage|p1b: Floette|0 fnt
+|faint|p1b: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|55/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|55/196|[from] item: Life Orb
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Basculegion|67/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|67/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279626
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|turn|4
+|
+|t:|1798279629
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Toxapex|Toxic|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|upkeep
+|
+|t:|1798279629
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|turn|5
+|
+|t:|1798279633
+|move|p1a: Armarouge|Armor Cannon|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|71/177
+|-damage|p2a: Indeedee|71/177
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p1b: Rillaboom|Wood Hammer|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|faint|p2a: Indeedee
+|split|p1
+|-damage|p1b: Rillaboom|143/199|[from] Recoil
+|-damage|p1b: Rillaboom|143/199|[from] Recoil
+|move|p2b: Toxapex|Toxic|p1a: Armarouge
+|-status|p1a: Armarouge|tox
+|
+|split|p1
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279638
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|move|p1b: Rillaboom|Wood Hammer|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|-status|p1b: Rillaboom|psn
+|
+|split|p1
+|-damage|p1a: Armarouge|130/160 tox|[from] psn
+|-damage|p1a: Armarouge|130/160 tox|[from] psn
+|split|p1
+|-damage|p1b: Rillaboom|119/199 psn|[from] psn
+|-damage|p1b: Rillaboom|119/199 psn|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279643
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|debug|psychic terrain boost
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|13/157
+|-damage|p2b: Toxapex|13/157
+|move|p1b: Rillaboom|Wood Hammer|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|split|p1
+|-damage|p1b: Rillaboom|115/199 psn|[from] Recoil
+|-damage|p1b: Rillaboom|115/199 psn|[from] Recoil
+|
+|win|p1

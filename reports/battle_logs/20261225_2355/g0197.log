@@ -1,0 +1,356 @@
+|t:|1798239621
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Chimecho, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798239621
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798239622
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Sneasler|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|upkeep
+|
+|t:|1798239622
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798239623
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Basculegion|Aqua Jet|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|65/156
+|-damage|p2a: Sneasler|65/156
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p2a: Sneasler|Dire Claw|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|43/181
+|-damage|p1a: Floette|43/181
+|-status|p1a: Floette|psn
+|move|p1a: Floette|Dazzling Gleam|p2b: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|113/207
+|-damage|p2b: Kingambit|113/207
+|faint|p2a: Sneasler
+|
+|split|p1
+|-damage|p1a: Floette|21/181 psn|[from] psn
+|-damage|p1a: Floette|21/181 psn|[from] psn
+|upkeep
+|
+|t:|1798239623
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239624
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|move|p1b: Basculegion|Aqua Jet|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|135/182
+|-damage|p2a: Furfrou|135/182
+|split|p1
+|-damage|p1b: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|158/196|[from] item: Life Orb
+|move|p2b: Kingambit|Sucker Punch|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Furfrou|146/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|146/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239624
+|split|p1
+|switch|p1a: Chimecho|Chimecho, L50, F|182/182
+|switch|p1a: Chimecho|Chimecho, L50, F|182/182
+|turn|4
+|
+|t:|1798239625
+|move|p2a: Furfrou|Thunder Wave|p1a: Chimecho
+|-status|p1a: Chimecho|par
+|move|p1b: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|split|p1
+|-damage|p1b: Basculegion|121/196|[from] Recoil
+|-damage|p1b: Basculegion|121/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|102/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|102/196|[from] item: Life Orb
+|move|p1a: Chimecho|Trick Room|p1a: Chimecho
+|-fieldstart|move: Trick Room|[of] p1a: Chimecho
+|
+|split|p2
+|-heal|p2a: Furfrou|157/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|157/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239625
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239626
+|move|p1b: Basculegion|Wave Crash|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|split|p1
+|-damage|p1b: Basculegion|49/196|[from] Recoil
+|-damage|p1b: Basculegion|49/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|30/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|30/196|[from] item: Life Orb
+|move|p2a: Furfrou|Snarl|p1a: Chimecho|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Chimecho
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1a: Chimecho|164/182 par
+|-damage|p1a: Chimecho|164/182 par
+|split|p1
+|-damage|p1b: Basculegion|4/196
+|-damage|p1b: Basculegion|4/196
+|-unboost|p1a: Chimecho|spa|1
+|-unboost|p1b: Basculegion|spa|1
+|move|p1a: Chimecho|Trick Room|p1a: Chimecho
+|-fieldend|move: Trick Room
+|
+|split|p2
+|-heal|p2a: Furfrou|168/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|168/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239634
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2a: Furfrou|Snarl|p1a: Chimecho|[spread] p1a
+|-activate|p1b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|146/182 par
+|-damage|p1a: Chimecho|146/182 par
+|-unboost|p1a: Chimecho|spa|1
+|move|p1a: Chimecho|Trick Room|p1a: Chimecho
+|-fieldstart|move: Trick Room|[of] p1a: Chimecho
+|
+|split|p2
+|-heal|p2a: Furfrou|179/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|179/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239642
+|move|p1a: Chimecho|Heal Pulse|p2a: Furfrou
+|split|p2
+|-heal|p2a: Furfrou|182/182
+|-heal|p2a: Furfrou|182/182
+|move|p1b: Basculegion|Wave Crash|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|47/182
+|-damage|p2a: Furfrou|47/182
+|split|p1
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|faint|p1b: Basculegion
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|122/182 par
+|-damage|p1a: Chimecho|122/182 par
+|-unboost|p1a: Chimecho|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|58/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|58/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239647
+|move|p1a: Chimecho|Dazzling Gleam|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|44/182
+|-damage|p2a: Furfrou|44/182
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|100/182 par
+|-damage|p1a: Chimecho|100/182 par
+|-unboost|p1a: Chimecho|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|55/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|55/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239650
+|move|p1a: Chimecho|Dazzling Gleam|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|43/182
+|-damage|p2a: Furfrou|43/182
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|-crit|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|64/182 par
+|-damage|p1a: Chimecho|64/182 par
+|-unboost|p1a: Chimecho|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|54/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|54/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239652
+|move|p1a: Chimecho|Heal Pulse|p2a: Furfrou
+|split|p2
+|-heal|p2a: Furfrou|145/182
+|-heal|p2a: Furfrou|145/182
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|42/182 par
+|-damage|p1a: Chimecho|42/182 par
+|-unboost|p1a: Chimecho|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|156/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|156/182|[from] item: Leftovers
+|-fieldend|move: Trick Room
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239654
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|18/182 par
+|-damage|p1a: Chimecho|18/182 par
+|debug|move failed because it did nothing
+|move|p1a: Chimecho|Trick Room|p1a: Chimecho
+|-fieldstart|move: Trick Room|[of] p1a: Chimecho
+|
+|split|p2
+|-heal|p2a: Furfrou|167/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|167/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239655
+|cant|p1a: Chimecho|par
+|move|p2a: Furfrou|Snarl|p1a: Chimecho
+|-supereffective|p1a: Chimecho
+|split|p1
+|-damage|p1a: Chimecho|0 fnt
+|-damage|p1a: Chimecho|0 fnt
+|faint|p1a: Chimecho
+|
+|win|p2

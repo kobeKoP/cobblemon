@@ -1,0 +1,252 @@
+|t:|1798239024
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Politoed, L50, M|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, F|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798239024
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Scovillain|Scovillain, L50, M|172/172
+|switch|p2a: Scovillain|Scovillain, L50, M|172/172
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798239025
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|detailschange|p2a: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2a: Scovillain|Scovillain|Scovillainite
+|move|p1b: Rillaboom|Grassy Glide|p2b: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Heliolisk|8/138
+|-damage|p2b: Heliolisk|8/138
+|move|p1a: Sneasler|Dire Claw|p2b: Heliolisk
+|split|p2
+|-damage|p2b: Heliolisk|0 fnt
+|-damage|p2b: Heliolisk|0 fnt
+|faint|p2b: Heliolisk
+|move|p2a: Scovillain|Overheat|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|-unboost|p2a: Scovillain|spa|2
+|faint|p1b: Rillaboom
+|
+|upkeep
+|
+|t:|1798239025
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, M|153/153
+|switch|p1b: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798239026
+|split|p2
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Politoed
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Scovillain|atk|1
+|-unboost|p2b: Politoed|atk|1
+|move|p1b: Lopunny|Fake Out|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|150/172
+|-damage|p2a: Scovillain|150/172
+|-status|p1b: Lopunny|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|cant|p2a: Scovillain|flinch
+|
+|-weather|RainDance|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Scovillain|160/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|160/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|upkeep
+|turn|3
+|
+|t:|1798239027
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Lopunny|Helping Hand|p1a: Salamence
+|-singleturn|p1a: Salamence|Helping Hand|[of] p1b: Lopunny
+|move|p2a: Scovillain|Rage Powder|p2a: Scovillain
+|-singleturn|p2a: Scovillain|move: Rage Powder
+|move|p1a: Salamence|Draco Meteor|p2a: Scovillain
+|debug|Rage Powder redirected target of move
+|debug|Boosting from Helping Hand: 1.5
+|split|p2
+|-damage|p2a: Scovillain|0 fnt
+|-damage|p2a: Scovillain|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|-status|p1a: Salamence|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|faint|p2a: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, M|[silent]
+|move|p2b: Politoed|Ice Beam|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|153/153 brn|[from] Grassy Terrain
+|-heal|p1b: Lopunny|153/153 brn|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|upkeep
+|
+|t:|1798239027
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798239028
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Lopunny|Protect|p1b: Lopunny
+|-singleturn|p1b: Lopunny|Protect
+|move|p2a: Basculegion|Flip Turn|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2b: Politoed|Muddy Water|p1a: Sneasler|[spread] 
+|-activate|p1a: Sneasler|move: Protect
+|-activate|p1b: Lopunny|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|153/153 brn|[from] Grassy Terrain
+|-heal|p1b: Lopunny|153/153 brn|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|upkeep
+|turn|5
+|
+|t:|1798239029
+|move|p1b: Lopunny|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Lopunny
+|move|p2a: Basculegion|Flip Turn|p1a: Sneasler
+|debug|rain water boost
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1b: Lopunny
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Lopunny|38/153 brn
+|-damage|p1b: Lopunny|38/153 brn
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|47/153 brn|[from] Grassy Terrain
+|-heal|p1b: Lopunny|47/153 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Lopunny|56/153 brn|[from] item: Leftovers
+|-heal|p1b: Lopunny|56/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Lopunny|47/153 brn|[from] brn
+|-damage|p1b: Lopunny|47/153 brn|[from] brn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239029
+|move|p1b: Lopunny|Protect|p1b: Lopunny
+|-singleturn|p1b: Lopunny|Protect
+|move|p2a: Basculegion|Flip Turn|p1b: Lopunny
+|-activate|p1b: Lopunny|move: Protect
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1b: Lopunny
+|-activate|p1b: Lopunny|move: Protect
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Lopunny|56/153 brn|[from] item: Leftovers
+|-heal|p1b: Lopunny|56/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Lopunny|47/153 brn|[from] brn
+|-damage|p1b: Lopunny|47/153 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239029
+|move|p1b: Lopunny|Helping Hand|p1: Sneasler|[notarget]
+|-fail|p1b: Lopunny
+|move|p2a: Basculegion|Flip Turn|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|0 fnt
+|-damage|p1b: Lopunny|0 fnt
+|faint|p1b: Lopunny
+|
+|win|p2

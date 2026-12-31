@@ -1,0 +1,204 @@
+|t:|1798353604
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798353604
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|1
+|
+|t:|1798353606
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Sneasler|Fake Out|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|
+|upkeep
+|turn|2
+|
+|t:|1798353608
+|move|p1b: Dragonite|Heat Wave|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2a: Sneasler|93/156
+|-damage|p2a: Sneasler|93/156
+|split|p2
+|-damage|p2b: Kingambit|83/207
+|-damage|p2b: Kingambit|83/207
+|-status|p2b: Kingambit|brn
+|move|p1a: Armarouge|Expanding Force|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|76/160
+|-damage|p1a: Armarouge|76/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|
+|split|p2
+|-damage|p2b: Kingambit|71/207 brn|[from] brn
+|-damage|p2b: Kingambit|71/207 brn|[from] brn
+|upkeep
+|
+|t:|1798353608
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|3
+|
+|t:|1798353610
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p1b: Dragonite|Heat Wave|p2a: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2a: Avalugg|85/202
+|-damage|p2a: Avalugg|85/202
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|move|p2a: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353610
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|turn|4
+|
+|t:|1798353611
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|76/160
+|switch|p1a: Armarouge|Armarouge, L50, M|76/160
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p1b: Ampharos|Dragon Pulse|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|move|p2b: Ampharos|Dragon Pulse|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|89/197
+|-damage|p1b: Ampharos|89/197
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353612
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|move|p1a: Armarouge|Expanding Force|p2b: Ampharos
+|debug|psychic terrain boost
+|debug|terrain buff
+|split|p2
+|-damage|p2b: Ampharos|25/175
+|-damage|p2b: Ampharos|25/175
+|move|p2b: Ampharos|Dragon Pulse|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|83/177
+|-damage|p1b: Indeedee|83/177
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353613
+|move|p1a: Armarouge|Armor Cannon|p2b: Ampharos
+|-resisted|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p1

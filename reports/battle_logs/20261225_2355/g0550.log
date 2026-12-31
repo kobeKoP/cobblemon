@@ -1,0 +1,329 @@
+|t:|1798275400
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798275400
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798275401
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Sneasler|Fake Out|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|148/171
+|-damage|p2b: Salamence|148/171
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|cant|p2b: Salamence|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798275402
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2b: Salamence|Hyper Voice|p1a: Rillaboom|[spread] p1a
+|-activate|p1b: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p2a: Basculegion|Last Respects|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275402
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|3
+|
+|t:|1798275403
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|move|p2b: Salamence|Draco Meteor|p1b: Floette
+|-immune|p1b: Floette
+|move|p2a: Basculegion|Wave Crash|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|split|p2
+|-damage|p2a: Basculegion|144/196|[from] Recoil
+|-damage|p2a: Basculegion|144/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|125/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|125/196|[from] item: Life Orb
+|move|p1a: Armarouge|Psychic|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|49/171
+|-damage|p2b: Salamence|49/171
+|
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|137/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|137/196|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798275404
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Floette|Dazzling Gleam|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2a: Basculegion|46/196
+|-damage|p2a: Basculegion|46/196
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Basculegion|58/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|58/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|21/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|21/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275404
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|5
+|
+|t:|1798275405
+|move|p2a: Basculegion|Wave Crash|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|split|p2
+|-damage|p2a: Basculegion|51/196|[from] Recoil
+|-damage|p2a: Basculegion|51/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|32/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|32/196|[from] item: Life Orb
+|move|p1b: Floette|Dazzling Gleam|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Indeedee|108/177
+|-damage|p2b: Indeedee|108/177
+|faint|p2a: Basculegion
+|move|p2b: Indeedee|Trick Room|p2b: Indeedee
+|-fieldstart|move: Trick Room|[of] p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798275405
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275406
+|move|p2a: Toxapex|Infestation|p1b: Floette
+|-resisted|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|179/181
+|-damage|p1b: Floette|179/181
+|-activate|p1b: Floette|move: Infestation|[of] p2a: Toxapex
+|move|p1b: Floette|Moonblast|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|move|p1a: Sneasler|Close Combat|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|120/157
+|-damage|p2a: Toxapex|120/157
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|
+|split|p2
+|-heal|p2a: Toxapex|129/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|129/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Floette|157/181|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Floette|157/181|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275413
+|move|p2a: Toxapex|Toxic|p1b: Floette
+|-status|p1b: Floette|tox
+|move|p1b: Floette|Moonblast|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|91/157
+|-damage|p2a: Toxapex|91/157
+|-unboost|p2a: Toxapex|spa|1
+|move|p1a: Sneasler|Close Combat|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|53/157
+|-damage|p2a: Toxapex|53/157
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|
+|split|p2
+|-heal|p2a: Toxapex|62/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|62/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Floette|146/181 tox|[from] psn
+|-damage|p1b: Floette|146/181 tox|[from] psn
+|split|p1
+|-damage|p1b: Floette|124/181 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Floette|124/181 tox|[from] move: Infestation|[partiallytrapped]
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275416
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Floette|Moonblast|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|move|p1a: Sneasler|Close Combat|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p2
+|-heal|p2a: Toxapex|71/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|71/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Floette|102/181 tox|[from] psn
+|-damage|p1b: Floette|102/181 tox|[from] psn
+|split|p1
+|-damage|p1b: Floette|80/181 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Floette|80/181 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275421
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Floette|Moonblast|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|32/157
+|-damage|p2a: Toxapex|32/157
+|-unboost|p2a: Toxapex|spa|1
+|move|p1a: Sneasler|Close Combat|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Toxapex
+|
+|win|p1

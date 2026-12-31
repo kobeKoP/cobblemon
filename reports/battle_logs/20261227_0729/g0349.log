@@ -1,0 +1,195 @@
+|t:|1798353524
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Dragonite, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353524
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|turn|1
+|
+|t:|1798353526
+|move|p2b: Rampardos|Protect|p2b: Rampardos
+|-singleturn|p2b: Rampardos|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1a: Basculegion|Wave Crash|p2b: Rampardos
+|-activate|p2b: Rampardos|move: Protect
+|move|p1b: Avalugg|Rock Slide|p2b: Rampardos|[spread] p2a
+|-activate|p2b: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|111/156
+|-damage|p2a: Sneasler|111/156
+|
+|upkeep
+|turn|2
+|
+|t:|1798353528
+|move|p2b: Rampardos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Rampardos
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Avalugg
+|move|p1a: Basculegion|Wave Crash|p2b: Rampardos
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|split|p1
+|-damage|p1a: Basculegion|129/196|[from] Recoil
+|-damage|p1a: Basculegion|129/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|110/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|110/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353528
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|3
+|
+|t:|1798353530
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p1a: Basculegion|Wave Crash|p2b: Indeedee
+|-crit|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1a: Basculegion|78/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Basculegion|78/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|split|p1
+|-damage|p1a: Basculegion|20/196|[from] Recoil
+|-damage|p1a: Basculegion|20/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|1/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|1/196|[from] item: Life Orb
+|move|p1b: Floette|Dazzling Gleam|p2a: Dragonite
+|-supereffective|p2a: Dragonite
+|-crit|p2a: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2a: Dragonite|14/167
+|-damage|p2a: Dragonite|14/167
+|
+|upkeep
+|
+|t:|1798353530
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|111/156
+|switch|p2b: Sneasler|Sneasler, L50, M|111/156
+|turn|4
+|
+|t:|1798353531
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Sneasler|Dire Claw|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p2a: Dragonite|Dragon Pulse|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2a: Dragonite|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Dragonite
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Dragonite|0 fnt
+|-damage|p2a: Dragonite|0 fnt
+|split|p2
+|-damage|p2b: Sneasler|20/156
+|-damage|p2b: Sneasler|20/156
+|faint|p2a: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353531
+|move|p2b: Sneasler|Dire Claw|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Floette|Dazzling Gleam|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|
+|win|p1

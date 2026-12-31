@@ -1,0 +1,241 @@
+|t:|1798239527
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798239527
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239528
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Fake Out|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798239528
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|2
+|
+|t:|1798239529
+|move|p2a: Rillaboom|Grassy Glide|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|47/167
+|-damage|p1b: Raichu|47/167
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|16/160
+|-damage|p1a: Armarouge|16/160
+|-status|p1a: Armarouge|par
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|80/167
+|-damage|p2b: Raichu|80/167
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Raichu|57/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|57/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|90/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|90/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|26/160 par|[from] Grassy Terrain
+|-heal|p1a: Armarouge|26/160 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239530
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239530
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Raichu|[spread] p1a
+|-activate|p1b: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|100/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|100/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|67/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|67/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239530
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|turn|4
+|
+|t:|1798239531
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|move|p1b: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Raichu
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Indeedee|141/177
+|-damage|p2a: Indeedee|141/177
+|split|p2
+|-damage|p2b: Raichu|55/167
+|-damage|p2b: Raichu|55/167
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239532
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p1a: Alcremie|Helping Hand|p1: Raichu|[notarget]
+|-fail|p1a: Alcremie
+|move|p2b: Raichu|Protect||[still]
+|-fail|p2b: Raichu
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239532
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p2a: Pyroar|Fire Blast|p1a: Alcremie
+|-activate|p1a: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239533
+|move|p2b: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Raichu
+|move|p1a: Alcremie|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Alcremie
+|move|p2a: Pyroar|Fire Blast|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|102/172
+|-damage|p1a: Alcremie|102/172
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239533
+|move|p2a: Pyroar|Fire Blast|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|29/172
+|-damage|p1a: Alcremie|29/172
+|move|p2b: Raichu|Focus Blast|p1a: Alcremie
+|-resisted|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|0 fnt
+|-damage|p1a: Alcremie|0 fnt
+|faint|p1a: Alcremie
+|
+|win|p2

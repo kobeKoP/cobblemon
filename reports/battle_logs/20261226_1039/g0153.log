@@ -1,0 +1,350 @@
+|t:|1798278570
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Skarmory, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|teampreview|4
+|
+|t:|1798278570
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798278576
+|move|p1a: Sneasler|Fake Out|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|197/207
+|-damage|p2b: Kingambit|197/207
+|move|p2a: Rillaboom|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|116/156
+|-damage|p1a: Sneasler|116/156
+|move|p1b: Rillaboom|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|167/199
+|-damage|p2a: Rillaboom|167/199
+|cant|p2b: Kingambit|flinch
+|
+|split|p1
+|-heal|p1a: Sneasler|125/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|125/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|207/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|207/207|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278579
+|move|p2a: Rillaboom|Grassy Glide|p1a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|56/156
+|-damage|p1a: Sneasler|56/156
+|move|p1a: Sneasler|Dire Claw|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p1b: Rillaboom|Wood Hammer|p2b: Kingambit
+|debug|grassy terrain boost
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|132/207
+|-damage|p2b: Kingambit|132/207
+|split|p1
+|-damage|p1b: Rillaboom|174/199|[from] Recoil
+|-damage|p1b: Rillaboom|174/199|[from] Recoil
+|move|p2b: Kingambit|Iron Head|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|split|p1
+|-heal|p1b: Rillaboom|186/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|186/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|144/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|144/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278579
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798278582
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Charizard|Heat Wave|p1b: Rillaboom|[spread] p1b
+|-activate|p1a: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p2b: Kingambit|Iron Head|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|156/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|156/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278582
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|turn|4
+|
+|t:|1798278587
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p1a: Floette|Calm Mind|p1a: Floette
+|-boost|p1a: Floette|spa|1
+|-boost|p1a: Floette|spd|1
+|move|p2a: Charizard|Heat Wave|p1b: Skarmory|[spread] p1a
+|-miss|p2a: Charizard|p1b: Skarmory
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Floette|118/181
+|-damage|p1a: Floette|118/181
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Floette|129/181|[from] Grassy Terrain
+|-heal|p1a: Floette|129/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|168/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|168/207|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798278590
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Floette|Calm Mind|p1a: Floette
+|-boost|p1a: Floette|spa|1
+|-boost|p1a: Floette|spd|1
+|move|p1b: Skarmory|Brave Bird|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|119/185
+|-damage|p2a: Charizard|119/185
+|split|p1
+|-damage|p1b: Skarmory|149/171|[from] Recoil
+|-damage|p1b: Skarmory|149/171|[from] Recoil
+|move|p2a: Charizard|Heat Wave|p1a: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Skarmory
+|split|p1
+|-damage|p1a: Floette|87/181
+|-damage|p1a: Floette|87/181
+|split|p1
+|-damage|p1b: Skarmory|0 fnt
+|-damage|p1b: Skarmory|0 fnt
+|faint|p1b: Skarmory
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Floette|98/181|[from] Grassy Terrain
+|-heal|p1a: Floette|98/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|180/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|180/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278591
+|move|p1a: Floette|Moonblast|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1a: Floette
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Floette|32/181
+|-damage|p1a: Floette|32/181
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798278591
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278599
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2b: Houndoom|Dark Pulse|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|
+|-weather|none
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278608
+|move|p2b: Houndoom|Heat Wave|p1a: Floette|[miss]
+|-miss|p2b: Houndoom|p1a: Floette
+|move|p1a: Floette|Moonblast|p2b: Houndoom
+|-enditem|p2b: Houndoom|Focus Sash
+|split|p2
+|-damage|p2b: Houndoom|1/151
+|-damage|p2b: Houndoom|1/151
+|-unboost|p2b: Houndoom|spa|1
+|move|p2a: Charizard|Solar Beam||[still]
+|-prepare|p2a: Charizard|Solar Beam
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798278612
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Charizard|Solar Beam|p1a: Floette|[from] lockedmove
+|-activate|p1a: Floette|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798278622
+|move|p1a: Floette|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Floette
+|move|p2b: Houndoom|Heat Wave|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|13/181
+|-damage|p1a: Floette|13/181
+|move|p2a: Charizard|Solar Beam||[still]
+|-prepare|p2a: Charizard|Solar Beam
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798278624
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2b: Houndoom|Heat Wave|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|move|p2a: Charizard|Solar Beam|p1a: Floette|[from] lockedmove
+|-activate|p1a: Floette|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798278630
+|move|p2b: Houndoom|Heat Wave|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p2

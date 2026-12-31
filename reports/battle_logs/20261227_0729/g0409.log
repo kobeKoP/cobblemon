@@ -1,0 +1,197 @@
+|t:|1798353601
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798353601
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|1
+|
+|t:|1798353603
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Sneasler|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|132/160
+|-damage|p1a: Armarouge|132/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|move|p2b: Avalugg|Rock Slide|p1b: Dragonite|[spread] p1a
+|-activate|p1b: Dragonite|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|upkeep
+|
+|t:|1798353603
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798353606
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|move|p1a: Indeedee|Psychic|p2a: Ampharos
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Ampharos|105/175
+|-damage|p2a: Ampharos|105/175
+|move|p2b: Avalugg|Mountain Gale|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|82/197
+|-damage|p1b: Ampharos|82/197
+|
+|upkeep
+|turn|3
+|
+|t:|1798353607
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p1a: Indeedee|Psychic|p2b: Kingambit
+|-immune|p2b: Kingambit
+|move|p2a: Ampharos|Dragon Pulse|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798353609
+|move|p1b: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Ampharos
+|move|p1a: Indeedee|Psychic|p2a: Ampharos
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Ampharos|35/175
+|-damage|p2a: Ampharos|35/175
+|move|p2a: Ampharos|Thunderbolt|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|75/177
+|-damage|p1a: Indeedee|75/177
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|
+|upkeep
+|
+|t:|1798353609
+|split|p1
+|switch|p1b: Dragonite|Dragonite-Mega, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite-Mega, L50, F|167/167
+|turn|5
+|
+|t:|1798353610
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p1a: Indeedee|Psychic|p2a: Ampharos
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, F|[silent]
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Indeedee
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|
+|upkeep
+|
+|t:|1798353610
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353611
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Dragonite|Heat Wave|p2b: Kingambit|[spread] 
+|-activate|p2b: Kingambit|move: Protect
+|-miss|p1b: Dragonite|p2a: Avalugg
+|move|p2a: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|win|p2

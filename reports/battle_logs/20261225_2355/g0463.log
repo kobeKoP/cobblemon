@@ -1,0 +1,233 @@
+|t:|1798240143
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798240143
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798240144
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|move|p2a: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|117/156
+|-damage|p1a: Sneasler|117/156
+|move|p1b: Rillaboom|Grassy Glide|p2b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|118/160
+|-damage|p2b: Armarouge|118/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p1a: Sneasler|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|128/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|128/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Sneasler|126/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|126/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240145
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Rillaboom|High Horsepower|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|138/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|138/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240145
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|3
+|
+|t:|1798240147
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2b: Armarouge|Armor Cannon|p1b: Pyroar
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|75/162
+|-damage|p1b: Pyroar|75/162
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p2a: Sneasler|Dire Claw|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Lycanroc|Rock Slide|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Sneasler|120/156
+|-damage|p2a: Sneasler|120/156
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p2
+|-heal|p2a: Sneasler|129/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|129/156|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240147
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|turn|4
+|
+|t:|1798240148
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Sneasler|Dire Claw|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|31/199
+|-damage|p1b: Rillaboom|31/199
+|move|p1b: Rillaboom|Wood Hammer|p2a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt|[from] Recoil
+|-damage|p1b: Rillaboom|0 fnt|[from] Recoil
+|faint|p1b: Rillaboom
+|move|p2b: Kingambit|Iron Head|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|
+|upkeep
+|
+|t:|1798240148
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798240151
+|move|p1a: Lycanroc|Iron Tail|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|-crit|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|move|p2b: Kingambit|Iron Head|p1a: Lycanroc
+|-supereffective|p1a: Lycanroc
+|-enditem|p1a: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1a: Lycanroc|1/160
+|-damage|p1a: Lycanroc|1/160
+|
+|split|p1
+|-heal|p1a: Lycanroc|11/160|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|11/160|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275185
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798275187
+|move|p2b: Kingambit|Sucker Punch|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|
+|win|p2

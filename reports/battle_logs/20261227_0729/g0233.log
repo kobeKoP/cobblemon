@@ -1,0 +1,272 @@
+|t:|1798353320
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798353320
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353322
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p2b: Basculegion|Aqua Jet|p1b: Lycanroc
+|-supereffective|p1b: Lycanroc
+|-enditem|p1b: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1b: Lycanroc|1/150
+|-damage|p1b: Lycanroc|1/150
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Lycanroc|Rock Slide|p2b: Basculegion|[spread] p2b
+|-activate|p2a: Sylveon|move: Protect
+|debug|Spread modifier: 0.75
+|-crit|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|71/196
+|-damage|p2b: Basculegion|71/196
+|move|p1a: Rillaboom|Wood Hammer|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|
+|split|p1
+|-heal|p1b: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|10/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Basculegion|83/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|83/196|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353323
+|split|p1
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|move|p2b: Basculegion|Aqua Jet|p1b: Golisopod
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|157/182
+|-damage|p1b: Golisopod|157/182
+|split|p2
+|-damage|p2b: Basculegion|64/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|64/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p2a: Sylveon|Hyper Voice|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-crit|p1b: Golisopod
+|split|p1
+|-damage|p1a: Rillaboom|79/199
+|-damage|p1a: Rillaboom|79/199
+|split|p1
+|-damage|p1b: Golisopod|9/182
+|-damage|p1b: Golisopod|9/182
+|-activate|p1b: Golisopod|ability: Emergency Exit
+|
+|t:|1798353323
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|10/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|10/150
+|
+|split|p1
+|-heal|p1b: Lycanroc|19/150|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|19/150|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|91/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|91/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353323
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798353325
+|move|p2b: Lopunny|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|70/199
+|-damage|p1a: Rillaboom|70/199
+|move|p1b: Lycanroc|Rock Slide|p2b: Lopunny|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sylveon|114/189
+|-damage|p2a: Sylveon|114/189
+|split|p2
+|-damage|p2b: Lopunny|99/153
+|-damage|p2b: Lopunny|99/153
+|cant|p1a: Rillaboom|flinch
+|move|p2a: Sylveon|Hyper Voice|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1a: Rillaboom
+|faint|p1b: Lycanroc
+|
+|split|p2
+|-heal|p2b: Lopunny|108/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|108/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|117/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|117/153|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Sylveon|125/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|125/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353325
+|split|p1
+|switch|p1b: Golisopod|Golisopod, L50, F|9/182
+|switch|p1b: Golisopod|Golisopod, L50, F|9/182
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353327
+|detailschange|p1b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p1b: Golisopod|Golisopod|Golisopite
+|move|p2b: Lopunny|Helping Hand|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Helping Hand|[of] p2b: Lopunny
+|move|p1a: Pyroar|Fire Blast|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|58/189
+|-damage|p2a: Sylveon|58/189
+|move|p2a: Sylveon|Hyper Voice|p1a: Pyroar|[spread] p1a,p1b
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Pyroar|78/162
+|-damage|p1a: Pyroar|78/162
+|split|p1
+|-damage|p1b: Golisopod|0 fnt
+|-damage|p1b: Golisopod|0 fnt
+|faint|p1b: Golisopod
+|detailschange|p1: Golisopod|Golisopod, L50, F|[silent]
+|
+|split|p1
+|-heal|p1a: Pyroar|88/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|88/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|126/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|126/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|135/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|135/153|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Sylveon|69/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|69/189|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353327
+|move|p2b: Lopunny|Protect|p2b: Lopunny
+|-singleturn|p2b: Lopunny|Protect
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1a: Pyroar|Fire Blast|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|
+|split|p1
+|-heal|p1a: Pyroar|98/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|98/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|144/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|144/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|153/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|153/153|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Sylveon|80/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|80/189|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353327
+|move|p2b: Lopunny|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Lopunny
+|move|p1a: Pyroar|Fire Blast|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|13/189
+|-damage|p2a: Sylveon|13/189
+|move|p2a: Sylveon|Hyper Beam|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|-mustrecharge|p2a: Sylveon
+|faint|p1a: Pyroar
+|
+|win|p2

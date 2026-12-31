@@ -1,0 +1,237 @@
+|t:|1798240023
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798240023
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798240024
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|132/156
+|-damage|p1b: Sneasler|132/156
+|cant|p1b: Sneasler|flinch
+|move|p2a: Basculegion|Wave Crash|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|152/196|[from] Recoil
+|-damage|p2a: Basculegion|152/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|133/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|133/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798240024
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|turn|2
+|
+|t:|1798240025
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Adaptability|Trace|[from] ability: Trace|[of] p2a: Basculegion
+|move|p1b: Alakazam|Psychic|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Raichu|Zap Cannon|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|32/143
+|-damage|p1b: Alakazam|32/143
+|-status|p1b: Alakazam|par
+|move|p1a: Armarouge|Armor Cannon|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|20/167
+|-damage|p2b: Raichu|20/167
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|
+|upkeep
+|
+|t:|1798240025
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|3
+|
+|t:|1798240027
+|move|p2a: Avalugg|Protect|p2a: Avalugg
+|-singleturn|p2a: Avalugg|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Alakazam
+|-resisted|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p1a: Armarouge|Armor Cannon|p2a: Avalugg
+|-activate|p2a: Avalugg|move: Protect
+|
+|upkeep
+|
+|t:|1798240027
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|turn|4
+|
+|t:|1798240027
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p1a: Armarouge|Expanding Force|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Avalugg|Rock Slide|p1a: Armarouge|[spread] p1a
+|-activate|p1b: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|8/160
+|-damage|p1a: Armarouge|8/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|
+|upkeep
+|
+|t:|1798240028
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|5
+|
+|t:|1798240029
+|move|p2a: Avalugg|Protect|p2a: Avalugg
+|-singleturn|p2a: Avalugg|Protect
+|move|p1a: Armarouge|Armor Cannon|p2a: Avalugg
+|-activate|p2a: Avalugg|move: Protect
+|move|p1b: Rampardos|Rock Slide|p2a: Avalugg|[spread] p2b
+|-activate|p2a: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Toxapex|79/157
+|-damage|p2b: Toxapex|79/157
+|move|p2b: Toxapex|Infestation|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|split|p2
+|-heal|p2b: Toxapex|88/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|88/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240033
+|move|p2b: Toxapex|Wide Guard|p2b: Toxapex
+|-singleturn|p2b: Toxapex|Wide Guard
+|move|p1b: Rampardos|Rock Slide|p2a: Avalugg|[spread] 
+|-activate|p2a: Avalugg|move: Wide Guard
+|-activate|p2b: Toxapex|move: Wide Guard
+|move|p2a: Avalugg|Mountain Gale|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|56/204
+|-damage|p1b: Rampardos|56/204
+|
+|split|p2
+|-heal|p2b: Toxapex|97/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|97/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798240036
+|move|p1b: Rampardos|Rock Slide|p2b: Toxapex|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Avalugg
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Avalugg|75/202
+|-damage|p2a: Avalugg|75/202
+|split|p2
+|-damage|p2b: Toxapex|27/157
+|-damage|p2b: Toxapex|27/157
+|move|p2b: Toxapex|Toxic|p1b: Rampardos
+|-status|p1b: Rampardos|tox
+|move|p2a: Avalugg|Rock Slide|p1b: Rampardos
+|-crit|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Rampardos
+|
+|win|p2

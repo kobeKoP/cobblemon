@@ -1,0 +1,237 @@
+|t:|1798353019
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Castform, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798353019
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798353020
+|split|p1
+|switch|p1a: Castform|Castform, L50, F|146/146
+|switch|p1a: Castform|Castform, L50, F|146/146
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|146/167
+|-damage|p2b: Raichu|146/167
+|cant|p2b: Raichu|flinch
+|move|p2a: Basculegion|Last Respects|p1a: Castform
+|-immune|p1a: Castform
+|
+|upkeep
+|turn|2
+|
+|t:|1798353021
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|move|p2b: Raichu|Zap Cannon|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|72/172
+|-damage|p1a: Alcremie|72/172
+|-status|p1a: Alcremie|par
+|move|p1b: Raichu|Zap Cannon|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798353022
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798353023
+|move|p2b: Raichu|Zap Cannon|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|0 fnt
+|-damage|p1a: Alcremie|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Alcremie
+|move|p1b: Raichu|Zap Cannon|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|16/160
+|-damage|p2a: Armarouge|16/160
+|-status|p2a: Armarouge|par
+|move|p2a: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|20/167
+|-damage|p1b: Raichu|20/167
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|
+|upkeep
+|
+|t:|1798353023
+|split|p1
+|switch|p1a: Castform|Castform, L50, F|146/146
+|switch|p1a: Castform|Castform, L50, F|146/146
+|turn|4
+|
+|t:|1798353024
+|cant|p2a: Armarouge|par
+|move|p1a: Castform|Swift|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Raichu|109/167
+|-damage|p2b: Raichu|109/167
+|faint|p2a: Armarouge
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|25/167
+|-damage|p2b: Raichu|25/167
+|move|p2b: Raichu|Focus Blast|p1a: Castform
+|-supereffective|p1a: Castform
+|split|p1
+|-damage|p1a: Castform|0 fnt
+|-damage|p1a: Castform|0 fnt
+|faint|p1a: Castform
+|
+|upkeep
+|
+|t:|1798353024
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798353026
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Basculegion|Aqua Jet|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|79/172
+|-damage|p2a: Alcremie|79/172
+|-status|p2a: Alcremie|par
+|-enditem|p2a: Alcremie|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Alcremie|122/172 par|[from] item: Sitrus Berry
+|-heal|p2a: Alcremie|122/172 par|[from] item: Sitrus Berry
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|147/196
+|-damage|p1a: Basculegion|147/196
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353027
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353028
+|move|p2a: Alcremie|Helping Hand|p2b: Raichu
+|-singleturn|p2b: Raichu|Helping Hand|[of] p2a: Alcremie
+|move|p1a: Basculegion|Aqua Jet|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|split|p1
+|-damage|p1a: Basculegion|128/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|128/196|[from] item: Life Orb
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353028
+|move|p1a: Basculegion|Wave Crash|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|split|p1
+|-damage|p1a: Basculegion|88/196|[from] Recoil
+|-damage|p1a: Basculegion|88/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|69/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|69/196|[from] item: Life Orb
+|
+|win|p1

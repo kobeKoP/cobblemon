@@ -1,0 +1,6 @@
+     1s strong field: 5 fixed rosters added to every candidate's gauntlet
+     1s generated 150 candidate rosters
+    85s static search gen 1: best 0.241 (189 rosters)
+   106s static search gen 2: best 0.353 (229 rosters)
+   125s static search gen 3: best 0.442 (267 rosters)
+   675s sim round 1 (lite, 12 games/opp, 10 kept): best mean Bo5 83.0%, worst 21.0%, game win 77.5% [69.2%-84.1%]

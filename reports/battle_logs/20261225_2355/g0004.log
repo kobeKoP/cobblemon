@@ -1,0 +1,347 @@
+|t:|1798239327
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798239328
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239329
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Rillaboom|Grassy Glide|p2b: Camerupt
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Camerupt|59/177
+|-damage|p2b: Camerupt|59/177
+|move|p1b: Pyroar|Hyper Voice|p2b: Camerupt|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Camerupt|move: Wide Guard
+|move|p2b: Camerupt|Earth Power|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|split|p2
+|-heal|p2b: Camerupt|70/177|[from] Grassy Terrain
+|-heal|p2b: Camerupt|70/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239329
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|2
+|
+|t:|1798239330
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|move|p1a: Rillaboom|Grassy Glide|p2b: Kingambit
+|debug|grassy terrain boost
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|170/207
+|-damage|p2b: Kingambit|170/207
+|move|p2a: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|
+|split|p2
+|-heal|p2a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|11/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|182/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|182/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239330
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798239331
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Kingambit|Sucker Punch|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|move|p1a: Floette|Moonblast|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|50/207
+|-damage|p2b: Kingambit|50/207
+|move|p2b: Kingambit|Iron Head|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|25/181
+|-damage|p1a: Floette|25/181
+|
+|split|p1
+|-heal|p1a: Floette|36/181|[from] Grassy Terrain
+|-heal|p1a: Floette|36/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|62/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|62/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239331
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, F|70/177
+|switch|p2a: Camerupt|Camerupt, L50, F|70/177
+|turn|4
+|
+|t:|1798239332
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Floette|Moonblast|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|move|p2b: Kingambit|Iron Head|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Kingambit|74/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|74/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239333
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Avalugg|Wide Guard|p2a: Avalugg
+|-singleturn|p2a: Avalugg|Wide Guard
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|
+|split|p2
+|-heal|p2b: Kingambit|86/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|86/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239333
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Avalugg
+|-crit|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|move|p2b: Kingambit|Iron Head|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|173/207
+|-damage|p1b: Kingambit|173/207
+|
+|upkeep
+|
+|t:|1798239333
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, F|70/177
+|switch|p2a: Camerupt|Camerupt, L50, F|70/177
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239337
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p2a: Camerupt|Earth Power|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239340
+|move|p2b: Kingambit|Sucker Punch|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|141/207
+|-damage|p1b: Kingambit|141/207
+|move|p1b: Kingambit|Sucker Punch|p2a: Camerupt
+|split|p2
+|-damage|p2a: Camerupt|0 fnt
+|-damage|p2a: Camerupt|0 fnt
+|faint|p2a: Camerupt
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239342
+|move|p2b: Kingambit|Sucker Punch|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|112/207
+|-damage|p1b: Kingambit|112/207
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|50/207
+|-damage|p2b: Kingambit|50/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239344
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239346
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|73/207
+|-damage|p1b: Kingambit|73/207
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|15/207
+|-damage|p2b: Kingambit|15/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239347
+|move|p1b: Kingambit|Sucker Punch|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|win|p1

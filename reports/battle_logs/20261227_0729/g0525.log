@@ -1,0 +1,276 @@
+|t:|1798353813
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, M|
+|poke|p2|Golisopod, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353813
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353815
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|-crit|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Pyroar|Fire Blast|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798353815
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|split|p1
+|switch|p1a: Castform|Castform, L50, M|146/146
+|switch|p1a: Castform|Castform, L50, M|146/146
+|turn|2
+|
+|t:|1798353817
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|move|p2b: Pyroar|Fire Blast|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|108/181
+|-damage|p1a: Floette|108/181
+|move|p1b: Armarouge|Psychic|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|32/162
+|-damage|p2b: Pyroar|32/162
+|move|p2a: Toxapex|Infestation|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|106/181
+|-damage|p1a: Floette|106/181
+|-activate|p1a: Floette|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2b: Pyroar|42/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|42/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|117/181|[from] Grassy Terrain
+|-heal|p1a: Floette|117/181|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Floette|95/181|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Floette|95/181|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|3
+|
+|t:|1798353818
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p2b: Pyroar|Fire Blast|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|28/181
+|-damage|p1a: Floette|28/181
+|move|p1b: Armarouge|Armor Cannon|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Pyroar
+|move|p1a: Floette|Moonblast|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1a: Floette|39/181|[from] Grassy Terrain
+|-heal|p1a: Floette|39/181|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Floette|17/181|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Floette|17/181|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798353818
+|split|p2
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|turn|4
+|
+|t:|1798353820
+|detailschange|p2b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p2b: Golisopod|Golisopod|Golisopite
+|move|p2b: Golisopod|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|12/160
+|-damage|p1b: Armarouge|12/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Psychic|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|37/157
+|-damage|p2a: Toxapex|37/157
+|move|p1a: Floette|Calm Mind|p1a: Floette
+|-boost|p1a: Floette|spa|1
+|-boost|p1a: Floette|spd|1
+|move|p2a: Toxapex|Toxic|p1a: Floette
+|-status|p1a: Floette|tox
+|
+|split|p1
+|-heal|p1b: Armarouge|22/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|22/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|28/181 tox|[from] Grassy Terrain
+|-heal|p1a: Floette|28/181 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|46/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|46/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|55/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|55/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Floette|17/181 tox|[from] psn
+|-damage|p1a: Floette|17/181 tox|[from] psn
+|split|p1
+|-damage|p1a: Floette|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Floette|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|upkeep
+|
+|t:|1798353820
+|split|p1
+|switch|p1a: Castform|Castform, L50, M|146/146
+|switch|p1a: Castform|Castform, L50, M|146/146
+|turn|5
+|
+|t:|1798353822
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2b: Golisopod|Sucker Punch||[still]
+|-fail|p2b: Golisopod
+|move|p1a: Castform|Thunder|p2a: Toxapex|[miss]
+|-miss|p1a: Castform|p2a: Toxapex
+|move|p2a: Toxapex|Toxic|p1a: Castform
+|-status|p1a: Castform|tox
+|
+|split|p1
+|-heal|p1b: Armarouge|32/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|32/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|64/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|64/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|73/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|73/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Castform|137/146 tox|[from] psn
+|-damage|p1a: Castform|137/146 tox|[from] psn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353824
+|move|p2b: Golisopod|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Castform|Thunder|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|17/157
+|-damage|p2a: Toxapex|17/157
+|-status|p2a: Toxapex|par
+|move|p2a: Toxapex|Infestation|p1a: Castform
+|split|p1
+|-damage|p1a: Castform|129/146 tox
+|-damage|p1a: Castform|129/146 tox
+|-activate|p1a: Castform|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|26/157 par|[from] item: Leftovers
+|-heal|p2a: Toxapex|26/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Castform|111/146 tox|[from] psn
+|-damage|p1a: Castform|111/146 tox|[from] psn
+|split|p1
+|-damage|p1a: Castform|93/146 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Castform|93/146 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353825
+|cant|p2a: Toxapex|par
+|move|p1a: Castform|Thunder|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|move|p2b: Golisopod|Leech Life|p1a: Castform
+|split|p1
+|-damage|p1a: Castform|0 fnt
+|-damage|p1a: Castform|0 fnt
+|faint|p1a: Castform
+|
+|win|p2

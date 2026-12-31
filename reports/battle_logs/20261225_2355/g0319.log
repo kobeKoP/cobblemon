@@ -1,0 +1,271 @@
+|t:|1798239833
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Glalie, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798239833
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|1
+|
+|t:|1798239834
+|move|p1a: Sneasler|Fake Out|p2a: Camerupt
+|split|p2
+|-damage|p2a: Camerupt|139/177
+|-damage|p2a: Camerupt|139/177
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Kingambit
+|cant|p2a: Camerupt|flinch
+|
+|upkeep
+|
+|t:|1798239834
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798239835
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Dragonite|Dragon Pulse|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798239837
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Raichu|Fake Out|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|171/182
+|-damage|p1a: Furfrou|171/182
+|move|p1b: Dragonite|Heat Wave|p2b: Armarouge|[spread] p2a
+|-activate|p2b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|102/167
+|-damage|p2a: Raichu|102/167
+|
+|split|p1
+|-heal|p1a: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239838
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|139/177
+|switch|p2b: Camerupt|Camerupt, L50, F|139/177
+|move|p2a: Raichu|Focus Blast|p1a: Furfrou
+|-supereffective|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|20/182
+|-damage|p1a: Furfrou|20/182
+|move|p1a: Furfrou|Snarl|p2a: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|89/167
+|-damage|p2a: Raichu|89/167
+|split|p2
+|-damage|p2b: Camerupt|125/177
+|-damage|p2b: Camerupt|125/177
+|-unboost|p2a: Raichu|spa|1
+|-unboost|p2b: Camerupt|spa|1
+|move|p1b: Dragonite|Dragon Pulse|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|split|p1
+|-heal|p1a: Furfrou|31/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|31/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239838
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|5
+|
+|t:|1798239839
+|move|p1a: Furfrou|Thunder Wave|p2a: Avalugg
+|-status|p2a: Avalugg|par
+|move|p1b: Dragonite|Dragon Pulse|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|2/177
+|-damage|p2b: Camerupt|2/177
+|move|p2b: Camerupt|Earth Power|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|move|p2a: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|-crit|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239839
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239840
+|move|p1b: Sneasler|Dire Claw|p2b: Camerupt
+|-resisted|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|faint|p2b: Camerupt
+|cant|p2a: Avalugg|par
+|
+|upkeep
+|
+|t:|1798239840
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|1/160
+|switch|p2b: Armarouge|Armarouge, L50, F|1/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239843
+|move|p1b: Sneasler|Dire Claw|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p2a: Avalugg|Mountain Gale|p1b: Sneasler|[miss]
+|-miss|p2a: Avalugg|p1b: Sneasler
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239844
+|move|p1b: Sneasler|Close Combat|p2a: Avalugg
+|-supereffective|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202 par
+|-damage|p2a: Avalugg|1/202 par
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|move|p2a: Avalugg|Mountain Gale|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|5/156
+|-damage|p1b: Sneasler|5/156
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239845
+|move|p1b: Sneasler|Close Combat|p2a: Avalugg
+|-supereffective|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|faint|p2a: Avalugg
+|
+|win|p1

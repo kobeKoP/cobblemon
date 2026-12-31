@@ -1,0 +1,356 @@
+|t:|1798279939
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Politoed, L50, M|
+|poke|p1|Scovillain, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Vaporeon, L50, F|
+|poke|p1|Meganium, L50, F|
+|poke|p1|Heliolisk, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Farfetch’d, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Glalie, L50, F|
+|teampreview|4
+|
+|t:|1798279939
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Scovillain|Scovillain, L50, F|172/172
+|switch|p1a: Scovillain|Scovillain, L50, F|172/172
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798279943
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Scovillain|Scovillain-Mega, L50, F
+|-mega|p1a: Scovillain|Scovillain|Scovillainite
+|move|p1b: Basculegion|Aqua Jet|p2b: Raichu
+|-crit|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|55/167
+|-damage|p2b: Raichu|55/167
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p2b: Raichu|Zap Cannon|p1a: Scovillain
+|-resisted|p1a: Scovillain
+|split|p1
+|-damage|p1a: Scovillain|122/172
+|-damage|p1a: Scovillain|122/172
+|-status|p1a: Scovillain|par
+|-status|p2b: Raichu|brn|[from] ability: Spicy Spray|[of] p1a: Scovillain
+|move|p1a: Scovillain|Overheat|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Scovillain|spa|2
+|faint|p2a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Raichu|65/167 brn|[from] Grassy Terrain
+|-heal|p2b: Raichu|65/167 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Scovillain|132/172 par|[from] Grassy Terrain
+|-heal|p1a: Scovillain|132/172 par|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Raichu|55/167 brn|[from] brn
+|-damage|p2b: Raichu|55/167 brn|[from] brn
+|upkeep
+|
+|t:|1798279943
+|split|p1
+|switch|p1b: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p1b: Heliolisk|Heliolisk, L50, M|138/138
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279947
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Heliolisk
+|-supereffective|p1b: Heliolisk
+|split|p1
+|-damage|p1b: Heliolisk|0 fnt
+|-damage|p1b: Heliolisk|0 fnt
+|faint|p1b: Heliolisk
+|move|p1a: Scovillain|Overheat|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|-unboost|p1a: Scovillain|spa|2
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|split|p1
+|-heal|p1a: Scovillain|142/172 par|[from] Grassy Terrain
+|-heal|p1a: Scovillain|142/172 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279947
+|split|p1
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Politoed
+|turn|3
+|
+|t:|1798279952
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Scovillain|Rage Powder|p1a: Scovillain
+|-singleturn|p1a: Scovillain|move: Rage Powder
+|move|p2a: Furfrou|Thunder Wave|p1a: Scovillain
+|debug|Rage Powder redirected target of move
+|-fail|p1a: Scovillain|par
+|debug|move failed because it did nothing
+|move|p1b: Politoed|Muddy Water|p2a: Furfrou|[spread] p2a
+|-activate|p2b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|split|p2
+|-damage|p2a: Furfrou|98/182
+|-damage|p2a: Furfrou|98/182
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Furfrou|109/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|109/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|120/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|120/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Scovillain|152/172 par|[from] Grassy Terrain
+|-heal|p1a: Scovillain|152/172 par|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798279957
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p2b: Armarouge|Armor Cannon|p1a: Scovillain
+|debug|rain fire suppress
+|split|p1
+|-damage|p1a: Scovillain|98/172 par
+|-damage|p1a: Scovillain|98/172 par
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2b: Armarouge
+|move|p1b: Politoed|Muddy Water|p2b: Armarouge|[spread] p2b
+|-activate|p2a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|cant|p1a: Scovillain|par
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Furfrou|131/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|131/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|142/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|142/182|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Scovillain|108/172 par|[from] Grassy Terrain
+|-heal|p1a: Scovillain|108/172 par|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798279962
+|move|p1b: Politoed|Protect|p1b: Politoed
+|-singleturn|p1b: Politoed|Protect
+|move|p2a: Furfrou|Thunder Wave|p1b: Politoed
+|-activate|p1b: Politoed|move: Protect
+|move|p2b: Armarouge|Psychic|p1a: Scovillain
+|split|p1
+|-damage|p1a: Scovillain|29/172 par
+|-damage|p1a: Scovillain|29/172 par
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2b: Armarouge
+|move|p1a: Scovillain|Overheat|p2b: Armarouge
+|debug|Negating (sp)atk boost/penalty.
+|debug|rain fire suppress
+|-resisted|p2b: Armarouge
+|-crit|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|-unboost|p1a: Scovillain|spa|2
+|faint|p2b: Armarouge
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Furfrou|153/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|153/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|164/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|164/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Scovillain|39/172 par|[from] Grassy Terrain
+|-heal|p1a: Scovillain|39/172 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279982
+|move|p1a: Scovillain|Protect|p1a: Scovillain
+|-singleturn|p1a: Scovillain|Protect
+|move|p2a: Furfrou|Thunder Wave|p1b: Politoed
+|-status|p1b: Politoed|par
+|cant|p1b: Politoed|par
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Furfrou|175/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|175/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798280001
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|debug|BP: 100
+|move|p1b: Politoed|Weather Ball|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p1a: Scovillain|Leech Seed|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|-weather|none
+|split|p2
+|-heal|p2a: Furfrou|182/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798280031
+|move|p2a: Furfrou|Snarl|p1b: Politoed|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Scovillain|29/172 par
+|-damage|p1a: Scovillain|29/172 par
+|split|p1
+|-damage|p1b: Politoed|160/171 par
+|-damage|p1b: Politoed|160/171 par
+|debug|move failed because it did nothing
+|-unboost|p1b: Politoed|spa|1
+|-status|p2a: Furfrou|brn|[from] ability: Spicy Spray|[of] p1a: Scovillain
+|cant|p1b: Politoed|par
+|move|p1a: Scovillain|Overheat|p2a: Furfrou
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|5/182 brn
+|-damage|p2a: Furfrou|5/182 brn
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2a: Furfrou|16/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|16/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|5/182 brn|[from] brn
+|-damage|p2a: Furfrou|5/182 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798280037
+|move|p2a: Furfrou|Snarl|p1a: Scovillain|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Scovillain|19/172 par
+|-damage|p1a: Scovillain|19/172 par
+|split|p1
+|-damage|p1b: Politoed|149/171 par
+|-damage|p1b: Politoed|149/171 par
+|debug|move failed because it did nothing
+|-unboost|p1b: Politoed|spa|1
+|debug|BP: 50
+|move|p1b: Politoed|Weather Ball|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|faint|p2a: Furfrou
+|
+|win|p1

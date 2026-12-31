@@ -1,0 +1,370 @@
+|t:|1798353108
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798353108
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353110
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|move|p2a: Rillaboom|Grassy Glide|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|55/167
+|-damage|p1b: Raichu|55/167
+|debug|interrupting setStatus with Flower Veil
+|debug|set status [par] interrupted
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Raichu|65/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|65/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353110
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353112
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1b: Raichu|Fake Out|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|168/181
+|-damage|p2b: Floette|168/181
+|move|p2a: Pyroar|Hyper Voice|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|55/160
+|-damage|p1a: Armarouge|55/160
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Armarouge|Psychic|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|26/162
+|-damage|p2a: Pyroar|26/162
+|cant|p2b: Floette|flinch
+|
+|split|p2
+|-heal|p2a: Pyroar|36/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|36/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|65/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|65/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Floette|179/181|[from] Grassy Terrain
+|-heal|p2b: Floette|179/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353112
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|turn|3
+|
+|t:|1798353113
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Floette|Dazzling Gleam|p1b: Garbodor|[spread] p1b
+|-activate|p1a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|158/187
+|-damage|p1b: Garbodor|158/187
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2a: Furfrou
+|-supereffective|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|136/182
+|-damage|p2a: Furfrou|136/182
+|split|p1
+|-heal|p1b: Garbodor|181/187|[from] drain|[of] p2a: Furfrou
+|-heal|p1b: Garbodor|181/187|[from] drain|[of] p2a: Furfrou
+|
+|split|p2
+|-heal|p2a: Furfrou|147/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|147/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|158/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|158/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Armarouge|75/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|75/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Floette|181/181|[from] Grassy Terrain
+|-heal|p2b: Floette|181/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Garbodor|187/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|187/187|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353116
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|debug|Success chance: 33%
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|move|p2a: Furfrou|Snarl|p1b: Garbodor|[spread] p1b
+|-activate|p1a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Garbodor|178/187
+|-damage|p1b: Garbodor|178/187
+|-unboost|p1b: Garbodor|spa|1
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|
+|split|p2
+|-heal|p2a: Furfrou|169/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|169/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|180/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|180/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Armarouge|85/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|85/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Garbodor|187/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|187/187|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353118
+|move|p2a: Furfrou|Thunder Wave|p1b: Garbodor
+|-status|p1b: Garbodor|par
+|move|p1a: Armarouge|Armor Cannon|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|100/181
+|-damage|p2b: Floette|100/181
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2b: Floette|Moonblast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Floette
+|-supereffective|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Furfrou|182/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|182/182|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353118
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|36/162
+|switch|p2b: Pyroar|Pyroar, L50, F|36/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798353120
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Pyroar|Dark Pulse|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p2a: Furfrou|Snarl|p1a: Basculegion|[spread] p1b
+|-activate|p1a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Garbodor|178/187 par
+|-damage|p1b: Garbodor|178/187 par
+|-unboost|p1b: Garbodor|spa|1
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|-crit|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|split|p1
+|-heal|p1b: Garbodor|187/187 par|[from] drain|[of] p2b: Pyroar
+|-heal|p1b: Garbodor|187/187 par|[from] drain|[of] p2b: Pyroar
+|faint|p2b: Pyroar
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353122
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p1b: Garbodor|Toxic|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353125
+|move|p2a: Furfrou|Thunder Wave|p1a: Basculegion
+|-status|p1a: Basculegion|par
+|cant|p1a: Basculegion|par
+|move|p1b: Garbodor|Toxic|p2a: Furfrou
+|-status|p2a: Furfrou|tox
+|
+|split|p2
+|-damage|p2a: Furfrou|171/182 tox|[from] psn
+|-damage|p2a: Furfrou|171/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353126
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|cant|p1b: Garbodor|par
+|
+|split|p2
+|-heal|p2a: Furfrou|182/182 tox|[from] item: Leftovers
+|-heal|p2a: Furfrou|182/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|160/182 tox|[from] psn
+|-damage|p2a: Furfrou|160/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798353128
+|move|p2a: Furfrou|Snarl|p1b: Garbodor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|168/196 par
+|-damage|p1a: Basculegion|168/196 par
+|split|p1
+|-damage|p1b: Garbodor|178/187 par
+|-damage|p1b: Garbodor|178/187 par
+|-unboost|p1a: Basculegion|spa|1
+|-unboost|p1b: Garbodor|spa|1
+|move|p1a: Basculegion|Wave Crash|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|17/182 tox
+|-damage|p2a: Furfrou|17/182 tox
+|split|p1
+|-damage|p1a: Basculegion|121/196 par|[from] Recoil
+|-damage|p1a: Basculegion|121/196 par|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|102/196 par|[from] item: Life Orb
+|-damage|p1a: Basculegion|102/196 par|[from] item: Life Orb
+|cant|p1b: Garbodor|par
+|
+|split|p2
+|-heal|p2a: Furfrou|28/182 tox|[from] item: Leftovers
+|-heal|p2a: Furfrou|28/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|0 fnt|[from] psn
+|-damage|p2a: Furfrou|0 fnt|[from] psn
+|faint|p2a: Furfrou
+|
+|win|p1

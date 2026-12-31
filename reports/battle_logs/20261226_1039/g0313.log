@@ -1,0 +1,207 @@
+|t:|1798279313
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|teampreview|4
+|
+|t:|1798279313
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798279317
+|move|p2a: Sneasler|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|170/199
+|-damage|p1a: Rillaboom|170/199
+|move|p1b: Sneasler|Fake Out|p2b: Gliscor
+|-crit|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|145/182
+|-damage|p2b: Gliscor|145/182
+|cant|p2b: Gliscor|flinch
+|cant|p1a: Rillaboom|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798279320
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-fail|p2b: Gliscor|unboost|Attack|[from] ability: Hyper Cutter|[of] p2b: Gliscor
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2a: Sneasler|Dire Claw|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|105/187
+|-damage|p1a: Luxray|105/187
+|move|p1b: Sneasler|Close Combat|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|63/156
+|-damage|p2a: Sneasler|63/156
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|move|p2b: Gliscor|Tailwind|p2b: Gliscor
+|-sidestart|p2: p2|move: Tailwind
+|
+|split|p2
+|-heal|p2a: Sneasler|72/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|72/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Luxray|116/187|[from] Grassy Terrain
+|-heal|p1a: Luxray|116/187|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798279323
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|34/187
+|-damage|p1a: Luxray|34/187
+|-status|p1a: Luxray|psn
+|move|p2b: Gliscor|High Horsepower|p1a: Luxray
+|-supereffective|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|faint|p1a: Luxray
+|
+|split|p2
+|-heal|p2a: Sneasler|81/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|81/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798279323
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798279326
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|182/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|182/199
+|move|p2a: Sneasler|Close Combat|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|49/199
+|-damage|p1a: Rillaboom|49/199
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|move|p1b: Sneasler|Close Combat|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|faint|p2a: Sneasler
+|move|p2b: Gliscor|High Horsepower|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|61/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|61/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279326
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798279329
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p1a: Rillaboom|Grassy Glide|p2b: Gliscor
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Gliscor|78/182
+|-damage|p2b: Gliscor|78/182
+|move|p2a: Houndoom|Dark Pulse|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Rillaboom
+|move|p1b: Pyroar|Hyper Voice|p2a: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|93/150
+|-damage|p2a: Houndoom|93/150
+|split|p2
+|-damage|p2b: Gliscor|11/182
+|-damage|p2b: Gliscor|11/182
+|move|p2b: Gliscor|High Horsepower|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|win|p2

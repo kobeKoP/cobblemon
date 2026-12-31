@@ -1,0 +1,197 @@
+|t:|1798353137
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kommo-o, L50, M|
+|poke|p1|Sandaconda, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353137
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p1b: Pidgeot|Pidgeot, L50, M|158/158
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353139
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p1b: Pidgeot|Tailwind|p1b: Pidgeot
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353139
+|split|p1
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Tyranitar
+|turn|2
+|
+|t:|1798353141
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, F|187/187
+|switch|p2a: Luxray|Luxray, L50, F|187/187
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Tyranitar|atk|1
+|-unboost|p1b: Pidgeot|atk|1
+|detailschange|p1a: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1a: Tyranitar|Tyranitar|Tyranitarite
+|move|p1b: Pidgeot|Hurricane|p2a: Luxray
+|-resisted|p2a: Luxray
+|split|p2
+|-damage|p2a: Luxray|148/187
+|-damage|p2a: Luxray|148/187
+|move|p1a: Tyranitar|Knock Off|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|2/196
+|-damage|p2b: Basculegion|2/196
+|-enditem|p2b: Basculegion|Mystic Water|[from] move: Knock Off|[of] p1a: Tyranitar
+|move|p2b: Basculegion|Wave Crash|p1a: Tyranitar
+|-supereffective|p1a: Tyranitar
+|-crit|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|0 fnt
+|-damage|p1a: Tyranitar|0 fnt
+|faint|p1a: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, M|[silent]
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|-damage|p2b: Basculegion|0 fnt|[from] Recoil
+|faint|p2b: Basculegion
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Pidgeot|149/158|[from] Sandstorm
+|-damage|p1b: Pidgeot|149/158|[from] Sandstorm
+|split|p2
+|-damage|p2a: Luxray|137/187|[from] Sandstorm
+|-damage|p2a: Luxray|137/187|[from] Sandstorm
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Luxray|148/187|[from] Grassy Terrain
+|-heal|p2a: Luxray|148/187|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353141
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1a: Kommo-o|Kommo-o, L50, M|177/177
+|switch|p1a: Kommo-o|Kommo-o, L50, M|177/177
+|turn|3
+|
+|t:|1798353143
+|move|p1b: Pidgeot|Hurricane|p2a: Luxray
+|-resisted|p2a: Luxray
+|split|p2
+|-damage|p2a: Luxray|106/187
+|-damage|p2a: Luxray|106/187
+|move|p1a: Kommo-o|Clanging Scales|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Luxray|0 fnt
+|-damage|p2a: Luxray|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|47/160
+|-damage|p2b: Armarouge|47/160
+|faint|p2a: Luxray
+|-unboost|p1a: Kommo-o|def|1
+|split|p1
+|-damage|p1a: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p1a: Kommo-o|160/177|[from] item: Life Orb
+|move|p2b: Armarouge|Psychic|p1a: Kommo-o
+|-supereffective|p1a: Kommo-o
+|split|p1
+|-damage|p1a: Kommo-o|0 fnt
+|-damage|p1a: Kommo-o|0 fnt
+|faint|p1a: Kommo-o
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Pidgeot|140/158|[from] Sandstorm
+|-damage|p1b: Pidgeot|140/158|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|37/160|[from] Sandstorm
+|-damage|p2b: Armarouge|37/160|[from] Sandstorm
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Armarouge|47/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|47/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353143
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353144
+|move|p1b: Pidgeot|Hurricane|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p2a: Ampharos|Thunderbolt|p1b: Pidgeot
+|-supereffective|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|0 fnt
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|win|p2

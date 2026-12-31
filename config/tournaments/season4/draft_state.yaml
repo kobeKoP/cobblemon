@@ -1,0 +1,11 @@
+﻿# Live draft state. Update after every pick, then run:  cobbledraft draft
+my_seat: 2
+players: [Djaro, Me, Pieter-Jan, Alex, Lorre, Bart, Dylan]
+picks:
+  1: [Palafin, Weavile, Mega Eelektross, Hawlucha, Arcanine-Hisui]
+  2: [Mega Raichu Y, Rillaboom, Incineroar, Farigiraf, Gliscor]
+  3: [Kingambit, Baxcalibur, Slowking-Galar, Mega Starmie, Swampert, Squawkabilly]
+  4: [Ceruledge, Mega Staraptor, Primarina, Basculegion-Male, Meowscarada, Typhlosion-Hisui]
+  5: [Mega Froslass, Sneasler, Mega Raichu X, Rotom-Wash, Jolteon, Clawitzer]
+  6: [Indeedee-Female, Armarouge, Sylveon, Simipour, Mega Sceptile, Rotom-Fan]
+  7: [Mega Tyranitar, Excadrill, Houndstone, Corviknight, Tsareena, Goodra-Hisui]

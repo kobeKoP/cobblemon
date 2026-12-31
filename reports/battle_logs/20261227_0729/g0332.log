@@ -1,0 +1,294 @@
+|t:|1798353499
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Glalie, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798353499
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Raichu|atk|1
+|turn|1
+|
+|t:|1798353501
+|split|p2
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2b: Raichu|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|162/171
+|-damage|p1a: Salamence|162/171
+|cant|p1a: Salamence|flinch
+|move|p1b: Basculegion|Wave Crash|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|split|p1
+|-damage|p1b: Basculegion|141/196|[from] Recoil
+|-damage|p1b: Basculegion|141/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|122/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|122/196|[from] item: Life Orb
+|
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|def|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|
+|t:|1798353501
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798353502
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p2a: Glalie|Frost Breath|p1a: Salamence
+|-activate|p1a: Salamence|move: Protect
+|move|p1b: Basculegion|Last Respects|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|def|1
+|upkeep
+|turn|3
+|
+|t:|1798353504
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|move|p2a: Glalie|Frost Breath|p1a: Indeedee
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|134/177
+|-damage|p1a: Indeedee|134/177
+|move|p1b: Basculegion|Last Respects|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|158/202
+|-damage|p2b: Avalugg|158/202
+|split|p1
+|-damage|p1b: Basculegion|103/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|103/196|[from] item: Life Orb
+|
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spd|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|turn|4
+|
+|t:|1798353505
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Glalie|Frost Breath|p1a: Indeedee
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|83/177
+|-damage|p1a: Indeedee|83/177
+|move|p1b: Basculegion|Wave Crash|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|move|p1a: Indeedee|Psychic|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|turn|5
+|
+|t:|1798353507
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|debug|Success chance: 33%
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Glalie|Frost Breath|p1a: Indeedee
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|32/177
+|-damage|p1a: Indeedee|32/177
+|move|p1b: Basculegion|Wave Crash|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|atk|2
+|-unboost|p2a: Glalie|spd|1
+|upkeep
+|turn|6
+|
+|t:|1798353508
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|move|p2b: Avalugg|Rock Slide|p1b: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Basculegion|21/196
+|-damage|p1b: Basculegion|21/196
+|faint|p1a: Indeedee
+|move|p1b: Basculegion|Wave Crash|p2b: Avalugg
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|split|p1
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798353508
+|split|p2
+|switch|p2b: Glalie|Glalie, L50, M|187/187
+|switch|p2b: Glalie|Glalie, L50, M|187/187
+|split|p1
+|switch|p1a: Salamence|Salamence-Mega, L50, F|162/171
+|switch|p1a: Salamence|Salamence-Mega, L50, F|162/171
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|7
+|
+|t:|1798353510
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|143/196|[from] Recoil
+|-damage|p2a: Basculegion|143/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|124/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|124/196|[from] item: Life Orb
+|move|p2b: Glalie|Frost Breath|p1a: Salamence
+|-activate|p1a: Salamence|move: Protect
+|
+|-fieldend|move: Psychic Terrain
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spd|2
+|-unboost|p2b: Glalie|spa|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353510
+|move|p2a: Basculegion|Wave Crash|p1a: Salamence
+|-resisted|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|81/171
+|-damage|p1a: Salamence|81/171
+|split|p2
+|-damage|p2a: Basculegion|97/196|[from] Recoil
+|-damage|p2a: Basculegion|97/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|78/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|78/196|[from] item: Life Orb
+|move|p1a: Salamence|Draco Meteor|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2a: Basculegion
+|move|p2b: Glalie|Frost Breath|p1a: Salamence|[miss]
+|-miss|p2b: Glalie|p1a: Salamence
+|
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|def|2
+|-unboost|p2b: Glalie|spd|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353511
+|move|p1a: Salamence|Draco Meteor|p2b: Glalie
+|split|p2
+|-damage|p2b: Glalie|136/187
+|-damage|p2b: Glalie|136/187
+|-unboost|p1a: Salamence|spa|2
+|move|p2b: Glalie|Frost Breath|p1a: Salamence
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p1a: Salamence
+|-crit|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|win|p2

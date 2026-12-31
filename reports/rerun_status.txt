@@ -1,0 +1,17 @@
+[26/12/2026 17:03:51,34] catalogue start 
+[26/12/2026 20:19:27,67] catalogue done (exit 0), contingency start 
+[27/12/2026 07:27] contingency stopped (too slow: endgame playouts), will rerun after the checks
+[27/12/2026  7:28:47,92] checks: log audit start 
+[27/12/2026 18:47:11,80] checks: second opinion on battle_logs\20261227_0729 
+[27/12/2026 18:52:50,81] checks: ai strength 
+[27/12/2026 20:15:12,40] checks: verify best team 
+[27/12/2026 21:58] checks stopped: draft started (seat 2), draft-aware team run next
+[27/12/2026 21:58:49,42] draft run: teams (seat 2, draft state) start 
+[27/12/2026 22:26] draft run restarted with 11 picks known
+[27/12/2026 22:26:09,03] draft run: teams (seat 2, draft state) start 
+[27/12/2026 22:35] draft run restarted after pick 16 (Incineroar assumed)
+[27/12/2026 22:35:10,06] draft run: teams (seat 2, draft state) start 
+[27/12/2026 23:25] draft run restarted at pick 30
+[27/12/2026 23:25:29,36] draft run: teams (seat 2, draft state) start 
+[27/12/2026 23:54:14,70] draft run: teams done (exit 1), next-pick advice start 
+[27/12/2026 23:58:20,16] draft run done (exit 0) 

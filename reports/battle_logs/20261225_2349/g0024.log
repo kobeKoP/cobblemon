@@ -1,0 +1,242 @@
+|t:|1798238969
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798238969
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Absol|Absol, L50, M|140/140
+|switch|p1b: Absol|Absol, L50, M|140/140
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798238970
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|move|p2a: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|13/199
+|-damage|p1a: Rillaboom|13/199
+|-status|p1a: Rillaboom|slp
+|cant|p1a: Rillaboom|slp
+|move|p2b: Sylveon|Hyper Voice|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Skarmory
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Skarmory|132/171
+|-damage|p1b: Skarmory|132/171
+|faint|p1a: Rillaboom
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798238970
+|split|p1
+|switch|p1a: Absol|Absol, L50, M|140/140
+|switch|p1a: Absol|Absol, L50, M|140/140
+|turn|2
+|
+|t:|1798238971
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|move|p2a: Sneasler|Close Combat|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|124/181
+|-damage|p1a: Floette|124/181
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Sylveon|Hyper Beam|p1a: Floette|[miss]
+|-miss|p2b: Sylveon|p1a: Floette
+|move|p1b: Skarmory|Brave Bird|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Skarmory|81/171|[from] Recoil
+|-damage|p1b: Skarmory|81/171|[from] Recoil
+|
+|split|p1
+|-heal|p1a: Floette|135/181|[from] Grassy Terrain
+|-heal|p1a: Floette|135/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798238971
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798238972
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Charizard|Solar Beam||[still]
+|-prepare|p2a: Charizard|Solar Beam
+|-anim|p2a: Charizard|Solar Beam|p1b: Skarmory
+|-resisted|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|62/171
+|-damage|p1b: Skarmory|62/171
+|move|p2b: Sylveon|Hyper Beam|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Floette|146/181|[from] Grassy Terrain
+|-heal|p1a: Floette|146/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|4
+|
+|t:|1798238973
+|move|p1a: Floette|Dazzling Gleam|p2b: Sylveon|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Charizard
+|debug|Spread modifier: 0.75
+|-crit|p2b: Sylveon
+|split|p2
+|-damage|p2a: Charizard|149/185
+|-damage|p2a: Charizard|149/185
+|split|p2
+|-damage|p2b: Sylveon|96/189
+|-damage|p2b: Sylveon|96/189
+|move|p1b: Skarmory|Roost|p1b: Skarmory
+|split|p1
+|-heal|p1b: Skarmory|148/171
+|-heal|p1b: Skarmory|148/171
+|-singleturn|p1b: Skarmory|move: Roost
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1b: Skarmory
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|0 fnt
+|-damage|p1b: Skarmory|0 fnt
+|faint|p1b: Skarmory
+|move|p2b: Sylveon|Hyper Beam|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|-mustrecharge|p2b: Sylveon
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Sylveon|107/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|107/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238973
+|split|p1
+|switch|p1b: Absol|Absol, L50, M|140/140
+|switch|p1b: Absol|Absol, L50, M|140/140
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798238973
+|move|p2a: Charizard|Protect|p2a: Charizard
+|-singleturn|p2a: Charizard|Protect
+|move|p1b: Absol|Stone Edge|p2b: Sylveon
+|-crit|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|0 fnt
+|-damage|p2b: Sylveon|0 fnt
+|faint|p2b: Sylveon
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798238973
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798238974
+|move|p1b: Absol|Night Slash|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|-crit|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1b: Absol
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1b: Absol|0 fnt
+|-damage|p1b: Absol|0 fnt
+|faint|p1b: Absol
+|
+|win|p2

@@ -1,0 +1,182 @@
+|t:|1798239962
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798239962
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798239963
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1a: Basculegion|Aqua Jet|p2a: Raichu
+|-crit|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|34/167
+|-damage|p2a: Raichu|34/167
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Pyroar|Dark Pulse|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|82/196
+|-damage|p2b: Basculegion|82/196
+|move|p2a: Raichu|Focus Blast|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|cant|p2b: Basculegion|flinch
+|
+|upkeep
+|
+|t:|1798239963
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798239964
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Basculegion|Last Respects|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2a: Raichu|[spread] p2b
+|-activate|p2a: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798239964
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|turn|3
+|
+|t:|1798239965
+|move|p1a: Basculegion|Aqua Jet|p2b: Camerupt
+|-supereffective|p2b: Camerupt
+|debug|Solid Rock neutralize
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|faint|p2b: Camerupt
+|split|p1
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|move|p2a: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|move|p1b: Floette|Dazzling Gleam|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239965
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798239969
+|move|p1a: Furfrou|Thunder Wave|p2a: Avalugg
+|-status|p2a: Avalugg|par
+|move|p1b: Floette|Moonblast|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202 par
+|-damage|p2a: Avalugg|1/202 par
+|move|p2a: Avalugg|Rock Slide|p1b: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|139/182
+|-damage|p1a: Furfrou|139/182
+|split|p1
+|-damage|p1b: Floette|135/181
+|-damage|p1b: Floette|135/181
+|
+|split|p1
+|-heal|p1a: Furfrou|150/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|150/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239970
+|move|p1a: Furfrou|Snarl|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|
+|win|p1

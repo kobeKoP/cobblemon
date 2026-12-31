@@ -1,0 +1,233 @@
+|t:|1798353794
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798353794
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Gliscor|Gliscor, L50, M|182/182
+|switch|p2a: Gliscor|Gliscor, L50, M|182/182
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798353796
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Gliscor
+|-supereffective|p2a: Gliscor
+|split|p2
+|-damage|p2a: Gliscor|0 fnt
+|-damage|p2a: Gliscor|0 fnt
+|faint|p2a: Gliscor
+|split|p1
+|-damage|p1a: Basculegion|136/196|[from] Recoil
+|-damage|p1a: Basculegion|136/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|117/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|117/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353796
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|turn|2
+|
+|t:|1798353797
+|move|p2b: Basculegion|Aqua Jet|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|68/167
+|-damage|p1b: Raichu|68/167
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Basculegion
+|move|p1a: Basculegion|Last Respects|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|105/157
+|-damage|p2a: Toxapex|105/157
+|split|p1
+|-damage|p1a: Basculegion|98/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|98/196|[from] item: Life Orb
+|move|p2a: Toxapex|Toxic|p1a: Basculegion
+|-status|p1a: Basculegion|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|114/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|114/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Basculegion|86/196 tox|[from] psn
+|-damage|p1a: Basculegion|86/196 tox|[from] psn
+|upkeep
+|
+|t:|1798353797
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|turn|3
+|
+|t:|1798353799
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p1b: Raichu|Focus Blast|p2b: Houndoom
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, F|[silent]
+|move|p2a: Toxapex|Toxic|p1b: Raichu
+|-status|p1b: Raichu|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|123/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|123/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Raichu|58/167 tox|[from] psn
+|-damage|p1b: Raichu|58/167 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353799
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|132/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|132/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Raichu|38/167 tox|[from] psn
+|-damage|p1b: Raichu|38/167 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353800
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|86/196 tox
+|switch|p1b: Basculegion|Basculegion, L50, M|86/196 tox
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|10/157
+|-damage|p2a: Toxapex|10/157
+|move|p2a: Toxapex|Toxic|p1a: Ampharos
+|-status|p1a: Ampharos|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|19/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|19/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Basculegion|74/196 tox|[from] psn
+|-damage|p1b: Basculegion|74/196 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353800
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Basculegion|Aqua Jet|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|28/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|28/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Basculegion|50/196 tox|[from] psn
+|-damage|p1b: Basculegion|50/196 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|161/197 tox|[from] psn
+|-damage|p1a: Ampharos|161/197 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353800
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Basculegion|Last Respects|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|split|p1
+|-damage|p1b: Basculegion|31/196 tox|[from] item: Life Orb
+|-damage|p1b: Basculegion|31/196 tox|[from] item: Life Orb
+|
+|win|p1

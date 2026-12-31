@@ -1,0 +1,280 @@
+|t:|1798353687
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798353687
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|175/175
+|switch|p1b: Ampharos|Ampharos, L50, F|175/175
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353689
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p1b: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1b: Ampharos|Ampharos|Ampharosite
+|-ability|p1b: Ampharos|Mold Breaker
+|move|p2a: Basculegion|Wave Crash|p1b: Ampharos
+|-resisted|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|78/175
+|-damage|p1b: Ampharos|78/175
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] Recoil
+|-damage|p2a: Basculegion|164/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|145/196|[from] item: Life Orb
+|move|p1b: Ampharos|Thunderbolt|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|move|p2b: Indeedee|Trick Room|p2b: Indeedee
+|-fieldstart|move: Trick Room|[of] p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798353689
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|150/150
+|switch|p2a: Houndoom|Houndoom, L50, M|150/150
+|turn|2
+|
+|t:|1798353691
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p1a: Kingambit|Iron Head|p2a: Houndoom
+|-activate|p2a: Houndoom|move: Protect
+|move|p1b: Ampharos|Thunderbolt|p2a: Houndoom
+|-activate|p2a: Houndoom|move: Protect
+|move|p2b: Indeedee|Psychic|p1b: Ampharos
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1b: Ampharos|18/175
+|-damage|p1b: Ampharos|18/175
+|
+|upkeep
+|turn|3
+|
+|t:|1798353693
+|move|p2b: Indeedee|Follow Me|p2b: Indeedee
+|-singleturn|p2b: Indeedee|move: Follow Me
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|15/177
+|-damage|p2b: Indeedee|15/177
+|split|p1
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|move|p1b: Ampharos|Thunderbolt|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|move|p2a: Houndoom|Heat Wave|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Ampharos
+|split|p1
+|-damage|p1a: Kingambit|27/207
+|-damage|p1a: Kingambit|27/207
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798353693
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353695
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1b: Sneasler|Close Combat|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|faint|p2a: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, M|[silent]
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353696
+|move|p2b: Toxapex|Toxic|p1a: Pyroar
+|-status|p1a: Pyroar|tox
+|move|p1a: Pyroar|Hyper Voice|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|112/157
+|-damage|p2b: Toxapex|112/157
+|move|p1b: Sneasler|Close Combat|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|76/157
+|-damage|p2b: Toxapex|76/157
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|
+|split|p2
+|-heal|p2b: Toxapex|85/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|85/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Pyroar|152/162 tox|[from] psn
+|-damage|p1a: Pyroar|152/162 tox|[from] psn
+|-fieldend|move: Trick Room
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353697
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|27/207
+|switch|p1b: Kingambit|Kingambit, L50, F|27/207
+|move|p1a: Pyroar|Hyper Voice|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|40/157
+|-damage|p2b: Toxapex|40/157
+|move|p2b: Toxapex|Infestation|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|148/162 tox
+|-damage|p1a: Pyroar|148/162 tox
+|-activate|p1a: Pyroar|move: Infestation|[of] p2b: Toxapex
+|
+|split|p2
+|-heal|p2b: Toxapex|49/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|49/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Pyroar|128/162 tox|[from] psn
+|-damage|p1a: Pyroar|128/162 tox|[from] psn
+|split|p1
+|-damage|p1a: Pyroar|108/162 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Pyroar|108/162 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353697
+|move|p1a: Pyroar|Hyper Voice|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|3/157
+|-damage|p2b: Toxapex|3/157
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

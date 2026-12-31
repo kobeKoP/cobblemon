@@ -1,0 +1,210 @@
+|t:|1798279460
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798279460
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Stunfisk|atk|1
+|-unboost|p2b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798279463
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1a: Rampardos|Rock Slide|p2b: Lycanroc|[spread] p2a
+|-activate|p2b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|150/216
+|-damage|p2a: Stunfisk|150/216
+|move|p2a: Stunfisk|Earth Power|p1a: Rampardos
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|
+|upkeep
+|
+|t:|1798279463
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|turn|2
+|
+|t:|1798279468
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|move|p2b: Lycanroc|Stone Edge|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|136/202
+|-damage|p1b: Avalugg|136/202
+|move|p1a: Kingambit|Iron Head|p2b: Lycanroc
+|-supereffective|p2b: Lycanroc
+|-enditem|p2b: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2b: Lycanroc|1/160
+|-damage|p2b: Lycanroc|1/160
+|move|p2a: Stunfisk|Earth Power|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|37/207
+|-damage|p1a: Kingambit|37/207
+|
+|upkeep
+|turn|3
+|
+|t:|1798279471
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2a: Stunfisk|Protect|p2a: Stunfisk
+|-singleturn|p2a: Stunfisk|Protect
+|move|p2b: Lycanroc|Rock Slide|p1a: Kingambit|[spread] p1b
+|-activate|p1a: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|100/202
+|-damage|p1b: Avalugg|100/202
+|move|p1b: Avalugg|Rock Slide|p2b: Lycanroc|[spread] p2b
+|-activate|p2a: Stunfisk|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Lycanroc
+|
+|upkeep
+|
+|t:|1798279471
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|turn|4
+|
+|t:|1798279475
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p1b: Avalugg|Wide Guard|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Wide Guard
+|move|p2b: Houndoom|Dark Pulse|p1a: Kingambit
+|-resisted|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|faint|p1a: Kingambit
+|move|p2a: Stunfisk|Earth Power|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798279475
+|split|p1
+|switch|p1a: Salamence|Salamence-Mega, L50, F|171/171
+|switch|p1a: Salamence|Salamence-Mega, L50, F|171/171
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798279476
+|move|p2b: Houndoom|Nasty Plot|p2b: Houndoom
+|-boost|p2b: Houndoom|spa|2
+|move|p1a: Salamence|Draco Meteor|p2b: Houndoom|[miss]
+|-miss|p1a: Salamence|p2b: Houndoom
+|move|p2a: Stunfisk|Yawn|p1a: Salamence
+|-start|p1a: Salamence|move: Yawn|[of] p2a: Stunfisk
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279477
+|move|p2b: Houndoom|Nasty Plot|p2b: Houndoom
+|-boost|p2b: Houndoom|spa|2
+|move|p1a: Salamence|Draco Meteor|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|6/150
+|-damage|p2b: Houndoom|6/150
+|-unboost|p1a: Salamence|spa|2
+|move|p2a: Stunfisk|Thunderbolt|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|98/171
+|-damage|p1a: Salamence|98/171
+|
+|-end|p1a: Salamence|move: Yawn|[silent]
+|-status|p1a: Salamence|slp
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279478
+|move|p2b: Houndoom|Dark Pulse|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|win|p2

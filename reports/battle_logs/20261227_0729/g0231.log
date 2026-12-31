@@ -1,0 +1,171 @@
+|t:|1798353317
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Charizard, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798353318
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, M|189/189
+|switch|p2b: Sylveon|Sylveon, L50, M|189/189
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353319
+|move|p2a: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|7/199
+|-damage|p1a: Rillaboom|7/199
+|-status|p1a: Rillaboom|par
+|move|p1b: Lycanroc|Psychic Fangs|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Sylveon|Hyper Beam|p1a: Rillaboom
+|-crit|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-mustrecharge|p2b: Sylveon
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798353319
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353321
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, F|185/185
+|switch|p2a: Charizard|Charizard, L50, F|185/185
+|move|p1a: Pyroar|Fire Blast|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|122/189
+|-damage|p2b: Sylveon|122/189
+|move|p1b: Lycanroc|Rock Slide|p2b: Sylveon|[spread] p2a
+|-miss|p1b: Lycanroc|p2b: Sylveon
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|0 fnt
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|cant|p2b: Sylveon|recharge
+|
+|split|p2
+|-heal|p2b: Sylveon|133/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|133/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353321
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|3
+|
+|t:|1798353323
+|split|p1
+|switch|p1a: Golisopod|Golisopod, L50, F|182/182
+|switch|p1a: Golisopod|Golisopod, L50, F|182/182
+|move|p1b: Lycanroc|Rock Slide|p2a: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Houndoom
+|debug|Spread modifier: 0.75
+|-enditem|p2a: Houndoom|Focus Sash
+|split|p2
+|-damage|p2a: Houndoom|1/151
+|-damage|p2a: Houndoom|1/151
+|split|p2
+|-damage|p2b: Sylveon|63/189
+|-damage|p2b: Sylveon|63/189
+|cant|p2a: Houndoom|flinch
+|move|p2b: Sylveon|Hyper Beam|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|0 fnt
+|-damage|p1a: Golisopod|0 fnt
+|-mustrecharge|p2b: Sylveon
+|faint|p1a: Golisopod
+|
+|split|p2
+|-heal|p2a: Houndoom|10/151|[from] Grassy Terrain
+|-heal|p2a: Houndoom|10/151|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Sylveon|74/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|74/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353323
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353323
+|move|p1a: Pyroar|Hyper Voice|p2a: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|split|p2
+|-damage|p2b: Sylveon|28/189
+|-damage|p2b: Sylveon|28/189
+|faint|p2a: Houndoom
+|move|p1b: Lycanroc|Rock Slide|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|0 fnt
+|-damage|p2b: Sylveon|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Sylveon
+|
+|win|p1

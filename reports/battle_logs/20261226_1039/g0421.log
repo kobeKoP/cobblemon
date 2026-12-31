@@ -1,0 +1,200 @@
+|t:|1798280018
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Pidgeot, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Camerupt, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798280019
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Rampardos|atk|1
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Salamence|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798280022
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Dire Claw|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|104/171
+|-damage|p1a: Salamence|104/171
+|-status|p1a: Salamence|psn
+|move|p1a: Salamence|Draco Meteor|p2b: Salamence
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-damage|p1a: Salamence|83/171 psn|[from] psn
+|-damage|p1a: Salamence|83/171 psn|[from] psn
+|upkeep
+|
+|t:|1798280022
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|2
+|
+|t:|1798280026
+|move|p2a: Sneasler|Dire Claw|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|7/199
+|-damage|p1b: Rillaboom|7/199
+|-status|p1b: Rillaboom|slp
+|move|p1a: Salamence|Draco Meteor|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|75/202
+|-damage|p2b: Avalugg|75/202
+|-unboost|p1a: Salamence|spa|2
+|cant|p1b: Rillaboom|slp
+|move|p2b: Avalugg|Rock Slide|p1a: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|faint|p1b: Rillaboom
+|
+|split|p2
+|-heal|p2b: Avalugg|87/202|[from] Grassy Terrain
+|-heal|p2b: Avalugg|87/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798280026
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|turn|3
+|
+|t:|1798280028
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Armarouge|Psychic|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|move|p1b: Rampardos|Rock Slide|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798280028
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, M|177/177
+|switch|p2b: Camerupt|Camerupt, L50, M|177/177
+|turn|4
+|
+|t:|1798280031
+|move|p2a: Sneasler|Close Combat|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Rampardos
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Camerupt|Earth Power|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798280032
+|move|p1a: Armarouge|Psychic|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|56/177
+|-damage|p2b: Camerupt|56/177
+|move|p2b: Camerupt|Earth Power|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|win|p2

@@ -1,0 +1,225 @@
+|t:|1798353626
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353626
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|split|p2
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Hatterene|atk|1
+|-unboost|p2b: Indeedee|atk|1
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353628
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|move|p2a: Hatterene|Protect|p2a: Hatterene
+|-singleturn|p2a: Hatterene|Protect
+|move|p2b: Indeedee|Psychic|p1b: Armarouge
+|debug|psychic terrain boost
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|117/160
+|-damage|p1b: Armarouge|117/160
+|move|p1a: Kingambit|Iron Head|p2a: Hatterene
+|-activate|p2a: Hatterene|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798353630
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p2b: Indeedee|Follow Me|p2b: Indeedee
+|-singleturn|p2b: Indeedee|move: Follow Me
+|move|p1b: Armarouge|Armor Cannon|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|71/177
+|-damage|p2b: Indeedee|71/177
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|move|p1a: Kingambit|Iron Head|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|debug|move failed because it did nothing
+|split|p1
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798353630
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|3
+|
+|t:|1798353632
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2a: Pyroar|Fire Blast|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p2b: Lycanroc|Rock Slide|p1a: Kingambit|[spread] p1b
+|-activate|p1a: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798353632
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Pyroar|atk|1
+|-unboost|p2b: Lycanroc|atk|1
+|turn|4
+|
+|t:|1798353633
+|move|p1a: Kingambit|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Kingambit
+|move|p2a: Pyroar|Fire Blast|p1a: Kingambit|[miss]
+|-miss|p2a: Pyroar|p1a: Kingambit
+|move|p2b: Lycanroc|Stone Edge|p1a: Kingambit
+|-resisted|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|149/207
+|-damage|p1a: Kingambit|149/207
+|move|p1b: Luxray|Superpower|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-unboost|p1b: Luxray|atk|1
+|-unboost|p1b: Luxray|def|1
+|faint|p2a: Pyroar
+|split|p1
+|-damage|p1b: Luxray|169/187|[from] item: Life Orb
+|-damage|p1b: Luxray|169/187|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353633
+|split|p2
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|turn|5
+|
+|t:|1798353635
+|move|p2b: Lycanroc|Stone Edge|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|70/187
+|-damage|p1b: Luxray|70/187
+|move|p1b: Luxray|Supercell Slam|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|73/160
+|-damage|p2b: Lycanroc|73/160
+|split|p1
+|-damage|p1b: Luxray|52/187|[from] item: Life Orb
+|-damage|p1b: Luxray|52/187|[from] item: Life Orb
+|move|p1a: Kingambit|Iron Head|p2b: Lycanroc
+|-supereffective|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Lycanroc
+|move|p2a: Hatterene|Dazzling Gleam|p1a: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Kingambit|52/207
+|-damage|p1a: Kingambit|52/207
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|split|p2
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798353635
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353636
+|move|p1b: Pyroar|Fire Blast|p2a: Hatterene
+|split|p2
+|-damage|p2a: Hatterene|64/164
+|-damage|p2a: Hatterene|64/164
+|move|p1a: Kingambit|Iron Head|p2a: Hatterene
+|-supereffective|p2a: Hatterene
+|split|p2
+|-damage|p2a: Hatterene|0 fnt
+|-damage|p2a: Hatterene|0 fnt
+|faint|p2a: Hatterene
+|
+|win|p1

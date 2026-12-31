@@ -1,0 +1,267 @@
+|t:|1798275874
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Politoed, L50, F|
+|poke|p2|Scovillain, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|teampreview|4
+|
+|t:|1798275874
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|turn|1
+|
+|t:|1798275876
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, F
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p1a: Sneasler|Fake Out|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|144/172
+|-damage|p2b: Scovillain|144/172
+|-status|p1a: Sneasler|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|move|p2a: Basculegion|Flip Turn|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|42/156 brn
+|-damage|p1a: Sneasler|42/156 brn
+|
+|t:|1798275876
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, F|138/138|[from] Flip Turn
+|switch|p2a: Heliolisk|Heliolisk, L50, F|138/138|[from] Flip Turn
+|cant|p2b: Scovillain|flinch
+|move|p1b: Ampharos|Thunderbolt|p2a: Heliolisk
+|-resisted|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|87/138
+|-damage|p2a: Heliolisk|87/138
+|
+|split|p1
+|-damage|p1a: Sneasler|33/156 brn|[from] brn
+|-damage|p1a: Sneasler|33/156 brn|[from] brn
+|upkeep
+|turn|2
+|
+|t:|1798275879
+|move|p2a: Heliolisk|Protect|p2a: Heliolisk
+|-singleturn|p2a: Heliolisk|Protect
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p1a: Sneasler|Close Combat|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|move|p2b: Scovillain|Overheat|p1a: Sneasler|[miss]
+|-miss|p2b: Scovillain|p1a: Sneasler
+|
+|split|p1
+|-damage|p1a: Sneasler|24/156 brn|[from] brn
+|-damage|p1a: Sneasler|24/156 brn|[from] brn
+|upkeep
+|turn|3
+|
+|t:|1798275883
+|move|p2a: Heliolisk|Hyper Voice|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|111/197
+|-damage|p1b: Ampharos|111/197
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Heliolisk|74/138|[from] item: Life Orb
+|-damage|p2a: Heliolisk|74/138|[from] item: Life Orb
+|move|p2b: Scovillain|Overheat|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|-unboost|p2b: Scovillain|spa|2
+|faint|p1b: Ampharos
+|
+|upkeep
+|
+|t:|1798275883
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798275886
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|move|p1a: Pyroar|Fire Blast|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|split|p2
+|-damage|p2b: Scovillain|59/172
+|-damage|p2b: Scovillain|59/172
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p1a: Pyroar
+|move|p1b: Toxapex|Toxic|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|-status|p2b: Scovillain|tox
+|
+|split|p2
+|-damage|p2b: Scovillain|49/172 tox|[from] psn
+|-damage|p2b: Scovillain|49/172 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798275888
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Pyroar|Fire Blast|p2a: Basculegion|[miss]
+|-miss|p1a: Pyroar|p2a: Basculegion
+|move|p2a: Basculegion|Flip Turn|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|t:|1798275888
+|split|p2
+|switch|p2a: Politoed|Politoed, L50, F|171/171|[from] Flip Turn
+|switch|p2a: Politoed|Politoed, L50, F|171/171|[from] Flip Turn
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Politoed
+|move|p1b: Toxapex|Toxic|p2a: Politoed
+|-status|p2a: Politoed|tox
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2a: Politoed|161/171 tox|[from] psn
+|-damage|p2a: Politoed|161/171 tox|[from] psn
+|split|p2
+|-damage|p2b: Scovillain|29/172 tox|[from] psn
+|-damage|p2b: Scovillain|29/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275890
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|debug|BP: 100
+|move|p2a: Politoed|Weather Ball|p1b: Toxapex
+|debug|rain water boost
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|115/157
+|-damage|p1b: Toxapex|115/157
+|move|p1b: Toxapex|Toxic|p2b: Basculegion
+|-status|p2b: Basculegion|tox
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Toxapex|124/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|124/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Basculegion|184/196 tox|[from] psn
+|-damage|p2b: Basculegion|184/196 tox|[from] psn
+|split|p2
+|-damage|p2a: Politoed|141/171 tox|[from] psn
+|-damage|p2a: Politoed|141/171 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798275892
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, F|74/138
+|switch|p2b: Heliolisk|Heliolisk, L50, F|74/138
+|debug|BP: 100
+|move|p2a: Politoed|Weather Ball|p1b: Toxapex
+|debug|rain water boost
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|85/157
+|-damage|p1b: Toxapex|85/157
+|move|p1b: Toxapex|Toxic|p2a: Politoed
+|-fail|p2a: Politoed|tox
+|debug|move failed because it did nothing
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2b: Heliolisk|91/138|[from] ability: Dry Skin
+|-heal|p2b: Heliolisk|91/138|[from] ability: Dry Skin
+|split|p1
+|-heal|p1b: Toxapex|94/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|94/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Politoed|111/171 tox|[from] psn
+|-damage|p2a: Politoed|111/171 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275893
+|move|p2b: Heliolisk|Thunderbolt|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Toxapex
+|split|p2
+|-damage|p2b: Heliolisk|78/138|[from] item: Life Orb
+|-damage|p2b: Heliolisk|78/138|[from] item: Life Orb
+|
+|win|p2

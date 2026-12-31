@@ -1,0 +1,205 @@
+|t:|1798354033
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Scrafty, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798354033
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Scrafty|Scrafty, L50, M|172/172
+|switch|p2b: Scrafty|Scrafty, L50, M|172/172
+|-ability|p2b: Scrafty|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798354035
+|detailschange|p2b: Scrafty|Scrafty-Mega, L50, M
+|-mega|p2b: Scrafty|Scrafty|Scraftinite
+|-ability|p2b: Scrafty|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Avalugg|atk|1
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2b: Scrafty|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|112/156
+|-damage|p1a: Sneasler|112/156
+|cant|p1a: Sneasler|flinch
+|move|p2a: Rampardos|Fire Punch|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798354035
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|turn|2
+|
+|t:|1798354036
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p1b: Avalugg|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Avalugg
+|move|p2b: Scrafty|Close Combat|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|-ability|p1b: Avalugg|Sturdy
+|split|p1
+|-damage|p1b: Avalugg|1/202
+|-damage|p1b: Avalugg|1/202
+|-unboost|p2b: Scrafty|def|1
+|-unboost|p2b: Scrafty|spd|1
+|move|p1a: Kingambit|Iron Head|p2a: Rampardos
+|-activate|p2a: Rampardos|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798354038
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|move|p1b: Avalugg|Wide Guard|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Wide Guard
+|move|p2b: Scrafty|Knock Off|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|-enditem|p1b: Avalugg|Wide Lens|[from] move: Knock Off|[of] p2b: Scrafty
+|faint|p1b: Avalugg
+|move|p1a: Kingambit|Iron Head|p2a: Armarouge
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|115/160
+|-damage|p2a: Armarouge|115/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|
+|upkeep
+|
+|t:|1798354038
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|
+|t:|1798354040
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2b: Scrafty|Close Combat|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|-enditem|p1a: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1a: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1a: Kingambit|21/207
+|-damage|p1a: Kingambit|21/207
+|-unboost|p2b: Scrafty|def|1
+|-unboost|p2b: Scrafty|spd|1
+|move|p1b: Toxapex|Infestation|p2b: Scrafty
+|split|p2
+|-damage|p2b: Scrafty|164/172
+|-damage|p2b: Scrafty|164/172
+|-activate|p2b: Scrafty|move: Infestation|[of] p1b: Toxapex
+|
+|split|p2
+|-damage|p2b: Scrafty|143/172|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Scrafty|143/172|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|5
+|
+|t:|1798354041
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2b: Scrafty|Close Combat|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|-unboost|p2b: Scrafty|def|1
+|-unboost|p2b: Scrafty|spd|1
+|faint|p1a: Kingambit
+|move|p2a: Rampardos|Rock Slide|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Wide Guard
+|
+|split|p2
+|-damage|p2b: Scrafty|122/172|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Scrafty|122/172|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798354042
+|move|p2b: Scrafty|Drain Punch|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|135/157
+|-damage|p1b: Toxapex|135/157
+|split|p2
+|-heal|p2b: Scrafty|133/172|[from] drain|[of] p1b: Toxapex
+|-heal|p2b: Scrafty|133/172|[from] drain|[of] p1b: Toxapex
+|move|p2a: Rampardos|Head Smash|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|split|p2
+|-damage|p2a: Rampardos|136/204|[from] Recoil
+|-damage|p2a: Rampardos|136/204|[from] Recoil
+|split|p2
+|-damage|p2a: Rampardos|116/204|[from] item: Life Orb
+|-damage|p2a: Rampardos|116/204|[from] item: Life Orb
+|
+|win|p2

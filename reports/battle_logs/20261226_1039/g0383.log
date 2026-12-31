@@ -1,0 +1,205 @@
+|t:|1798279751
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798279751
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798279755
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1a: Rillaboom|Fake Out|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|135/160
+|-damage|p2a: Armarouge|135/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|cant|p2a: Armarouge|flinch
+|move|p1b: Armarouge|Armor Cannon|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|86/162
+|-damage|p2b: Pyroar|86/162
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|
+|split|p2
+|-heal|p2b: Pyroar|96/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|96/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Armarouge|145/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|145/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798279757
+|move|p1a: Rillaboom|Grassy Glide|p2b: Pyroar
+|debug|grassy terrain boost
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|44/162
+|-damage|p2b: Pyroar|44/162
+|move|p2b: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|move|p2a: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Armarouge|Psychic|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|split|p2
+|-heal|p2a: Armarouge|155/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|155/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279757
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|turn|3
+|
+|t:|1798279760
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p2b: Kingambit|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2a: Armarouge|Psychic|p1a: Alcremie
+|-activate|p1a: Alcremie|move: Protect
+|
+|split|p2
+|-heal|p2a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|160/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279760
+|split|p1
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|turn|4
+|
+|t:|1798279764
+|detailschange|p1b: Froslass|Froslass-Mega, L50, F
+|-mega|p1b: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1b: Froslass
+|move|p2a: Armarouge|Armor Cannon|p1b: Froslass
+|-supereffective|p1b: Froslass
+|split|p1
+|-damage|p1b: Froslass|0 fnt
+|-damage|p1b: Froslass|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Froslass
+|detailschange|p1: Froslass|Froslass, L50, F|[silent]
+|move|p1a: Alcremie|Dazzling Gleam|p2b: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|115/160
+|-damage|p2a: Armarouge|115/160
+|split|p2
+|-damage|p2b: Kingambit|165/207
+|-damage|p2b: Kingambit|165/207
+|move|p2b: Kingambit|Iron Head|p1a: Alcremie
+|-supereffective|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|40/172
+|-damage|p1a: Alcremie|40/172
+|-enditem|p1a: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Alcremie|83/172|[from] item: Sitrus Berry
+|-heal|p1a: Alcremie|83/172|[from] item: Sitrus Berry
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Armarouge|125/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|125/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|93/172|[from] Grassy Terrain
+|-heal|p1a: Alcremie|93/172|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|177/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|177/207|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798279765
+|move|p2a: Armarouge|Armor Cannon|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|0 fnt
+|-damage|p1a: Alcremie|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Alcremie
+|
+|win|p2

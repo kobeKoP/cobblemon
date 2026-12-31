@@ -1,0 +1,238 @@
+|t:|1798239712
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, F|
+|poke|p2|Manectric, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798239712
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239713
+|split|p2
+|switch|p2b: Hippowdon|Hippowdon, L50, F|215/215
+|switch|p2b: Hippowdon|Hippowdon, L50, F|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Hippowdon
+|move|p1b: Sneasler|Fake Out|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|191/215
+|-damage|p2b: Hippowdon|191/215
+|move|p1a: Rillaboom|Wood Hammer|p2a: Sylveon
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Sylveon|0 fnt
+|-damage|p2a: Sylveon|0 fnt
+|faint|p2a: Sylveon
+|split|p1
+|-damage|p1a: Rillaboom|137/199|[from] Recoil
+|-damage|p1a: Rillaboom|137/199|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rillaboom|125/199|[from] Sandstorm
+|-damage|p1a: Rillaboom|125/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|137/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|137/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|204/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|204/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|215/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|215/215|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239713
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|turn|2
+|
+|t:|1798239714
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|move|p2a: Charizard|Protect|p2a: Charizard
+|-singleturn|p2a: Charizard|Protect
+|move|p1b: Sneasler|Dire Claw|p2a: Charizard
+|-activate|p2a: Charizard|move: Protect
+|move|p2b: Hippowdon|High Horsepower|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239714
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|turn|3
+|
+|t:|1798239715
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Charizard|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Charizard
+|move|p1b: Lycanroc|Rock Slide|p2a: Charizard|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Charizard
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Hippowdon
+|split|p2
+|-damage|p2a: Charizard|0 fnt
+|-damage|p2a: Charizard|0 fnt
+|split|p2
+|-damage|p2b: Hippowdon|192/215
+|-damage|p2b: Hippowdon|192/215
+|faint|p2a: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|move|p1a: Dragonite|Heat Wave|p2b: Hippowdon
+|debug|Sunny Day fire boost
+|-crit|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|54/215
+|-damage|p2b: Hippowdon|54/215
+|cant|p2b: Hippowdon|flinch
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Hippowdon|67/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|67/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|80/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|80/215|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239715
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|4
+|
+|t:|1798239716
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p1b: Lycanroc|Rock Slide|p2b: Hippowdon|[spread] p2b
+|-activate|p2a: Houndoom|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|57/215
+|-damage|p2b: Hippowdon|57/215
+|move|p1a: Dragonite|Dragon Pulse|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|0 fnt
+|-damage|p2b: Hippowdon|0 fnt
+|faint|p2b: Hippowdon
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239717
+|move|p1b: Lycanroc|Rock Slide|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|-enditem|p2a: Houndoom|Focus Sash
+|split|p2
+|-damage|p2a: Houndoom|1/151
+|-damage|p2a: Houndoom|1/151
+|move|p2a: Houndoom|Dark Pulse|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|53/150
+|-damage|p1b: Lycanroc|53/150
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Lycanroc|62/150|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|62/150|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Houndoom|10/151|[from] Grassy Terrain
+|-heal|p2a: Houndoom|10/151|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239717
+|move|p1b: Lycanroc|Close Combat|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|-unboost|p1b: Lycanroc|def|1
+|-unboost|p1b: Lycanroc|spd|1
+|faint|p2a: Houndoom
+|
+|win|p1

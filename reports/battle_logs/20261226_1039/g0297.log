@@ -1,0 +1,332 @@
+|t:|1798279253
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798279254
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Armarouge|atk|1
+|-unboost|p1b: Dragonite|atk|1
+|turn|1
+|
+|t:|1798279257
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p2b: Gliscor|Protect|p2b: Gliscor
+|-singleturn|p2b: Gliscor|Protect
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Dragonite|Heat Wave|p2a: Salamence|[spread] p2a
+|-activate|p2b: Gliscor|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|141/171
+|-damage|p2a: Salamence|141/171
+|move|p1a: Armarouge|Armor Cannon|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798279261
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Gliscor|High Horsepower|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Dragonite|Dragon Pulse|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798279265
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|-enditem|p2b: Gliscor|Psychic Seed
+|-boost|p2b: Gliscor|spd|1|[from] item: Psychic Seed
+|move|p2a: Salamence|Draco Meteor|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|62/177
+|-damage|p1a: Indeedee|62/177
+|-unboost|p2a: Salamence|spa|2
+|move|p2b: Gliscor|Acrobatics|p1a: Indeedee
+|debug|BP doubled for no item
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Gliscor|152/182|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Gliscor|152/182|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|move|p1b: Dragonite|Dragon Pulse|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798279265
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|4
+|
+|t:|1798279270
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Gliscor|High Horsepower|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Dragonite|Heat Wave|p2a: Toxapex|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Toxapex
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Toxapex|140/157
+|-damage|p2a: Toxapex|140/157
+|split|p2
+|-damage|p2b: Gliscor|109/182
+|-damage|p2b: Gliscor|109/182
+|
+|split|p2
+|-heal|p2a: Toxapex|149/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|149/157|[from] item: Leftovers
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798279273
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Dragonite|Heat Wave|p2b: Gliscor|[spread] 
+|-activate|p2a: Toxapex|move: Wide Guard
+|-activate|p2b: Gliscor|move: Wide Guard
+|move|p1a: Armarouge|Expanding Force|p2b: Gliscor|[spread] 
+|-activate|p2a: Toxapex|move: Wide Guard
+|-activate|p2b: Gliscor|move: Wide Guard
+|move|p2b: Gliscor|Tailwind|p2b: Gliscor
+|-sidestart|p2: p2|move: Tailwind
+|
+|split|p2
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798279279
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Gliscor|High Horsepower|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Toxapex|Toxic|p1b: Dragonite
+|-status|p1b: Dragonite|tox
+|
+|split|p1
+|-damage|p1b: Dragonite|157/167 tox|[from] psn
+|-damage|p1b: Dragonite|157/167 tox|[from] psn
+|upkeep
+|turn|7
+|
+|t:|1798279283
+|move|p2b: Gliscor|Protect|p2b: Gliscor
+|-singleturn|p2b: Gliscor|Protect
+|move|p1b: Dragonite|Dragon Pulse|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|move|p1a: Armarouge|Armor Cannon|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|move|p2a: Toxapex|Toxic|p1a: Armarouge
+|-status|p1a: Armarouge|tox
+|
+|split|p1
+|-damage|p1b: Dragonite|137/167 tox|[from] psn
+|-damage|p1b: Dragonite|137/167 tox|[from] psn
+|split|p1
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|-damage|p1a: Armarouge|150/160 tox|[from] psn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|8
+|
+|t:|1798279287
+|move|p1b: Dragonite|Dragon Pulse|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|25/182
+|-damage|p2b: Gliscor|25/182
+|move|p1a: Armarouge|Armor Cannon|p2b: Gliscor
+|debug|Negating (sp)def boost/penalty.
+|-crit|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|0 fnt
+|-damage|p2b: Gliscor|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Gliscor
+|move|p2a: Toxapex|Infestation|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|140/160 tox
+|-damage|p1a: Armarouge|140/160 tox
+|-activate|p1a: Armarouge|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-damage|p1b: Dragonite|107/167 tox|[from] psn
+|-damage|p1b: Dragonite|107/167 tox|[from] psn
+|split|p1
+|-damage|p1a: Armarouge|120/160 tox|[from] psn
+|-damage|p1a: Armarouge|120/160 tox|[from] psn
+|split|p1
+|-damage|p1a: Armarouge|100/160 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Armarouge|100/160 tox|[from] move: Infestation|[partiallytrapped]
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|
+|t:|1798279287
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|turn|9
+|
+|t:|1798279291
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|move|p2b: Kingambit|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p2a: Toxapex|Infestation|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|191/197
+|-damage|p1b: Ampharos|191/197
+|-activate|p1b: Ampharos|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-damage|p1b: Ampharos|167/197|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Ampharos|167/197|[from] move: Infestation|[partiallytrapped]
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798279291
+|split|p1
+|switch|p1a: Dragonite|Dragonite-Mega, L50, M|107/167 tox
+|switch|p1a: Dragonite|Dragonite-Mega, L50, M|107/167 tox
+|turn|10
+|
+|t:|1798279296
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Dragonite|Dragon Pulse|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|102/157
+|-damage|p2a: Toxapex|102/157
+|move|p1b: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|split|p1
+|-damage|p1a: Dragonite|97/167 tox|[from] psn
+|-damage|p1a: Dragonite|97/167 tox|[from] psn
+|-end|p1b: Ampharos|Infestation|[partiallytrapped]|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798279309
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Ampharos|Cotton Guard|p1b: Ampharos
+|-boost|p1b: Ampharos|def|3
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|127/197
+|-damage|p1b: Ampharos|127/197
+|
+|split|p1
+|-damage|p1a: Dragonite|77/167 tox|[from] psn
+|-damage|p1a: Dragonite|77/167 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798279323
+|move|p1a: Dragonite|Heat Wave|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|43/207
+|-damage|p2b: Kingambit|43/207
+|-status|p2b: Kingambit|brn
+|move|p1b: Ampharos|Thunderbolt|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|win|p1

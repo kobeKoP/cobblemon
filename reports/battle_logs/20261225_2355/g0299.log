@@ -1,0 +1,208 @@
+|t:|1798239798
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798239798
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|turn|1
+|
+|t:|1798239799
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Salamence|Draco Meteor|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/150
+|-damage|p2a: Lycanroc|1/150
+|-unboost|p1a: Salamence|spa|2
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|move|p1b: Incineroar|Flare Blitz|p2a: Lycanroc
+|-resisted|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|split|p1
+|-damage|p1b: Incineroar|201/202|[from] Recoil
+|-damage|p1b: Incineroar|201/202|[from] Recoil
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Incineroar|202/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|202/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239799
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798239801
+|move|p2a: Furfrou|Thunder Wave|p1b: Incineroar
+|-status|p1b: Incineroar|par
+|move|p2b: Dragonite|Dragon Pulse|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|81/177
+|-damage|p1a: Indeedee|81/177
+|move|p1b: Incineroar|Parting Shot|p2b: Dragonite
+|-unboost|p2b: Dragonite|atk|1
+|-unboost|p2b: Dragonite|spa|1
+|
+|t:|1798239801
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160|[from] Parting Shot
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160|[from] Parting Shot
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|upkeep
+|turn|3
+|
+|t:|1798239802
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Indeedee|Psychic|p2b: Dragonite
+|debug|psychic terrain boost
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|140/167
+|-damage|p2b: Dragonite|140/167
+|move|p1b: Armarouge|Expanding Force|p2b: Dragonite|[spread] p2b
+|-activate|p2a: Furfrou|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Dragonite|38/167
+|-damage|p2b: Dragonite|38/167
+|move|p2b: Dragonite|Dragon Pulse|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|23/177
+|-damage|p1a: Indeedee|23/177
+|
+|upkeep
+|turn|4
+|
+|t:|1798239803
+|move|p1a: Indeedee|Psychic|p2a: Furfrou
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Furfrou|109/182
+|-damage|p2a: Furfrou|109/182
+|move|p1b: Armarouge|Expanding Force|p2b: Dragonite|[spread] p2a,p2b
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2a: Furfrou
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239803
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239804
+|move|p2b: Rillaboom|Fake Out|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|debug|move failed because it did nothing
+|split|p2
+|-damage|p2b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|move|p1b: Armarouge|Armor Cannon|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Rillaboom
+|
+|win|p1

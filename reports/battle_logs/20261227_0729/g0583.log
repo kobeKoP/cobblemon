@@ -1,0 +1,226 @@
+|t:|1798353939
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353939
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Armarouge|atk|1
+|turn|1
+|
+|t:|1798353941
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|move|p2b: Incineroar|Throat Chop|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798353941
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|turn|2
+|
+|t:|1798353944
+|move|p1a: Raichu|Zap Cannon|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|90/202
+|-damage|p2b: Incineroar|90/202
+|-status|p2b: Incineroar|par
+|-enditem|p2b: Incineroar|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Incineroar|140/202 par|[from] item: Sitrus Berry
+|-heal|p2b: Incineroar|140/202 par|[from] item: Sitrus Berry
+|move|p1b: Lycanroc|Rock Slide|p2b: Incineroar|[spread] p2b
+|-miss|p1b: Lycanroc|p2a: Ampharos
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|30/202 par
+|-damage|p2b: Incineroar|30/202 par
+|move|p2a: Ampharos|Thunderbolt|p1b: Lycanroc
+|-crit|p1b: Lycanroc
+|-enditem|p1b: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1b: Lycanroc|1/150
+|-damage|p1b: Lycanroc|1/150
+|move|p2b: Incineroar|Parting Shot|p1b: Lycanroc
+|-unboost|p1b: Lycanroc|atk|1
+|-unboost|p1b: Lycanroc|spa|1
+|
+|t:|1798353944
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160|[from] Parting Shot
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160|[from] Parting Shot
+|
+|upkeep
+|turn|3
+|
+|t:|1798353945
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p1a: Raichu|Zap Cannon|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|34/160
+|-damage|p2b: Armarouge|34/160
+|-status|p2b: Armarouge|par
+|move|p2a: Ampharos|Thunderbolt|p1b: Lycanroc
+|-activate|p1b: Lycanroc|move: Protect
+|move|p2b: Armarouge|Armor Cannon|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|29/167
+|-damage|p1a: Raichu|29/167
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|upkeep
+|turn|4
+|
+|t:|1798353947
+|cant|p2b: Armarouge|par
+|move|p1a: Raichu|Focus Blast|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|111/197
+|-damage|p2a: Ampharos|111/197
+|move|p1b: Lycanroc|Rock Slide|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Ampharos|74/197
+|-damage|p2a: Ampharos|74/197
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|cant|p2a: Ampharos|flinch
+|
+|upkeep
+|
+|t:|1798353947
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|30/202 par
+|switch|p2b: Incineroar|Incineroar, L50, F|30/202 par
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|turn|5
+|
+|t:|1798353948
+|move|p2b: Incineroar|Fake Out|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|4/167
+|-damage|p1a: Raichu|4/167
+|cant|p1a: Raichu|flinch
+|move|p1b: Lycanroc|Close Combat|p2b: Incineroar
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p2b: Incineroar
+|-crit|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|0 fnt
+|-damage|p2b: Incineroar|0 fnt
+|-unboost|p1b: Lycanroc|def|1
+|-unboost|p1b: Lycanroc|spd|1
+|faint|p2b: Incineroar
+|move|p2a: Ampharos|Dragon Pulse|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|upkeep
+|
+|t:|1798353948
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353949
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p1a: Raichu|Focus Blast|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|
+|win|p1

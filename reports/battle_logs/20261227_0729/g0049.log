@@ -1,0 +1,257 @@
+|t:|1798353018
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Castform, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798353018
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798353020
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|144/167
+|-damage|p2b: Raichu|144/167
+|cant|p2b: Raichu|flinch
+|move|p2a: Basculegion|Wave Crash|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353020
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|2
+|
+|t:|1798353022
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p2a: Basculegion|Last Respects|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|70/196
+|-damage|p2a: Basculegion|70/196
+|split|p2
+|-damage|p2b: Raichu|96/167
+|-damage|p2b: Raichu|96/167
+|
+|upkeep
+|turn|3
+|
+|t:|1798353023
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|debug|Success chance: 33%
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|159/207
+|-damage|p2a: Kingambit|159/207
+|split|p2
+|-damage|p2b: Raichu|48/167
+|-damage|p2b: Raichu|48/167
+|
+|upkeep
+|turn|4
+|
+|t:|1798353025
+|move|p1a: Armarouge|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p1a: Armarouge
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|36/160
+|-damage|p1a: Armarouge|36/160
+|-status|p1a: Armarouge|par
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|110/207
+|-damage|p2a: Kingambit|110/207
+|split|p2
+|-damage|p2b: Raichu|2/167
+|-damage|p2b: Raichu|2/167
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|upkeep
+|
+|t:|1798353025
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798353026
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|67/207
+|-damage|p2a: Kingambit|67/207
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798353026
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|70/196
+|switch|p2b: Basculegion|Basculegion, L50, M|70/196
+|turn|6
+|
+|t:|1798353028
+|move|p1a: Basculegion|Aqua Jet|p2a: Kingambit
+|-crit|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|faint|p2a: Kingambit
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Basculegion|Wave Crash|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|13/172
+|-damage|p1b: Alcremie|13/172
+|-enditem|p1b: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Alcremie|56/172|[from] item: Sitrus Berry
+|-heal|p1b: Alcremie|56/172|[from] item: Sitrus Berry
+|split|p2
+|-damage|p2b: Basculegion|18/196|[from] Recoil
+|-damage|p2b: Basculegion|18/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p2b: Basculegion
+|move|p1b: Alcremie|Dazzling Gleam|p2: Kingambit|[notarget]
+|-fail|p1b: Alcremie
+|
+|upkeep
+|
+|t:|1798353028
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353029
+|move|p1b: Alcremie|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Alcremie
+|move|p2b: Alcremie|Protect|p2b: Alcremie
+|-singleturn|p2b: Alcremie|Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Alcremie
+|-activate|p2b: Alcremie|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353030
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p1a: Basculegion|Last Respects|p2b: Alcremie
+|split|p2
+|-damage|p2b: Alcremie|0 fnt
+|-damage|p2b: Alcremie|0 fnt
+|faint|p2b: Alcremie
+|split|p1
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|
+|win|p1

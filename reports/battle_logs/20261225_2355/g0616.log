@@ -1,0 +1,419 @@
+|t:|1798275766
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Camerupt, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798275766
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Camerupt|Camerupt, L50, M|177/177
+|switch|p1b: Camerupt|Camerupt, L50, M|177/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Avalugg|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798275770
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Sneasler|Fake Out|p1b: Camerupt
+|split|p1
+|-damage|p1b: Camerupt|139/177
+|-damage|p1b: Camerupt|139/177
+|move|p1a: Salamence|Draco Meteor|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|cant|p1b: Camerupt|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798275773
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Sneasler|Close Combat|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|98/160
+|-damage|p1b: Armarouge|98/160
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|turn|3
+|
+|t:|1798275776
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Sneasler|Dire Claw|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|turn|4
+|
+|t:|1798275780
+|move|p1b: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Armarouge
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Sneasler|Dire Claw|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|
+|t:|1798275780
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|turn|5
+|
+|t:|1798275783
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|124/202
+|-damage|p2b: Avalugg|124/202
+|move|p1b: Kingambit|Iron Head|p2b: Avalugg
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|
+|upkeep
+|
+|t:|1798275783
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|6
+|
+|t:|1798275787
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|move|p1a: Salamence|Hyper Voice|p2a: Toxapex|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Ampharos
+|split|p2
+|-damage|p2a: Toxapex|106/157
+|-damage|p2a: Toxapex|106/157
+|split|p2
+|-damage|p2b: Ampharos|157/197
+|-damage|p2b: Ampharos|157/197
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|49/157
+|-damage|p2a: Toxapex|49/157
+|move|p2b: Ampharos|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|47/171
+|-damage|p1a: Salamence|47/171
+|
+|split|p2
+|-heal|p2a: Toxapex|58/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|58/157|[from] item: Leftovers
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275790
+|split|p1
+|switch|p1a: Camerupt|Camerupt, L50, M|139/177
+|switch|p1a: Camerupt|Camerupt, L50, M|139/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|89/156
+|-damage|p2a: Sneasler|89/156
+|move|p2b: Ampharos|Thunderbolt|p1a: Camerupt
+|-immune|p1a: Camerupt
+|
+|upkeep
+|turn|8
+|
+|t:|1798275793
+|move|p2a: Sneasler|Close Combat|p1a: Camerupt
+|split|p1
+|-damage|p1a: Camerupt|0 fnt
+|-damage|p1a: Camerupt|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Camerupt
+|move|p1b: Kingambit|Iron Head|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Sneasler
+|move|p2b: Ampharos|Thunderbolt|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|84/207
+|-damage|p1b: Kingambit|84/207
+|
+|upkeep
+|
+|t:|1798275793
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|110/157
+|switch|p2a: Toxapex|Toxapex, L50, M|110/157
+|split|p1
+|switch|p1a: Salamence|Salamence-Mega, L50, F|47/171
+|switch|p1a: Salamence|Salamence-Mega, L50, F|47/171
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275796
+|move|p1a: Salamence|Draco Meteor|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|25/197
+|-damage|p2b: Ampharos|25/197
+|-unboost|p1a: Salamence|spa|2
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|move|p2a: Toxapex|Infestation|p1a: Salamence
+|-resisted|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|44/171
+|-damage|p1a: Salamence|44/171
+|-activate|p1a: Salamence|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|119/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|119/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|23/171|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Salamence|23/171|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275817
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|65/157
+|-damage|p2a: Toxapex|65/157
+|move|p2a: Toxapex|Toxic|p1a: Salamence
+|-status|p1a: Salamence|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|74/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|74/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|13/171 tox|[from] psn
+|-damage|p1a: Salamence|13/171 tox|[from] psn
+|split|p1
+|-damage|p1a: Salamence|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Salamence|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275825
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|
+|split|p2
+|-heal|p2a: Toxapex|83/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|83/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275834
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|92/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|92/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275849
+|move|p1b: Kingambit|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Kingambit
+|move|p2a: Toxapex|Infestation|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|78/207
+|-damage|p1b: Kingambit|78/207
+|-activate|p1b: Kingambit|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|101/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|101/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Kingambit|53/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|53/207|[from] move: Infestation|[partiallytrapped]
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275854
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|49/157
+|-damage|p2a: Toxapex|49/157
+|move|p2a: Toxapex|Infestation|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|46/207
+|-damage|p1b: Kingambit|46/207
+|
+|split|p2
+|-heal|p2a: Toxapex|58/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|58/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Kingambit|21/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|21/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275856
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p2
+|-heal|p2a: Toxapex|67/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|67/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Kingambit|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Kingambit
+|
+|win|p2

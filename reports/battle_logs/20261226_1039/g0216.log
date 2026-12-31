@@ -1,0 +1,208 @@
+|t:|1798278898
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Glalie, L50, M|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798278898
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Camerupt|Camerupt, L50, F|177/177
+|switch|p1a: Camerupt|Camerupt, L50, F|177/177
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798278902
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|132/156
+|-damage|p2a: Sneasler|132/156
+|move|p2b: Kingambit|Sucker Punch|p1a: Camerupt
+|split|p1
+|-damage|p1a: Camerupt|84/177
+|-damage|p1a: Camerupt|84/177
+|cant|p2a: Sneasler|flinch
+|move|p1a: Camerupt|Earth Power|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|upkeep
+|
+|t:|1798278902
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798278905
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Raichu|Zap Cannon|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|117/167
+|-damage|p2b: Dragonite|117/167
+|-status|p2b: Dragonite|par
+|move|p2a: Sneasler|Dire Claw|p1b: Raichu
+|-crit|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p2b: Dragonite|Dragon Pulse|p1a: Camerupt
+|split|p1
+|-damage|p1a: Camerupt|0 fnt
+|-damage|p1a: Camerupt|0 fnt
+|faint|p1a: Camerupt
+|
+|upkeep
+|
+|t:|1798278905
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|3
+|
+|t:|1798278908
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Dragonite|Heat Wave|p1a: Armarouge|[spread] p1a
+|-activate|p1b: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|129/160
+|-damage|p1a: Armarouge|129/160
+|
+|upkeep
+|
+|t:|1798278908
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|4
+|
+|t:|1798278912
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Furfrou|Thunder Wave|p1b: Avalugg
+|-status|p1b: Avalugg|par
+|move|p2b: Dragonite|Dragon Pulse|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|1/202 par
+|-damage|p1b: Avalugg|1/202 par
+|move|p1b: Avalugg|Mountain Gale|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278925
+|move|p1b: Avalugg|Wide Guard|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Wide Guard
+|move|p2a: Furfrou|Thunder Wave|p1a: Armarouge
+|-status|p1a: Armarouge|par
+|move|p1a: Armarouge|Armor Cannon|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|40/182
+|-damage|p2a: Furfrou|40/182
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|
+|split|p2
+|-heal|p2a: Furfrou|51/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|51/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278931
+|move|p2a: Furfrou|Snarl|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|91/160 par
+|-damage|p1a: Armarouge|91/160 par
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|-unboost|p1a: Armarouge|spa|1
+|faint|p1b: Avalugg
+|move|p1a: Armarouge|Armor Cannon|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Furfrou
+|
+|win|p1

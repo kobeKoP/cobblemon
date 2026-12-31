@@ -1,0 +1,242 @@
+|t:|1798353039
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798353039
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|1
+|
+|t:|1798353040
+|move|p1a: Basculegion|Aqua Jet|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|20/160
+|-damage|p2b: Armarouge|20/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p2b: Armarouge|Psychic|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|65/196
+|-damage|p1a: Basculegion|65/196
+|-unboost|p1a: Basculegion|spd|1
+|move|p1b: Armarouge|Armor Cannon|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Kingambit
+|
+|upkeep
+|
+|t:|1798353041
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|turn|2
+|
+|t:|1798353042
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p1b: Armarouge|Psychic|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Ampharos|Dragon Pulse|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798353043
+|move|p1a: Basculegion|Aqua Jet|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|split|p1
+|-damage|p1a: Basculegion|46/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|46/196|[from] item: Life Orb
+|move|p1b: Armarouge|Psychic|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|84/175
+|-damage|p2a: Ampharos|84/175
+|move|p2a: Ampharos|Thunderbolt|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798353043
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353045
+|detailschange|p1a: Froslass|Froslass-Mega, L50, F
+|-mega|p1a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p2b: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|10/160
+|-damage|p1b: Armarouge|10/160
+|move|p1a: Froslass|Aurora Veil|p1a: Froslass
+|-sidestart|p1: p1|move: Aurora Veil
+|move|p1b: Armarouge|Psychic|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353045
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|move|p1a: Froslass|Protect|p1a: Froslass
+|-singleturn|p1a: Froslass|Protect
+|move|p2b: Pyroar|Dark Pulse|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Alcremie|159/172
+|-damage|p1b: Alcremie|159/172
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353046
+|move|p2b: Pyroar|Dark Pulse|p1a: Froslass
+|-supereffective|p1a: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Froslass|114/177
+|-damage|p1a: Froslass|114/177
+|move|p1a: Froslass|Blizzard|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|98/162
+|-damage|p2b: Pyroar|98/162
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|59/162
+|-damage|p2b: Pyroar|59/162
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353046
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|10/160
+|switch|p1b: Armarouge|Armarouge, L50, F|10/160
+|move|p2b: Pyroar|Dark Pulse|p1a: Froslass
+|-supereffective|p1a: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Froslass|50/177
+|-damage|p1a: Froslass|50/177
+|cant|p1a: Froslass|flinch
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353046
+|move|p2b: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Froslass|Blizzard|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|win|p1

@@ -1,0 +1,206 @@
+|t:|1798279112
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798279112
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|turn|1
+|
+|t:|1798279115
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|132/156
+|-damage|p2b: Sneasler|132/156
+|cant|p2b: Sneasler|flinch
+|move|p1a: Basculegion|Wave Crash|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|split|p1
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798279118
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|9/156
+|-damage|p2b: Sneasler|9/156
+|-status|p2b: Sneasler|par
+|move|p2b: Sneasler|Close Combat|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2b: Sneasler|def|1
+|-unboost|p2b: Sneasler|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|
+|upkeep
+|
+|t:|1798279118
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|
+|t:|1798279121
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|debug|Success chance: 33%
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Basculegion|Aqua Jet|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|move|p1b: Toxapex|Infestation|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|
+|upkeep
+|
+|t:|1798279121
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|turn|4
+|
+|t:|1798279124
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Adaptability|Trace|[from] ability: Trace|[of] p1a: Basculegion
+|move|p2a: Armarouge|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p2a: Armarouge
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|split|p1
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|move|p2b: Alakazam|Psychic|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798279124
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|turn|5
+|
+|t:|1798279127
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Alakazam|Psychic|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|move|p2a: Rampardos|Rock Slide|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279138
+|move|p2b: Alakazam|Psychic|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|73/160
+|-damage|p1a: Armarouge|73/160
+|move|p1a: Armarouge|Armor Cannon|p2b: Alakazam
+|split|p2
+|-damage|p2b: Alakazam|31/143
+|-damage|p2b: Alakazam|31/143
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2a: Rampardos|Rock Slide|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|win|p2

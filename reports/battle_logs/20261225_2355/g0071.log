@@ -1,0 +1,247 @@
+|t:|1798239414
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, F|
+|poke|p2|Tyranitar, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798239414
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798239415
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Basculegion|Wave Crash|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|103/160
+|-damage|p1b: Armarouge|103/160
+|
+|upkeep
+|turn|2
+|
+|t:|1798239416
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|136/196
+|-damage|p1a: Basculegion|136/196
+|move|p1a: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Basculegion|85/196|[from] Recoil
+|-damage|p1a: Basculegion|85/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|66/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|66/196|[from] item: Life Orb
+|move|p2b: Armarouge|Armor Cannon|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|
+|upkeep
+|
+|t:|1798239416
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p2a: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Tyranitar
+|turn|3
+|
+|t:|1798239417
+|detailschange|p2a: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p2a: Tyranitar|Tyranitar|Tyranitarite
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Tyranitar|Knock Off|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|-enditem|p1a: Basculegion|Life Orb|[from] move: Knock Off|[of] p2a: Tyranitar
+|faint|p1a: Basculegion
+|move|p2b: Armarouge|Armor Cannon|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|30/160
+|-damage|p1b: Armarouge|30/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Armarouge|20/160|[from] Sandstorm
+|-damage|p1b: Armarouge|20/160|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|upkeep
+|
+|t:|1798239417
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798239418
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|move|p2a: Tyranitar|Rock Slide|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1a: Floette|120/181
+|-damage|p1a: Floette|120/181
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|171/182|[from] Sandstorm
+|-damage|p2b: Furfrou|171/182|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Floette|109/181|[from] Sandstorm
+|-damage|p1a: Floette|109/181|[from] Sandstorm
+|split|p2
+|-heal|p2b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239418
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239420
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Pyroar|Fire Blast|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|91/182
+|-damage|p2b: Furfrou|91/182
+|move|p2b: Furfrou|Snarl|p1a: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Floette
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|106/181
+|-damage|p1a: Floette|106/181
+|split|p1
+|-damage|p1b: Pyroar|146/162
+|-damage|p1b: Pyroar|146/162
+|-unboost|p1a: Floette|spa|1
+|-unboost|p1b: Pyroar|spa|1
+|move|p2a: Tyranitar|Rock Slide|p1b: Pyroar|[spread] p1b
+|-miss|p2a: Tyranitar|p1a: Floette
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Floette|Moonblast|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|1/182
+|-damage|p2b: Furfrou|1/182
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Furfrou|0 fnt|[from] Sandstorm
+|-damage|p2b: Furfrou|0 fnt|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Floette|95/181|[from] Sandstorm
+|-damage|p1a: Floette|95/181|[from] Sandstorm
+|faint|p2b: Furfrou
+|upkeep
+|
+|t:|1798239420
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|150/160
+|switch|p2b: Armarouge|Armarouge, L50, F|150/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239422
+|move|p2a: Tyranitar|Rock Slide|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|29/181
+|-damage|p1a: Floette|29/181
+|move|p2b: Armarouge|Armor Cannon|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p2

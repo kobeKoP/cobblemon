@@ -1,0 +1,476 @@
+|t:|1798275705
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Farfetch’d, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p2|Politoed, L50, M|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, F|
+|teampreview|4
+|
+|t:|1798275705
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Scovillain|Scovillain, L50, M|172/172
+|switch|p2a: Scovillain|Scovillain, L50, M|172/172
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275708
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, F|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, F|138/138
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2a: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2a: Scovillain|Scovillain|Scovillainite
+|move|p1a: Rillaboom|Grassy Glide|p2b: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Heliolisk|0 fnt
+|-damage|p2b: Heliolisk|0 fnt
+|faint|p2b: Heliolisk
+|move|p1b: Raichu|Zap Cannon|p2a: Scovillain
+|-resisted|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|120/172
+|-damage|p2a: Scovillain|120/172
+|-status|p2a: Scovillain|par
+|-status|p1b: Raichu|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|move|p2a: Scovillain|Overheat|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Scovillain|spa|2
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2a: Scovillain|130/172 par|[from] Grassy Terrain
+|-heal|p2a: Scovillain|130/172 par|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Raichu|157/167 brn|[from] brn
+|-damage|p1b: Raichu|157/167 brn|[from] brn
+|upkeep
+|
+|t:|1798275709
+|split|p2
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Politoed
+|turn|2
+|
+|t:|1798275712
+|move|p2b: Politoed|Protect|p2b: Politoed
+|-singleturn|p2b: Politoed|Protect
+|move|p2a: Scovillain|Rage Powder|p2a: Scovillain
+|-singleturn|p2a: Scovillain|move: Rage Powder
+|move|p1b: Raichu|Zap Cannon|p2a: Scovillain
+|debug|Rage Powder redirected target of move
+|-resisted|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|85/172 par
+|-damage|p2a: Scovillain|85/172 par
+|debug|move failed because it did nothing
+|move|p1a: Armarouge|Psychic|p2a: Scovillain
+|debug|Rage Powder redirected target of move
+|split|p2
+|-damage|p2a: Scovillain|9/172 par
+|-damage|p2a: Scovillain|9/172 par
+|-unboost|p2a: Scovillain|spd|1
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p1a: Armarouge
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Raichu|167/167 brn|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Scovillain|19/172 par|[from] Grassy Terrain
+|-heal|p2a: Scovillain|19/172 par|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Raichu|157/167 brn|[from] brn
+|-damage|p1b: Raichu|157/167 brn|[from] brn
+|upkeep
+|turn|3
+|
+|t:|1798275714
+|move|p2a: Scovillain|Rage Powder|p2a: Scovillain
+|-singleturn|p2a: Scovillain|move: Rage Powder
+|move|p1b: Raichu|Zap Cannon|p2a: Scovillain
+|debug|Rage Powder redirected target of move
+|-resisted|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|0 fnt
+|-damage|p2a: Scovillain|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, M|[silent]
+|move|p1a: Armarouge|Psychic|p2b: Politoed
+|-crit|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|39/171
+|-damage|p2b: Politoed|39/171
+|-enditem|p2b: Politoed|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Politoed|81/171|[from] item: Sitrus Berry
+|-heal|p2b: Politoed|81/171|[from] item: Sitrus Berry
+|move|p2b: Politoed|Muddy Water|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-supereffective|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|split|p1
+|-damage|p1b: Raichu|63/167 brn
+|-damage|p1b: Raichu|63/167 brn
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Raichu|73/167 brn|[from] Grassy Terrain
+|-heal|p1b: Raichu|73/167 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Politoed|91/171|[from] Grassy Terrain
+|-heal|p2b: Politoed|91/171|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Raichu|63/167 brn|[from] brn
+|-damage|p1b: Raichu|63/167 brn|[from] brn
+|upkeep
+|
+|t:|1798275714
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798275716
+|move|p2b: Politoed|Protect|p2b: Politoed
+|-singleturn|p2b: Politoed|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Armarouge
+|debug|rain water boost
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Raichu|Zap Cannon|p2b: Politoed
+|-activate|p2b: Politoed|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Raichu|73/167 brn|[from] Grassy Terrain
+|-heal|p1b: Raichu|73/167 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Politoed|101/171|[from] Grassy Terrain
+|-heal|p2b: Politoed|101/171|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Raichu|63/167 brn|[from] brn
+|-damage|p1b: Raichu|63/167 brn|[from] brn
+|upkeep
+|
+|t:|1798275716
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|turn|5
+|
+|t:|1798275719
+|move|p2b: Politoed|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Politoed
+|move|p2a: Basculegion|Aqua Jet|p1b: Raichu
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Furfrou|Thunder Wave|p2b: Politoed
+|-status|p2b: Politoed|par
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2b: Politoed|111/171 par|[from] Grassy Terrain
+|-heal|p2b: Politoed|111/171 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275742
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|debug|rain water boost
+|split|p1
+|-damage|p1a: Furfrou|122/182
+|-damage|p1a: Furfrou|122/182
+|move|p1a: Furfrou|Thunder Wave|p2a: Basculegion
+|-status|p2a: Basculegion|par
+|move|p2b: Politoed|Muddy Water|p1a: Furfrou|[miss]
+|-miss|p2b: Politoed|p1a: Furfrou
+|
+|-weather|none
+|split|p1
+|-heal|p1a: Furfrou|133/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|133/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798275776
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p2b: Politoed|Muddy Water|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|144/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|144/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275811
+|cant|p2a: Basculegion|par
+|move|p1a: Furfrou|Snarl|p2b: Politoed|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|166/196 par
+|-damage|p2a: Basculegion|166/196 par
+|split|p2
+|-damage|p2b: Politoed|99/171 par
+|-damage|p2b: Politoed|99/171 par
+|-unboost|p2a: Basculegion|spa|1
+|-unboost|p2b: Politoed|spa|1
+|cant|p2b: Politoed|par
+|
+|split|p1
+|-heal|p1a: Furfrou|155/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|155/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798275845
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|117/182
+|-damage|p1a: Furfrou|117/182
+|move|p1a: Furfrou|Charm|p2a: Basculegion
+|-unboost|p2a: Basculegion|atk|2
+|move|p2b: Politoed|Ice Beam|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|83/182
+|-damage|p1a: Furfrou|83/182
+|
+|split|p1
+|-heal|p1a: Furfrou|94/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|94/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798275876
+|cant|p2a: Basculegion|par
+|move|p1a: Furfrou|Snarl|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|138/196 par
+|-damage|p2a: Basculegion|138/196 par
+|split|p2
+|-damage|p2b: Politoed|88/171 par
+|-damage|p2b: Politoed|88/171 par
+|-unboost|p2a: Basculegion|spa|1
+|-unboost|p2b: Politoed|spa|1
+|move|p2b: Politoed|Ice Beam|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|68/182
+|-damage|p1a: Furfrou|68/182
+|
+|split|p1
+|-heal|p1a: Furfrou|79/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|79/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798275899
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p2b: Politoed|Ice Beam|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|90/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|90/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798275931
+|move|p1a: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Furfrou
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|70/182
+|-damage|p1a: Furfrou|70/182
+|move|p2b: Politoed|Ice Beam|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|43/182
+|-damage|p1a: Furfrou|43/182
+|
+|split|p1
+|-heal|p1a: Furfrou|54/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|54/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798275949
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|36/182
+|-damage|p1a: Furfrou|36/182
+|move|p1a: Furfrou|Snarl|p2b: Politoed|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|110/196 par
+|-damage|p2a: Basculegion|110/196 par
+|split|p2
+|-damage|p2b: Politoed|75/171 par
+|-damage|p2b: Politoed|75/171 par
+|-unboost|p2a: Basculegion|spa|1
+|-unboost|p2b: Politoed|spa|1
+|debug|BP: 50
+|move|p2b: Politoed|Weather Ball|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|23/182
+|-damage|p1a: Furfrou|23/182
+|
+|split|p1
+|-heal|p1a: Furfrou|34/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|34/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798275958
+|move|p2a: Basculegion|Aqua Jet|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|14/182
+|-damage|p1a: Furfrou|14/182
+|move|p1a: Furfrou|Snarl|p2b: Politoed|[spread] p2a
+|-miss|p1a: Furfrou|p2b: Politoed
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|82/196 par
+|-damage|p2a: Basculegion|82/196 par
+|-unboost|p2a: Basculegion|spa|1
+|move|p2b: Politoed|Ice Beam|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

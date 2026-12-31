@@ -1,0 +1,198 @@
+|t:|1798239561
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798239561
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, M|189/189
+|switch|p2b: Sylveon|Sylveon, L50, M|189/189
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Sylveon|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239562
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Sneasler|Close Combat|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Luxray|Supercell Slam|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|move|p2b: Sylveon|Hyper Voice|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|28/187
+|-damage|p1a: Luxray|28/187
+|
+|upkeep
+|
+|t:|1798239562
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798239563
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|move|p1b: Basculegion|Wave Crash|p2a: Charizard
+|debug|Sunny Day water suppress
+|-supereffective|p2a: Charizard
+|-crit|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|0 fnt
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|split|p1
+|-damage|p1b: Basculegion|135/196|[from] Recoil
+|-damage|p1b: Basculegion|135/196|[from] Recoil
+|move|p1a: Luxray|Supercell Slam|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|56/189
+|-damage|p2b: Sylveon|56/189
+|split|p1
+|-damage|p1a: Luxray|10/187|[from] item: Life Orb
+|-damage|p1a: Luxray|10/187|[from] item: Life Orb
+|move|p2b: Sylveon|Hyper Voice|p1b: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|split|p1
+|-damage|p1b: Basculegion|17/196
+|-damage|p1b: Basculegion|17/196
+|faint|p1a: Luxray
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798239563
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|151/151
+|switch|p2a: Houndoom|Houndoom, L50, F|151/151
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798239564
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Sylveon|Detect|p2b: Sylveon
+|-singleturn|p2b: Sylveon|Protect
+|move|p1b: Basculegion|Wave Crash|p2b: Sylveon
+|-activate|p2b: Sylveon|move: Protect
+|move|p2a: Houndoom|Snarl|p1b: Basculegion|[spread] p1b
+|-activate|p1a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|4
+|
+|t:|1798239568
+|move|p2a: Houndoom|Dark Pulse|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|8/160
+|-damage|p1a: Armarouge|8/160
+|move|p1a: Armarouge|Psychic|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|0 fnt
+|-damage|p2b: Sylveon|0 fnt
+|faint|p2b: Sylveon
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239569
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Houndoom|Dark Pulse|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239570
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Houndoom|Dark Pulse|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|win|p2

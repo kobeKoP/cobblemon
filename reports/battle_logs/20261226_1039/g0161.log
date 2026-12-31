@@ -1,0 +1,164 @@
+|t:|1798278602
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Skarmory, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798278602
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798278605
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1a: Sneasler|Dire Claw|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|91/185
+|-damage|p2b: Charizard|91/185
+|move|p2b: Charizard|Heat Wave|p1a: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1a: Sneasler|5/156
+|-damage|p1a: Sneasler|5/156
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Sneasler|14/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|14/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278605
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|switch|p1b: Skarmory|Skarmory, L50, M|171/171
+|turn|2
+|
+|t:|1798278608
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Sylveon|Quick Attack|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2b: Charizard|Heat Wave|p1a: Sneasler|[spread] p1b
+|-activate|p1a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Skarmory
+|-ability|p1b: Skarmory|Sturdy
+|split|p1
+|-damage|p1b: Skarmory|1/171
+|-damage|p1b: Skarmory|1/171
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Sneasler|23/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|23/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|3
+|
+|t:|1798278610
+|move|p1a: Sneasler|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Sneasler
+|move|p2a: Sylveon|Quick Attack|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Skarmory|Brave Bird|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|22/185
+|-damage|p2b: Charizard|22/185
+|split|p1
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|faint|p1b: Skarmory
+|move|p2b: Charizard|Heat Wave|p1: Sneasler|[notarget]
+|-fail|p2b: Charizard
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278610
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798278611
+|move|p1a: Ampharos|Thunderbolt|p2b: Charizard
+|-supereffective|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|move|p2a: Sylveon|Hyper Beam|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|-mustrecharge|p2a: Sylveon
+|faint|p1a: Ampharos
+|
+|win|p2

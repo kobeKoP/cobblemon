@@ -1,0 +1,320 @@
+|t:|1798239004
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798239004
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798239005
+|detailschange|p2b: Salamence|Salamence-Mega, L50, M
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Lycanroc
+|-activate|p1b: Lycanroc|move: Protect
+|move|p2b: Salamence|Draco Meteor|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|34/196
+|-damage|p1a: Basculegion|34/196
+|-unboost|p2b: Salamence|spa|2
+|move|p1a: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798239005
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|turn|2
+|
+|t:|1798239006
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Lycanroc|Rock Slide|p2a: Rampardos|[spread] p2b
+|-activate|p2a: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|111/171
+|-damage|p2b: Salamence|111/171
+|move|p1a: Ampharos|Thunderbolt|p2a: Rampardos
+|-activate|p2a: Rampardos|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798239007
+|move|p2b: Salamence|Draco Meteor|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|55/175
+|-damage|p1a: Ampharos|55/175
+|-unboost|p2b: Salamence|spa|2
+|move|p1b: Lycanroc|Close Combat|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|60/204
+|-damage|p2a: Rampardos|60/204
+|-unboost|p1b: Lycanroc|def|1
+|-unboost|p1b: Lycanroc|spd|1
+|move|p2a: Rampardos|Rock Slide|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|-enditem|p1b: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1b: Lycanroc|1/150
+|-damage|p1b: Lycanroc|1/150
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239007
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|turn|4
+|
+|t:|1798239008
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2b: Salamence|Hyper Voice|p1b: Lycanroc|[spread] p1a
+|-activate|p1b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|154/182
+|-damage|p1a: Furfrou|154/182
+|move|p1a: Furfrou|Snarl|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rampardos|42/204
+|-damage|p2a: Rampardos|42/204
+|split|p2
+|-damage|p2b: Salamence|99/171
+|-damage|p2b: Salamence|99/171
+|-unboost|p2a: Rampardos|spa|1
+|-unboost|p2b: Salamence|spa|1
+|move|p2a: Rampardos|Rock Slide|p1a: Furfrou|[spread] p1a
+|-activate|p1b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|72/182
+|-damage|p1a: Furfrou|72/182
+|
+|split|p1
+|-heal|p1a: Furfrou|83/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|83/182|[from] item: Leftovers
+|upkeep
+|turn|5
+|
+|t:|1798239009
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|debug|Success chance: 33%
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2b: Salamence|Hyper Voice|p1a: Furfrou|[spread] p1a
+|-activate|p1b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|56/182
+|-damage|p1a: Furfrou|56/182
+|move|p1a: Furfrou|Snarl|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rampardos|23/204
+|-damage|p2a: Rampardos|23/204
+|split|p2
+|-damage|p2b: Salamence|87/171
+|-damage|p2b: Salamence|87/171
+|-unboost|p2a: Rampardos|spa|1
+|-unboost|p2b: Salamence|spa|1
+|move|p2a: Rampardos|Fire Punch|p1b: Lycanroc
+|-activate|p1b: Lycanroc|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|67/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|67/182|[from] item: Leftovers
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|6
+|
+|t:|1798239010
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Salamence|Hyper Voice|p1a: Furfrou|[spread] p1b
+|-activate|p1a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|move|p2a: Rampardos|Fire Punch|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|78/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|78/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239010
+|move|p2b: Salamence|Hyper Voice|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|48/182
+|-damage|p1a: Furfrou|48/182
+|move|p1a: Furfrou|Thunder Wave|p2a: Rampardos
+|-status|p2a: Rampardos|par
+|move|p2a: Rampardos|Rock Slide|p1a: Furfrou|[miss]
+|-miss|p2a: Rampardos|p1a: Furfrou
+|
+|split|p1
+|-heal|p1a: Furfrou|59/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|59/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239011
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1a: Furfrou|Thunder Wave|p2b: Salamence
+|-status|p2b: Salamence|par
+|
+|split|p1
+|-heal|p1a: Furfrou|70/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|70/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239011
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|move|p1a: Furfrou|Snarl|p2b: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2a: Rampardos|6/204 par
+|-damage|p2a: Rampardos|6/204 par
+|split|p2
+|-damage|p2b: Kingambit|201/207
+|-damage|p2b: Kingambit|201/207
+|-unboost|p2a: Rampardos|spa|1
+|-unboost|p2b: Kingambit|spa|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|cant|p2a: Rampardos|par
+|
+|split|p1
+|-heal|p1a: Furfrou|81/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|81/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239012
+|move|p1a: Furfrou|Snarl|p2a: Rampardos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|195/207
+|-damage|p2b: Kingambit|195/207
+|-unboost|p2b: Kingambit|spa|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|faint|p2a: Rampardos
+|move|p2b: Kingambit|Iron Head|p1a: Furfrou
+|-crit|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

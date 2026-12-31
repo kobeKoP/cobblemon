@@ -1,0 +1,270 @@
+|t:|1798278379
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798278379
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798278382
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|145/167
+|-damage|p1b: Raichu|145/167
+|cant|p1b: Raichu|flinch
+|move|p1a: Basculegion|Last Respects|p2a: Kingambit
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|173/207
+|-damage|p2a: Kingambit|173/207
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798278386
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Basculegion|Aqua Jet|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|71/167
+|-damage|p2b: Raichu|71/167
+|split|p1
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|move|p1b: Raichu|Focus Blast|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798278386
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278389
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2a
+|-activate|p2b: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|41/207
+|-damage|p2a: Kingambit|41/207
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798278391
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Raichu|[spread] p2b
+|-activate|p2a: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|move|p1b: Raichu|Focus Blast|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|
+|upkeep
+|
+|t:|1798278391
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798278393
+|move|p2b: Alcremie|Helping Hand|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Helping Hand|[of] p2b: Alcremie
+|move|p2a: Kingambit|Sucker Punch|p1b: Raichu
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Alcremie|124/172
+|-damage|p2b: Alcremie|124/172
+|debug|move failed because it did nothing
+|-status|p2b: Alcremie|brn
+|faint|p2a: Kingambit
+|
+|split|p2
+|-damage|p2b: Alcremie|114/172 brn|[from] brn
+|-damage|p2b: Alcremie|114/172 brn|[from] brn
+|upkeep
+|
+|t:|1798278393
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Alcremie|atk|1
+|turn|6
+|
+|t:|1798278396
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Pyroar|Heat Wave|p2a: Basculegion|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Alcremie|60/172 brn
+|-damage|p2b: Alcremie|60/172 brn
+|move|p1b: Luxray|Supercell Slam|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|split|p1
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|move|p2b: Alcremie|Dazzling Gleam|p1b: Luxray|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|136/162
+|-damage|p1a: Pyroar|136/162
+|split|p1
+|-damage|p1b: Luxray|51/187
+|-damage|p1b: Luxray|51/187
+|
+|split|p2
+|-damage|p2b: Alcremie|50/172 brn|[from] brn
+|-damage|p2b: Alcremie|50/172 brn|[from] brn
+|upkeep
+|turn|7
+|
+|t:|1798278399
+|move|p1a: Pyroar|Heat Wave|p2b: Alcremie|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|158/196
+|-damage|p2a: Basculegion|158/196
+|split|p2
+|-damage|p2b: Alcremie|2/172 brn
+|-damage|p2b: Alcremie|2/172 brn
+|move|p2a: Basculegion|Wave Crash|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|move|p2b: Alcremie|Dazzling Gleam|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|95/162
+|-damage|p1a: Pyroar|95/162
+|
+|split|p2
+|-damage|p2b: Alcremie|0 fnt|[from] brn
+|-damage|p2b: Alcremie|0 fnt|[from] brn
+|faint|p2b: Alcremie
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278399
+|move|p2a: Basculegion|Aqua Jet|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|103/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|103/196|[from] item: Life Orb
+|
+|win|p2

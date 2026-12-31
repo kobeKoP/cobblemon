@@ -1,0 +1,10 @@
+     1s generated 150 candidate rosters
+    44s static search gen 1: best 0.513 (190 rosters)
+    53s static search gen 2: best 0.601 (230 rosters)
+    61s static search gen 3: best 0.601 (270 rosters)
+   324s sim round 1 (lite, 16 games/opp, 12 kept): best mean Bo5 99.3%, worst 98.4%, game win 93.8% [86.2%-97.3%]
+   602s sim round 2 (lite, 40 games/opp, 5 kept): best mean Bo5 97.4%, worst 86.8%, game win 93.0% [88.6%-95.8%]
+   987s sim round 3 (search, 80 games/opp, 3 kept): best mean Bo5 97.1%, worst 86.8%, game win 89.2% [85.8%-91.9%]
+Best roster (90 pts): Sneasler, Rillaboom, Kingambit, Mega Floette, Armarouge, Avalugg-Hisui, Skarmory, Pyroar, Chimecho, Absol
+mean Bo5 97.1%, worst 86.8%
+report: C:\Cobblemon\reports\20261223_1402_best_roster.md

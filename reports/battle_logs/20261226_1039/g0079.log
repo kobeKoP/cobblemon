@@ -1,0 +1,208 @@
+|t:|1798278301
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798278301
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798278305
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Raichu|Fake Out|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|201/207
+|-damage|p1b: Kingambit|201/207
+|move|p2b: Basculegion|Wave Crash|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|cant|p1b: Kingambit|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798278308
+|move|p2a: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|12/156
+|-damage|p1a: Sneasler|12/156
+|-status|p1a: Sneasler|par
+|move|p2b: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Basculegion|192/196|[from] Recoil
+|-damage|p2b: Basculegion|192/196|[from] Recoil
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798278308
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Ampharos|atk|1
+|-unboost|p1b: Kingambit|atk|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|turn|3
+|
+|t:|1798278311
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Raichu|Focus Blast|p1b: Furfrou
+|-supereffective|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|28/182
+|-damage|p1b: Furfrou|28/182
+|move|p2b: Luxray|Supercell Slam|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|split|p2
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|move|p1a: Ampharos|Dragon Pulse|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|52/167
+|-damage|p2a: Raichu|52/167
+|
+|upkeep
+|
+|t:|1798278311
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|201/207
+|switch|p1b: Kingambit|Kingambit, L50, F|201/207
+|turn|4
+|
+|t:|1798278314
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Luxray|Superpower|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|30/162
+|-damage|p2a: Pyroar|30/162
+|
+|upkeep
+|turn|5
+|
+|t:|1798278316
+|move|p1b: Kingambit|Sucker Punch|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Luxray|Superpower|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|81/207
+|-damage|p1b: Kingambit|81/207
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|split|p2
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|move|p1a: Ampharos|Dragon Pulse|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|22/187
+|-damage|p2b: Luxray|22/187
+|
+|upkeep
+|
+|t:|1798278316
+|split|p2
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, F|52/167
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, F|52/167
+|turn|6
+|
+|t:|1798278318
+|move|p1b: Kingambit|Sucker Punch|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|move|p2a: Raichu|Focus Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p1a: Ampharos|Thunderbolt|p2a: Raichu
+|-resisted|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|win|p1

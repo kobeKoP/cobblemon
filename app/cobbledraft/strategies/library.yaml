@@ -1,0 +1,100 @@
+# Competitive doubles (VGC) archetypes. Machine-readable: detection uses moves/abilities/species
+# on the sets of a team. Edit freely; nothing else in the app hardcodes strategies.
+# detect: any listed item counts as an enabler hit; `min_hits` enablers needed.
+- id: tailwind
+  name: Tailwind hyper offense
+  detect: { moves: [tailwind], min_hits: 1 }
+  payoff: fast-ish attackers that outspeed everything under doubled speed (base 60-100 Spe)
+  plan: Lead the Tailwind setter next to a strong attacker. Protect or Fake Out the biggest threat on turn 1, set Tailwind, then trade aggressively for 4 turns. Save a second setter or a priority user for the endgame.
+  counters: [Trick Room, opposing Tailwind, Fake Out on the setter, Taunt, Icy Wind/Electroweb speed drops]
+
+- id: trickroom
+  name: Trick Room
+  detect: { moves: [trickroom], min_hits: 1 }
+  payoff: slow, bulky, powerful attackers (base Spe < 60) - Kingambit-like, Torkoal-like, Ursaluna-like
+  plan: Lead the setter (ideally with Follow Me/Rage Powder or Fake Out support), set Trick Room turn 1, then sweep for 4 turns with slow attackers. Keep a second setter in the back.
+  counters: [Taunt, Imprison, Fake Out on setter, double-target setter, Protect/stall 4 turns]
+
+- id: fakeout_pressure
+  name: Fake Out + Intimidate cycling
+  detect: { moves: [fakeout, partingshot, uturn, flipturn], abilities: [intimidate], min_hits: 2 }
+  payoff: bulky pivots that reset tempo (Incineroar-style)
+  plan: Fake Out the main threat or setter, Intimidate physical attackers, pivot out with Parting Shot/U-turn to recycle Intimidate and Fake Out.
+  counters: [Inner Focus, Clear Body, Defiant/Competitive, Covert Cloak, Psychic Terrain]
+
+- id: redirection
+  name: Redirection support
+  detect: { moves: [followme, ragepowder, spotlight], min_hits: 1 }
+  payoff: setup sweepers (Dragon Dance, Calm Mind, Swords Dance) or Trick Room setters
+  plan: Redirect attacks with Follow Me/Rage Powder while the partner sets up or sets speed control.
+  counters: [Stalwart/Propeller Tail, Snipe Shot, spread moves, Safety Goggles vs Rage Powder, Grass types vs Rage Powder]
+
+- id: rain
+  name: Rain
+  detect: { abilities: [drizzle], min_hits: 1 }
+  payoff: Swift Swim abusers and strong Water moves (Basculegion, Barraskewda-like), Hurricane/Thunder accuracy
+  plan: Lead Drizzle + Swift Swim or a strong Water attacker; rain doubles their speed and boosts Water by 50%.
+  counters: [opposing weather (Drought/Sand Stream/Snow Warning), Water Absorb/Storm Drain, Grass/Electric resists]
+
+- id: sun
+  name: Sun
+  detect: { abilities: [drought, orichalcumpulse], items: [charizarditey], min_hits: 1 }
+  payoff: Chlorophyll, Solar Power, Fire attackers, Protosynthesis
+  plan: Set sun with the lead and fire off boosted Fire/Solar moves; Chlorophyll users double speed.
+  counters: [opposing weather, Flash Fire, Water/Rock types, Wide Guard vs spread]
+
+- id: sand
+  name: Sand
+  detect: { abilities: [sandstream], items: [tyranitarite], min_hits: 1 }
+  payoff: Sand Rush/Sand Force users, Rock types (+50% SpD in sand)
+  plan: Set sand and use Sand Rush / bulky Rock types; chip non Rock/Ground/Steel foes every turn.
+  counters: [opposing weather, Water/Grass/Fighting spread moves]
+
+- id: snow
+  name: Snow
+  detect: { abilities: [snowwarning], moves: [snowscape, auroraveil], min_hits: 1 }
+  payoff: Aurora Veil, Slush Rush, Ice types (+50% Def in snow), Blizzard accuracy
+  plan: Set snow and Aurora Veil, then attack behind halved damage.
+  counters: [Brick Break/Psychic Fangs, opposing weather, Fire/Steel/Fighting]
+
+- id: psyterrain
+  name: Psychic Terrain
+  detect: { abilities: [psychicsurge], species: [indeedeef, indeedee], min_hits: 1 }
+  payoff: Expanding Force, priority immunity (blocks Fake Out/Sucker Punch on grounded mons)
+  plan: Psychic Surge blocks enemy Fake Out and priority; Expanding Force becomes a strong spread move.
+  counters: [opposing terrain, Dark types, Flying/Levitate (not grounded)]
+
+- id: grassyterrain
+  name: Grassy Terrain
+  detect: { abilities: [grassysurge], min_hits: 1 }
+  payoff: Grassy Glide priority, passive healing, halves Earthquake
+  plan: Rillaboom-style Fake Out + Grassy Glide priority pressure; heals the whole field each turn.
+  counters: [opposing terrain, Fire/Flying/Poison, Wide Guard]
+
+- id: setup
+  name: Setup sweeper
+  detect: { moves: [dragondance, swordsdance, calmmind, nastyplot, quiverdance, bulkup, shellsmash, coil, irondefense, tidyup, victorydance], min_hits: 1 }
+  payoff: boosted sweeper backed by redirection or Fake Out
+  plan: Create a free turn (Fake Out / redirection / opponent Protect), boost, then sweep. Don't boost into a faster OHKO.
+  counters: [Haze/Clear Smog, Encore, Taunt, Roar/Whirlwind, Unaware, priority]
+
+- id: perishtrap
+  name: Perish trap
+  detect: { moves: [perishsong], abilities: [shadowtag, arenatrap], min_hits: 2 }
+  payoff: trapping + Perish Song to force KOs
+  plan: Trap the opponent and use Perish Song, Protect to stall the counter, switch out yours.
+  counters: [Ghost types (can't be trapped), Soundproof, U-turn pivots, KO the trapper]
+
+- id: speedcontrol_spread
+  name: Spread speed control
+  detect: { moves: [icywind, electroweb, bulldoze, rocktomb, scaryface, thunderwave], min_hits: 1 }
+  payoff: flexible speed control without a setup turn
+  plan: Spread Icy Wind / Electroweb to win speed next turn, then attack.
+  counters: [Clear Amulet, Covert Cloak, Defiant/Competitive, Wide Guard]
+
+- id: spread_offense
+  name: Spread offense
+  detect: { moves: [earthquake, rockslide, heatwave, dazzlinggleam, hypervoice, makeitrain, surf, muddywater, bleakwindstorm, blizzard, eruption, waterspout, discharge, snarl, glacialance, astralbarrage, expandingforce], min_hits: 2 }
+  payoff: damage on both foes each turn, beats redirection and single Protect
+  plan: Pair spread attackers that don't hit each other (or an ally immune to Earthquake), Protect when the partner uses an ally-hitting move.
+  counters: [Wide Guard, bulky resists, Intimidate]

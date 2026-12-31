@@ -1,0 +1,270 @@
+|t:|1798239929
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798239929
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239930
+|move|p2b: Kingambit|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Pyroar|Heat Wave|p2a: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2a: Rillaboom|61/199
+|-damage|p2a: Rillaboom|61/199
+|split|p2
+|-damage|p2b: Kingambit|69/207
+|-damage|p2b: Kingambit|69/207
+|move|p2a: Rillaboom|High Horsepower|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|split|p2
+|-heal|p2a: Rillaboom|73/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|73/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|81/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|81/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239930
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798239931
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Floette|Moonblast|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p1b: Ampharos|Cotton Guard|p1b: Ampharos
+|-boost|p1b: Ampharos|def|3
+|
+|split|p2
+|-heal|p2b: Kingambit|93/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|93/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239931
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, M|187/187
+|switch|p2a: Luxray|Luxray, L50, M|187/187
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Floette|atk|1
+|-unboost|p1b: Ampharos|atk|1
+|turn|3
+|
+|t:|1798239932
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|debug|Success chance: 33%
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Floette|Moonblast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Luxray|Supercell Slam|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|102/181
+|-damage|p1a: Floette|102/181
+|split|p2
+|-damage|p2a: Luxray|169/187|[from] item: Life Orb
+|-damage|p2a: Luxray|169/187|[from] item: Life Orb
+|move|p1b: Ampharos|Thunderbolt|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|split|p1
+|-heal|p1a: Floette|113/181|[from] Grassy Terrain
+|-heal|p1a: Floette|113/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Luxray|180/187|[from] Grassy Terrain
+|-heal|p2a: Luxray|180/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|105/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|105/207|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239932
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1a: Floette|Moonblast|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|69/162
+|-damage|p2b: Pyroar|69/162
+|move|p2a: Luxray|Supercell Slam|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|38/181
+|-damage|p1a: Floette|38/181
+|split|p2
+|-damage|p2a: Luxray|162/187|[from] item: Life Orb
+|-damage|p2a: Luxray|162/187|[from] item: Life Orb
+|move|p1b: Ampharos|Thunderbolt|p2a: Luxray
+|-resisted|p2a: Luxray
+|split|p2
+|-damage|p2a: Luxray|106/187
+|-damage|p2a: Luxray|106/187
+|
+|split|p2
+|-heal|p2b: Pyroar|79/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|79/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|49/181|[from] Grassy Terrain
+|-heal|p1a: Floette|49/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Luxray|117/187|[from] Grassy Terrain
+|-heal|p2a: Luxray|117/187|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798239933
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|105/207
+|switch|p2a: Kingambit|Kingambit, L50, F|105/207
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2b: Pyroar|Fire Blast|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|move|p1b: Ampharos|Thunderbolt|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|split|p1
+|-heal|p1a: Floette|60/181|[from] Grassy Terrain
+|-heal|p1a: Floette|60/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|117/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|117/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239933
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|117/187
+|switch|p2b: Luxray|Luxray, L50, M|117/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Floette|atk|1
+|-unboost|p1b: Ampharos|atk|1
+|turn|6
+|
+|t:|1798239934
+|move|p1a: Floette|Moonblast|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|move|p2a: Kingambit|Iron Head|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p1b: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|5/207
+|-damage|p2a: Kingambit|5/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239935
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1b: Ampharos|Thunderbolt|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239937
+|move|p2a: Kingambit|Sucker Punch|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|164/197
+|-damage|p1b: Ampharos|164/197
+|move|p1b: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|faint|p2a: Kingambit
+|
+|win|p1

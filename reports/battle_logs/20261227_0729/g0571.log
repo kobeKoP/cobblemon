@@ -1,0 +1,136 @@
+|t:|1798353915
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353915
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|1
+|
+|t:|1798353917
+|move|p1b: Gliscor|Protect|p1b: Gliscor
+|-singleturn|p1b: Gliscor|Protect
+|move|p2a: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|113/156
+|-damage|p1a: Sneasler|113/156
+|cant|p1a: Sneasler|flinch
+|move|p2b: Avalugg|Mountain Gale|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798353917
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, F|150/150
+|switch|p1a: Houndoom|Houndoom, L50, F|150/150
+|turn|2
+|
+|t:|1798353919
+|detailschange|p1a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p1a: Houndoom|Houndoom|Houndoominite
+|move|p1a: Houndoom|Dark Pulse|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|43/202
+|-damage|p2b: Avalugg|43/202
+|move|p2a: Sneasler|Close Combat|p1a: Houndoom
+|-supereffective|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|0 fnt
+|-damage|p1a: Houndoom|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Houndoom
+|detailschange|p1: Houndoom|Houndoom, L50, F|[silent]
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Gliscor|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Avalugg|Mountain Gale|p1b: Gliscor
+|-supereffective|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|0 fnt
+|-damage|p1b: Gliscor|0 fnt
+|faint|p1b: Gliscor
+|
+|upkeep
+|
+|t:|1798353920
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|3
+|
+|t:|1798353920
+|move|p2a: Ampharos|Thunderbolt|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|17/157
+|-damage|p1a: Toxapex|17/157
+|move|p1a: Toxapex|Toxic|p2a: Ampharos
+|-status|p2a: Ampharos|tox
+|move|p2b: Avalugg|Mountain Gale|p1a: Toxapex
+|-resisted|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

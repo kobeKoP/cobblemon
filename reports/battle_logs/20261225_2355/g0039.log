@@ -1,0 +1,173 @@
+|t:|1798239380
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, F|
+|teampreview|4
+|
+|t:|1798239380
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798239381
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|134/160
+|-damage|p2b: Armarouge|134/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2a: Basculegion|Aqua Jet|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|68/156
+|-damage|p1a: Sneasler|68/156
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|cant|p2b: Armarouge|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239382
+|move|p2a: Basculegion|Aqua Jet|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Kingambit
+|
+|upkeep
+|
+|t:|1798239382
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239383
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1a: Stunfisk|Protect|p1a: Stunfisk
+|-singleturn|p1a: Stunfisk|Protect
+|move|p1b: Pyroar|Dark Pulse|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|99/162
+|-damage|p2b: Pyroar|99/162
+|move|p2a: Basculegion|Wave Crash|p1a: Stunfisk
+|-activate|p1a: Stunfisk|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798239384
+|move|p1b: Pyroar|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|40/196
+|-damage|p2a: Basculegion|40/196
+|move|p2b: Pyroar|Hyper Voice|p1b: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Stunfisk|161/216
+|-damage|p1a: Stunfisk|161/216
+|split|p1
+|-damage|p1b: Pyroar|77/162
+|-damage|p1b: Pyroar|77/162
+|move|p2a: Basculegion|Wave Crash|p1a: Stunfisk
+|-supereffective|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|-status|p2a: Basculegion|par|[from] ability: Static|[of] p1a: Stunfisk
+|faint|p1a: Stunfisk
+|split|p2
+|-damage|p2a: Basculegion|0 fnt|[from] Recoil
+|-damage|p2a: Basculegion|0 fnt|[from] Recoil
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798239384
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|134/160
+|switch|p2a: Armarouge|Armarouge, L50, M|134/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239384
+|move|p1b: Pyroar|Dark Pulse|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|22/160
+|-damage|p2a: Armarouge|22/160
+|move|p2b: Pyroar|Hyper Voice|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|win|p2

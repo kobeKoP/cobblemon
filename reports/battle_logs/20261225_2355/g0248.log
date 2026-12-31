@@ -1,0 +1,230 @@
+|t:|1798239700
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798239701
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Kingambit|atk|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239702
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Dire Claw|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|104/171
+|-damage|p1a: Salamence|104/171
+|move|p1a: Salamence|Draco Meteor|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|17/156
+|-damage|p2a: Sneasler|17/156
+|-unboost|p1a: Salamence|spa|2
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798239702
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798239703
+|move|p2a: Sneasler|Dire Claw|p1a: Salamence
+|-crit|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|8/171
+|-damage|p1a: Salamence|8/171
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|149/207
+|-damage|p2b: Kingambit|149/207
+|faint|p2a: Sneasler
+|move|p1b: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|split|p1
+|-damage|p1b: Basculegion|147/196|[from] Recoil
+|-damage|p1b: Basculegion|147/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|128/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|128/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239703
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|turn|3
+|
+|t:|1798239704
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Furfrou|Snarl|p1b: Basculegion|[spread] p1a
+|-activate|p1b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p2a: Floette|Calm Mind|p2a: Floette
+|-boost|p2a: Floette|spa|1
+|-boost|p2a: Floette|spd|1
+|
+|upkeep
+|
+|t:|1798239704
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798239705
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1a: Pyroar|Hyper Voice|p2a: Floette|[spread] 
+|-activate|p2a: Floette|move: Protect
+|-activate|p2b: Furfrou|move: Protect
+|move|p1b: Basculegion|Wave Crash|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|
+|upkeep
+|turn|5
+|
+|t:|1798239706
+|move|p2a: Floette|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Floette
+|move|p1a: Pyroar|Hyper Voice|p2a: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|153/181
+|-damage|p2a: Floette|153/181
+|split|p2
+|-damage|p2b: Furfrou|119/182
+|-damage|p2b: Furfrou|119/182
+|move|p1b: Basculegion|Wave Crash|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|split|p1
+|-damage|p1b: Basculegion|89/196|[from] Recoil
+|-damage|p1b: Basculegion|89/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|70/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|70/196|[from] item: Life Orb
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239708
+|move|p1a: Pyroar|Hyper Voice|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|119/181
+|-damage|p2a: Floette|119/181
+|move|p1b: Basculegion|Wave Crash|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|split|p1
+|-damage|p1b: Basculegion|31/196|[from] Recoil
+|-damage|p1b: Basculegion|31/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|12/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|12/196|[from] item: Life Orb
+|
+|win|p1

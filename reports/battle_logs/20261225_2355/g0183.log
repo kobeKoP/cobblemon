@@ -1,0 +1,199 @@
+|t:|1798239601
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Absol, L50, F|
+|poke|p1|Lopunny, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798239601
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798239602
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p2a: Sneasler|Close Combat|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|5/167
+|-damage|p1b: Raichu|5/167
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1a: Basculegion|Last Respects|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798239603
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p2b: Basculegion|Last Respects|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239603
+|split|p1
+|switch|p1a: Skarmory|Skarmory, L50, F|171/171
+|switch|p1a: Skarmory|Skarmory, L50, F|171/171
+|turn|3
+|
+|t:|1798239604
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Basculegion|Aqua Jet|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|split|p2
+|-damage|p2b: Basculegion|158/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|158/196|[from] item: Life Orb
+|move|p1a: Skarmory|Tailwind|p1a: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|upkeep
+|
+|t:|1798239604
+|split|p1
+|switch|p1b: Absol|Absol, L50, F|140/140
+|switch|p1b: Absol|Absol, L50, F|140/140
+|turn|4
+|
+|t:|1798239605
+|move|p2b: Basculegion|Aqua Jet|p1b: Absol
+|split|p1
+|-damage|p1b: Absol|36/140
+|-damage|p1b: Absol|36/140
+|split|p2
+|-damage|p2b: Basculegion|139/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|139/196|[from] item: Life Orb
+|move|p1b: Absol|Psycho Cut|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p1a: Skarmory|Brave Bird|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|61/196
+|-damage|p2b: Basculegion|61/196
+|split|p1
+|-damage|p1a: Skarmory|145/171|[from] Recoil
+|-damage|p1a: Skarmory|145/171|[from] Recoil
+|
+|upkeep
+|
+|t:|1798239605
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|turn|5
+|
+|t:|1798239606
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|move|p2b: Basculegion|Aqua Jet|p1b: Absol
+|debug|Sunny Day water suppress
+|split|p1
+|-damage|p1b: Absol|0 fnt
+|-damage|p1b: Absol|0 fnt
+|faint|p1b: Absol
+|split|p2
+|-damage|p2b: Basculegion|42/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|42/196|[from] item: Life Orb
+|move|p1a: Skarmory|Roost|p1a: Skarmory
+|split|p1
+|-heal|p1a: Skarmory|171/171
+|-heal|p1a: Skarmory|171/171
+|-singleturn|p1a: Skarmory|move: Roost
+|move|p2a: Charizard|Heat Wave|p1a: Skarmory
+|debug|Sunny Day fire boost
+|-supereffective|p1a: Skarmory
+|-ability|p1a: Skarmory|Sturdy
+|split|p1
+|-damage|p1a: Skarmory|1/171
+|-damage|p1a: Skarmory|1/171
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239606
+|move|p2b: Basculegion|Aqua Jet|p1a: Skarmory
+|debug|Sunny Day water suppress
+|split|p1
+|-damage|p1a: Skarmory|0 fnt
+|-damage|p1a: Skarmory|0 fnt
+|split|p2
+|-damage|p2b: Basculegion|10/196|[from] item: Rocky Helmet|[of] p1a: Skarmory
+|-damage|p2b: Basculegion|10/196|[from] item: Rocky Helmet|[of] p1a: Skarmory
+|faint|p1a: Skarmory
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p2b: Basculegion
+|
+|win|p2

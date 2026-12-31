@@ -1,0 +1,308 @@
+|t:|1798353045
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798353045
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353047
+|move|p2a: Rillaboom|Fake Out|p1b: Armarouge
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|116/160
+|-damage|p1b: Armarouge|116/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|cant|p1b: Armarouge|flinch
+|move|p1a: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|61/207
+|-damage|p2b: Kingambit|61/207
+|split|p1
+|-damage|p1a: Basculegion|148/196|[from] Recoil
+|-damage|p1a: Basculegion|148/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|129/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|129/196|[from] item: Life Orb
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|split|p1
+|-heal|p1b: Armarouge|126/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|126/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|73/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|73/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353047
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|turn|2
+|
+|t:|1798353049
+|detailschange|p1a: Froslass|Froslass-Mega, L50, F
+|-mega|p1a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p1b: Armarouge|Armor Cannon|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Kingambit
+|move|p1a: Froslass|Blizzard|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Armarouge|136/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|136/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353049
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353050
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Froslass|Blizzard|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Ampharos
+|split|p2
+|-damage|p2a: Pyroar|119/162
+|-damage|p2a: Pyroar|119/162
+|split|p2
+|-damage|p2b: Ampharos|41/175
+|-damage|p2b: Ampharos|41/175
+|move|p2b: Ampharos|Agility|p2b: Ampharos
+|-boost|p2b: Ampharos|spe|2
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Pyroar|129/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|129/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|146/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|146/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|51/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|51/175|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353051
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2b: Ampharos|Thunderbolt|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|65/177
+|-damage|p1a: Froslass|65/177
+|move|p1a: Froslass|Aurora Veil|p1a: Froslass
+|-sidestart|p1: p1|move: Aurora Veil
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Pyroar|139/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|139/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|61/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|61/175|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Froslass|76/177|[from] Grassy Terrain
+|-heal|p1a: Froslass|76/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353051
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|turn|5
+|
+|t:|1798353053
+|move|p2a: Pyroar|Dark Pulse|p1a: Froslass
+|-supereffective|p1a: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Froslass|16/177
+|-damage|p1a: Froslass|16/177
+|move|p2b: Ampharos|Thunderbolt|p1a: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Froslass|0 fnt
+|-damage|p1a: Froslass|0 fnt
+|faint|p1a: Froslass
+|detailschange|p1: Froslass|Froslass, L50, F|[silent]
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|65/162
+|-damage|p2a: Pyroar|65/162
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Pyroar|75/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|75/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|71/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|71/175|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353055
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p2a: Pyroar|Dark Pulse|p1b: Garbodor
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Garbodor|163/187
+|-damage|p1b: Garbodor|163/187
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p1
+|-heal|p1b: Garbodor|187/187|[from] drain|[of] p2a: Pyroar
+|-heal|p1b: Garbodor|187/187|[from] drain|[of] p2a: Pyroar
+|faint|p2a: Pyroar
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353057
+|move|p2b: Ampharos|Thunderbolt|p1b: Garbodor
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Garbodor|132/187
+|-damage|p1b: Garbodor|132/187
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Ampharos|[miss]
+|-miss|p1b: Garbodor|p2b: Ampharos
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353057
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1b: Garbodor|Protect||[still]
+|-fail|p1b: Garbodor
+|
+|-sideend|p1: p1|move: Aurora Veil
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353058
+|move|p2b: Ampharos|Thunderbolt|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|44/187
+|-damage|p1b: Garbodor|44/187
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|5/175
+|-damage|p2b: Ampharos|5/175
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798353059
+|move|p2b: Ampharos|Thunderbolt|p1b: Garbodor
+|-crit|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|0 fnt
+|-damage|p1b: Garbodor|0 fnt
+|faint|p1b: Garbodor
+|
+|win|p2

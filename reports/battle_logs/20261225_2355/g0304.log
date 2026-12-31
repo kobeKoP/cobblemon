@@ -1,0 +1,183 @@
+|t:|1798239812
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798239812
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|turn|1
+|
+|t:|1798239813
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|69/162
+|-damage|p2b: Pyroar|69/162
+|split|p1
+|-damage|p1a: Rillaboom|168/199|[from] Recoil
+|-damage|p1a: Rillaboom|168/199|[from] Recoil
+|move|p2a: Indeedee|Psychic|p1a: Rillaboom
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Rillaboom|78/199
+|-damage|p1a: Rillaboom|78/199
+|
+|upkeep
+|turn|2
+|
+|t:|1798239814
+|move|p1a: Rillaboom|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p1a: Rillaboom
+|move|p2b: Pyroar|Fire Blast|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p2a: Indeedee|Psychic|p1a: Rillaboom
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798239814
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239815
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1b: Pyroar|Hyper Voice|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Indeedee|123/177
+|-damage|p2a: Indeedee|123/177
+|split|p2
+|-damage|p2b: Ampharos|114/175
+|-damage|p2b: Ampharos|114/175
+|move|p1a: Ampharos|Thunderbolt|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|21/177
+|-damage|p2a: Indeedee|21/177
+|move|p2a: Indeedee|Trick Room|p2a: Indeedee
+|-fieldstart|move: Trick Room|[of] p2a: Indeedee
+|
+|upkeep
+|turn|4
+|
+|t:|1798239815
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p2a: Indeedee|Follow Me|p2a: Indeedee
+|-singleturn|p2a: Indeedee|move: Follow Me
+|move|p2b: Ampharos|Thunderbolt|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|24/162
+|-damage|p1b: Pyroar|24/162
+|move|p1a: Ampharos|Dragon Pulse|p2a: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|faint|p2a: Indeedee
+|move|p1b: Pyroar|Hyper Voice|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|41/175
+|-damage|p2b: Ampharos|41/175
+|
+|upkeep
+|
+|t:|1798239815
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798239816
+|move|p2b: Ampharos|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|move|p2a: Basculegion|Wave Crash|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|188/196|[from] Recoil
+|-damage|p2a: Basculegion|188/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|169/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|169/196|[from] item: Life Orb
+|
+|win|p2

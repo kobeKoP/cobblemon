@@ -1,0 +1,366 @@
+|t:|1798240074
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798240074
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798240075
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Rillaboom|Fake Out|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|123/162
+|-damage|p1b: Pyroar|123/162
+|cant|p1b: Pyroar|flinch
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|split|p1
+|-heal|p1b: Pyroar|133/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|133/162|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240076
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|move|p2a: Rillaboom|Grassy Glide|p1a: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Raichu|35/167
+|-damage|p1a: Raichu|35/167
+|move|p2b: Kingambit|Sucker Punch|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|36/162
+|-damage|p1b: Pyroar|36/162
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|-crit|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Pyroar|46/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|46/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Raichu|45/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|45/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240076
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798240077
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Raichu|Fake Out|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|142/162
+|-damage|p2a: Pyroar|142/162
+|move|p1b: Pyroar|Fire Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|cant|p2a: Pyroar|flinch
+|
+|split|p1
+|-heal|p1b: Pyroar|56/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|56/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Pyroar|152/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|152/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Raichu|55/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|55/167|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798240078
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2b: Kingambit|Sucker Punch|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2a: Pyroar|Hyper Voice|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2a: Pyroar|162/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|162/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Raichu|65/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|65/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240078
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798240078
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|move|p1a: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Raichu
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p1b: Basculegion|Wave Crash|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|split|p1
+|-damage|p1b: Basculegion|131/196|[from] Recoil
+|-damage|p1b: Basculegion|131/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|112/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|112/196|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1a: Raichu|75/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|75/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Basculegion|124/196|[from] Grassy Terrain
+|-heal|p1b: Basculegion|124/196|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798240078
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798240079
+|move|p1b: Basculegion|Aqua Jet|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|split|p1
+|-damage|p1b: Basculegion|105/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|105/196|[from] item: Life Orb
+|move|p2b: Kingambit|Sucker Punch|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798240079
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240087
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p1b: Basculegion|Wave Crash|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240097
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Sucker Punch|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240103
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|105/157
+|-damage|p1a: Toxapex|105/157
+|
+|split|p1
+|-heal|p1a: Toxapex|114/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|114/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240108
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|65/157
+|-damage|p1a: Toxapex|65/157
+|
+|split|p1
+|-heal|p1a: Toxapex|74/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|74/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240111
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|17/157
+|-damage|p1a: Toxapex|17/157
+|
+|split|p1
+|-heal|p1a: Toxapex|26/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|26/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240113
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|
+|split|p1
+|-heal|p1a: Toxapex|35/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|35/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240115
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|
+|split|p1
+|-heal|p1a: Toxapex|44/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|44/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240118
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

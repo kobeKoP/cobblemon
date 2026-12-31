@@ -1,0 +1,273 @@
+|t:|1798353686
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Garbodor, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798353686
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, M|187/187
+|switch|p2b: Garbodor|Garbodor, L50, M|187/187
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353688
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|76/160
+|-damage|p1a: Armarouge|76/160
+|-status|p1a: Armarouge|slp
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|slp
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Armarouge|[miss]
+|-miss|p2b: Garbodor|p1a: Armarouge
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|85/187
+|-damage|p2b: Garbodor|85/187
+|split|p1
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|
+|upkeep
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353690
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|cant|p1a: Armarouge|slp
+|move|p2a: Sneasler|Close Combat|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Armarouge
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|
+|upkeep
+|
+|t:|1798353690
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Garbodor|atk|1
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353692
+|move|p2a: Sneasler|Close Combat|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|51/207
+|-damage|p1b: Kingambit|51/207
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|move|p1a: Luxray|Supercell Slam|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|0 fnt
+|-damage|p2b: Garbodor|0 fnt
+|split|p1
+|-damage|p1a: Luxray|156/187|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|-damage|p1a: Luxray|156/187|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|faint|p2b: Garbodor
+|split|p1
+|-damage|p1a: Luxray|138/187|[from] item: Life Orb
+|-damage|p1a: Luxray|138/187|[from] item: Life Orb
+|move|p1b: Kingambit|Iron Head|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798353692
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|turn|4
+|
+|t:|1798353694
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p2a: Froslass|Protect|p2a: Froslass
+|-singleturn|p2a: Froslass|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Alcremie
+|-resisted|p2b: Alcremie
+|split|p2
+|-damage|p2b: Alcremie|142/172
+|-damage|p2b: Alcremie|142/172
+|move|p1a: Luxray|Supercell Slam|p2a: Froslass
+|-activate|p2a: Froslass|move: Protect
+|split|p1
+|-damage|p1a: Luxray|45/187|[from] supercellslam
+|-damage|p1a: Luxray|45/187|[from] supercellslam
+|move|p2b: Alcremie|Dazzling Gleam|p1a: Luxray|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-crit|p1a: Luxray
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|split|p1
+|-damage|p1b: Kingambit|9/207
+|-damage|p1b: Kingambit|9/207
+|faint|p1a: Luxray
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798353694
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|turn|5
+|
+|t:|1798353695
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Froslass|Aurora Veil|p2a: Froslass
+|-sidestart|p2: p2|move: Aurora Veil
+|move|p1a: Ampharos|Thunderbolt|p2b: Alcremie
+|debug|Aurora Veil weaken
+|split|p2
+|-damage|p2b: Alcremie|78/172
+|-damage|p2b: Alcremie|78/172
+|-enditem|p2b: Alcremie|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Alcremie|121/172|[from] item: Sitrus Berry
+|-heal|p2b: Alcremie|121/172|[from] item: Sitrus Berry
+|move|p2b: Alcremie|Dazzling Gleam|p1a: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Ampharos
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Ampharos|97/175
+|-damage|p1a: Ampharos|97/175
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353696
+|move|p2a: Froslass|Blizzard|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|
+|win|p2

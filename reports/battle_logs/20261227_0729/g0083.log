@@ -1,0 +1,184 @@
+|t:|1798353072
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Absol, L50, M|
+|poke|p2|Golisopod, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353072
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353073
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|move|p1a: Rillaboom|Grassy Glide|p2a: Golisopod
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Golisopod|122/182
+|-damage|p2a: Golisopod|122/182
+|move|p2b: Pyroar|Fire Blast|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|51/162
+|-damage|p2b: Pyroar|51/162
+|
+|split|p2
+|-heal|p2b: Pyroar|61/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|61/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Golisopod|133/182|[from] Grassy Terrain
+|-heal|p2a: Golisopod|133/182|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353073
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798353075
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Floette|Moonblast|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|82/182
+|-damage|p2a: Golisopod|82/182
+|-activate|p2a: Golisopod|ability: Emergency Exit
+|
+|t:|1798353075
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|61/162
+|switch|p2a: Pyroar|Pyroar, L50, F|61/162
+|-ability|p2a: Pyroar|Unnerve
+|
+|split|p2
+|-heal|p2a: Pyroar|71/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|71/162|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353076
+|split|p2
+|switch|p2b: Golisopod|Golisopod-Mega, L50, M|82/182
+|switch|p2b: Golisopod|Golisopod-Mega, L50, M|82/182
+|move|p1b: Kingambit|Sucker Punch|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p1a: Floette|Dazzling Gleam|p2b: Golisopod
+|-resisted|p2b: Golisopod
+|-crit|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|12/182
+|-damage|p2b: Golisopod|12/182
+|
+|split|p2
+|-heal|p2b: Golisopod|23/182|[from] Grassy Terrain
+|-heal|p2b: Golisopod|23/182|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353077
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798353078
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|0 fnt
+|-damage|p2b: Golisopod|0 fnt
+|faint|p2b: Golisopod
+|detailschange|p2: Golisopod|Golisopod, L50, M|[silent]
+|move|p1a: Floette|Calm Mind|p1a: Floette
+|-boost|p1a: Floette|spa|1
+|-boost|p1a: Floette|spd|1
+|
+|upkeep
+|
+|t:|1798353078
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Floette|atk|1
+|-unboost|p1b: Kingambit|atk|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|turn|5
+|
+|t:|1798353080
+|move|p1b: Kingambit|Sucker Punch|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Floette|Moonblast|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|
+|win|p1

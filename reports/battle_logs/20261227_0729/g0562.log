@@ -1,0 +1,293 @@
+|t:|1798353901
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Glalie, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798353901
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353904
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|135/156
+|-damage|p2a: Sneasler|135/156
+|cant|p2a: Sneasler|flinch
+|
+|split|p2
+|-heal|p2a: Sneasler|144/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|144/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353905
+|move|p1b: Raichu|Zap Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|2/156
+|-damage|p2a: Sneasler|2/156
+|-status|p2a: Sneasler|par
+|move|p2b: Lycanroc|Stone Edge|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353905
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|
+|t:|1798353907
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Armarouge|Psychic|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|move|p1b: Raichu|Focus Blast|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|move|p2a: Toxapex|Infestation|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|upkeep
+|
+|t:|1798353907
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|
+|t:|1798353910
+|move|p1a: Rillaboom|Grassy Glide|p2b: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p2b: Lycanroc
+|-enditem|p2b: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2b: Lycanroc|1/160
+|-damage|p2b: Lycanroc|1/160
+|move|p1b: Raichu|Zap Cannon|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|1/157
+|-damage|p2a: Toxapex|1/157
+|-status|p2a: Toxapex|par
+|move|p2b: Lycanroc|Rock Slide|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|150/199
+|-damage|p1a: Rillaboom|150/199
+|split|p1
+|-damage|p1b: Raichu|98/167
+|-damage|p1b: Raichu|98/167
+|move|p2a: Toxapex|Toxic|p1a: Rillaboom
+|-status|p1a: Rillaboom|tox
+|
+|split|p1
+|-heal|p1b: Raichu|108/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|108/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lycanroc|11/160|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|162/199 tox|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|162/199 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|10/157 par|[from] Grassy Terrain
+|-heal|p2a: Toxapex|10/157 par|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|19/157 par|[from] item: Leftovers
+|-heal|p2a: Toxapex|19/157 par|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Rillaboom|150/199 tox|[from] psn
+|-damage|p1a: Rillaboom|150/199 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798353911
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|move|p1b: Raichu|Focus Blast|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Raichu|118/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|118/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lycanroc|21/160|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|21/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|162/199 tox|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|162/199 tox|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Rillaboom|138/199 tox|[from] psn
+|-damage|p1a: Rillaboom|138/199 tox|[from] psn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353911
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|turn|6
+|
+|t:|1798353913
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p1b: Raichu|Focus Blast|p2b: Lycanroc
+|-supereffective|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|faint|p2b: Lycanroc
+|move|p2a: Houndoom|Heat Wave|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Raichu|27/167
+|-damage|p1b: Raichu|27/167
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798353913
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353914
+|move|p1b: Raichu|Focus Blast|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|4/150
+|-damage|p2a: Houndoom|4/150
+|move|p2a: Houndoom|Heat Wave|p1a: Furfrou|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-crit|p1a: Furfrou
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|68/182
+|-damage|p1a: Furfrou|68/182
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Furfrou|Charm|p2a: Houndoom
+|-unboost|p2a: Houndoom|atk|2
+|
+|split|p1
+|-heal|p1a: Furfrou|79/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|79/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353914
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2a: Houndoom|Dark Pulse|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|90/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|90/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353915
+|move|p1a: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Furfrou
+|move|p2a: Houndoom|Heat Wave|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

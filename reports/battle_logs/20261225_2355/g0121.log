@@ -1,0 +1,407 @@
+|t:|1798239494
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Garbodor, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798239494
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798239496
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p2a: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|134/156
+|-damage|p1a: Sneasler|134/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Armarouge|Psychic|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798239497
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Raichu|Zap Cannon|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|18/160
+|-damage|p1b: Armarouge|18/160
+|-status|p1b: Armarouge|par
+|move|p2b: Basculegion|Wave Crash|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|split|p2
+|-damage|p2b: Basculegion|190/196|[from] Recoil
+|-damage|p2b: Basculegion|190/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|171/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|171/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239497
+|split|p1
+|switch|p1b: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p1b: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Tyranitar
+|turn|3
+|
+|t:|1798239498
+|detailschange|p1b: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p1b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Raichu|Focus Blast|p1b: Tyranitar
+|-supereffective|p1b: Tyranitar
+|split|p1
+|-damage|p1b: Tyranitar|29/193
+|-damage|p1b: Tyranitar|29/193
+|move|p1a: Sneasler|Close Combat|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Tyranitar|Knock Off|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|-crit|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|-enditem|p2b: Basculegion|Life Orb|[from] move: Knock Off|[of] p1b: Tyranitar
+|faint|p2b: Basculegion
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Sneasler|125/156|[from] Sandstorm
+|-damage|p1a: Sneasler|125/156|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798239498
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, M|187/187
+|switch|p2b: Garbodor|Garbodor, L50, M|187/187
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239499
+|move|p1a: Sneasler|Dire Claw|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|76/160
+|-damage|p2a: Armarouge|76/160
+|-status|p2a: Armarouge|psn
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p2a: Armarouge|Armor Cannon|p1b: Tyranitar
+|-resisted|p1b: Tyranitar
+|split|p1
+|-damage|p1b: Tyranitar|0 fnt
+|-damage|p1b: Tyranitar|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, F|[silent]
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Sneasler
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|71/156
+|-damage|p1a: Sneasler|71/156
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Sneasler|62/156|[from] Sandstorm
+|-damage|p1a: Sneasler|62/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|66/160 psn|[from] Sandstorm
+|-damage|p2a: Armarouge|66/160 psn|[from] Sandstorm
+|split|p2
+|-damage|p2b: Garbodor|176/187|[from] Sandstorm
+|-damage|p2b: Garbodor|176/187|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|46/160 psn|[from] psn
+|-damage|p2a: Armarouge|46/160 psn|[from] psn
+|upkeep
+|
+|t:|1798239499
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239501
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Furfrou|Snarl|p2b: Garbodor|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Garbodor|168/187
+|-damage|p2b: Garbodor|168/187
+|-unboost|p2b: Garbodor|spa|1
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Sneasler|53/156|[from] Sandstorm
+|-damage|p1a: Sneasler|53/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|36/160 psn|[from] Sandstorm
+|-damage|p2a: Armarouge|36/160 psn|[from] Sandstorm
+|split|p1
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|split|p2
+|-damage|p2b: Garbodor|157/187|[from] Sandstorm
+|-damage|p2b: Garbodor|157/187|[from] Sandstorm
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Armarouge|16/160 psn|[from] psn
+|-damage|p2a: Armarouge|16/160 psn|[from] psn
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239502
+|move|p2a: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Armarouge
+|move|p1a: Sneasler|Close Combat|p2b: Garbodor
+|-resisted|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|90/187
+|-damage|p2b: Garbodor|90/187
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|split|p1
+|-damage|p1a: Sneasler|27/156|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|-damage|p1a: Sneasler|27/156|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|move|p1b: Furfrou|Snarl|p2b: Garbodor|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Garbodor|82/187
+|-damage|p2b: Garbodor|82/187
+|-unboost|p2b: Garbodor|spa|1
+|faint|p2a: Armarouge
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Sneasler
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sneasler
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|-damage|p1b: Furfrou|171/182|[from] Sandstorm
+|split|p2
+|-damage|p2b: Garbodor|71/187|[from] Sandstorm
+|-damage|p2b: Garbodor|71/187|[from] Sandstorm
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239507
+|move|p1b: Furfrou|Thunder Wave|p2b: Garbodor
+|-status|p2b: Garbodor|par
+|cant|p2b: Garbodor|par
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239512
+|move|p1b: Furfrou|Charm|p2b: Garbodor
+|-unboost|p2b: Garbodor|atk|2
+|move|p2b: Garbodor|Toxic|p1b: Furfrou
+|-status|p1b: Furfrou|tox
+|
+|split|p1
+|-damage|p1b: Furfrou|171/182 tox|[from] psn
+|-damage|p1b: Furfrou|171/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239516
+|move|p1b: Furfrou|Snarl|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|58/187 par
+|-damage|p2b: Garbodor|58/187 par
+|-unboost|p2b: Garbodor|spa|1
+|cant|p2b: Garbodor|par
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182 tox|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182 tox|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|160/182 tox|[from] psn
+|-damage|p1b: Furfrou|160/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239519
+|move|p1b: Furfrou|Snarl|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|47/187 par
+|-damage|p2b: Garbodor|47/187 par
+|-unboost|p2b: Garbodor|spa|1
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Drain Punch|p1b: Furfrou
+|-supereffective|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|136/182 tox
+|-damage|p1b: Furfrou|136/182 tox
+|split|p2
+|-heal|p2b: Garbodor|59/187 par|[from] drain|[of] p1b: Furfrou
+|-heal|p2b: Garbodor|59/187 par|[from] drain|[of] p1b: Furfrou
+|
+|split|p1
+|-heal|p1b: Furfrou|147/182 tox|[from] item: Leftovers
+|-heal|p1b: Furfrou|147/182 tox|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|114/182 tox|[from] psn
+|-damage|p1b: Furfrou|114/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239522
+|move|p1b: Furfrou|Snarl|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|46/187 par
+|-damage|p2b: Garbodor|46/187 par
+|-unboost|p2b: Garbodor|spa|1
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Drain Punch|p1b: Furfrou
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p1b: Furfrou
+|-crit|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|44/182 tox
+|-damage|p1b: Furfrou|44/182 tox
+|split|p2
+|-heal|p2b: Garbodor|81/187 par|[from] drain|[of] p1b: Furfrou
+|-heal|p2b: Garbodor|81/187 par|[from] drain|[of] p1b: Furfrou
+|
+|split|p1
+|-heal|p1b: Furfrou|55/182 tox|[from] item: Leftovers
+|-heal|p1b: Furfrou|55/182 tox|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|11/182 tox|[from] psn
+|-damage|p1b: Furfrou|11/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239523
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|cant|p2b: Garbodor|par
+|
+|split|p1
+|-heal|p1b: Furfrou|22/182 tox|[from] item: Leftovers
+|-heal|p1b: Furfrou|22/182 tox|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Furfrou|0 fnt|[from] psn
+|-damage|p1b: Furfrou|0 fnt|[from] psn
+|faint|p1b: Furfrou
+|
+|win|p2

@@ -1,0 +1,259 @@
+|t:|1798353567
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Glalie, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798353567
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353569
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1a: Rillaboom|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|112/156
+|-damage|p2a: Sneasler|112/156
+|cant|p2a: Sneasler|flinch
+|move|p1b: Rampardos|Rock Slide|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|
+|split|p2
+|-heal|p2a: Sneasler|121/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|121/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353571
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Rillaboom|159/199|[from] Recoil
+|-damage|p1a: Rillaboom|159/199|[from] Recoil
+|
+|split|p1
+|-heal|p1a: Rillaboom|171/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|171/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353571
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|turn|3
+|
+|t:|1798353572
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p2a: Stunfisk|Earth Power|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|82/216
+|-damage|p1b: Stunfisk|82/216
+|-enditem|p1b: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Stunfisk|136/216|[from] item: Sitrus Berry
+|-heal|p1b: Stunfisk|136/216|[from] item: Sitrus Berry
+|
+|split|p1
+|-heal|p1b: Stunfisk|149/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|149/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353572
+|split|p1
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|switch|p1a: Alakazam|Alakazam, L50, F|143/143
+|turn|4
+|
+|t:|1798353575
+|detailschange|p1a: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1a: Alakazam|Alakazam|Alakazite
+|-ability|p1a: Alakazam|Static|Trace|[from] ability: Trace|[of] p2a: Stunfisk
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Alakazam|Psychic|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|102/216
+|-damage|p2a: Stunfisk|102/216
+|-enditem|p2a: Stunfisk|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Stunfisk|156/216|[from] item: Sitrus Berry
+|-heal|p2a: Stunfisk|156/216|[from] item: Sitrus Berry
+|move|p2a: Stunfisk|Earth Power|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|9/216
+|-damage|p1b: Stunfisk|9/216
+|move|p1b: Stunfisk|Earth Power|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2a: Stunfisk|169/216|[from] Grassy Terrain
+|-heal|p2a: Stunfisk|169/216|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|22/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|22/216|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353576
+|move|p1b: Stunfisk|Protect|p1b: Stunfisk
+|-singleturn|p1b: Stunfisk|Protect
+|move|p1a: Alakazam|Psyshock|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|55/216
+|-damage|p2a: Stunfisk|55/216
+|move|p2b: Armarouge|Psychic|p1b: Stunfisk
+|-activate|p1b: Stunfisk|move: Protect
+|move|p2a: Stunfisk|Earth Power|p1a: Alakazam
+|split|p1
+|-damage|p1a: Alakazam|71/143
+|-damage|p1a: Alakazam|71/143
+|
+|split|p1
+|-heal|p1a: Alakazam|79/143|[from] Grassy Terrain
+|-heal|p1a: Alakazam|79/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|35/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|35/216|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Stunfisk|68/216|[from] Grassy Terrain
+|-heal|p2a: Stunfisk|68/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353578
+|move|p2a: Stunfisk|Protect|p2a: Stunfisk
+|-singleturn|p2a: Stunfisk|Protect
+|move|p1a: Alakazam|Psychic|p2a: Stunfisk
+|-activate|p2a: Stunfisk|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|0 fnt
+|-damage|p1b: Stunfisk|0 fnt
+|faint|p1b: Stunfisk
+|
+|upkeep
+|
+|t:|1798353578
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|turn|7
+|
+|t:|1798353579
+|move|p2a: Stunfisk|Protect|p2a: Stunfisk
+|debug|Success chance: 33%
+|-singleturn|p2a: Stunfisk|Protect
+|move|p1a: Alakazam|Psyshock|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|81/160
+|-damage|p2b: Armarouge|81/160
+|move|p2b: Armarouge|Armor Cannon|p1a: Alakazam
+|split|p1
+|-damage|p1a: Alakazam|0 fnt
+|-damage|p1a: Alakazam|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p1b: Rampardos|Rock Slide|p2b: Armarouge|[spread] p2b
+|-activate|p2a: Stunfisk|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|upkeep
+|
+|t:|1798353579
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353580
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Sheer Force|Trace|[from] ability: Trace|[of] p1b: Rampardos
+|move|p2b: Alakazam|Psychic|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|
+|win|p2

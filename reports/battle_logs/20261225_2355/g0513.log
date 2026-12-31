@@ -1,0 +1,168 @@
+|t:|1798275285
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798275285
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Stunfisk|atk|1
+|-unboost|p2b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798275286
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1a: Rampardos|Rock Slide|p2b: Lycanroc|[spread] p2a
+|-activate|p2b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|150/216
+|-damage|p2a: Stunfisk|150/216
+|move|p2a: Stunfisk|Earth Power|p1a: Rampardos
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|
+|upkeep
+|
+|t:|1798275286
+|split|p1
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|2
+|
+|t:|1798275287
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|move|p2b: Lycanroc|Stone Edge|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|move|p1a: Avalugg|Mountain Gale|p2a: Stunfisk|[miss]
+|-miss|p1a: Avalugg|p2a: Stunfisk
+|move|p2a: Stunfisk|Earth Power|p1a: Avalugg
+|-supereffective|p1a: Avalugg
+|-ability|p1a: Avalugg|Sturdy
+|split|p1
+|-damage|p1a: Avalugg|1/202
+|-damage|p1a: Avalugg|1/202
+|
+|upkeep
+|turn|3
+|
+|t:|1798275289
+|move|p1a: Avalugg|Protect|p1a: Avalugg
+|-singleturn|p1a: Avalugg|Protect
+|move|p1b: Salamence|Draco Meteor|p2b: Lycanroc
+|-enditem|p2b: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2b: Lycanroc|1/160
+|-damage|p2b: Lycanroc|1/160
+|-unboost|p1b: Salamence|spa|2
+|move|p2b: Lycanroc|Stone Edge|p1b: Salamence
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p1b: Salamence
+|-crit|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p2a: Stunfisk|Earth Power|p1a: Avalugg
+|-activate|p1a: Avalugg|move: Protect
+|
+|upkeep
+|
+|t:|1798275289
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|4
+|
+|t:|1798275290
+|move|p1b: Kingambit|Sucker Punch|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|faint|p2b: Lycanroc
+|move|p1a: Avalugg|Mountain Gale|p2a: Stunfisk|[miss]
+|-miss|p1a: Avalugg|p2a: Stunfisk
+|move|p2a: Stunfisk|Thunderbolt|p1a: Avalugg
+|split|p1
+|-damage|p1a: Avalugg|0 fnt
+|-damage|p1a: Avalugg|0 fnt
+|faint|p1a: Avalugg
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798275290
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|switch|p2b: Houndoom|Houndoom, L50, F|150/150
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798275290
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p2b: Houndoom|Heat Wave|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|
+|win|p2

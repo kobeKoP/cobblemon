@@ -1,0 +1,236 @@
+|t:|1798239579
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Hippowdon, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798239579
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798239580
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|11/156
+|-damage|p1a: Sneasler|11/156
+|-status|p1a: Sneasler|par
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|192/196|[from] Recoil
+|-damage|p2a: Basculegion|192/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|173/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|173/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239580
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|2
+|
+|t:|1798239582
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Lopunny|Fake Out|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|-enditem|p1b: Houndoom|Focus Sash
+|split|p1
+|-damage|p1b: Houndoom|1/151
+|-damage|p1b: Houndoom|1/151
+|split|p2
+|-damage|p2a: Basculegion|154/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|154/196|[from] item: Life Orb
+|move|p1b: Houndoom|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798239582
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|turn|3
+|
+|t:|1798239583
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|-singleturn|p1b: Houndoom|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p2b: Raichu|Focus Blast|p1a: Lopunny
+|-supereffective|p1a: Lopunny
+|-crit|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|13/153
+|-damage|p1a: Lopunny|13/153
+|move|p1a: Lopunny|U-turn|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|135/167
+|-damage|p2b: Raichu|135/167
+|
+|t:|1798239583
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189|[from] U-turn
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189|[from] U-turn
+|
+|upkeep
+|turn|4
+|
+|t:|1798239584
+|move|p2b: Raichu|Focus Blast|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|move|p1a: Sylveon|Hyper Beam|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-mustrecharge|p1a: Sylveon
+|faint|p2a: Kingambit
+|
+|upkeep
+|
+|t:|1798239584
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|13/153
+|switch|p1b: Lopunny|Lopunny, L50, F|13/153
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798239585
+|move|p1b: Lopunny|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|105/167
+|-damage|p2b: Raichu|105/167
+|cant|p2b: Raichu|flinch
+|cant|p1a: Sylveon|recharge
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Sylveon|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sylveon|156/189
+|-damage|p1a: Sylveon|156/189
+|split|p1
+|-damage|p1b: Lopunny|0 fnt
+|-damage|p1b: Lopunny|0 fnt
+|faint|p1b: Lopunny
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239590
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Sylveon|Hyper Voice|p2a: Alcremie|[spread] p2a
+|-activate|p2b: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Alcremie|100/172
+|-damage|p2a: Alcremie|100/172
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|111/189
+|-damage|p1a: Sylveon|111/189
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239592
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|20/189
+|-damage|p1a: Sylveon|20/189
+|-status|p1a: Sylveon|par
+|move|p1a: Sylveon|Hyper Voice|p2b: Raichu|[spread] p2b
+|-activate|p2a: Alcremie|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239593
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|
+|win|p2

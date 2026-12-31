@@ -1,0 +1,273 @@
+|t:|1798353626
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353626
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798353628
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Indeedee|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Kingambit|Iron Head|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|105/162
+|-damage|p1a: Pyroar|105/162
+|
+|upkeep
+|turn|2
+|
+|t:|1798353629
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Pyroar|Fire Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Sneasler|Close Combat|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Indeedee|Psychic|p2a: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|upkeep
+|
+|t:|1798353630
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2a: Luxray|Luxray, L50, F|187/187
+|switch|p2a: Luxray|Luxray, L50, F|187/187
+|-ability|p2a: Luxray|Intimidate|boost
+|-unboost|p1a: Hatterene|atk|1
+|-unboost|p1b: Indeedee|atk|1
+|turn|3
+|
+|t:|1798353631
+|move|p2a: Luxray|Supercell Slam|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|73/164
+|-damage|p1a: Hatterene|73/164
+|split|p2
+|-damage|p2a: Luxray|169/187|[from] item: Life Orb
+|-damage|p2a: Luxray|169/187|[from] item: Life Orb
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|7/177
+|-damage|p1b: Indeedee|7/177
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|move|p1a: Hatterene|Expanding Force|p2a: Luxray|[spread] p2a
+|-immune|p2b: Kingambit
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Luxray|0 fnt
+|-damage|p2a: Luxray|0 fnt
+|faint|p2a: Luxray
+|split|p1
+|-damage|p1a: Hatterene|57/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|57/164|[from] item: Life Orb
+|move|p1b: Indeedee|Trick Room|p1b: Indeedee
+|-fieldstart|move: Trick Room|[of] p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798353631
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353633
+|move|p1b: Indeedee|Follow Me|p1b: Indeedee
+|-singleturn|p1b: Indeedee|move: Follow Me
+|move|p1a: Hatterene|Expanding Force|p2b: Kingambit|[spread] p2a
+|-immune|p2b: Kingambit
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|split|p1
+|-damage|p1a: Hatterene|41/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|41/164|[from] item: Life Orb
+|move|p2b: Kingambit|Iron Head|p1b: Indeedee
+|debug|Follow Me redirected target of move
+|-crit|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|debug|move failed because it did nothing
+|split|p2
+|-damage|p2b: Kingambit|139/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|139/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798353633
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353635
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Hatterene|Dazzling Gleam|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p1b: Lycanroc|Iron Tail|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353638
+|move|p2b: Kingambit|Sucker Punch|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|0 fnt
+|-damage|p1a: Hatterene|0 fnt
+|faint|p1a: Hatterene
+|move|p1b: Lycanroc|Stone Edge|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|107/207
+|-damage|p2b: Kingambit|107/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353639
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2b: Kingambit|Iron Head|p1b: Lycanroc
+|-activate|p1b: Lycanroc|move: Protect
+|
+|-fieldend|move: Trick Room
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353640
+|move|p1b: Lycanroc|Stone Edge|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|72/207
+|-damage|p2b: Kingambit|72/207
+|move|p2b: Kingambit|Iron Head|p1b: Lycanroc
+|-supereffective|p1b: Lycanroc
+|-enditem|p1b: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1b: Lycanroc|1/160
+|-damage|p1b: Lycanroc|1/160
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353640
+|move|p2b: Kingambit|Sucker Punch|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|win|p2

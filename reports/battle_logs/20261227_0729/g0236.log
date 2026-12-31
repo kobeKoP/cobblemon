@@ -1,0 +1,236 @@
+|t:|1798353323
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798353323
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|turn|1
+|
+|t:|1798353325
+|move|p2a: Sneasler|Fake Out|p1b: Avalugg
+|-resisted|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|194/202
+|-damage|p1b: Avalugg|194/202
+|move|p1a: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Basculegion|145/196|[from] Recoil
+|-damage|p1a: Basculegion|145/196|[from] Recoil
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|14/202
+|-damage|p1b: Avalugg|14/202
+|cant|p1b: Avalugg|flinch
+|
+|upkeep
+|
+|t:|1798353325
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798353327
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Dragonite|Dragon Pulse|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|79/175
+|-damage|p1a: Ampharos|79/175
+|-status|p2b: Kingambit|par|[from] ability: Static|[of] p1a: Ampharos
+|
+|upkeep
+|
+|t:|1798353327
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353328
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|74/182
+|-damage|p2b: Furfrou|74/182
+|move|p2a: Dragonite|Dragon Pulse|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|85/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|85/182|[from] item: Leftovers
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353330
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|debug|Success chance: 33%
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|move|p2a: Dragonite|Dragon Pulse|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|27/162
+|-damage|p1b: Pyroar|27/162
+|
+|split|p2
+|-heal|p2b: Furfrou|96/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|96/182|[from] item: Leftovers
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353332
+|move|p1b: Pyroar|Fire Blast|p2b: Furfrou|[miss]
+|-miss|p1b: Pyroar|p2b: Furfrou
+|move|p2b: Furfrou|Thunder Wave|p1b: Pyroar
+|-status|p1b: Pyroar|par
+|move|p2a: Dragonite|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Furfrou|107/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|107/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353332
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|145/196
+|switch|p1a: Basculegion|Basculegion, L50, M|145/196
+|turn|6
+|
+|t:|1798353333
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p2a: Dragonite|Heat Wave|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Basculegion|113/196
+|-damage|p1a: Basculegion|113/196
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Pyroar
+|move|p1a: Basculegion|Wave Crash|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|118/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|118/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353334
+|move|p2b: Furfrou|Snarl|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|73/196
+|-damage|p1a: Basculegion|73/196
+|-unboost|p1a: Basculegion|spa|1
+|move|p2a: Dragonite|Dragon Pulse|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|win|p2

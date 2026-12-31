@@ -1,0 +1,258 @@
+|t:|1798275623
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Pelipper, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798275623
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798275627
+|split|p2
+|switch|p2b: Pelipper|Pelipper, L50, M|135/135
+|switch|p2b: Pelipper|Pelipper, L50, M|135/135
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Pelipper
+|detailschange|p1b: Salamence|Salamence-Mega, L50, M
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|RainDance|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798275629
+|move|p2b: Pelipper|Wide Guard|p2b: Pelipper
+|-singleturn|p2b: Pelipper|Wide Guard
+|move|p1b: Salamence|Hyper Voice|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Wide Guard
+|-activate|p2b: Pelipper|move: Wide Guard
+|move|p2a: Sneasler|Close Combat|p1a: Rampardos
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Rampardos
+|
+|-weather|RainDance|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275629
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|3
+|
+|t:|1798275632
+|move|p2b: Pelipper|Wide Guard|p2b: Pelipper
+|-singleturn|p2b: Pelipper|Wide Guard
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|43/160
+|-damage|p1a: Armarouge|43/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p1b: Salamence|Draco Meteor|p2b: Pelipper
+|split|p2
+|-damage|p2b: Pelipper|0 fnt
+|-damage|p2b: Pelipper|0 fnt
+|-unboost|p1b: Salamence|spa|2
+|faint|p2b: Pelipper
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Armarouge|53/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|53/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275633
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|4
+|
+|t:|1798275636
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Rillaboom|Fake Out|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|148/171
+|-damage|p1b: Salamence|148/171
+|cant|p1b: Salamence|flinch
+|move|p2b: Floette|Moonblast|p1b: Salamence
+|-supereffective|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Armarouge|63/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|63/160|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798275636
+|split|p1
+|switch|p1b: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p1b: Pidgeot|Pidgeot, L50, M|158/158
+|turn|5
+|
+|t:|1798275639
+|move|p2a: Rillaboom|Grassy Glide|p1a: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Pidgeot|Hurricane|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|136/181
+|-damage|p2b: Floette|136/181
+|-start|p2b: Floette|confusion
+|-activate|p2b: Floette|confusion
+|split|p2
+|-damage|p2b: Floette|124/181|[from] confusion
+|-damage|p2b: Floette|124/181|[from] confusion
+|
+|-weather|none
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Floette|135/181|[from] Grassy Terrain
+|-heal|p2b: Floette|135/181|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275648
+|move|p1b: Pidgeot|Hurricane|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|17/199
+|-damage|p2a: Rillaboom|17/199
+|-activate|p2b: Floette|confusion
+|split|p2
+|-damage|p2b: Floette|124/181|[from] confusion
+|-damage|p2b: Floette|124/181|[from] confusion
+|move|p2a: Rillaboom|Wood Hammer|p1b: Pidgeot
+|-resisted|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|66/158
+|-damage|p1b: Pidgeot|66/158
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt|[from] Recoil
+|-damage|p2a: Rillaboom|0 fnt|[from] Recoil
+|faint|p2a: Rillaboom
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798275651
+|move|p1b: Pidgeot|Tailwind|p1b: Pidgeot
+|-sidestart|p1: p1|move: Tailwind
+|-activate|p2b: Floette|confusion
+|split|p2
+|-damage|p2b: Floette|113/181|[from] confusion
+|-damage|p2b: Floette|113/181|[from] confusion
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275654
+|move|p1b: Pidgeot|Toxic|p2b: Floette
+|-status|p2b: Floette|tox
+|-activate|p2b: Floette|confusion
+|move|p2b: Floette|Moonblast|p1b: Pidgeot
+|split|p1
+|-damage|p1b: Pidgeot|0 fnt
+|-damage|p1b: Pidgeot|0 fnt
+|faint|p1b: Pidgeot
+|
+|win|p2

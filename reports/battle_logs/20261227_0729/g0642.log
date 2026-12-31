@@ -1,0 +1,205 @@
+|t:|1798354053
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798354053
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798354055
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p1b: Sneasler|Fake Out|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|147/171
+|-damage|p2a: Salamence|147/171
+|cant|p2a: Salamence|flinch
+|move|p2b: Rillaboom|High Horsepower|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|38/156
+|-damage|p1b: Sneasler|38/156
+|
+|split|p1
+|-heal|p1b: Sneasler|47/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|47/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798354057
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|move|p1b: Sneasler|Dire Claw|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|81/171
+|-damage|p2a: Salamence|81/171
+|-status|p2a: Salamence|par
+|move|p1a: Salamence|Hyper Voice|p2a: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Rampardos
+|split|p2
+|-damage|p2a: Salamence|3/171 par
+|-damage|p2a: Salamence|3/171 par
+|split|p2
+|-damage|p2b: Rampardos|140/204
+|-damage|p2b: Rampardos|140/204
+|move|p2a: Salamence|Hyper Voice|p1b: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1a: Salamence|93/171
+|-damage|p1a: Salamence|93/171
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Rampardos|152/204|[from] Grassy Terrain
+|-heal|p2b: Rampardos|152/204|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798354057
+|split|p1
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|turn|3
+|
+|t:|1798354058
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p1a: Salamence|Hyper Voice|p2b: Rampardos|[spread] p2b
+|-activate|p2a: Salamence|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|91/204
+|-damage|p2b: Rampardos|91/204
+|move|p1b: Camerupt|Earth Power|p2b: Rampardos
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798354058
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|4
+|
+|t:|1798354060
+|move|p1a: Salamence|Hyper Voice|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|72/160
+|-damage|p2b: Armarouge|72/160
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|move|p2b: Armarouge|Psychic|p1b: Camerupt
+|split|p1
+|-damage|p1b: Camerupt|62/177
+|-damage|p1b: Camerupt|62/177
+|move|p1b: Camerupt|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Camerupt|73/177|[from] Grassy Terrain
+|-heal|p1b: Camerupt|73/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798354060
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798354061
+|move|p1a: Salamence|Hyper Voice|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|
+|win|p1

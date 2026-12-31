@@ -1,0 +1,300 @@
+|t:|1798238961
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798238962
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798238963
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|182/199
+|-damage|p2a: Rillaboom|182/199
+|cant|p2a: Rillaboom|flinch
+|move|p1b: Basculegion|Wave Crash|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|
+|split|p2
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798238963
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|move|p2a: Rillaboom|Grassy Glide|p1b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|117/160
+|-damage|p1b: Armarouge|117/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1a: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|81/167
+|-damage|p2b: Raichu|81/167
+|
+|split|p1
+|-heal|p1b: Armarouge|127/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|127/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|91/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|91/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798238965
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2b: Raichu|Fake Out|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|103/160
+|-damage|p1b: Armarouge|103/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|cant|p1b: Armarouge|flinch
+|move|p2a: Rillaboom|Wood Hammer|p1b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|split|p2
+|-damage|p2a: Rillaboom|165/199|[from] Recoil
+|-damage|p2a: Rillaboom|165/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Raichu|101/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|101/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|177/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|177/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238965
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798238966
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|20/196
+|-damage|p1b: Basculegion|20/196
+|move|p1b: Basculegion|Wave Crash|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|split|p1
+|-heal|p1b: Basculegion|32/196|[from] Grassy Terrain
+|-heal|p1b: Basculegion|32/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|111/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|111/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|189/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|189/199|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798238966
+|split|p1
+|switch|p1b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|switch|p1b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|move|p2b: Raichu|Protect|p2b: Raichu
+|debug|Success chance: 33%
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|91/167
+|-damage|p1b: Raichu|91/167
+|move|p1a: Luxray|Superpower|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|121/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|121/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|101/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|101/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798238967
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p1a: Luxray|Superpower|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|7/167
+|-damage|p2b: Raichu|7/167
+|-unboost|p1a: Luxray|atk|1
+|-unboost|p1a: Luxray|def|1
+|split|p1
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|move|p2a: Rillaboom|High Horsepower|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798238968
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|102/199
+|-damage|p2a: Rillaboom|102/199
+|-unboost|p2a: Rillaboom|spd|1
+|move|p1a: Luxray|Volt Switch|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p2a: Rillaboom|Wood Hammer|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|split|p2
+|-damage|p2a: Rillaboom|69/199|[from] Recoil
+|-damage|p2a: Rillaboom|69/199|[from] Recoil
+|
+|upkeep
+|
+|t:|1798238968
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|32/196
+|switch|p1b: Basculegion|Basculegion, L50, M|32/196
+|turn|8
+|
+|t:|1798238969
+|move|p1b: Basculegion|Wave Crash|p2a: Rillaboom
+|-resisted|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|split|p1
+|-damage|p1b: Basculegion|9/196|[from] Recoil
+|-damage|p1b: Basculegion|9/196|[from] Recoil
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|move|p1a: Luxray|Volt Switch|p2b: Raichu
+|-resisted|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|split|p1
+|-damage|p1a: Luxray|151/187|[from] item: Life Orb
+|-damage|p1a: Luxray|151/187|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798238969
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|9
+|
+|t:|1798238969
+|move|p2a: Pyroar|Fire Blast|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|43/187
+|-damage|p1a: Luxray|43/187
+|move|p2b: Lycanroc|Stone Edge|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|faint|p1a: Luxray
+|
+|win|p2

@@ -1,0 +1,455 @@
+|t:|1798353796
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|teampreview|4
+|
+|t:|1798353796
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-unboost|p2b: Sneasler|atk|1
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-fail|p1b: Gliscor|unboost|Attack|[from] ability: Hyper Cutter|[of] p1b: Gliscor
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798353797
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2b: Sneasler|Fake Out|p1b: Gliscor
+|-crit|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|146/182
+|-damage|p1b: Gliscor|146/182
+|move|p2a: Salamence|Draco Meteor|p1a: Salamence
+|-activate|p1a: Salamence|move: Protect
+|cant|p1b: Gliscor|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798353799
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|-enditem|p1b: Gliscor|Psychic Seed
+|-boost|p1b: Gliscor|spd|1|[from] item: Psychic Seed
+|move|p2a: Salamence|Draco Meteor|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|60/177
+|-damage|p1a: Indeedee|60/177
+|-unboost|p2a: Salamence|spa|2
+|move|p1b: Gliscor|High Horsepower|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|79/207
+|-damage|p2b: Kingambit|79/207
+|
+|upkeep
+|turn|3
+|
+|t:|1798353800
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2b: Kingambit|Iron Head|p1a: Toxapex
+|-resisted|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|130/157
+|-damage|p1a: Toxapex|130/157
+|move|p1b: Gliscor|High Horsepower|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|split|p1
+|-heal|p1a: Toxapex|139/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|139/157|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353800
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353803
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p2a: Salamence|Hyper Voice|p1a: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Toxapex|114/157
+|-damage|p1a: Toxapex|114/157
+|split|p1
+|-damage|p1b: Gliscor|113/182
+|-damage|p1b: Gliscor|113/182
+|move|p1b: Gliscor|High Horsepower|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|move|p1a: Toxapex|Toxic|p2a: Salamence
+|-status|p2a: Salamence|tox
+|
+|split|p1
+|-heal|p1a: Toxapex|123/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|123/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Salamence|161/171 tox|[from] psn
+|-damage|p2a: Salamence|161/171 tox|[from] psn
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353805
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|move|p2b: Sneasler|Close Combat|p1b: Gliscor
+|-resisted|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|59/182
+|-damage|p1b: Gliscor|59/182
+|-unboost|p2b: Sneasler|def|1
+|-unboost|p2b: Sneasler|spd|1
+|move|p1b: Gliscor|Acrobatics|p2b: Sneasler
+|debug|BP doubled for no item
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p1a: Toxapex|Infestation|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|155/157
+|-damage|p2a: Toxapex|155/157
+|-activate|p2a: Toxapex|move: Infestation|[of] p1a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Toxapex|132/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|132/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798353805
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, F|161/171 tox
+|switch|p2b: Salamence|Salamence-Mega, L50, F|161/171 tox
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353807
+|move|p1b: Gliscor|Protect|p1b: Gliscor
+|-singleturn|p1b: Gliscor|Protect
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p2b: Salamence|Hyper Voice|p1b: Gliscor|[spread] 
+|-activate|p1a: Toxapex|move: Protect
+|-activate|p1b: Gliscor|move: Protect
+|move|p2a: Toxapex|Toxic|p1b: Gliscor
+|-activate|p1b: Gliscor|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|147/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|147/157|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Toxapex|141/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|141/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Salamence|151/171 tox|[from] psn
+|-damage|p2b: Salamence|151/171 tox|[from] psn
+|split|p2
+|-damage|p2a: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353809
+|move|p1b: Gliscor|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Gliscor
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Salamence|Draco Meteor|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|0 fnt
+|-damage|p1b: Gliscor|0 fnt
+|-unboost|p2b: Salamence|spa|2
+|faint|p1b: Gliscor
+|move|p2a: Toxapex|Toxic|p1a: Toxapex
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p1a: Toxapex
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2a: Toxapex|137/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|137/157|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Toxapex|150/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|150/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Salamence|131/171 tox|[from] psn
+|-damage|p2b: Salamence|131/171 tox|[from] psn
+|split|p2
+|-damage|p2a: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798353809
+|split|p1
+|switch|p1b: Salamence|Salamence-Mega, L50, F|171/171
+|switch|p1b: Salamence|Salamence-Mega, L50, F|171/171
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353812
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1a: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 11%
+|-fail|p1a: Toxapex
+|move|p1b: Salamence|Draco Meteor|p2b: Salamence
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|-unboost|p1b: Salamence|spa|2
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Toxapex|127/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|127/157|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|157/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|108/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|108/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353812
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|60/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|60/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Toxapex|Toxic|p1b: Salamence
+|-status|p1b: Salamence|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|117/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|117/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Salamence|161/171 tox|[from] psn
+|-damage|p1b: Salamence|161/171 tox|[from] psn
+|-end|p2a: Toxapex|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798353813
+|move|p1b: Salamence|Draco Meteor|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|74/157
+|-damage|p2a: Toxapex|74/157
+|-unboost|p1b: Salamence|spa|2
+|move|p1a: Indeedee|Psychic|p2a: Toxapex
+|debug|psychic terrain boost
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|win|p1

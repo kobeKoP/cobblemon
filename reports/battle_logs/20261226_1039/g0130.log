@@ -1,0 +1,249 @@
+|t:|1798278488
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Chimecho, L50, M|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798278488
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798278491
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|upkeep
+|
+|t:|1798278492
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|turn|2
+|
+|t:|1798278495
+|move|p1b: Kingambit|Sucker Punch|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|-crit|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Furfrou|Snarl|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|124/160
+|-damage|p2b: Armarouge|124/160
+|-unboost|p2b: Armarouge|spa|1
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|15/207
+|-damage|p1b: Kingambit|15/207
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|upkeep
+|
+|t:|1798278495
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278498
+|move|p1b: Kingambit|Sucker Punch|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|74/162
+|-damage|p2a: Pyroar|74/162
+|move|p2a: Pyroar|Heat Wave|p1b: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1a: Furfrou|121/182
+|-damage|p1a: Furfrou|121/182
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p1a: Furfrou|Snarl|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Pyroar|59/162
+|-damage|p2a: Pyroar|59/162
+|split|p2
+|-damage|p2b: Armarouge|84/160
+|-damage|p2b: Armarouge|84/160
+|-unboost|p2a: Pyroar|spa|1
+|-unboost|p2b: Armarouge|spa|1
+|move|p2b: Armarouge|Armor Cannon|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|58/182
+|-damage|p1a: Furfrou|58/182
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1a: Furfrou|69/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|69/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798278498
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798278500
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|move|p2a: Pyroar|Heat Wave|p1b: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Furfrou|26/182
+|-damage|p1a: Furfrou|26/182
+|split|p1
+|-damage|p1b: Pyroar|134/162
+|-damage|p1b: Pyroar|134/162
+|move|p1b: Pyroar|Hyper Voice|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p2
+|-damage|p2b: Floette|135/181
+|-damage|p2b: Floette|135/181
+|faint|p2a: Pyroar
+|move|p1a: Furfrou|Thunder Wave|p2b: Floette
+|-status|p2b: Floette|par
+|
+|split|p1
+|-heal|p1a: Furfrou|37/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|37/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798278500
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|84/160
+|switch|p2a: Armarouge|Armarouge, L50, M|84/160
+|turn|5
+|
+|t:|1798278502
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Pyroar|Hyper Voice|p2a: Armarouge|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Floette|99/181 par
+|-damage|p2b: Floette|99/181 par
+|move|p1a: Furfrou|Snarl|p2b: Floette|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|96/181 par
+|-damage|p2b: Floette|96/181 par
+|-unboost|p2b: Floette|spa|1
+|move|p2b: Floette|Dazzling Gleam|p1a: Furfrou|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|split|p1
+|-damage|p1b: Pyroar|101/162
+|-damage|p1b: Pyroar|101/162
+|faint|p1a: Furfrou
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278503
+|move|p1b: Pyroar|Hyper Voice|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|21/160
+|-damage|p2a: Armarouge|21/160
+|split|p2
+|-damage|p2b: Floette|53/181 par
+|-damage|p2b: Floette|53/181 par
+|move|p2a: Armarouge|Psychic|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|win|p2

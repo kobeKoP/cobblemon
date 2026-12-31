@@ -1,0 +1,447 @@
+|t:|1798239447
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798239447
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239448
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p1a: Armarouge|Psychic|p2b: Tyranitar
+|-immune|p2b: Tyranitar
+|move|p2a: Rillaboom|Wood Hammer|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|split|p1
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|-damage|p1a: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239449
+|detailschange|p2b: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Rillaboom|Grassy Glide|p1a: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|116/160
+|-damage|p1a: Armarouge|116/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p1b: Raichu|Zap Cannon|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|135/193
+|-damage|p2b: Tyranitar|135/193
+|-status|p2b: Tyranitar|par
+|cant|p2b: Tyranitar|par
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Armarouge|106/160|[from] Sandstorm
+|-damage|p1a: Armarouge|106/160|[from] Sandstorm
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1a: Armarouge|116/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|116/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Tyranitar|147/193 par|[from] Grassy Terrain
+|-heal|p2b: Tyranitar|147/193 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239449
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|turn|3
+|
+|t:|1798239450
+|cant|p2b: Tyranitar|par
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p1b: Raichu|Focus Blast|p2b: Tyranitar
+|-supereffective|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|0 fnt
+|-damage|p2b: Tyranitar|0 fnt
+|faint|p2b: Tyranitar
+|detailschange|p2: Tyranitar|Tyranitar, L50, F|[silent]
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|split|p2
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239450
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239451
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1a: Alcremie|Dazzling Gleam|p2a: Sneasler|[spread] 
+|-activate|p2a: Sneasler|move: Protect
+|-activate|p2b: Furfrou|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|-damage|p1b: Raichu|157/167|[from] Sandstorm
+|split|p2
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Furfrou|171/182|[from] Sandstorm
+|-damage|p2b: Furfrou|171/182|[from] Sandstorm
+|split|p1
+|-damage|p1a: Alcremie|162/172|[from] Sandstorm
+|-damage|p1a: Alcremie|162/172|[from] Sandstorm
+|split|p1
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|167/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|182/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|182/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|172/172|[from] Grassy Terrain
+|-heal|p1a: Alcremie|172/172|[from] Grassy Terrain
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239453
+|move|p1a: Alcremie|Helping Hand|p1b: Raichu
+|-singleturn|p1b: Raichu|Helping Hand|[of] p1a: Alcremie
+|move|p2b: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Furfrou
+|move|p1b: Raichu|Focus Blast|p2b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|-supereffective|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|move|p2a: Sneasler|Close Combat|p1b: Raichu
+|-crit|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|-weather|none
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239453
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239459
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p2a: Sneasler|Dire Claw|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|138/187
+|-damage|p1b: Garbodor|138/187
+|-status|p1b: Garbodor|slp
+|cant|p1b: Garbodor|slp
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239466
+|move|p2a: Sneasler|Dire Claw|p1a: Alcremie
+|-supereffective|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|40/172
+|-damage|p1a: Alcremie|40/172
+|-status|p1a: Alcremie|par
+|split|p2
+|-damage|p2a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|-damage|p2a: Sneasler|130/156|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|cant|p1b: Garbodor|slp
+|cant|p1a: Alcremie|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239471
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Alcremie
+|-activate|p1a: Alcremie|move: Protect
+|cant|p1b: Garbodor|slp
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239476
+|move|p1a: Alcremie|Helping Hand|p1b: Garbodor
+|-singleturn|p1b: Garbodor|Helping Hand|[of] p1a: Alcremie
+|move|p2a: Sneasler|Dire Claw|p1a: Alcremie
+|-supereffective|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|0 fnt
+|-damage|p1a: Alcremie|0 fnt
+|split|p2
+|-damage|p2a: Sneasler|104/156|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|-damage|p2a: Sneasler|104/156|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|faint|p1a: Alcremie
+|-curestatus|p1b: Garbodor|slp|[msg]
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2a: Sneasler
+|debug|Boosting from Helping Hand: 1.5
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|73/156
+|-damage|p2a: Sneasler|73/156
+|split|p1
+|-heal|p1b: Garbodor|154/187|[from] drain|[of] p2a: Sneasler
+|-heal|p1b: Garbodor|154/187|[from] drain|[of] p2a: Sneasler
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239478
+|move|p2a: Sneasler|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p2a: Sneasler
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2a: Sneasler
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|19/156
+|-damage|p2a: Sneasler|19/156
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239479
+|move|p2a: Sneasler|Dire Claw|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|103/187
+|-damage|p1b: Garbodor|103/187
+|-status|p1b: Garbodor|slp
+|cant|p1b: Garbodor|slp
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239481
+|move|p2a: Sneasler|Dire Claw|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|58/187 slp
+|-damage|p1b: Garbodor|58/187 slp
+|cant|p1b: Garbodor|slp
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239482
+|move|p2a: Sneasler|Close Combat|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|0 fnt
+|-damage|p1b: Garbodor|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Garbodor
+|
+|win|p2

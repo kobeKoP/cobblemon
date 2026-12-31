@@ -1,0 +1,207 @@
+|t:|1798353461
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353461
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|1
+|
+|t:|1798353463
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|-crit|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|199/207
+|-damage|p2b: Kingambit|199/207
+|move|p2a: Sneasler|Close Combat|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|4/167
+|-damage|p1a: Raichu|4/167
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|126/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|126/196|[from] item: Life Orb
+|cant|p2b: Kingambit|flinch
+|
+|upkeep
+|
+|t:|1798353463
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353465
+|move|p1b: Basculegion|Aqua Jet|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|split|p1
+|-damage|p1b: Basculegion|107/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|107/196|[from] item: Life Orb
+|move|p2b: Kingambit|Sucker Punch|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353465
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798353466
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Furfrou|Snarl|p1b: Basculegion|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Basculegion|move: Wide Guard
+|move|p1b: Basculegion|Wave Crash|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798353468
+|move|p1b: Basculegion|Aqua Jet|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|142/207
+|-damage|p2b: Kingambit|142/207
+|split|p1
+|-damage|p1b: Basculegion|88/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|88/196|[from] item: Life Orb
+|move|p2b: Kingambit|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|26/160
+|-damage|p1a: Armarouge|26/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Armor Cannon|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Kingambit
+|move|p2a: Furfrou|Snarl|p1b: Basculegion|[spread] p1b
+|-miss|p2a: Furfrou|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|62/196
+|-damage|p1b: Basculegion|62/196
+|-unboost|p1b: Basculegion|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353469
+|move|p1a: Armarouge|Armor Cannon|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|61/182
+|-damage|p2a: Furfrou|61/182
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2a: Furfrou|Snarl|p1b: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|split|p1
+|-damage|p1b: Basculegion|34/196
+|-damage|p1b: Basculegion|34/196
+|-unboost|p1b: Basculegion|spa|1
+|faint|p1a: Armarouge
+|move|p1b: Basculegion|Wave Crash|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|faint|p2a: Furfrou
+|split|p1
+|-damage|p1b: Basculegion|14/196|[from] Recoil
+|-damage|p1b: Basculegion|14/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p1b: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p1b: Basculegion
+|
+|win|p1

@@ -1,0 +1,255 @@
+|t:|1798353912
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Meganium, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kommo-o, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, M|
+|poke|p2|Glalie, L50, M|
+|teampreview|4
+|
+|t:|1798353912
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|split|p2
+|switch|p2a: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p2a: Pidgeot|Pidgeot, L50, M|158/158
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353915
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p2b: Raichu|Fake Out|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|132/150
+|-damage|p1b: Houndoom|132/150
+|move|p1a: Sneasler|Fake Out|p2a: Pidgeot
+|split|p2
+|-damage|p2a: Pidgeot|120/158
+|-damage|p2a: Pidgeot|120/158
+|cant|p1b: Houndoom|flinch
+|cant|p2a: Pidgeot|flinch
+|
+|upkeep
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353916
+|split|p1
+|switch|p1b: Meganium|Meganium, L50, M|158/158
+|switch|p1b: Meganium|Meganium, L50, M|158/158
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|27/156
+|-damage|p1a: Sneasler|27/156
+|-status|p1a: Sneasler|par
+|move|p2a: Pidgeot|Hurricane|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798353916
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353919
+|move|p2b: Raichu|Zap Cannon|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|25/157
+|-damage|p1a: Toxapex|25/157
+|-status|p1a: Toxapex|par
+|move|p2a: Pidgeot|Heat Wave|p1a: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Toxapex
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Meganium
+|split|p1
+|-damage|p1a: Toxapex|16/157 par
+|-damage|p1a: Toxapex|16/157 par
+|split|p1
+|-damage|p1b: Meganium|106/158
+|-damage|p1b: Meganium|106/158
+|move|p1b: Meganium|Stomping Tantrum|p2b: Raichu
+|-supereffective|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|19/167
+|-damage|p2b: Raichu|19/167
+|split|p1
+|-damage|p1b: Meganium|91/158|[from] item: Life Orb
+|-damage|p1b: Meganium|91/158|[from] item: Life Orb
+|move|p1a: Toxapex|Infestation|p2a: Pidgeot
+|-resisted|p2a: Pidgeot
+|split|p2
+|-damage|p2a: Pidgeot|116/158
+|-damage|p2a: Pidgeot|116/158
+|-activate|p2a: Pidgeot|move: Infestation|[of] p1a: Toxapex
+|
+|split|p1
+|-heal|p1a: Toxapex|25/157 par|[from] item: Leftovers
+|-heal|p1a: Toxapex|25/157 par|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Pidgeot|97/158|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Pidgeot|97/158|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|4
+|
+|t:|1798353921
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Pidgeot|Hurricane|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|move|p1b: Meganium|Giga Drain|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|-end|p2a: Pidgeot|Infestation|[partiallytrapped]|[silent]
+|upkeep
+|
+|t:|1798353921
+|split|p1
+|switch|p1a: Houndoom|Houndoom-Mega, L50, M|132/150
+|switch|p1a: Houndoom|Houndoom-Mega, L50, M|132/150
+|turn|5
+|
+|t:|1798353922
+|move|p2b: Raichu|Focus Blast|p1a: Houndoom
+|-supereffective|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|0 fnt
+|-damage|p1a: Houndoom|0 fnt
+|faint|p1a: Houndoom
+|detailschange|p1: Houndoom|Houndoom, L50, M|[silent]
+|move|p2a: Pidgeot|Heat Wave|p1b: Meganium
+|-supereffective|p1b: Meganium
+|split|p1
+|-damage|p1b: Meganium|17/158
+|-damage|p1b: Meganium|17/158
+|move|p1b: Meganium|Giga Drain|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|split|p1
+|-heal|p1b: Meganium|27/158|[from] drain|[of] p2b: Raichu
+|-heal|p1b: Meganium|27/158|[from] drain|[of] p2b: Raichu
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|split|p1
+|-damage|p1b: Meganium|12/158|[from] item: Life Orb
+|-damage|p1b: Meganium|12/158|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353922
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353923
+|move|p2a: Pidgeot|Heat Wave|p1b: Meganium
+|-supereffective|p1b: Meganium
+|split|p1
+|-damage|p1b: Meganium|0 fnt
+|-damage|p1b: Meganium|0 fnt
+|faint|p1b: Meganium
+|
+|win|p2

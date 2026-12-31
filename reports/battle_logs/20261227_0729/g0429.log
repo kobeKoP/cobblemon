@@ -1,0 +1,226 @@
+|t:|1798353633
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, M|
+|teampreview|4
+|
+|t:|1798353633
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Hatterene|Hatterene, L50, F|164/164
+|switch|p1b: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798353636
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|-crit|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Hatterene|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798353636
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|2
+|
+|t:|1798353638
+|move|p2a: Sneasler|Dire Claw|p1b: Hatterene
+|-supereffective|p1b: Hatterene
+|split|p1
+|-damage|p1b: Hatterene|8/164
+|-damage|p1b: Hatterene|8/164
+|move|p1a: Lycanroc|Stone Edge|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-crit|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2b: Armarouge|Psychic|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|40/160
+|-damage|p1a: Lycanroc|40/160
+|move|p1b: Hatterene|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Hatterene|0 fnt|[from] item: Life Orb
+|-damage|p1b: Hatterene|0 fnt|[from] item: Life Orb
+|faint|p1b: Hatterene
+|
+|upkeep
+|
+|t:|1798353638
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353639
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p1b: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|75/207
+|-damage|p2a: Kingambit|75/207
+|split|p2
+|-damage|p2b: Lopunny|99/153
+|-damage|p2b: Lopunny|99/153
+|-status|p2b: Lopunny|brn
+|
+|split|p2
+|-heal|p2b: Lopunny|108/153 brn|[from] item: Leftovers
+|-heal|p2b: Lopunny|108/153 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Lopunny|99/153 brn|[from] brn
+|-damage|p2b: Lopunny|99/153 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798353640
+|move|p2b: Lopunny|Fake Out|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|148/162
+|-damage|p1b: Pyroar|148/162
+|move|p2a: Kingambit|Sucker Punch|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|cant|p1b: Pyroar|flinch
+|
+|split|p2
+|-heal|p2b: Lopunny|108/153 brn|[from] item: Leftovers
+|-heal|p2b: Lopunny|108/153 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Lopunny|99/153 brn|[from] brn
+|-damage|p2b: Lopunny|99/153 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353640
+|move|p2b: Lopunny|Helping Hand|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Helping Hand|[of] p2b: Lopunny
+|move|p2a: Kingambit|Sucker Punch|p1b: Pyroar
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Pyroar|1/162
+|-damage|p1b: Pyroar|1/162
+|move|p1b: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Lopunny|42/153 brn
+|-damage|p2b: Lopunny|42/153 brn
+|faint|p2a: Kingambit
+|
+|split|p2
+|-heal|p2b: Lopunny|51/153 brn|[from] item: Leftovers
+|-heal|p2b: Lopunny|51/153 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Lopunny|42/153 brn|[from] brn
+|-damage|p2b: Lopunny|42/153 brn|[from] brn
+|upkeep
+|
+|t:|1798353640
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|1/160
+|switch|p2a: Armarouge|Armarouge, L50, M|1/160
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353640
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1b: Pyroar|Heat Wave|p2b: Lopunny|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Lopunny|move: Wide Guard
+|move|p2b: Lopunny|U-turn|p1b: Pyroar
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|
+|win|p2

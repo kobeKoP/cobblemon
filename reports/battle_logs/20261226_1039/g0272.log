@@ -1,0 +1,262 @@
+|t:|1798279138
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Glalie, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798279138
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798279141
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, F|216/216
+|move|p2a: Sneasler|Dire Claw|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|84/160
+|-damage|p1b: Armarouge|84/160
+|-status|p1b: Armarouge|slp
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|cant|p1b: Armarouge|slp
+|move|p2b: Armarouge|Armor Cannon|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|99/216
+|-damage|p1a: Stunfisk|99/216
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|-enditem|p1a: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Stunfisk|153/216|[from] item: Sitrus Berry
+|-heal|p1a: Stunfisk|153/216|[from] item: Sitrus Berry
+|
+|split|p1
+|-heal|p1b: Armarouge|94/160 slp|[from] Grassy Terrain
+|-heal|p1b: Armarouge|94/160 slp|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|166/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|166/216|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798279144
+|cant|p1b: Armarouge|slp
+|move|p2a: Sneasler|Close Combat|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|2/160 slp
+|-damage|p1b: Armarouge|2/160 slp
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Armarouge|Armor Cannon|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Armarouge
+|move|p1a: Stunfisk|Earth Power|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|split|p1
+|-heal|p1a: Stunfisk|179/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|179/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279145
+|split|p2
+|switch|p2a: Alakazam|Alakazam, L50, F|143/143
+|switch|p2a: Alakazam|Alakazam, L50, F|143/143
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|turn|3
+|
+|t:|1798279150
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Weak Armor|Trace|[from] ability: Trace|[of] p2b: Armarouge
+|detailschange|p2a: Alakazam|Alakazam-Mega, L50, F
+|-mega|p2a: Alakazam|Alakazam|Alakazite
+|-ability|p2a: Alakazam|Static|Trace|[from] ability: Trace|[of] p1a: Stunfisk
+|move|p1a: Stunfisk|Protect|p1a: Stunfisk
+|-singleturn|p1a: Stunfisk|Protect
+|move|p1b: Alakazam|Psychic|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|25/160
+|-damage|p2b: Armarouge|25/160
+|-unboost|p2b: Armarouge|spd|1
+|move|p2a: Alakazam|Psychic|p1b: Alakazam
+|-resisted|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|89/143
+|-damage|p1b: Alakazam|89/143
+|move|p2b: Armarouge|Armor Cannon|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Armarouge|35/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|35/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|192/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|192/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279150
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|
+|t:|1798279153
+|split|p2
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|move|p1b: Rillaboom|Fake Out|p2a: Alakazam
+|split|p2
+|-damage|p2a: Alakazam|102/143
+|-damage|p2a: Alakazam|102/143
+|-status|p1b: Rillaboom|par|[from] ability: Static|[of] p2a: Alakazam
+|cant|p2a: Alakazam|flinch
+|move|p1a: Stunfisk|Earth Power|p2b: Stunfisk
+|-supereffective|p2b: Stunfisk
+|split|p2
+|-damage|p2b: Stunfisk|72/216
+|-damage|p2b: Stunfisk|72/216
+|-enditem|p2b: Stunfisk|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Stunfisk|126/216|[from] item: Sitrus Berry
+|-heal|p2b: Stunfisk|126/216|[from] item: Sitrus Berry
+|
+|split|p2
+|-heal|p2a: Alakazam|110/143|[from] Grassy Terrain
+|-heal|p2a: Alakazam|110/143|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Stunfisk|139/216|[from] Grassy Terrain
+|-heal|p2b: Stunfisk|139/216|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|205/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|205/216|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798279155
+|move|p2b: Stunfisk|Protect|p2b: Stunfisk
+|-singleturn|p2b: Stunfisk|Protect
+|cant|p1b: Rillaboom|par
+|move|p2a: Alakazam|Psychic|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|52/199 par
+|-damage|p1b: Rillaboom|52/199 par
+|move|p1a: Stunfisk|Earth Power|p2b: Stunfisk
+|-activate|p2b: Stunfisk|move: Protect
+|
+|split|p2
+|-heal|p2a: Alakazam|118/143|[from] Grassy Terrain
+|-heal|p2a: Alakazam|118/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|64/199 par|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|64/199 par|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|216/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|216/216|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Stunfisk|152/216|[from] Grassy Terrain
+|-heal|p2b: Stunfisk|152/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798279158
+|move|p2a: Alakazam|Psychic|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p2b: Stunfisk|Earth Power|p1a: Stunfisk
+|-supereffective|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|78/216
+|-damage|p1a: Stunfisk|78/216
+|move|p1a: Stunfisk|Earth Power|p2b: Stunfisk
+|-supereffective|p2b: Stunfisk
+|split|p2
+|-damage|p2b: Stunfisk|24/216
+|-damage|p2b: Stunfisk|24/216
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279159
+|move|p2a: Alakazam|Psyshock|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|faint|p1a: Stunfisk
+|
+|win|p2

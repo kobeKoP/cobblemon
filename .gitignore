@@ -1,0 +1,31 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+
+# Generated caches (sims.sqlite exceeds GitHub's 100 MB file limit)
+data/cache/
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
+
+# Secrets and local config
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.vscode/settings.json
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,175 @@
+|t:|1798353611
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Dragonite, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353611
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353613
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Psychic Terrain
+|move|p2a: Armarouge|Expanding Force|p1b: Avalugg|[spread] p1a
+|-activate|p1b: Avalugg|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p2b: Indeedee|Psychic|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|
+|upkeep
+|
+|t:|1798353613
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|turn|2
+|
+|t:|1798353615
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p2b: Indeedee|Psychic|p1b: Kingambit
+|-immune|p1b: Kingambit
+|move|p1a: Ampharos|Thunderbolt|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798353617
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|move|p2a: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Kingambit
+|move|p1a: Ampharos|Thunderbolt|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|
+|upkeep
+|
+|t:|1798353617
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|4
+|
+|t:|1798353618
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p2b: Dragonite|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|7/175
+|-damage|p1a: Ampharos|7/175
+|move|p1a: Ampharos|Dragon Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1b: Avalugg|Mountain Gale|p2b: Dragonite|[miss]
+|-miss|p1b: Avalugg|p2b: Dragonite
+|
+|upkeep
+|turn|5
+|
+|t:|1798353619
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p2b: Dragonite|Heat Wave|p1a: Ampharos|[spread] p1b
+|-activate|p1a: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Avalugg|93/202
+|-damage|p1b: Avalugg|93/202
+|move|p2a: Armarouge|Expanding Force|p1b: Avalugg|[spread] p1b
+|-activate|p1a: Ampharos|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1b: Avalugg
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353620
+|move|p2b: Dragonite|Dragon Pulse|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, F|[silent]
+|
+|win|p2

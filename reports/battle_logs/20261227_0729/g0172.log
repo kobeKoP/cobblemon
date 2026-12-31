@@ -1,0 +1,212 @@
+|t:|1798353216
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Skarmory, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Kommo-o, L50, M|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353217
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|1
+|
+|t:|1798353218
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Sneasler|Fake Out|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|157/181
+|-damage|p1b: Floette|157/181
+|move|p1a: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|51/207
+|-damage|p2b: Kingambit|51/207
+|split|p1
+|-damage|p1a: Basculegion|145/196|[from] Recoil
+|-damage|p1a: Basculegion|145/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|126/196|[from] item: Life Orb
+|cant|p1b: Floette|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798353220
+|move|p1b: Floette|Protect|p1b: Floette
+|-singleturn|p1b: Floette|Protect
+|move|p2b: Kingambit|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2a: Sneasler|Dire Claw|p1b: Floette
+|-activate|p1b: Floette|move: Protect
+|
+|upkeep
+|
+|t:|1798353220
+|split|p1
+|switch|p1a: Skarmory|Skarmory, L50, M|171/171
+|switch|p1a: Skarmory|Skarmory, L50, M|171/171
+|turn|3
+|
+|t:|1798353222
+|move|p2a: Sneasler|Dire Claw|p1b: Floette
+|-supereffective|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|13/181
+|-damage|p1b: Floette|13/181
+|move|p1b: Floette|Dazzling Gleam|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|54/156
+|-damage|p2a: Sneasler|54/156
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|move|p1a: Skarmory|Brave Bird|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1a: Skarmory|153/171|[from] Recoil
+|-damage|p1a: Skarmory|153/171|[from] Recoil
+|
+|upkeep
+|
+|t:|1798353222
+|split|p2
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2a: Tyranitar|Tyranitar, L50, F|193/193
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Tyranitar
+|turn|4
+|
+|t:|1798353223
+|detailschange|p2a: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2a: Tyranitar|Tyranitar|Tyranitarite
+|move|p1b: Floette|Protect|p1b: Floette
+|-singleturn|p1b: Floette|Protect
+|move|p2a: Tyranitar|Rock Slide|p1a: Skarmory|[spread] p1a
+|-activate|p1b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Skarmory|111/171
+|-damage|p1a: Skarmory|111/171
+|cant|p1a: Skarmory|flinch
+|move|p2b: Ampharos|Thunderbolt|p1b: Floette
+|-activate|p1b: Floette|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Floette|2/181|[from] Sandstorm
+|-damage|p1b: Floette|2/181|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|upkeep
+|turn|5
+|
+|t:|1798353225
+|move|p2a: Tyranitar|Knock Off|p1b: Floette
+|-resisted|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|0 fnt
+|-damage|p1b: Floette|0 fnt
+|faint|p1b: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p1a: Skarmory|Tailwind|p1a: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Ampharos|Thunderbolt|p1a: Skarmory
+|-supereffective|p1a: Skarmory
+|split|p1
+|-damage|p1a: Skarmory|0 fnt
+|-damage|p1a: Skarmory|0 fnt
+|faint|p1a: Skarmory
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Ampharos|173/197|[from] Sandstorm
+|-damage|p2b: Ampharos|173/197|[from] Sandstorm
+|upkeep
+|
+|t:|1798353225
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353226
+|move|p1a: Pyroar|Fire Blast|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|71/197
+|-damage|p2b: Ampharos|71/197
+|move|p2a: Tyranitar|Rock Slide|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

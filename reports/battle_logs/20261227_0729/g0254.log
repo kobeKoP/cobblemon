@@ -1,0 +1,228 @@
+|t:|1798353358
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798353358
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798353359
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|-enditem|p1b: Houndoom|Focus Sash
+|split|p1
+|-damage|p1b: Houndoom|1/151
+|-damage|p1b: Houndoom|1/151
+|move|p1a: Basculegion|Aqua Jet|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|68/167
+|-damage|p2b: Raichu|68/167
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Raichu|Zap Cannon|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Basculegion
+|move|p1b: Houndoom|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|20/196
+|-damage|p2a: Basculegion|20/196
+|
+|upkeep
+|
+|t:|1798353359
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798353361
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, F|185/185
+|switch|p1b: Charizard|Charizard, L50, F|185/185
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Lopunny|Fake Out|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Charizard
+|-supereffective|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|61/185
+|-damage|p1b: Charizard|61/185
+|
+|upkeep
+|turn|3
+|
+|t:|1798353362
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p1b: Charizard|Protect|p1b: Charizard
+|-singleturn|p1b: Charizard|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Lopunny
+|debug|Sunny Day water suppress
+|split|p1
+|-damage|p1a: Lopunny|129/153
+|-damage|p1a: Lopunny|129/153
+|move|p2b: Raichu|Zap Cannon|p1b: Charizard
+|-activate|p1b: Charizard|move: Protect
+|move|p1a: Lopunny|U-turn|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|3/196
+|-damage|p2a: Basculegion|3/196
+|
+|t:|1798353362
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|1/151|[from] U-turn
+|switch|p1a: Houndoom|Houndoom, L50, M|1/151|[from] U-turn
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|turn|4
+|
+|t:|1798353363
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Charizard
+|-supereffective|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|0 fnt
+|-damage|p1b: Charizard|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798353363
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, M|129/153
+|switch|p1b: Lopunny|Lopunny, L50, M|129/153
+|turn|5
+|
+|t:|1798353364
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|debug|Success chance: 33%
+|-singleturn|p1a: Houndoom|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|move|p2b: Raichu|Focus Blast|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|move|p1b: Lopunny|U-turn|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|138/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|138/153|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353364
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|turn|6
+|
+|t:|1798353367
+|move|p1b: Lopunny|Helping Hand|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Helping Hand|[of] p1b: Lopunny
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p2b: Raichu|Focus Blast|p1a: Houndoom
+|-supereffective|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|0 fnt
+|-damage|p1a: Houndoom|0 fnt
+|faint|p1a: Houndoom
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|147/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|147/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353367
+|move|p2b: Raichu|Focus Blast|p1b: Lopunny
+|-supereffective|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|15/153
+|-damage|p1b: Lopunny|15/153
+|move|p1b: Lopunny|U-turn|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|135/160
+|-damage|p2a: Armarouge|135/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p2a: Armarouge|Armor Cannon|p1b: Lopunny
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1b: Lopunny|0 fnt
+|-damage|p1b: Lopunny|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Lopunny
+|
+|win|p2

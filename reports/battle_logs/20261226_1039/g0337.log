@@ -1,0 +1,250 @@
+|t:|1798279424
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Glalie, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798279424
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2b: Lycanroc|Lycanroc, L50, M|150/150
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798279427
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p1a: Salamence|Draco Meteor|p2b: Lycanroc
+|-enditem|p2b: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2b: Lycanroc|1/150
+|-damage|p2b: Lycanroc|1/150
+|-unboost|p1a: Salamence|spa|2
+|move|p2b: Lycanroc|Rock Slide|p1b: Rampardos|[spread] p1a
+|-activate|p1b: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|115/171
+|-damage|p1a: Salamence|115/171
+|move|p2a: Basculegion|Wave Crash|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798279430
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Rampardos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Rampardos
+|move|p1a: Salamence|Hyper Voice|p2a: Basculegion|[spread] p2a
+|-activate|p2b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|145/196
+|-damage|p2a: Basculegion|145/196
+|move|p2a: Basculegion|Wave Crash|p1b: Rampardos
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p1b: Rampardos
+|-crit|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2a: Basculegion|78/196|[from] Recoil
+|-damage|p2a: Basculegion|78/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|59/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|59/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798279430
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|3
+|
+|t:|1798279432
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Lycanroc|Rock Slide|p1a: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1a: Salamence|55/171
+|-damage|p1a: Salamence|55/171
+|split|p1
+|-damage|p1b: Kingambit|192/207
+|-damage|p1b: Kingambit|192/207
+|
+|upkeep
+|turn|4
+|
+|t:|1798279435
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798279435
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|turn|5
+|
+|t:|1798279438
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|debug|Success chance: 33%
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|147/175
+|-damage|p2a: Ampharos|147/175
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|cant|p2a: Ampharos|flinch
+|
+|upkeep
+|turn|6
+|
+|t:|1798279440
+|move|p1b: Kingambit|Sucker Punch|p2a: Ampharos
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|50/175
+|-damage|p2a: Ampharos|50/175
+|move|p1a: Sneasler|Close Combat|p2b: Lycanroc
+|-supereffective|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Lycanroc
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2a: Ampharos|Thunderbolt|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|33/156
+|-damage|p1a: Sneasler|33/156
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798279440
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|7
+|
+|t:|1798279443
+|move|p1a: Sneasler|Dire Claw|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Kingambit
+|
+|upkeep
+|
+|t:|1798279443
+|split|p1
+|switch|p1b: Salamence|Salamence-Mega, L50, F|55/171
+|switch|p1b: Salamence|Salamence-Mega, L50, F|55/171
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279451
+|move|p1a: Sneasler|Dire Claw|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|33/160
+|-damage|p2b: Armarouge|33/160
+|-status|p2b: Armarouge|slp
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|slp
+|move|p1b: Salamence|Draco Meteor|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|-unboost|p1b: Salamence|spa|2
+|faint|p2b: Armarouge
+|
+|win|p1

@@ -1,0 +1,221 @@
+|t:|1798280051
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Politoed, L50, M|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, F|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798280051
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Heliolisk|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798280055
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|detailschange|p1b: Salamence|Salamence-Mega, L50, M
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p1a: Rillaboom|Grassy Glide|p2b: Scovillain
+|debug|grassy terrain boost
+|-resisted|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|145/172
+|-damage|p2b: Scovillain|145/172
+|move|p2a: Basculegion|Wave Crash|p1b: Salamence
+|-resisted|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|134/171
+|-damage|p1b: Salamence|134/171
+|split|p2
+|-damage|p2a: Basculegion|184/196|[from] Recoil
+|-damage|p2a: Basculegion|184/196|[from] Recoil
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|196/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|196/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|155/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|155/172|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798280058
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1b: Salamence|Hyper Voice|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Scovillain|165/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|165/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798280058
+|split|p2
+|switch|p2a: Politoed|Politoed, L50, M|171/171
+|switch|p2a: Politoed|Politoed, L50, M|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Politoed
+|turn|3
+|
+|t:|1798280061
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|move|p1a: Rillaboom|Grassy Glide|p2a: Politoed
+|debug|grassy terrain boost
+|-supereffective|p2a: Politoed
+|split|p2
+|-damage|p2a: Politoed|0 fnt
+|-damage|p2a: Politoed|0 fnt
+|faint|p2a: Politoed
+|move|p1b: Salamence|Hyper Voice|p2b: Heliolisk
+|-resisted|p2b: Heliolisk
+|split|p2
+|-damage|p2b: Heliolisk|79/138
+|-damage|p2b: Heliolisk|79/138
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2b: Heliolisk|96/138|[from] ability: Dry Skin
+|-heal|p2b: Heliolisk|96/138|[from] ability: Dry Skin
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Heliolisk|104/138|[from] Grassy Terrain
+|-heal|p2b: Heliolisk|104/138|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798280061
+|split|p2
+|switch|p2a: Scovillain|Scovillain-Mega, L50, M|165/172
+|switch|p2a: Scovillain|Scovillain-Mega, L50, M|165/172
+|turn|4
+|
+|t:|1798280064
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|move|p1a: Rillaboom|Grassy Glide|p2b: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Heliolisk|0 fnt
+|-damage|p2b: Heliolisk|0 fnt
+|faint|p2b: Heliolisk
+|move|p2a: Scovillain|Overheat|p1b: Rampardos
+|debug|rain fire suppress
+|-resisted|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|164/204
+|-damage|p1b: Rampardos|164/204
+|-unboost|p2a: Scovillain|spa|2
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Rampardos|176/204|[from] Grassy Terrain
+|-heal|p1b: Rampardos|176/204|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Scovillain|172/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|172/172|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798280065
+|move|p2a: Scovillain|Protect|p2a: Scovillain
+|-singleturn|p2a: Scovillain|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Scovillain
+|-activate|p2a: Scovillain|move: Protect
+|move|p1b: Rampardos|Rock Slide|p2a: Scovillain
+|-activate|p2a: Scovillain|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Rampardos|188/204|[from] Grassy Terrain
+|-heal|p1b: Rampardos|188/204|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798280066
+|move|p1a: Rillaboom|Grassy Glide|p2a: Scovillain
+|-resisted|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|157/172
+|-damage|p2a: Scovillain|157/172
+|-status|p1a: Rillaboom|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|move|p2a: Scovillain|Leech Seed|p1b: Rampardos
+|-start|p1b: Rampardos|move: Leech Seed
+|move|p1b: Rampardos|Rock Slide|p2a: Scovillain
+|-supereffective|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|0 fnt
+|-damage|p2a: Scovillain|0 fnt
+|-status|p1b: Rampardos|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|faint|p2a: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, M|[silent]
+|
+|win|p1

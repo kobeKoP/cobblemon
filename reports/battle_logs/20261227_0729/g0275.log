@@ -1,0 +1,306 @@
+|t:|1798353397
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Hippowdon, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798353397
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, F|189/189
+|switch|p1b: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353398
+|split|p2
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Hippowdon
+|move|p1a: Sneasler|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|168/199
+|-damage|p2a: Rillaboom|168/199
+|cant|p2a: Rillaboom|flinch
+|move|p1b: Sylveon|Hyper Beam|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|40/215
+|-damage|p2b: Hippowdon|40/215
+|-mustrecharge|p1b: Sylveon
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Sneasler|147/156|[from] Sandstorm
+|-damage|p1a: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|156/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|156/199|[from] Sandstorm
+|split|p1
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1a: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|168/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|168/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|53/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|53/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|66/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|66/215|[from] item: Leftovers
+|upkeep
+|turn|2
+|
+|t:|1798353399
+|move|p1a: Sneasler|Dire Claw|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|cant|p1b: Sylveon|recharge
+|move|p2b: Hippowdon|High Horsepower|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|79/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|79/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|92/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|92/215|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353399
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|3
+|
+|t:|1798353401
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|-singleturn|p2b: Hippowdon|Protect
+|move|p2a: Houndoom|Dark Pulse|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Sylveon|Hyper Voice|p2b: Hippowdon|[spread] p2a
+|-activate|p2b: Hippowdon|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|40/151
+|-damage|p2a: Houndoom|40/151
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Houndoom|31/151|[from] Sandstorm
+|-damage|p2a: Houndoom|31/151|[from] Sandstorm
+|split|p1
+|-damage|p1a: Basculegion|184/196|[from] Sandstorm
+|-damage|p1a: Basculegion|184/196|[from] Sandstorm
+|split|p1
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2a: Houndoom|40/151|[from] Grassy Terrain
+|-heal|p2a: Houndoom|40/151|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Basculegion|196/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|196/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|105/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|105/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|118/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|118/215|[from] item: Leftovers
+|upkeep
+|turn|4
+|
+|t:|1798353403
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|debug|Success chance: 33%
+|-singleturn|p2b: Hippowdon|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|faint|p2a: Houndoom
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Sylveon|Hyper Beam|p2b: Hippowdon
+|-activate|p2b: Hippowdon|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Basculegion|165/196|[from] Sandstorm
+|-damage|p1a: Basculegion|165/196|[from] Sandstorm
+|split|p1
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|-damage|p1b: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1a: Basculegion|177/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|177/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|189/189|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|131/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|131/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|144/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|144/215|[from] item: Leftovers
+|upkeep
+|
+|t:|1798353403
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|turn|5
+|
+|t:|1798353405
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Basculegion|Aqua Jet|p2b: Hippowdon
+|-supereffective|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|24/215
+|-damage|p2b: Hippowdon|24/215
+|split|p1
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|move|p1b: Sylveon|Hyper Beam|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|move|p2b: Hippowdon|Yawn|p1a: Basculegion
+|-start|p1a: Basculegion|move: Yawn|[of] p2b: Hippowdon
+|
+|-weather|none
+|split|p1
+|-heal|p1a: Basculegion|170/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|170/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|37/215|[from] Grassy Terrain
+|-heal|p2b: Hippowdon|37/215|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Hippowdon|50/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|50/215|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353407
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|-singleturn|p2b: Hippowdon|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p1b: Sylveon|Hyper Voice|p2a: Kingambit|[spread] p2a
+|-activate|p2b: Hippowdon|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|111/207
+|-damage|p2a: Kingambit|111/207
+|
+|split|p2
+|-heal|p2b: Hippowdon|63/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|63/215|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798353408
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|170/196
+|switch|p1b: Basculegion|Basculegion, L50, M|170/196
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p2b: Hippowdon|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Hippowdon
+|move|p1a: Charizard|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Hippowdon|0 fnt
+|-damage|p2b: Hippowdon|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Kingambit
+|faint|p2b: Hippowdon
+|
+|win|p1

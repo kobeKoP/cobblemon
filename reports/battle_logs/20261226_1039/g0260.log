@@ -1,0 +1,234 @@
+|t:|1798279095
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798279095
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798279098
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|146/167
+|-damage|p2a: Raichu|146/167
+|cant|p2a: Raichu|flinch
+|move|p2b: Basculegion|Aqua Jet|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|81/167
+|-damage|p1b: Raichu|81/167
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798279101
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Basculegion
+|move|p2a: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798279101
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798279104
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|move|p1b: Pyroar|Hyper Voice|p2b: Furfrou|[spread] 
+|-activate|p2a: Raichu|move: Protect
+|-activate|p2b: Furfrou|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798279106
+|move|p2a: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Raichu
+|move|p1a: Basculegion|Aqua Jet|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|55/167
+|-damage|p2a: Raichu|55/167
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Pyroar|Hyper Voice|p2b: Furfrou|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|split|p2
+|-damage|p2b: Furfrou|118/182
+|-damage|p2b: Furfrou|118/182
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p2b: Furfrou|Thunder Wave|p1a: Basculegion
+|-status|p1a: Basculegion|par
+|
+|split|p2
+|-heal|p2b: Furfrou|129/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|129/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798279106
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|5
+|
+|t:|1798279109
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|cant|p1a: Basculegion|par
+|move|p1b: Pyroar|Hyper Voice|p2b: Furfrou|[spread] 
+|-activate|p2a: Ampharos|move: Protect
+|-activate|p2b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|140/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|140/182|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798279113
+|move|p1a: Basculegion|Aqua Jet|p2a: Ampharos
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|93/197
+|-damage|p2a: Ampharos|93/197
+|split|p1
+|-damage|p1a: Basculegion|158/196 par|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196 par|[from] item: Life Orb
+|move|p1b: Pyroar|Hyper Voice|p2b: Furfrou|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-crit|p2a: Ampharos
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|split|p2
+|-damage|p2b: Furfrou|85/182
+|-damage|p2b: Furfrou|85/182
+|faint|p2a: Ampharos
+|move|p2b: Furfrou|Thunder Wave|p1b: Pyroar
+|-status|p1b: Pyroar|par
+|
+|split|p2
+|-heal|p2b: Furfrou|96/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|96/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279114
+|move|p2b: Furfrou|Snarl|p1b: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|130/196 par
+|-damage|p1a: Basculegion|130/196 par
+|split|p1
+|-damage|p1b: Pyroar|146/162 par
+|-damage|p1b: Pyroar|146/162 par
+|-unboost|p1a: Basculegion|spa|1
+|-unboost|p1b: Pyroar|spa|1
+|cant|p1b: Pyroar|par
+|move|p1a: Basculegion|Wave Crash|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|split|p1
+|-damage|p1a: Basculegion|98/196 par|[from] Recoil
+|-damage|p1a: Basculegion|98/196 par|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|79/196 par|[from] item: Life Orb
+|-damage|p1a: Basculegion|79/196 par|[from] item: Life Orb
+|
+|win|p1

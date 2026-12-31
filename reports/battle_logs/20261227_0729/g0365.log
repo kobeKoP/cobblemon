@@ -1,0 +1,199 @@
+|t:|1798353543
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798353543
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Rampardos|atk|1
+|-unboost|p2b: Indeedee|atk|1
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353544
+|detailschange|p1b: Salamence|Salamence-Mega, L50, M
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Indeedee|Follow Me|p2b: Indeedee
+|-singleturn|p2b: Indeedee|move: Follow Me
+|move|p1b: Salamence|Hyper Voice|p2a: Rampardos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Rampardos
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rampardos|142/204
+|-damage|p2a: Rampardos|142/204
+|split|p2
+|-damage|p2b: Indeedee|96/177
+|-damage|p2b: Indeedee|96/177
+|move|p1a: Basculegion|Wave Crash|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|split|p1
+|-damage|p1a: Basculegion|132/196|[from] Recoil
+|-damage|p1a: Basculegion|132/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|113/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|113/196|[from] item: Life Orb
+|move|p2a: Rampardos|Rock Slide|p1b: Salamence|[spread] p1a,p1b
+|debug|Negating (sp)atk boost/penalty.
+|debug|Spread modifier: 0.75
+|-crit|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Salamence
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|split|p1
+|-damage|p1b: Salamence|54/171
+|-damage|p1b: Salamence|54/171
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798353545
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|turn|2
+|
+|t:|1798353546
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Aerilate|Trace|[from] ability: Trace|[of] p1b: Salamence
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p1a: Stunfisk|Protect|p1a: Stunfisk
+|-singleturn|p1a: Stunfisk|Protect
+|move|p2b: Alakazam|Expanding Force|p1b: Salamence|[spread] p1b
+|-activate|p1a: Stunfisk|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353546
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353548
+|move|p2a: Rampardos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Rampardos
+|move|p1b: Pyroar|Hyper Voice|p2a: Rampardos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Rampardos
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rampardos|98/204
+|-damage|p2a: Rampardos|98/204
+|split|p2
+|-damage|p2b: Alakazam|91/143
+|-damage|p2b: Alakazam|91/143
+|move|p2b: Alakazam|Expanding Force|p1a: Stunfisk|[spread] p1a,p1b
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|-crit|p1b: Pyroar
+|split|p1
+|-damage|p1a: Stunfisk|62/216
+|-damage|p1a: Stunfisk|62/216
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-enditem|p1a: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Stunfisk|116/216|[from] item: Sitrus Berry
+|-heal|p1a: Stunfisk|116/216|[from] item: Sitrus Berry
+|faint|p1b: Pyroar
+|move|p1a: Stunfisk|Earth Power|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|
+|upkeep
+|
+|t:|1798353548
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353548
+|move|p2b: Alakazam|Expanding Force|p1a: Stunfisk
+|debug|psychic terrain boost
+|debug|terrain buff
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|faint|p1a: Stunfisk
+|
+|win|p2

@@ -1,0 +1,193 @@
+|t:|1798279392
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798279392
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798279396
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Sneasler|Fake Out|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798279396
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1a: Lycanroc|Lycanroc, L50, M|150/150
+|turn|2
+|
+|t:|1798279399
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|move|p2a: Rillaboom|Grassy Glide|p1a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p1a: Lycanroc
+|-enditem|p1a: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1a: Lycanroc|1/150
+|-damage|p1a: Lycanroc|1/150
+|move|p1a: Lycanroc|Rock Slide|p2a: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2a: Rillaboom|147/199
+|-damage|p2a: Rillaboom|147/199
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1a: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|10/150|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279400
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|turn|3
+|
+|t:|1798279403
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Toxapex|Infestation|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|169/175
+|-damage|p1a: Ampharos|169/175
+|-activate|p1a: Ampharos|move: Infestation|[of] p2b: Toxapex
+|
+|split|p1
+|-heal|p1a: Ampharos|175/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|175/175|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Ampharos|154/175|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Ampharos|154/175|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|4
+|
+|t:|1798279408
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Toxapex|Infestation|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|150/160
+|-damage|p1b: Armarouge|150/160
+|-activate|p1b: Armarouge|move: Infestation|[of] p2b: Toxapex
+|
+|split|p1
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|164/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|164/175|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Armarouge|140/160|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Armarouge|140/160|[from] move: Infestation|[partiallytrapped]
+|split|p1
+|-damage|p1a: Ampharos|143/175|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Ampharos|143/175|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798279409
+|move|p1b: Armarouge|Psychic|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|13/157
+|-damage|p2b: Toxapex|13/157
+|move|p1a: Ampharos|Thunderbolt|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

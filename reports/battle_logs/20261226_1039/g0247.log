@@ -1,0 +1,218 @@
+|t:|1798279048
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Dragonite, L50, F|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798279048
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Rampardos|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279052
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|150/171
+|-damage|p1a: Salamence|150/171
+|cant|p1a: Salamence|flinch
+|move|p1b: Basculegion|Wave Crash|p2b: Dragonite
+|-resisted|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|116/167
+|-damage|p2b: Dragonite|116/167
+|split|p1
+|-damage|p1b: Basculegion|179/196|[from] Recoil
+|-damage|p1b: Basculegion|179/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|160/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|160/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798279054
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Dragonite|52/167
+|-damage|p2b: Dragonite|52/167
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p1b: Basculegion|Last Respects|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|split|p1
+|-damage|p1b: Basculegion|141/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|141/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798279055
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|3
+|
+|t:|1798279058
+|move|p2b: Indeedee|Follow Me|p2b: Indeedee
+|-singleturn|p2b: Indeedee|move: Follow Me
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|78/160
+|-damage|p1a: Armarouge|78/160
+|-status|p1a: Armarouge|slp
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|slp
+|move|p1b: Basculegion|Wave Crash|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|5/177
+|-damage|p2b: Indeedee|5/177
+|split|p1
+|-damage|p1b: Basculegion|109/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Basculegion|109/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|split|p1
+|-damage|p1b: Basculegion|52/196|[from] Recoil
+|-damage|p1b: Basculegion|52/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|33/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|33/196|[from] item: Life Orb
+|
+|upkeep
+|turn|4
+|
+|t:|1798279060
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p2b: Indeedee|Psychic|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|
+|upkeep
+|
+|t:|1798279060
+|split|p1
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|5
+|
+|t:|1798279063
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|debug|Success chance: 33%
+|-singleturn|p1b: Basculegion|Protect
+|move|p2a: Sneasler|Dire Claw|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|move|p2b: Indeedee|Psychic|p1a: Avalugg
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Avalugg|46/202
+|-damage|p1a: Avalugg|46/202
+|move|p1a: Avalugg|Rock Slide|p2b: Indeedee|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|114/156
+|-damage|p2a: Sneasler|114/156
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798279063
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|turn|6
+|
+|t:|1798279065
+|move|p2a: Sneasler|Dire Claw|p1b: Basculegion
+|-resisted|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p2b: Rampardos|Rock Slide|p1a: Avalugg
+|-supereffective|p1a: Avalugg
+|split|p1
+|-damage|p1a: Avalugg|0 fnt
+|-damage|p1a: Avalugg|0 fnt
+|faint|p1a: Avalugg
+|
+|win|p2

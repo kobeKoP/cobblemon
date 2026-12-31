@@ -1,0 +1,49 @@
+Floette-Eternal @ Floettite
+Ability: Flower Veil
+EVs: 252 HP / 252 SpA
+Modest Nature
+- Moonblast
+- Protect
+- Dazzling Gleam
+- Calm Mind
+
+Incineroar @ Sitrus Berry
+Ability: Intimidate
+EVs: 252 HP / 252 Atk
+- Fake Out
+- Flare Blitz
+- Parting Shot
+- Knock Off
+
+Whimsicott @ Focus Sash
+Ability: Prankster
+EVs: 252 HP / 252 Spe
+- Tailwind
+- Moonblast
+- Encore
+- Protect
+
+Garchomp @ Life Orb
+Ability: Rough Skin
+EVs: 252 Atk / 252 Spe
+Jolly Nature
+- Earthquake
+- Dragon Claw
+- Rock Slide
+- Protect
+
+Sinistcha @ Leftovers
+Ability: Hospitality
+EVs: 252 HP / 252 SpA
+- Matcha Gotcha
+- Rage Powder
+- Trick Room
+- Protect
+
+Pelipper @ Damp Rock
+Ability: Drizzle
+EVs: 252 HP / 252 SpA
+- Hurricane
+- Hydro Pump
+- Tailwind
+- Protect

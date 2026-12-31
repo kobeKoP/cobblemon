@@ -1,0 +1,317 @@
+|t:|1798278604
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Hippowdon, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798278604
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798278608
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|move|p2a: Rillaboom|Fake Out|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|197/207
+|-damage|p1b: Kingambit|197/207
+|move|p2b: Sneasler|Dire Claw|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|82/185
+|-damage|p1a: Charizard|82/185
+|-status|p1a: Charizard|slp
+|cant|p1b: Kingambit|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Kingambit|207/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|207/207|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278611
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Sneasler|Close Combat|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|cant|p1a: Charizard|slp
+|move|p2a: Rillaboom|Wood Hammer|p1a: Charizard
+|debug|grassy terrain boost
+|-resisted|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|23/185 slp
+|-damage|p1a: Charizard|23/185 slp
+|split|p2
+|-damage|p2a: Rillaboom|180/199|[from] Recoil
+|-damage|p2a: Rillaboom|180/199|[from] Recoil
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|192/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|192/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798278615
+|move|p2a: Rillaboom|Grassy Glide|p1a: Charizard
+|debug|grassy terrain boost
+|-resisted|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|move|p2b: Sneasler|Close Combat|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|-enditem|p1b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1b: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1b: Kingambit|15/207
+|-damage|p1b: Kingambit|15/207
+|-unboost|p2b: Sneasler|def|1
+|-unboost|p2b: Sneasler|spd|1
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|move|p1b: Kingambit|Iron Head|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|29/156
+|-damage|p2b: Sneasler|29/156
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2b: Sneasler|38/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|38/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|27/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|27/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278615
+|split|p1
+|switch|p1a: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p1a: Hippowdon|Hippowdon, L50, M|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Hippowdon
+|turn|4
+|
+|t:|1798278617
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Hippowdon|High Horsepower|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Sneasler|29/156|[from] Sandstorm
+|-damage|p2b: Sneasler|29/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Sneasler|38/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|38/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|39/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|39/207|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798278620
+|split|p2
+|switch|p2b: Skarmory|Skarmory, L50, F|171/171
+|switch|p2b: Skarmory|Skarmory, L50, F|171/171
+|move|p2a: Rillaboom|Wood Hammer|p1a: Hippowdon
+|debug|grassy terrain boost
+|-supereffective|p1a: Hippowdon
+|split|p1
+|-damage|p1a: Hippowdon|0 fnt
+|-damage|p1a: Hippowdon|0 fnt
+|faint|p1a: Hippowdon
+|split|p2
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|29/199
+|-damage|p2a: Rillaboom|29/199
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Rillaboom|17/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|17/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2a: Rillaboom|29/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|29/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Kingambit|51/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|51/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798278620
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|turn|6
+|
+|t:|1798278622
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|38/156
+|switch|p2a: Sneasler|Sneasler, L50, M|38/156
+|move|p1a: Sylveon|Hyper Voice|p2b: Skarmory|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Skarmory
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Skarmory|134/171
+|-damage|p2b: Skarmory|134/171
+|faint|p2a: Sneasler
+|move|p2b: Skarmory|Tailwind|p2b: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|71/171
+|-damage|p2b: Skarmory|71/171
+|split|p1
+|-damage|p1b: Kingambit|17/207|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|-damage|p1b: Kingambit|17/207|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Sylveon|178/189|[from] Sandstorm
+|-damage|p1a: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798278622
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|turn|7
+|
+|t:|1798278624
+|move|p1b: Kingambit|Sucker Punch|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|22/171
+|-damage|p2b: Skarmory|22/171
+|split|p1
+|-damage|p1b: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|-damage|p1b: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|faint|p1b: Kingambit
+|move|p2b: Skarmory|Brave Bird|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|102/189
+|-damage|p1a: Sylveon|102/189
+|split|p2
+|-damage|p2b: Skarmory|0 fnt|[from] Recoil
+|-damage|p2b: Skarmory|0 fnt|[from] Recoil
+|faint|p2b: Skarmory
+|move|p2a: Ampharos|Thunderbolt|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|26/189
+|-damage|p1a: Sylveon|26/189
+|move|p1a: Sylveon|Hyper Beam|p2a: Ampharos|[miss]
+|-miss|p1a: Sylveon|p2a: Ampharos
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Ampharos|185/197|[from] Sandstorm
+|-damage|p2a: Ampharos|185/197|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sylveon|15/189|[from] Sandstorm
+|-damage|p1a: Sylveon|15/189|[from] Sandstorm
+|upkeep
+|
+|t:|1798278624
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|29/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|29/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278628
+|move|p2b: Rillaboom|Fake Out|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sylveon
+|
+|win|p2

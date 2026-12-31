@@ -1,0 +1,220 @@
+|t:|1798239554
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798239554
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|140/140
+|switch|p2b: Absol|Absol, L50, M|140/140
+|turn|1
+|
+|t:|1798239555
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|117/140
+|-damage|p2b: Absol|117/140
+|cant|p2b: Absol|flinch
+|move|p1b: Basculegion|Last Respects|p2a: Pyroar
+|-immune|p2a: Pyroar
+|
+|upkeep
+|turn|2
+|
+|t:|1798239556
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2a: Pyroar|Fire Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|58/167
+|-damage|p1a: Raichu|58/167
+|move|p1a: Raichu|Focus Blast|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Absol|Night Slash|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|
+|upkeep
+|
+|t:|1798239556
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798239557
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1a: Raichu|Focus Blast|p2b: Basculegion
+|-immune|p2b: Basculegion
+|move|p1b: Basculegion|Wave Crash|p2b: Basculegion
+|-resisted|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|57/196
+|-damage|p2b: Basculegion|57/196
+|split|p1
+|-damage|p1b: Basculegion|150/196|[from] Recoil
+|-damage|p1b: Basculegion|150/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|131/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|131/196|[from] item: Life Orb
+|move|p2a: Floette|Dazzling Gleam|p1b: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|split|p1
+|-damage|p1b: Basculegion|28/196
+|-damage|p1b: Basculegion|28/196
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239557
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|switch|p1a: Luxray|Luxray, L50, M|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Floette|atk|1
+|-unboost|p2b: Basculegion|atk|1
+|turn|4
+|
+|t:|1798239558
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2b: Basculegion|Last Respects|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|move|p2a: Floette|Dazzling Gleam|p1a: Luxray|[spread] p1a
+|-activate|p1b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|91/187
+|-damage|p1a: Luxray|91/187
+|move|p1a: Luxray|Volt Switch|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|t:|1798239558
+|split|p1
+|switch|p1a: Pinsir|Pinsir, L50, F|172/172|[from] Volt Switch
+|switch|p1a: Pinsir|Pinsir, L50, F|172/172|[from] Volt Switch
+|
+|upkeep
+|
+|t:|1798239558
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|117/140
+|switch|p2b: Absol|Absol, L50, M|117/140
+|turn|5
+|
+|t:|1798239559
+|move|p2b: Absol|Night Slash|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|-crit|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p2a: Floette|Moonblast|p1a: Pinsir
+|split|p1
+|-damage|p1a: Pinsir|10/172
+|-damage|p1a: Pinsir|10/172
+|-unboost|p1a: Pinsir|spa|1
+|move|p1a: Pinsir|Rock Slide|p2b: Absol|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|150/181
+|-damage|p2a: Floette|150/181
+|split|p2
+|-damage|p2b: Absol|61/140
+|-damage|p2b: Absol|61/140
+|
+|split|p1
+|-heal|p1a: Pinsir|20/172|[from] item: Leftovers
+|-heal|p1a: Pinsir|20/172|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239559
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, M|91/187
+|switch|p1b: Luxray|Luxray, L50, M|91/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Floette|atk|1
+|-unboost|p2b: Absol|atk|1
+|turn|6
+|
+|t:|1798239559
+|move|p2b: Absol|Close Combat|p1a: Pinsir
+|-resisted|p1a: Pinsir
+|split|p1
+|-damage|p1a: Pinsir|0 fnt
+|-damage|p1a: Pinsir|0 fnt
+|-unboost|p2b: Absol|def|1
+|-unboost|p2b: Absol|spd|1
+|faint|p1a: Pinsir
+|move|p2a: Floette|Dazzling Gleam|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|
+|win|p2

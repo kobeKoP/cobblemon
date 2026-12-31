@@ -1,0 +1,198 @@
+|t:|1798353099
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Castform, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Absol, L50, F|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798353099
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798353101
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|142/162
+|-damage|p2b: Pyroar|142/162
+|move|p1a: Basculegion|Aqua Jet|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2a: Basculegion|Wave Crash|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|split|p2
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|-damage|p2a: Basculegion|141/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|122/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353101
+|split|p2
+|switch|p2b: Absol|Absol, L50, F|140/140
+|switch|p2b: Absol|Absol, L50, F|140/140
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|2
+|
+|t:|1798353103
+|move|p1a: Basculegion|Aqua Jet|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|41/140
+|-damage|p2b: Absol|41/140
+|split|p1
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|158/196|[from] item: Life Orb
+|move|p2b: Absol|Night Slash|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|-crit|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2a: Basculegion|Wave Crash|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|11/172
+|-damage|p1b: Alcremie|11/172
+|split|p2
+|-damage|p2a: Basculegion|90/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2a: Basculegion|90/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|split|p2
+|-damage|p2a: Basculegion|37/196|[from] Recoil
+|-damage|p2a: Basculegion|37/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|18/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|18/196|[from] item: Life Orb
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Absol|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Absol
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Absol|0 fnt
+|-damage|p2b: Absol|0 fnt
+|faint|p2a: Basculegion
+|faint|p2b: Absol
+|
+|upkeep
+|
+|t:|1798353103
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|3
+|
+|t:|1798353105
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p1a: Armarouge|Psychic|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353107
+|move|p2a: Floette|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Floette
+|move|p1a: Armarouge|Psychic|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|118/181
+|-damage|p2a: Floette|118/181
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|72/181
+|-damage|p2a: Floette|72/181
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353108
+|move|p1a: Armarouge|Armor Cannon|p2a: Floette
+|-crit|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p1

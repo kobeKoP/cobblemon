@@ -1,0 +1,472 @@
+|t:|1798275410
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Glalie, L50, F|
+|teampreview|4
+|
+|t:|1798275410
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|switch|p1a: Incineroar|Incineroar, L50, M|202/202
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1a: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|turn|1
+|
+|t:|1798275412
+|split|p2
+|switch|p2a: Glalie|Glalie, L50, F|187/187
+|switch|p2a: Glalie|Glalie, L50, F|187/187
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Raichu|Fake Out|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|165/171
+|-damage|p1b: Salamence|165/171
+|move|p1a: Incineroar|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|139/167
+|-damage|p2b: Raichu|139/167
+|cant|p1b: Salamence|flinch
+|
+|split|p2
+|-heal|p2b: Raichu|149/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|149/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|def|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|turn|2
+|
+|t:|1798275413
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Glalie|Frost Breath|p1b: Basculegion
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1b: Basculegion
+|-crit|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|168/196
+|-damage|p1b: Basculegion|168/196
+|move|p1a: Incineroar|Flare Blitz|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|159/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|159/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Basculegion|180/196|[from] Grassy Terrain
+|-heal|p1b: Basculegion|180/196|[from] Grassy Terrain
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|atk|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|turn|3
+|
+|t:|1798275414
+|move|p1b: Basculegion|Aqua Jet|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|73/167
+|-damage|p2b: Raichu|73/167
+|split|p1
+|-damage|p1b: Basculegion|161/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|161/196|[from] item: Life Orb
+|move|p2a: Glalie|Frost Breath|p1a: Incineroar
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1a: Incineroar
+|-crit|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|181/202
+|-damage|p1a: Incineroar|181/202
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|move|p1a: Incineroar|Flare Blitz|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|split|p1
+|-damage|p1a: Incineroar|157/202|[from] Recoil
+|-damage|p1a: Incineroar|157/202|[from] Recoil
+|
+|split|p1
+|-heal|p1a: Incineroar|169/202|[from] Grassy Terrain
+|-heal|p1a: Incineroar|169/202|[from] Grassy Terrain
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spd|2
+|-unboost|p2a: Glalie|def|1
+|upkeep
+|
+|t:|1798275415
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|turn|4
+|
+|t:|1798275416
+|move|p2b: Rillaboom|Fake Out|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|143/202
+|-damage|p1a: Incineroar|143/202
+|move|p2a: Glalie|Frost Breath|p1a: Incineroar
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1a: Incineroar
+|-crit|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|118/202
+|-damage|p1a: Incineroar|118/202
+|cant|p1a: Incineroar|flinch
+|move|p1b: Toxapex|Toxic|p2b: Rillaboom
+|-status|p2b: Rillaboom|tox
+|
+|split|p1
+|-heal|p1a: Incineroar|130/202|[from] Grassy Terrain
+|-heal|p1a: Incineroar|130/202|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Rillaboom|187/199 tox|[from] psn
+|-damage|p2b: Rillaboom|187/199 tox|[from] psn
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|spd|1
+|upkeep
+|turn|5
+|
+|t:|1798275417
+|move|p2a: Glalie|Frost Breath|p1a: Incineroar
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1a: Incineroar
+|-crit|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|106/202
+|-damage|p1a: Incineroar|106/202
+|move|p2b: Rillaboom|High Horsepower|p1a: Incineroar
+|-supereffective|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|0 fnt
+|-damage|p1a: Incineroar|0 fnt
+|faint|p1a: Incineroar
+|move|p1b: Toxapex|Infestation|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|173/199 tox
+|-damage|p2b: Rillaboom|173/199 tox
+|-activate|p2b: Rillaboom|move: Infestation|[of] p1b: Toxapex
+|
+|split|p2
+|-heal|p2b: Rillaboom|185/199 tox|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|185/199 tox|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Rillaboom|161/199 tox|[from] psn
+|-damage|p2b: Rillaboom|161/199 tox|[from] psn
+|split|p2
+|-damage|p2b: Rillaboom|137/199 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Rillaboom|137/199 tox|[from] move: Infestation|[partiallytrapped]
+|-fieldend|move: Grassy Terrain
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spd|2
+|-unboost|p2a: Glalie|spe|1
+|upkeep
+|
+|t:|1798275417
+|split|p1
+|switch|p1a: Salamence|Salamence-Mega, L50, F|165/171
+|switch|p1a: Salamence|Salamence-Mega, L50, F|165/171
+|turn|6
+|
+|t:|1798275418
+|move|p2b: Rillaboom|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p2b: Rillaboom
+|move|p2a: Glalie|Frost Breath|p1a: Salamence|[miss]
+|-miss|p2a: Glalie|p1a: Salamence
+|move|p1a: Salamence|Hyper Voice|p2a: Glalie|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2a: Glalie|151/187
+|-damage|p2a: Glalie|151/187
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|move|p1b: Toxapex|Infestation|p2a: Glalie
+|split|p2
+|-damage|p2a: Glalie|148/187
+|-damage|p2a: Glalie|148/187
+|-activate|p2a: Glalie|move: Infestation|[of] p1b: Toxapex
+|
+|split|p2
+|-damage|p2a: Glalie|125/187|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Glalie|125/187|[from] move: Infestation|[partiallytrapped]
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|def|1
+|upkeep
+|
+|t:|1798275418
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|turn|7
+|
+|t:|1798275419
+|move|p2a: Glalie|Frost Breath|p1a: Salamence
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p1a: Salamence
+|-crit|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p2b: Furfrou|Thunder Wave|p1b: Toxapex
+|-status|p1b: Toxapex|par
+|move|p1b: Toxapex|Toxic|p2a: Glalie
+|-status|p2a: Glalie|tox
+|
+|split|p2
+|-damage|p2a: Glalie|114/187 tox|[from] psn
+|-damage|p2a: Glalie|114/187 tox|[from] psn
+|split|p2
+|-damage|p2a: Glalie|91/187 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Glalie|91/187 tox|[from] move: Infestation|[partiallytrapped]
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|atk|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275425
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Glalie|Frost Breath|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|
+|split|p2
+|-damage|p2a: Glalie|69/187 tox|[from] psn
+|-damage|p2a: Glalie|69/187 tox|[from] psn
+|split|p2
+|-damage|p2a: Glalie|46/187 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Glalie|46/187 tox|[from] move: Infestation|[partiallytrapped]
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|atk|2
+|-unboost|p2a: Glalie|def|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798275432
+|move|p2a: Glalie|Frost Breath|p1b: Toxapex
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1b: Toxapex
+|-crit|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|139/157 par
+|-damage|p1b: Toxapex|139/157 par
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|2
+|move|p1b: Toxapex|Toxic|p2b: Furfrou
+|-status|p2b: Furfrou|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|148/157 par|[from] item: Leftovers
+|-heal|p1b: Toxapex|148/157 par|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Glalie|13/187 tox|[from] psn
+|-damage|p2a: Glalie|13/187 tox|[from] psn
+|split|p2
+|-damage|p2b: Furfrou|171/182 tox|[from] psn
+|-damage|p2b: Furfrou|171/182 tox|[from] psn
+|split|p2
+|-damage|p2a: Glalie|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Glalie|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p2a: Glalie
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798275437
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|2
+|
+|split|p2
+|-heal|p2b: Furfrou|182/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|182/182 tox|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|157/157 par|[from] item: Leftovers
+|-heal|p1b: Toxapex|157/157 par|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|160/182 tox|[from] psn
+|-damage|p2b: Furfrou|160/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798275446
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|2
+|
+|split|p2
+|-heal|p2b: Furfrou|171/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|171/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|138/182 tox|[from] psn
+|-damage|p2b: Furfrou|138/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798275454
+|cant|p1b: Toxapex|par
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|0
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2b: Furfrou|149/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|149/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|105/182 tox|[from] psn
+|-damage|p2b: Furfrou|105/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798275459
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|0
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2b: Furfrou|116/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|116/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|61/182 tox|[from] psn
+|-damage|p2b: Furfrou|61/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798275463
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2b: Furfrou|Charm|p1b: Toxapex
+|-unboost|p1b: Toxapex|atk|0
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2b: Furfrou|72/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|72/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|6/182 tox|[from] psn
+|-damage|p2b: Furfrou|6/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798275465
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|cant|p1b: Toxapex|par
+|
+|split|p2
+|-heal|p2b: Furfrou|17/182 tox|[from] item: Leftovers
+|-heal|p2b: Furfrou|17/182 tox|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Furfrou|0 fnt|[from] psn
+|-damage|p2b: Furfrou|0 fnt|[from] psn
+|faint|p2b: Furfrou
+|
+|win|p1

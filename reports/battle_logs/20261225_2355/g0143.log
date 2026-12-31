@@ -1,0 +1,252 @@
+|t:|1798239536
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798239536
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239538
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Fake Out|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Pyroar
+|debug|grassy terrain boost
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|108/162
+|-damage|p2a: Pyroar|108/162
+|
+|split|p2
+|-heal|p2a: Pyroar|118/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|118/162|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239539
+|move|p1a: Rillaboom|Grassy Glide|p2b: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Raichu|46/167
+|-damage|p2b: Raichu|46/167
+|move|p2a: Pyroar|Fire Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|52/167
+|-damage|p1b: Raichu|52/167
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|split|p2
+|-heal|p2a: Pyroar|128/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|128/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|56/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|56/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239539
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239540
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Pyroar
+|debug|grassy terrain boost
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|70/162
+|-damage|p2a: Pyroar|70/162
+|move|p1b: Pyroar|Hyper Voice|p2a: Pyroar|[spread] p2a
+|-activate|p2b: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|
+|split|p2
+|-heal|p2b: Raichu|66/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|66/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239540
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|turn|4
+|
+|t:|1798239540
+|move|p2a: Lopunny|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|177/199
+|-damage|p1a: Rillaboom|177/199
+|cant|p1a: Rillaboom|flinch
+|move|p1b: Pyroar|Hyper Voice|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Lopunny|105/153
+|-damage|p2a: Lopunny|105/153
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|split|p2
+|-heal|p2a: Lopunny|114/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|114/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|123/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|123/153|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Rillaboom|189/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|189/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239540
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798239541
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|move|p2b: Basculegion|Aqua Jet|p1b: Lycanroc
+|-supereffective|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p2a: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|141/199
+|-damage|p1a: Rillaboom|141/199
+|
+|split|p2
+|-heal|p2a: Lopunny|132/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|132/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|141/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|141/153|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239541
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798239544
+|move|p2a: Lopunny|Protect|p2a: Lopunny
+|-singleturn|p2a: Lopunny|Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Lopunny
+|-activate|p2a: Lopunny|move: Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Lopunny
+|-activate|p2a: Lopunny|move: Protect
+|
+|split|p2
+|-heal|p2a: Lopunny|150/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|150/153|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798239547
+|move|p1b: Pyroar|Fire Blast|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|59/153
+|-damage|p2a: Lopunny|59/153
+|move|p2a: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|101/199
+|-damage|p1a: Rillaboom|101/199
+|move|p1a: Rillaboom|Wood Hammer|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|split|p1
+|-damage|p1a: Rillaboom|82/199|[from] Recoil
+|-damage|p1a: Rillaboom|82/199|[from] Recoil
+|
+|win|p1

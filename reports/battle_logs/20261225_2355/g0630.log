@@ -1,0 +1,397 @@
+|t:|1798275893
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Politoed, L50, F|
+|poke|p1|Scovillain, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Vaporeon, L50, M|
+|poke|p1|Meganium, L50, F|
+|poke|p1|Heliolisk, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798275893
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Heliolisk|Heliolisk, L50, F|138/138
+|switch|p1a: Heliolisk|Heliolisk, L50, F|138/138
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|1
+|
+|t:|1798275896
+|move|p1a: Heliolisk|Protect|p1a: Heliolisk
+|-singleturn|p1a: Heliolisk|Protect
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Ampharos|Thunderbolt|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798275896
+|split|p1
+|switch|p1b: Scovillain|Scovillain, L50, F|172/172
+|switch|p1b: Scovillain|Scovillain, L50, F|172/172
+|turn|2
+|
+|t:|1798275901
+|detailschange|p1b: Scovillain|Scovillain-Mega, L50, F
+|-mega|p1b: Scovillain|Scovillain|Scovillainite
+|move|p1a: Heliolisk|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Heliolisk
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Heliolisk
+|-supereffective|p1a: Heliolisk
+|split|p1
+|-damage|p1a: Heliolisk|0 fnt
+|-damage|p1a: Heliolisk|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Heliolisk
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Scovillain|Overheat|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|38/156
+|-damage|p2a: Sneasler|38/156
+|-unboost|p1b: Scovillain|spa|2
+|
+|upkeep
+|
+|t:|1798275901
+|split|p1
+|switch|p1a: Politoed|Politoed, L50, F|171/171
+|switch|p1a: Politoed|Politoed, L50, F|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p1a: Politoed
+|turn|3
+|
+|t:|1798275904
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Scovillain|Rage Powder|p1b: Scovillain
+|-singleturn|p1b: Scovillain|move: Rage Powder
+|move|p1a: Politoed|Muddy Water|p2a: Sneasler|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|split|p2
+|-damage|p2b: Ampharos|116/197
+|-damage|p2b: Ampharos|116/197
+|move|p2b: Ampharos|Thunderbolt|p1b: Scovillain
+|debug|Rage Powder redirected target of move
+|-resisted|p1b: Scovillain
+|split|p1
+|-damage|p1b: Scovillain|124/172
+|-damage|p1b: Scovillain|124/172
+|-status|p2b: Ampharos|brn|[from] ability: Spicy Spray|[of] p1b: Scovillain
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2b: Ampharos|104/197 brn|[from] brn
+|-damage|p2b: Ampharos|104/197 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798275907
+|move|p1b: Scovillain|Protect|p1b: Scovillain
+|-singleturn|p1b: Scovillain|Protect
+|move|p2a: Sneasler|Dire Claw|p1b: Scovillain
+|-activate|p1b: Scovillain|move: Protect
+|move|p1a: Politoed|Muddy Water|p2b: Ampharos|[spread] p2a
+|-miss|p1a: Politoed|p2b: Ampharos
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Ampharos|Thunderbolt|p1b: Scovillain
+|-activate|p1b: Scovillain|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2b: Ampharos|92/197 brn|[from] brn
+|-damage|p2b: Ampharos|92/197 brn|[from] brn
+|upkeep
+|
+|t:|1798275907
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|turn|5
+|
+|t:|1798275909
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|debug|BP: 100
+|move|p1a: Politoed|Weather Ball|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p1b: Scovillain|Leech Seed|p2a: Toxapex
+|-start|p2a: Toxapex|move: Leech Seed
+|move|p2a: Toxapex|Toxic|p1a: Politoed
+|-status|p1a: Politoed|tox
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2a: Toxapex|138/157|[from] Leech Seed|[of] p1b: Scovillain
+|-damage|p2a: Toxapex|138/157|[from] Leech Seed|[of] p1b: Scovillain
+|split|p1
+|-heal|p1b: Scovillain|143/172|[silent]
+|-heal|p1b: Scovillain|143/172|[silent]
+|split|p1
+|-damage|p1a: Politoed|161/171 tox|[from] psn
+|-damage|p1a: Politoed|161/171 tox|[from] psn
+|split|p2
+|-damage|p2b: Ampharos|80/197 brn|[from] brn
+|-damage|p2b: Ampharos|80/197 brn|[from] brn
+|upkeep
+|turn|6
+|
+|t:|1798275912
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p1b: Scovillain|Protect|p1b: Scovillain
+|-singleturn|p1b: Scovillain|Protect
+|debug|BP: 100
+|move|p1a: Politoed|Weather Ball|p2b: Ampharos
+|debug|rain water boost
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-damage|p1a: Politoed|141/171 tox|[from] psn
+|-damage|p1a: Politoed|141/171 tox|[from] psn
+|upkeep
+|
+|t:|1798275912
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|7
+|
+|t:|1798275915
+|move|p1b: Scovillain|Rage Powder|p1b: Scovillain
+|-singleturn|p1b: Scovillain|move: Rage Powder
+|move|p2a: Pyroar|Hyper Voice|p1a: Politoed|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Politoed|89/171 tox
+|-damage|p1a: Politoed|89/171 tox
+|split|p1
+|-damage|p1b: Scovillain|94/172
+|-damage|p1b: Scovillain|94/172
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2a: Pyroar
+|debug|BP: 100
+|move|p1a: Politoed|Weather Ball|p2a: Pyroar
+|debug|rain water boost
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Toxapex|Toxic|p1b: Scovillain
+|debug|Rage Powder redirected target of move
+|-status|p1b: Scovillain|tox
+|
+|-weather|none
+|split|p1
+|-damage|p1a: Politoed|59/171 tox|[from] psn
+|-damage|p1a: Politoed|59/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Scovillain|84/172 tox|[from] psn
+|-damage|p1b: Scovillain|84/172 tox|[from] psn
+|upkeep
+|-enditem|p1a: Politoed|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Politoed|101/171 tox|[from] item: Sitrus Berry
+|-heal|p1a: Politoed|101/171 tox|[from] item: Sitrus Berry
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275936
+|move|p2b: Toxapex|Wide Guard|p2b: Toxapex
+|-singleturn|p2b: Toxapex|Wide Guard
+|move|p1a: Politoed|Muddy Water|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Wide Guard
+|move|p1b: Scovillain|Leech Seed|p2b: Toxapex
+|-start|p2b: Toxapex|move: Leech Seed
+|
+|split|p2
+|-damage|p2b: Toxapex|138/157|[from] Leech Seed|[of] p1b: Scovillain
+|-damage|p2b: Toxapex|138/157|[from] Leech Seed|[of] p1b: Scovillain
+|split|p1
+|-heal|p1b: Scovillain|103/172 tox|[silent]
+|-heal|p1b: Scovillain|103/172 tox|[silent]
+|split|p1
+|-damage|p1a: Politoed|61/171 tox|[from] psn
+|-damage|p1a: Politoed|61/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Scovillain|83/172 tox|[from] psn
+|-damage|p1b: Scovillain|83/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798275957
+|move|p2b: Toxapex|Wide Guard|p2b: Toxapex
+|-singleturn|p2b: Toxapex|Wide Guard
+|move|p1b: Scovillain|Rage Powder|p1b: Scovillain
+|-singleturn|p1b: Scovillain|move: Rage Powder
+|move|p1a: Politoed|Ice Beam|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|122/157
+|-damage|p2b: Toxapex|122/157
+|
+|split|p2
+|-heal|p2b: Toxapex|131/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|131/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Toxapex|112/157|[from] Leech Seed|[of] p1b: Scovillain
+|-damage|p2b: Toxapex|112/157|[from] Leech Seed|[of] p1b: Scovillain
+|split|p1
+|-heal|p1b: Scovillain|102/172 tox|[silent]
+|-heal|p1b: Scovillain|102/172 tox|[silent]
+|split|p1
+|-damage|p1a: Politoed|11/171 tox|[from] psn
+|-damage|p1a: Politoed|11/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Scovillain|72/172 tox|[from] psn
+|-damage|p1b: Scovillain|72/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798275970
+|debug|BP: 50
+|move|p1a: Politoed|Weather Ball|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|93/157
+|-damage|p2b: Toxapex|93/157
+|move|p1b: Scovillain|Overheat|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|77/157
+|-damage|p2b: Toxapex|77/157
+|-unboost|p1b: Scovillain|spa|2
+|move|p2b: Toxapex|Infestation|p1a: Politoed
+|split|p1
+|-damage|p1a: Politoed|5/171 tox
+|-damage|p1a: Politoed|5/171 tox
+|-activate|p1a: Politoed|move: Infestation|[of] p2b: Toxapex
+|
+|split|p2
+|-heal|p2b: Toxapex|86/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|86/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Toxapex|67/157|[from] Leech Seed|[of] p1b: Scovillain
+|-damage|p2b: Toxapex|67/157|[from] Leech Seed|[of] p1b: Scovillain
+|split|p1
+|-heal|p1b: Scovillain|91/172 tox|[silent]
+|-heal|p1b: Scovillain|91/172 tox|[silent]
+|split|p1
+|-damage|p1a: Politoed|0 fnt|[from] psn
+|-damage|p1a: Politoed|0 fnt|[from] psn
+|faint|p1a: Politoed
+|split|p1
+|-damage|p1b: Scovillain|51/172 tox|[from] psn
+|-damage|p1b: Scovillain|51/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798275974
+|move|p1b: Scovillain|Overheat|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|55/157
+|-damage|p2b: Toxapex|55/157
+|-unboost|p1b: Scovillain|spa|2
+|move|p2b: Toxapex|Infestation|p1b: Scovillain
+|split|p1
+|-damage|p1b: Scovillain|46/172 tox
+|-damage|p1b: Scovillain|46/172 tox
+|-activate|p1b: Scovillain|move: Infestation|[of] p2b: Toxapex
+|-status|p2b: Toxapex|brn|[from] ability: Spicy Spray|[of] p1b: Scovillain
+|
+|split|p2
+|-heal|p2b: Toxapex|64/157 brn|[from] item: Leftovers
+|-heal|p2b: Toxapex|64/157 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Toxapex|45/157 brn|[from] Leech Seed|[of] p1b: Scovillain
+|-damage|p2b: Toxapex|45/157 brn|[from] Leech Seed|[of] p1b: Scovillain
+|split|p1
+|-heal|p1b: Scovillain|65/172 tox|[silent]
+|-heal|p1b: Scovillain|65/172 tox|[silent]
+|split|p1
+|-damage|p1b: Scovillain|15/172 tox|[from] psn
+|-damage|p1b: Scovillain|15/172 tox|[from] psn
+|split|p2
+|-damage|p2b: Toxapex|36/157 brn|[from] brn
+|-damage|p2b: Toxapex|36/157 brn|[from] brn
+|split|p1
+|-damage|p1b: Scovillain|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Scovillain|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Scovillain
+|detailschange|p1: Scovillain|Scovillain, L50, F|[silent]
+|
+|win|p2

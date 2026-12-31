@@ -1,0 +1,161 @@
+|t:|1798238969
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Absol, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798238969
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798238970
+|split|p2
+|switch|p2a: Skarmory|Skarmory, L50, M|171/171
+|switch|p2a: Skarmory|Skarmory, L50, M|171/171
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|-crit|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|123/156
+|-damage|p1a: Sneasler|123/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Basculegion|Last Respects|p2a: Skarmory
+|split|p2
+|-damage|p2a: Skarmory|114/171
+|-damage|p2a: Skarmory|114/171
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798238971
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|-crit|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|move|p2a: Skarmory|Tailwind|p2a: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|
+|upkeep
+|
+|t:|1798238971
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|turn|3
+|
+|t:|1798238972
+|move|p1a: Sneasler|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p1a: Sneasler
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Sneasler
+|move|p2a: Skarmory|Brave Bird|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|58/151
+|-damage|p1b: Houndoom|58/151
+|split|p2
+|-damage|p2a: Skarmory|83/171|[from] Recoil
+|-damage|p2a: Skarmory|83/171|[from] Recoil
+|move|p1b: Houndoom|Heat Wave|p2a: Skarmory|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Skarmory
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Skarmory|0 fnt
+|-damage|p2a: Skarmory|0 fnt
+|split|p2
+|-damage|p2b: Raichu|97/167
+|-damage|p2b: Raichu|97/167
+|debug|move failed because it did nothing
+|faint|p2a: Skarmory
+|
+|upkeep
+|
+|t:|1798238972
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798238973
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|debug|Sunny Day water suppress
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Raichu|Zap Cannon|p1a: Charizard
+|-supereffective|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|
+|win|p2

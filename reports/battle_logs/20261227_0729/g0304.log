@@ -1,0 +1,199 @@
+|t:|1798353440
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Charizard, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Sylveon, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798353440
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, M|189/189
+|switch|p2a: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|turn|1
+|
+|t:|1798353441
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1b: Raichu|Fake Out|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|201/207
+|-damage|p2b: Kingambit|201/207
+|move|p1a: Basculegion|Wave Crash|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|cant|p2b: Kingambit|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798353443
+|move|p2b: Kingambit|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|8/196
+|-damage|p1a: Basculegion|8/196
+|move|p1b: Raichu|Zap Cannon|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|81/207
+|-damage|p2b: Kingambit|81/207
+|-status|p2b: Kingambit|par
+|move|p1a: Basculegion|Wave Crash|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|0 fnt
+|-damage|p2a: Sylveon|0 fnt
+|faint|p2a: Sylveon
+|split|p1
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798353443
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|3
+|
+|t:|1798353445
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, F|185/185
+|switch|p2b: Charizard|Charizard, L50, F|185/185
+|move|p1b: Raichu|Zap Cannon|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|15/151
+|-damage|p2a: Houndoom|15/151
+|-status|p2a: Houndoom|par
+|move|p1a: Armarouge|Armor Cannon|p2b: Charizard
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|122/185
+|-damage|p2b: Charizard|122/185
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|cant|p2a: Houndoom|par
+|
+|upkeep
+|turn|4
+|
+|t:|1798353446
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2b: Charizard|Protect|p2b: Charizard
+|-singleturn|p2b: Charizard|Protect
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p1b: Raichu|Focus Blast|p2a: Houndoom
+|-supereffective|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|faint|p2a: Houndoom
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798353446
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|81/207 par
+|switch|p2a: Kingambit|Kingambit, L50, F|81/207 par
+|turn|5
+|
+|t:|1798353448
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Kingambit|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Armor Cannon|p2a: Kingambit
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Kingambit
+|debug|BP: 100
+|move|p2b: Charizard|Weather Ball|p1a: Armarouge
+|debug|Sunny Day fire boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798353448
+|split|p1
+|switch|p1a: Skarmory|Skarmory, L50, F|171/171
+|switch|p1a: Skarmory|Skarmory, L50, F|171/171
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353449
+|move|p1b: Raichu|Zap Cannon|p2b: Charizard
+|-supereffective|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, F|[silent]
+|
+|win|p1

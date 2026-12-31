@@ -1,0 +1,237 @@
+|t:|1798240104
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Alakazam, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798240104
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798240105
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|move|p2b: Sneasler|Fake Out|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Psychic Terrain
+|move|p1a: Armarouge|Expanding Force|p2b: Sneasler|[spread] p2b
+|-immune|p2a: Kingambit
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p1b: Indeedee|Psychic|p2a: Kingambit
+|-immune|p2a: Kingambit
+|
+|upkeep
+|
+|t:|1798240105
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|2
+|
+|t:|1798240106
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p1b: Indeedee|Follow Me|p1b: Indeedee
+|-singleturn|p1b: Indeedee|move: Follow Me
+|move|p2b: Rillaboom|High Horsepower|p1b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p1
+|-damage|p1b: Indeedee|114/177
+|-damage|p1b: Indeedee|114/177
+|split|p2
+|-damage|p2b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Indeedee
+|debug|Follow Me redirected target of move
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|split|p2
+|-heal|p2b: Rillaboom|178/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|178/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|185/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|185/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240106
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|turn|3
+|
+|t:|1798240107
+|move|p1a: Armarouge|Armor Cannon|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Rillaboom
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1b: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|79/207
+|-damage|p2a: Kingambit|79/207
+|
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|91/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|91/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240107
+|split|p2
+|switch|p2b: Pinsir|Pinsir, L50, M|172/172
+|switch|p2b: Pinsir|Pinsir, L50, M|172/172
+|turn|4
+|
+|t:|1798240108
+|move|p2a: Kingambit|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p2b: Pinsir|Rock Slide|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|144/197
+|-damage|p1b: Ampharos|144/197
+|cant|p1b: Ampharos|flinch
+|
+|split|p2
+|-heal|p2a: Kingambit|103/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|103/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|156/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|156/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240108
+|split|p1
+|switch|p1a: Alakazam|Alakazam, L50, M|143/143
+|switch|p1a: Alakazam|Alakazam, L50, M|143/143
+|turn|5
+|
+|t:|1798240109
+|detailschange|p1a: Alakazam|Alakazam-Mega, L50, M
+|-mega|p1a: Alakazam|Alakazam|Alakazite
+|-ability|p1a: Alakazam|Moxie|Trace|[from] ability: Trace|[of] p2b: Pinsir
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p1a: Alakazam|Encore|p2a: Kingambit
+|-start|p2a: Kingambit|Encore
+|move|p2b: Pinsir|Rock Slide|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|87/143
+|-damage|p1a: Alakazam|87/143
+|split|p1
+|-damage|p1b: Ampharos|115/197
+|-damage|p1b: Ampharos|115/197
+|move|p1b: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Kingambit
+|
+|split|p1
+|-heal|p1a: Alakazam|95/143|[from] Grassy Terrain
+|-heal|p1a: Alakazam|95/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|127/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|127/197|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240112
+|move|p1a: Alakazam|Psychic|p2b: Pinsir
+|split|p2
+|-damage|p2b: Pinsir|10/172
+|-damage|p2b: Pinsir|10/172
+|move|p2b: Pinsir|Rock Slide|p1b: Ampharos|[spread] p1a
+|-miss|p2b: Pinsir|p1b: Ampharos
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Alakazam|39/143
+|-damage|p1a: Alakazam|39/143
+|move|p1b: Ampharos|Thunderbolt|p2b: Pinsir
+|split|p2
+|-damage|p2b: Pinsir|0 fnt
+|-damage|p2b: Pinsir|0 fnt
+|faint|p2b: Pinsir
+|
+|win|p1

@@ -1,0 +1,207 @@
+|t:|1798353433
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Manectric, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Camerupt, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798353433
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, F|189/189
+|switch|p1b: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, M|177/177
+|switch|p2b: Camerupt|Camerupt, L50, M|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353434
+|move|p2a: Basculegion|Wave Crash|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|0 fnt
+|-damage|p1b: Sylveon|0 fnt
+|faint|p1b: Sylveon
+|split|p2
+|-damage|p2a: Basculegion|134/196|[from] Recoil
+|-damage|p2a: Basculegion|134/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|115/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|115/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2b: Camerupt
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|faint|p2b: Camerupt
+|split|p1
+|-damage|p1a: Rillaboom|141/199|[from] Recoil
+|-damage|p1a: Rillaboom|141/199|[from] Recoil
+|
+|split|p2
+|-heal|p2a: Basculegion|127/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|127/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353434
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|switch|p1b: Houndoom|Houndoom, L50, M|151/151
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|2
+|
+|t:|1798353436
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p1b: Houndoom|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|2/160
+|-damage|p2b: Armarouge|2/160
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2a: Basculegion|139/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|139/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|12/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|12/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353436
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798353437
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|debug|Sunny Day water suppress
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|37/151
+|-damage|p1b: Houndoom|37/151
+|split|p2
+|-damage|p2a: Basculegion|120/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|120/196|[from] item: Life Orb
+|move|p1b: Houndoom|Dark Pulse|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Charizard|Heat Wave|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Wide Guard
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Houndoom|46/151|[from] Grassy Terrain
+|-heal|p1b: Houndoom|46/151|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|22/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|22/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353437
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|turn|4
+|
+|t:|1798353439
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2a: Raichu|Fake Out|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|17/151
+|-damage|p1b: Houndoom|17/151
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|cant|p1b: Houndoom|flinch
+|debug|BP: 100
+|move|p1a: Charizard|Weather Ball|p2a: Raichu
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Houndoom|26/151|[from] Grassy Terrain
+|-heal|p1b: Houndoom|26/151|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|32/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|32/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353440
+|move|p1b: Houndoom|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|win|p1

@@ -1,0 +1,2737 @@
+{
+ "generated": "2026-12-26T20:19",
+ "tournament": "season4",
+ "seat": 3,
+ "screen": {
+  "agent": "lite_v1",
+  "games": 24,
+  "rosters": 36
+ },
+ "final": {
+  "agent": "pro",
+  "games": 40,
+  "rosters": 8
+ },
+ "field": {
+  "agent": "lite",
+  "games": 16,
+  "opponents": 6
+ },
+ "comps": {
+  "agent": "lite",
+  "games": 12
+ },
+ "used_draft_state": false,
+ "teams": [
+  {
+   "id": "c0",
+   "name": "Mega Salamence + Sneasler Tailwind Offense",
+   "roster": [
+    "Mega Salamence",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Armarouge",
+    "Mega Ampharos",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Pinsir",
+    "Stunfisk"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json)",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Sneasler (Fake Out) + Mega Salamence (Tailwind): set Tailwind and out-speed everything for 4 turns; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Mega Salamence",
+    "Sneasler",
+    "Kingambit",
+    "Armarouge"
+   ],
+   "leads": [
+    "Sneasler",
+    "Mega Salamence"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1578.3828001978932,
+   "elo": 1504.3494712585077,
+   "win": 0.5071428571428571,
+   "win_ci": [
+    0.4488835138708591,
+    0.5652088531394734
+   ],
+   "games": 280,
+   "rank": 4,
+   "finalist": true,
+   "vs": {
+    "c1": 0.525,
+    "c21": 0.7,
+    "c28": 0.5,
+    "c30": 0.5,
+    "c26": 0.45,
+    "c5": 0.575,
+    "c33": 0.3
+   },
+   "field_win": 0.7083333333333334,
+   "field_ci": [
+    0.610799219414304,
+    0.7898353858003561
+   ],
+   "field_bo5": 0.7971490224202474,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Mega Salamence",
+      "Sneasler",
+      "Kingambit",
+      "Armarouge"
+     ],
+     "leads": [
+      "Sneasler",
+      "Mega Salamence"
+     ],
+     "score": 1.6246815235205654,
+     "sim_win": 0.5333333333333333,
+     "sim_ci": [
+      0.40893208671135106,
+      0.65372298459012
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Mega Salamence",
+      "Kingambit",
+      "Rillaboom",
+      "Armarouge"
+     ],
+     "leads": [
+      "Rillaboom",
+      "Mega Salamence"
+     ],
+     "score": 1.5799987915736984,
+     "sim_win": 0.35,
+     "sim_ci": [
+      0.24167601723815488,
+      0.4763761619052249
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Mega Salamence",
+      "Sneasler",
+      "Rillaboom",
+      "Armarouge"
+     ],
+     "leads": [
+      "Rillaboom",
+      "Sneasler"
+     ],
+     "score": 1.5951174616381851,
+     "sim_win": 0.2833333333333333,
+     "sim_ci": [
+      0.1850667860430859,
+      0.40767525049735165
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    }
+   ],
+   "draft_expected": 6.4,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c1",
+   "name": "Mega Salamence Tailwind Offense",
+   "roster": [
+    "Sneasler",
+    "Mega Salamence",
+    "Rillaboom",
+    "Kingambit",
+    "Armarouge",
+    "Simipour",
+    "Glalie",
+    "Lopunny",
+    "Camerupt",
+    "Avalugg-Hisui"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json)",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Sneasler (Fake Out): set Tailwind and out-speed everything for 4 turns; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Mega Salamence",
+    "Kingambit",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Sneasler"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1605.6843573433634,
+   "elo": 1532.886310362665,
+   "win": 0.5535714285714286,
+   "win_ci": [
+    0.49500814556354905,
+    0.6106846070139449
+   ],
+   "games": 280,
+   "rank": 2,
+   "finalist": true,
+   "vs": {
+    "c0": 0.475,
+    "c21": 0.525,
+    "c28": 0.45,
+    "c30": 0.675,
+    "c26": 0.675,
+    "c5": 0.4,
+    "c33": 0.675
+   },
+   "field_win": 0.6041666666666666,
+   "field_ci": [
+    0.5041492795838095,
+    0.6961680230235204
+   ],
+   "field_bo5": 0.6083246866861979,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Sneasler",
+      "Mega Salamence",
+      "Kingambit",
+      "Armarouge"
+     ],
+     "leads": [
+      "Mega Salamence",
+      "Sneasler"
+     ],
+     "score": 1.6142079171859645,
+     "sim_win": 0.45,
+     "sim_ci": [
+      0.33093453853760824,
+      0.575082854510185
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Sneasler",
+      "Mega Salamence",
+      "Rillaboom",
+      "Armarouge"
+     ],
+     "leads": [
+      "Rillaboom",
+      "Mega Salamence"
+     ],
+     "score": 1.589365672029333,
+     "sim_win": 0.3333333333333333,
+     "sim_ci": [
+      0.2272909421592783,
+      0.459433701333366
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Mega Salamence",
+      "Rillaboom",
+      "Kingambit",
+      "Armarouge"
+     ],
+     "leads": [
+      "Rillaboom",
+      "Mega Salamence"
+     ],
+     "score": 1.5778174826524132,
+     "sim_win": 0.3,
+     "sim_ci": [
+      0.19898010252726892,
+      0.42508946966390415
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    }
+   ],
+   "draft_expected": 6.595,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c2",
+   "name": "Mega Ampharos Fake Out Balance",
+   "roster": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Incineroar",
+    "Armarouge",
+    "Mega Ampharos",
+    "Luxray",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json)",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Incineroar",
+    "Armarouge"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1457.9164411609675,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 26,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.28,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c3",
+   "name": "Mega Charizard Y Fake Out Balance",
+   "roster": [
+    "Mega Charizard Y",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Armarouge",
+    "Luxray",
+    "Avalugg-Hisui",
+    "Ampharos",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json)",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Sneasler (Fake Out) + Armarouge: Fake Out and Intimidate control the tempo; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Kingambit",
+    "Armarouge",
+    "Luxray"
+   ],
+   "leads": [
+    "Sneasler",
+    "Armarouge"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Sun",
+    "Grassy Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1458.7552448071372,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 25,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 5.99,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c4",
+   "name": "Sneasler Fake Out Balance",
+   "roster": [
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Incineroar",
+    "Armarouge",
+    "Toxapex",
+    "Avalugg-Hisui",
+    "Ampharos",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json)",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Incineroar",
+    "Armarouge"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1355.6538169205237,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 35,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.18,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c5",
+   "name": "Mega Floette Setup Sweep",
+   "roster": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Mega Floette",
+    "Armarouge",
+    "Avalugg-Hisui",
+    "Skarmory",
+    "Pyroar",
+    "Chimecho",
+    "Absol"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json)",
+   "style": "Setup Sweep",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): boost up behind support, then sweep; Mega Floette cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Mega Floette"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1562.0861774314142,
+   "elo": 1502.1614608748948,
+   "win": 0.5035714285714286,
+   "win_ci": [
+    0.4453560304194453,
+    0.561690153085721
+   ],
+   "games": 280,
+   "rank": 5,
+   "finalist": true,
+   "vs": {
+    "c1": 0.6,
+    "c0": 0.425,
+    "c21": 0.65,
+    "c28": 0.375,
+    "c30": 0.4,
+    "c26": 0.575,
+    "c33": 0.5
+   },
+   "field_win": 0.59375,
+   "field_ci": [
+    0.4937370157726515,
+    0.6865485565739455
+   ],
+   "field_bo5": 0.668513298034668,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Sneasler",
+      "Rillaboom",
+      "Kingambit",
+      "Mega Floette"
+     ],
+     "leads": [
+      "Sneasler",
+      "Rillaboom"
+     ],
+     "score": 1.382534934852656,
+     "sim_win": 0.65,
+     "sim_ci": [
+      0.5236238380947751,
+      0.7583239827618451
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out"
+     ],
+     "archetypes": [
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Setup sweeper"
+     ]
+    },
+    {
+     "members": [
+      "Sneasler",
+      "Rillaboom",
+      "Mega Floette",
+      "Armarouge"
+     ],
+     "leads": [
+      "Sneasler",
+      "Rillaboom"
+     ],
+     "score": 1.393014802280111,
+     "sim_win": 0.5,
+     "sim_ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Fake Out + Intimidate cycling",
+      "Grassy Terrain",
+      "Setup sweeper",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Sneasler",
+      "Kingambit",
+      "Mega Floette",
+      "Armarouge"
+     ],
+     "leads": [
+      "Sneasler",
+      "Mega Floette"
+     ],
+     "score": 1.4087365321684429,
+     "sim_win": 0.48333333333333334,
+     "sim_ci": [
+      0.3617484128577001,
+      0.6069240514915643
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Setup sweeper",
+      "Spread offense"
+     ]
+    }
+   ],
+   "draft_expected": 6.615,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c6",
+   "name": "Mega Dragonite Tailwind Offense",
+   "roster": [
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Armarouge",
+    "Lycanroc-Midday",
+    "Farfetchd",
+    "Furfrou",
+    "Pinsir",
+    "Mega Dragonite",
+    "Glalie"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json)",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): set Tailwind and out-speed everything for 4 turns; Mega Dragonite cleans up.",
+   "points": 88,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Armarouge",
+    "Mega Dragonite"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1530.980776039265,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 14,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.69,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c7",
+   "name": "Mega Dragonite + Sneasler Tailwind Offense",
+   "roster": [
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Armarouge",
+    "Lycanroc-Midday",
+    "Farfetchd",
+    "Furfrou",
+    "Pyroar",
+    "Pinsir",
+    "Mega Dragonite"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json)",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): set Tailwind and out-speed everything for 4 turns; Mega Dragonite cleans up.",
+   "points": 88,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Armarouge",
+    "Mega Dragonite"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1521.007393087587,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 18,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.72,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c8",
+   "name": "Mega Floette + Sneasler Setup Sweep",
+   "roster": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Mega Floette",
+    "Armarouge",
+    "Skarmory",
+    "Pyroar",
+    "Chimecho",
+    "Absol",
+    "Lopunny"
+   ],
+   "source": "earlier run (20261223_1346_best_roster.json)",
+   "style": "Setup Sweep",
+   "one_liner": "Lead Sneasler (Fake Out) + Armarouge: boost up behind support, then sweep; Mega Floette cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Kingambit",
+    "Mega Floette",
+    "Armarouge"
+   ],
+   "leads": [
+    "Sneasler",
+    "Armarouge"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1543.512877519505,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 11,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.665,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c9",
+   "name": "Mega Floette + Sneasler Setup Sweep",
+   "roster": [
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Mega Floette",
+    "Armarouge",
+    "Avalugg-Hisui",
+    "Skarmory",
+    "Pyroar",
+    "Ampharos",
+    "Furfrou"
+   ],
+   "source": "earlier run (20261223_1346_best_roster.json)",
+   "style": "Setup Sweep",
+   "one_liner": "Lead Sneasler (Fake Out) + Armarouge: boost up behind support, then sweep; Mega Floette cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Mega Floette",
+    "Armarouge",
+    "Furfrou"
+   ],
+   "leads": [
+    "Sneasler",
+    "Armarouge"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1546.8706202528003,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 9,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.505,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c10",
+   "name": "Sneasler Trick Room",
+   "roster": [
+    "Indeedee-Female",
+    "Hatterene",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Lycanroc-Midnight",
+    "Houndoom",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Castform"
+   ],
+   "source": "optimised around trickroom",
+   "style": "Trick Room",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): set Trick Room turn 1 and let the slow hitters move first; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Indeedee-Female",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Redirection support",
+    "Psychic Terrain",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1479.6024238262871,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 24,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.315,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c11",
+   "name": "Mega Salamence + Sneasler Tailwind Offense",
+   "roster": [
+    "Mega Salamence",
+    "Gliscor",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Mega Houndoom",
+    "Toxapex",
+    "Stunfisk",
+    "Meganium",
+    "Lycanroc-Midnight"
+   ],
+   "source": "optimised around tailwind",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Sneasler (Fake Out): set Tailwind and out-speed everything for 4 turns; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Mega Salamence",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Sneasler"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1438.4774823729965,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 32,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.83,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c12",
+   "name": "Mega Floette Rain",
+   "roster": [
+    "Pelipper",
+    "Sneasler",
+    "Rillaboom",
+    "Mega Floette",
+    "Armarouge",
+    "Alcremie",
+    "Garbodor",
+    "Lopunny",
+    "Emolga",
+    "Castform"
+   ],
+   "source": "optimised around rain",
+   "style": "Rain",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): rain boosts the Water attacks; Mega Floette cleans up.",
+   "points": 90,
+   "core": [
+    "Pelipper",
+    "Sneasler",
+    "Rillaboom",
+    "Mega Floette"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Rain",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1441.0309593178856,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 30,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.52,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c13",
+   "name": "Mega Charizard Y Speed-Control Balance",
+   "roster": [
+    "Mega Charizard Y",
+    "Basculegion-Male",
+    "Sylveon",
+    "Sneasler",
+    "Rotom",
+    "Houndoom",
+    "Hippowdon",
+    "Lopunny",
+    "Manectric",
+    "Stunfisk"
+   ],
+   "source": "optimised around sun",
+   "style": "Speed-Control Balance",
+   "one_liner": "Lead Sneasler (Fake Out) + Sylveon: speed drops then spread damage; Basculegion-Male cleans up.",
+   "points": 90,
+   "core": [
+    "Basculegion-Male",
+    "Sylveon",
+    "Sneasler",
+    "Manectric"
+   ],
+   "leads": [
+    "Sneasler",
+    "Sylveon"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Sun",
+    "Sand",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1523.4973484971838,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 16,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.775,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c14",
+   "name": "Mega Tyranitar Tailwind Offense",
+   "roster": [
+    "Mega Tyranitar",
+    "Sneasler",
+    "Rillaboom",
+    "Kingambit",
+    "Kommo-o",
+    "Sandaconda",
+    "Ampharos",
+    "Pidgeot",
+    "Glalie",
+    "Dedenne"
+   ],
+   "source": "optimised around sand",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): set Tailwind and out-speed everything for 4 turns; Kommo-o cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Rillaboom",
+    "Kommo-o",
+    "Pidgeot"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Sand",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1546.03047509368,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 10,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.92,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c15",
+   "name": "Mega Froslass Snow",
+   "roster": [
+    "Mega Froslass",
+    "Sneasler",
+    "Kingambit",
+    "Rillaboom",
+    "Armarouge",
+    "Garbodor",
+    "Pinsir",
+    "Avalugg-Hisui",
+    "Castform",
+    "Alcremie"
+   ],
+   "source": "optimised around snow",
+   "style": "Snow",
+   "one_liner": "Lead Sneasler (Fake Out) + Rillaboom (Fake Out): snow + Aurora Veil halves damage; Mega Froslass cleans up.",
+   "points": 90,
+   "core": [
+    "Mega Froslass",
+    "Sneasler",
+    "Rillaboom",
+    "Armarouge"
+   ],
+   "leads": [
+    "Sneasler",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Snow",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1452.0313880931697,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 28,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.055,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c16",
+   "name": "Mega Salamence + Sneasler Tailwind Offense",
+   "roster": [
+    "Incineroar",
+    "Sneasler",
+    "Kingambit",
+    "Mega Salamence",
+    "Armarouge",
+    "Rampardos",
+    "Pinsir",
+    "Avalugg-Hisui",
+    "Lopunny",
+    "Pidgeot"
+   ],
+   "source": "optimised around fakeout_pressure",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Sneasler (Fake Out): set Tailwind and out-speed everything for 4 turns; Kingambit cleans up.",
+   "points": 90,
+   "core": [
+    "Sneasler",
+    "Kingambit",
+    "Mega Salamence",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Sneasler"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Spread offense"
+   ],
+   "screen_elo": 1457.9164411609675,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 27,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.484999999999999,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c17",
+   "name": "Mega Dragonite Trick Room",
+   "roster": [
+    "Indeedee-Female",
+    "Sneasler",
+    "Mega Dragonite",
+    "Armarouge",
+    "Rampardos",
+    "Glalie",
+    "Stunfisk",
+    "Mega Malamar",
+    "Ampharos",
+    "Mega Alakazam"
+   ],
+   "source": "optimised around redirection",
+   "style": "Trick Room",
+   "one_liner": "Lead Sneasler (Fake Out) + Mega Dragonite (Tailwind): set Trick Room turn 1 and let the slow hitters move first; Rampardos cleans up.",
+   "points": 83,
+   "core": [
+    "Indeedee-Female",
+    "Sneasler",
+    "Mega Dragonite",
+    "Rampardos"
+   ],
+   "leads": [
+    "Sneasler",
+    "Mega Dragonite"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Redirection support",
+    "Psychic Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1485.4083413028982,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 22,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.955,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c18",
+   "name": "Mega Salamence Trick Room",
+   "roster": [
+    "Mega Salamence",
+    "Incineroar",
+    "Basculegion-Male",
+    "Indeedee-Female",
+    "Armarouge",
+    "Mega Ampharos",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Pinsir",
+    "Stunfisk"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json); unlikely picks swapped for backups",
+   "style": "Trick Room",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Incineroar (Fake Out): set Trick Room turn 1 and let the slow hitters move first; Basculegion-Male cleans up.",
+   "points": 90,
+   "core": [
+    "Mega Salamence",
+    "Incineroar",
+    "Basculegion-Male",
+    "Indeedee-Female"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Incineroar"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Redirection support",
+    "Psychic Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1488.7221887598027,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 21,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.43,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c19",
+   "name": "Mega Salamence + Basculegion-Male Tailwind Offense",
+   "roster": [
+    "Mega Raichu Y",
+    "Mega Salamence",
+    "Basculegion-Male",
+    "Mega Golisopod",
+    "Armarouge",
+    "Simipour",
+    "Glalie",
+    "Lopunny",
+    "Camerupt",
+    "Avalugg-Hisui"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json); unlikely picks swapped for backups",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Basculegion-Male: set Tailwind and out-speed everything for 4 turns; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Salamence",
+    "Basculegion-Male",
+    "Armarouge",
+    "Lopunny"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1497.8261905359277,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 19,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.275,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c20",
+   "name": "Mega Raichu Y + Incineroar Fake Out Balance",
+   "roster": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Mega Golisopod",
+    "Incineroar",
+    "Armarouge",
+    "Mega Ampharos",
+    "Luxray",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json); unlikely picks swapped for backups",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Incineroar (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Incineroar",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Incineroar"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Spread offense"
+   ],
+   "screen_elo": 1530.980776039265,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 15,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.984999999999999,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c21",
+   "name": "Mega Raichu Y Fake Out Balance",
+   "roster": [
+    "Mega Charizard Y",
+    "Mega Raichu Y",
+    "Mega Golisopod",
+    "Basculegion-Male",
+    "Armarouge",
+    "Luxray",
+    "Avalugg-Hisui",
+    "Ampharos",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json); unlikely picks swapped for backups",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Armarouge",
+    "Luxray"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Sun",
+    "Spread offense"
+   ],
+   "screen_elo": 1577.5179149938172,
+   "elo": 1462.6434321621937,
+   "win": 0.4392857142857143,
+   "win_ci": [
+    0.3823635050235871,
+    0.4978513753885864
+   ],
+   "games": 280,
+   "rank": 7,
+   "finalist": true,
+   "vs": {
+    "c1": 0.475,
+    "c0": 0.3,
+    "c28": 0.35,
+    "c30": 0.6,
+    "c26": 0.4,
+    "c5": 0.35,
+    "c33": 0.6
+   },
+   "field_win": 0.5625,
+   "field_ci": [
+    0.46275702045593164,
+    0.6574333611084665
+   ],
+   "field_bo5": 0.5910720825195312,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Luxray"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3706284666433666,
+     "sim_win": 0.65,
+     "sim_ci": [
+      0.5236238380947751,
+      0.7583239827618451
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Fake Out + Intimidate cycling"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Luxray",
+      "Avalugg-Hisui"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3098273198323163,
+     "sim_win": 0.4,
+     "sim_ci": [
+      0.28569303003765506,
+      0.5263417560579315
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Intimidate",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Fake Out + Intimidate cycling"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Ampharos"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3070791385307945,
+     "sim_win": 0.38333333333333336,
+     "sim_ci": [
+      0.2708808958488824,
+      0.5098263545959686
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": []
+    }
+   ],
+   "draft_expected": 6.095,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c22",
+   "name": "Mega Raichu Y + Incineroar Fake Out Balance",
+   "roster": [
+    "Mega Raichu Y",
+    "Mega Golisopod",
+    "Basculegion-Male",
+    "Incineroar",
+    "Armarouge",
+    "Toxapex",
+    "Avalugg-Hisui",
+    "Ampharos",
+    "Pyroar",
+    "Pinsir"
+   ],
+   "source": "earlier run (20261223_1455_champion_roster.json); unlikely picks swapped for backups",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Incineroar (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Incineroar",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Incineroar"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Spread offense"
+   ],
+   "screen_elo": 1440.180468510538,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 31,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.345,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c23",
+   "name": "Mega Raichu Y + Basculegion-Male Tailwind Offense",
+   "roster": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Mega Golisopod",
+    "Mega Floette",
+    "Armarouge",
+    "Avalugg-Hisui",
+    "Skarmory",
+    "Pyroar",
+    "Chimecho",
+    "Absol"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json); unlikely picks swapped for backups",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: set Tailwind and out-speed everything for 4 turns; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Armarouge",
+    "Skarmory"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1542.6745928925732,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 12,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.15,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c24",
+   "name": "Mega Raichu Y + Rillaboom Fake Out Balance",
+   "roster": [
+    "Mega Raichu Y",
+    "Mega Golisopod",
+    "Rillaboom",
+    "Armarouge",
+    "Lycanroc-Midday",
+    "Farfetchd",
+    "Furfrou",
+    "Pinsir",
+    "Mega Dragonite",
+    "Glalie"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json); unlikely picks swapped for backups",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Rillaboom (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 85,
+   "core": [
+    "Mega Raichu Y",
+    "Rillaboom",
+    "Armarouge",
+    "Furfrou"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1438.0513108074665,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 33,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.775,
+   "draft_all": 0.006803801757567362,
+   "seat": 3
+  },
+  {
+   "id": "c25",
+   "name": "Mega Raichu Y + Rillaboom Fake Out Balance",
+   "roster": [
+    "Mega Raichu Y",
+    "Mega Golisopod",
+    "Rillaboom",
+    "Armarouge",
+    "Lycanroc-Midday",
+    "Farfetchd",
+    "Furfrou",
+    "Pyroar",
+    "Pinsir",
+    "Mega Dragonite"
+   ],
+   "source": "earlier run (20261223_1402_best_roster.json); unlikely picks swapped for backups",
+   "style": "Fake Out Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Rillaboom (Fake Out): Fake Out and Intimidate control the tempo; Armarouge cleans up.",
+   "points": 85,
+   "core": [
+    "Mega Raichu Y",
+    "Rillaboom",
+    "Armarouge",
+    "Furfrou"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1534.3145080716013,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 13,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.47,
+   "draft_all": 0.003657885205030794,
+   "seat": 3
+  },
+  {
+   "id": "c26",
+   "name": "Mega Raichu Y Tailwind Offense",
+   "roster": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Mega Golisopod",
+    "Mega Floette",
+    "Armarouge",
+    "Skarmory",
+    "Pyroar",
+    "Chimecho",
+    "Absol",
+    "Lopunny"
+   ],
+   "source": "earlier run (20261223_1346_best_roster.json); unlikely picks swapped for backups",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: set Tailwind and out-speed everything for 4 turns; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Armarouge",
+    "Skarmory"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1562.9372729426002,
+   "elo": 1442.5931426657776,
+   "win": 0.40714285714285714,
+   "win_ci": [
+    0.35122918617789023,
+    0.4655700426877869
+   ],
+   "games": 280,
+   "rank": 8,
+   "finalist": true,
+   "vs": {
+    "c1": 0.325,
+    "c0": 0.55,
+    "c21": 0.6,
+    "c28": 0.25,
+    "c30": 0.3,
+    "c5": 0.425,
+    "c33": 0.4
+   },
+   "field_win": 0.5729166666666666,
+   "field_ci": [
+    0.47304132562163337,
+    0.6671807862034976
+   ],
+   "field_bo5": 0.6034485499064127,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Skarmory"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.394603275953202,
+     "sim_win": 0.4666666666666667,
+     "sim_ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense"
+     ]
+    },
+    {
+     "members": [
+      "Basculegion-Male",
+      "Mega Floette",
+      "Armarouge",
+      "Skarmory"
+     ],
+     "leads": [
+      "Basculegion-Male",
+      "Mega Floette"
+     ],
+     "score": 1.2820698272627225,
+     "sim_win": 0.36666666666666664,
+     "sim_ci": [
+      0.2562073884620827,
+      0.4931723263320327
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Setup sweeper",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Chimecho"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.390314946988315,
+     "sim_win": 0.31666666666666665,
+     "sim_ci": [
+      0.21305705841174333,
+      0.4423400494301654
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Trick Room",
+      "Spread offense"
+     ]
+    }
+   ],
+   "draft_expected": 7.14,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c27",
+   "name": "Mega Raichu Y Speed-Control Balance",
+   "roster": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Mega Golisopod",
+    "Mega Floette",
+    "Armarouge",
+    "Avalugg-Hisui",
+    "Skarmory",
+    "Pyroar",
+    "Ampharos",
+    "Furfrou"
+   ],
+   "source": "earlier run (20261223_1346_best_roster.json); unlikely picks swapped for backups",
+   "style": "Speed-Control Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: speed drops then spread damage; Armarouge cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Armarouge",
+    "Furfrou"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1489.9643147042373,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 20,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 6.87,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c28",
+   "name": "Mega Raichu Y Trick Room",
+   "roster": [
+    "Indeedee-Female",
+    "Hatterene",
+    "Mega Raichu Y",
+    "Mega Golisopod",
+    "Rillaboom",
+    "Lycanroc-Midnight",
+    "Houndoom",
+    "Avalugg-Hisui",
+    "Pyroar",
+    "Castform"
+   ],
+   "source": "optimised around trickroom; unlikely picks swapped for backups",
+   "style": "Trick Room",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Rillaboom (Fake Out): set Trick Room turn 1 and let the slow hitters move first; Pyroar cleans up.",
+   "points": 87,
+   "core": [
+    "Indeedee-Female",
+    "Mega Raichu Y",
+    "Rillaboom",
+    "Pyroar"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Redirection support",
+    "Psychic Terrain",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1573.206143787039,
+   "elo": 1566.3821225285196,
+   "win": 0.6071428571428571,
+   "win_ci": [
+    0.5488569207797415,
+    0.6625285843752463
+   ],
+   "games": 280,
+   "rank": 1,
+   "finalist": true,
+   "vs": {
+    "c1": 0.55,
+    "c0": 0.5,
+    "c21": 0.65,
+    "c30": 0.45,
+    "c26": 0.75,
+    "c5": 0.625,
+    "c33": 0.725
+   },
+   "field_win": 0.5104166666666666,
+   "field_ci": [
+    0.41195862420919654,
+    0.6080731060515364
+   ],
+   "field_bo5": 0.5248791376749674,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Indeedee-Female",
+      "Mega Raichu Y",
+      "Rillaboom",
+      "Pyroar"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Rillaboom"
+     ],
+     "score": 1.3694915937149066,
+     "sim_win": 0.6,
+     "sim_ci": [
+      0.47365824394206846,
+      0.714306969962345
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "redirection"
+     ],
+     "archetypes": [
+      "Trick Room",
+      "Fake Out + Intimidate cycling",
+      "Redirection support",
+      "Psychic Terrain",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    },
+    {
+     "members": [
+      "Indeedee-Female",
+      "Mega Raichu Y",
+      "Rillaboom",
+      "Avalugg-Hisui"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Rillaboom"
+     ],
+     "score": 1.3977576429630347,
+     "sim_win": 0.55,
+     "sim_ci": [
+      0.42491714548981496,
+      0.6690654614623918
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "redirection",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Trick Room",
+      "Fake Out + Intimidate cycling",
+      "Redirection support",
+      "Psychic Terrain",
+      "Grassy Terrain"
+     ]
+    },
+    {
+     "members": [
+      "Indeedee-Female",
+      "Hatterene",
+      "Mega Raichu Y",
+      "Rillaboom"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Rillaboom"
+     ],
+     "score": 1.3795332527436561,
+     "sim_win": 0.5,
+     "sim_ci": [
+      0.37734812427246284,
+      0.6226518757275372
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "redirection"
+     ],
+     "archetypes": [
+      "Trick Room",
+      "Fake Out + Intimidate cycling",
+      "Redirection support",
+      "Psychic Terrain",
+      "Grassy Terrain",
+      "Spread offense"
+     ]
+    }
+   ],
+   "draft_expected": 8.115,
+   "draft_all": 0.10629743690857443,
+   "seat": 3
+  },
+  {
+   "id": "c29",
+   "name": "Mega Salamence + Incineroar Trick Room",
+   "roster": [
+    "Mega Salamence",
+    "Gliscor",
+    "Incineroar",
+    "Basculegion-Male",
+    "Indeedee-Female",
+    "Mega Houndoom",
+    "Toxapex",
+    "Stunfisk",
+    "Meganium",
+    "Lycanroc-Midnight"
+   ],
+   "source": "optimised around tailwind; unlikely picks swapped for backups",
+   "style": "Trick Room",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Incineroar (Fake Out): set Trick Room turn 1 and let the slow hitters move first; Basculegion-Male cleans up.",
+   "points": 90,
+   "core": [
+    "Mega Salamence",
+    "Incineroar",
+    "Basculegion-Male",
+    "Indeedee-Female"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Incineroar"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Fake Out + Intimidate cycling",
+    "Redirection support",
+    "Psychic Terrain",
+    "Setup sweeper",
+    "Spread offense"
+   ],
+   "screen_elo": 1450.3453443647468,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 29,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.545,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c30",
+   "name": "Mega Raichu Y Rain",
+   "roster": [
+    "Pelipper",
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Mega Floette",
+    "Armarouge",
+    "Alcremie",
+    "Garbodor",
+    "Lopunny",
+    "Emolga",
+    "Castform"
+   ],
+   "source": "optimised around rain; unlikely picks swapped for backups",
+   "style": "Rain",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: rain boosts the Water attacks; Armarouge cleans up.",
+   "points": 89,
+   "core": [
+    "Pelipper",
+    "Mega Raichu Y",
+    "Basculegion-Male",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Rain",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1563.7890446531253,
+   "elo": 1510.916226725378,
+   "win": 0.5178571428571429,
+   "win_ci": [
+    0.4594835403102676,
+    0.5757473772155638
+   ],
+   "games": 280,
+   "rank": 3,
+   "finalist": true,
+   "vs": {
+    "c1": 0.325,
+    "c0": 0.5,
+    "c21": 0.4,
+    "c28": 0.55,
+    "c26": 0.7,
+    "c5": 0.6,
+    "c33": 0.55
+   },
+   "field_win": 0.6354166666666666,
+   "field_ci": [
+    0.5356504026503102,
+    0.7247620907392187
+   ],
+   "field_bo5": 0.668742815653483,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Pelipper",
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.4615613277618684,
+     "sim_win": 0.5833333333333334,
+     "sim_ci": [
+      0.45727854313239624,
+      0.6993591351212818
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Tailwind hyper offense",
+      "Rain"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Castform"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3917805184602319,
+     "sim_win": 0.4666666666666667,
+     "sim_ci": [
+      0.34627701540988,
+      0.5910679132886489
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Spread speed control"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Emolga"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.413945620285146,
+     "sim_win": 0.4,
+     "sim_ci": [
+      0.28569303003765506,
+      0.5263417560579315
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Spread speed control"
+     ]
+    }
+   ],
+   "draft_expected": 7.455,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c31",
+   "name": "Mega Charizard Y Sun",
+   "roster": [
+    "Mega Charizard Y",
+    "Kingambit",
+    "Sylveon",
+    "Rillaboom",
+    "Rotom",
+    "Houndoom",
+    "Hippowdon",
+    "Lopunny",
+    "Manectric",
+    "Stunfisk"
+   ],
+   "source": "optimised around sun; unlikely picks swapped for backups",
+   "style": "Sun",
+   "one_liner": "Lead Rillaboom (Fake Out) + Sylveon: sun powers up the Fire attacks; Mega Charizard Y cleans up.",
+   "points": 88,
+   "core": [
+    "Mega Charizard Y",
+    "Sylveon",
+    "Rillaboom",
+    "Manectric"
+   ],
+   "leads": [
+    "Rillaboom",
+    "Sylveon"
+   ],
+   "archetypes": [
+    "Fake Out + Intimidate cycling",
+    "Sun",
+    "Sand",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1521.007393087587,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 17,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.79,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c32",
+   "name": "Mega Raichu Y + Rillaboom Tailwind Offense",
+   "roster": [
+    "Mega Tyranitar",
+    "Mega Raichu Y",
+    "Rillaboom",
+    "Mega Golisopod",
+    "Kommo-o",
+    "Sandaconda",
+    "Ampharos",
+    "Pidgeot",
+    "Glalie",
+    "Dedenne"
+   ],
+   "source": "optimised around sand; unlikely picks swapped for backups",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Rillaboom (Fake Out): set Tailwind and out-speed everything for 4 turns; Kommo-o cleans up.",
+   "points": 87,
+   "core": [
+    "Mega Raichu Y",
+    "Rillaboom",
+    "Kommo-o",
+    "Pidgeot"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Sand",
+    "Grassy Terrain",
+    "Setup sweeper",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1409.0376438560081,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 34,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.61,
+   "draft_all": 0.05148642409271127,
+   "seat": 3
+  },
+  {
+   "id": "c33",
+   "name": "Mega Raichu Y Balance",
+   "roster": [
+    "Mega Froslass",
+    "Mega Raichu Y",
+    "Kingambit",
+    "Basculegion-Male",
+    "Armarouge",
+    "Garbodor",
+    "Pinsir",
+    "Avalugg-Hisui",
+    "Castform",
+    "Alcremie"
+   ],
+   "source": "optimised around snow; unlikely picks swapped for backups",
+   "style": "Balance",
+   "one_liner": "Lead Mega Raichu Y (Fake Out) + Basculegion-Male: trade hits with the strongest matchups; Kingambit cleans up.",
+   "points": 89,
+   "core": [
+    "Mega Raichu Y",
+    "Kingambit",
+    "Basculegion-Male",
+    "Armarouge"
+   ],
+   "leads": [
+    "Mega Raichu Y",
+    "Basculegion-Male"
+   ],
+   "archetypes": [
+    "Snow",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1556.9932338402662,
+   "elo": 1478.0678334220634,
+   "win": 0.4642857142857143,
+   "win_ci": [
+    0.40674712271410207,
+    0.5227910422342353
+   ],
+   "games": 280,
+   "rank": 6,
+   "finalist": true,
+   "vs": {
+    "c1": 0.325,
+    "c0": 0.7,
+    "c21": 0.4,
+    "c28": 0.275,
+    "c30": 0.45,
+    "c26": 0.6,
+    "c5": 0.5
+   },
+   "field_win": 0.5208333333333334,
+   "field_ci": [
+    0.42203591721406514,
+    0.618027543307401
+   ],
+   "field_bo5": 0.5026753743489584,
+   "field_games": 96,
+   "comps": [
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Kingambit",
+      "Basculegion-Male",
+      "Armarouge"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3867134299647956,
+     "sim_win": 0.5666666666666667,
+     "sim_ci": [
+      0.44103214654694856,
+      0.6842779960559936
+     ],
+     "games": 60,
+     "roles": [
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": []
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Basculegion-Male",
+      "Armarouge",
+      "Castform"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3875512636179468,
+     "sim_win": 0.3,
+     "sim_ci": [
+      0.19898010252726892,
+      0.42508946966390415
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out",
+      "Wide Guard"
+     ],
+     "archetypes": [
+      "Spread speed control"
+     ]
+    },
+    {
+     "members": [
+      "Mega Raichu Y",
+      "Kingambit",
+      "Basculegion-Male",
+      "Castform"
+     ],
+     "leads": [
+      "Mega Raichu Y",
+      "Basculegion-Male"
+     ],
+     "score": 1.3541329552004422,
+     "sim_win": 0.21666666666666667,
+     "sim_ci": [
+      0.13122921046407016,
+      0.3362026834734252
+     ],
+     "games": 60,
+     "roles": [
+      "speed control",
+      "Fake Out"
+     ],
+     "archetypes": [
+      "Spread speed control"
+     ]
+    }
+   ],
+   "draft_expected": 7.33,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c34",
+   "name": "Mega Salamence + Rillaboom Tailwind Offense",
+   "roster": [
+    "Mega Scrafty",
+    "Rillaboom",
+    "Mega Golisopod",
+    "Mega Salamence",
+    "Armarouge",
+    "Rampardos",
+    "Pinsir",
+    "Avalugg-Hisui",
+    "Lopunny",
+    "Pidgeot"
+   ],
+   "source": "optimised around fakeout_pressure; unlikely picks swapped for backups",
+   "style": "Tailwind Offense",
+   "one_liner": "Lead Mega Salamence (Tailwind) + Rillaboom (Fake Out): set Tailwind and out-speed everything for 4 turns; Rampardos cleans up.",
+   "points": 82,
+   "core": [
+    "Rillaboom",
+    "Mega Salamence",
+    "Armarouge",
+    "Rampardos"
+   ],
+   "leads": [
+    "Mega Salamence",
+    "Rillaboom"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Fake Out + Intimidate cycling",
+    "Grassy Terrain",
+    "Spread offense"
+   ],
+   "screen_elo": 1354.6850391010803,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 36,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.984999999999999,
+   "draft_all": 0.0,
+   "seat": 3
+  },
+  {
+   "id": "c35",
+   "name": "Mega Dragonite + Rillaboom Trick Room",
+   "roster": [
+    "Indeedee-Female",
+    "Rillaboom",
+    "Mega Dragonite",
+    "Armarouge",
+    "Rampardos",
+    "Glalie",
+    "Stunfisk",
+    "Mega Malamar",
+    "Ampharos",
+    "Mega Alakazam"
+   ],
+   "source": "optimised around redirection; unlikely picks swapped for backups",
+   "style": "Trick Room",
+   "one_liner": "Lead Rillaboom (Fake Out) + Mega Dragonite (Tailwind): set Trick Room turn 1 and let the slow hitters move first; Rampardos cleans up.",
+   "points": 81,
+   "core": [
+    "Indeedee-Female",
+    "Rillaboom",
+    "Mega Dragonite",
+    "Rampardos"
+   ],
+   "leads": [
+    "Rillaboom",
+    "Mega Dragonite"
+   ],
+   "archetypes": [
+    "Tailwind hyper offense",
+    "Trick Room",
+    "Redirection support",
+    "Psychic Terrain",
+    "Grassy Terrain",
+    "Spread speed control",
+    "Spread offense"
+   ],
+   "screen_elo": 1482.9212546267934,
+   "elo": null,
+   "win": null,
+   "win_ci": null,
+   "games": 0,
+   "rank": 23,
+   "finalist": false,
+   "vs": {},
+   "field_win": null,
+   "field_ci": null,
+   "field_bo5": null,
+   "field_games": 0,
+   "comps": [],
+   "draft_expected": 7.82,
+   "draft_all": 0.0,
+   "seat": 3
+  }
+ ]
+}

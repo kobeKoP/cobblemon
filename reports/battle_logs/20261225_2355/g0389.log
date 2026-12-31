@@ -1,0 +1,261 @@
+|t:|1798240008
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798240008
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|switch|p1a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|turn|1
+|
+|t:|1798240009
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|146/167
+|-damage|p1a: Raichu|146/167
+|cant|p1a: Raichu|flinch
+|move|p1b: Basculegion|Last Respects|p2a: Pyroar
+|-immune|p2a: Pyroar
+|
+|upkeep
+|turn|2
+|
+|t:|1798240010
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|move|p1b: Basculegion|Aqua Jet|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|149/196
+|-damage|p2a: Basculegion|149/196
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|move|p2b: Raichu|Zap Cannon|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Basculegion
+|move|p1a: Raichu|Zap Cannon|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798240010
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240012
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1a: Raichu|Zap Cannon|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|move|p2b: Raichu|Focus Blast|p1b: Furfrou
+|-supereffective|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|10/182
+|-damage|p1b: Furfrou|10/182
+|move|p1b: Furfrou|Snarl|p2b: Raichu|[spread] p2b
+|-activate|p2a: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Raichu|154/167
+|-damage|p2b: Raichu|154/167
+|-unboost|p2b: Raichu|spa|1
+|
+|split|p1
+|-heal|p1b: Furfrou|21/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|21/182|[from] item: Leftovers
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240014
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p2b: Raichu|Focus Blast|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|144/197
+|-damage|p1b: Ampharos|144/197
+|move|p1a: Raichu|Zap Cannon|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|20/162
+|-damage|p2a: Pyroar|20/162
+|-status|p2a: Pyroar|par
+|
+|upkeep
+|turn|5
+|
+|t:|1798240014
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Raichu|Focus Blast|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p1b: Ampharos|Dragon Pulse|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|upkeep
+|
+|t:|1798240014
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|6
+|
+|t:|1798240016
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|21/182
+|switch|p1b: Furfrou|Furfrou, L50, F|21/182
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p2b: Raichu|Focus Blast|p1b: Furfrou
+|-supereffective|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|move|p1a: Raichu|Zap Cannon|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|upkeep
+|
+|t:|1798240016
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|144/197
+|switch|p1b: Ampharos|Ampharos, L50, F|144/197
+|turn|7
+|
+|t:|1798240018
+|move|p2b: Raichu|Focus Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|91/167
+|-damage|p1a: Raichu|91/167
+|move|p1a: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|64/167
+|-damage|p2b: Raichu|64/167
+|move|p1b: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|35/157
+|-damage|p2a: Toxapex|35/157
+|move|p2a: Toxapex|Toxic|p1a: Raichu
+|-status|p1a: Raichu|tox
+|
+|split|p2
+|-heal|p2a: Toxapex|44/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|44/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Raichu|81/167 tox|[from] psn
+|-damage|p1a: Raichu|81/167 tox|[from] psn
+|upkeep
+|turn|8
+|
+|t:|1798240019
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|split|p1
+|-damage|p1a: Raichu|61/167 tox|[from] psn
+|-damage|p1a: Raichu|61/167 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798240021
+|move|p2b: Raichu|Focus Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|6/167 tox
+|-damage|p1a: Raichu|6/167 tox
+|move|p1a: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|win|p1

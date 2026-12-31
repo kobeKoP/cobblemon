@@ -1,0 +1,201 @@
+|t:|1798279114
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Alakazam, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798279114
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798279118
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|132/156
+|-damage|p1b: Sneasler|132/156
+|cant|p1b: Sneasler|flinch
+|move|p2a: Basculegion|Wave Crash|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|152/196|[from] Recoil
+|-damage|p2a: Basculegion|152/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|133/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|133/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798279118
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|turn|2
+|
+|t:|1798279122
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|No Guard|Trace|[from] ability: Trace|[of] p2b: Raichu
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Alakazam|Psychic|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|32/167
+|-damage|p2b: Raichu|32/167
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|37/160
+|-damage|p1a: Armarouge|37/160
+|-status|p1a: Armarouge|par
+|cant|p1a: Armarouge|par
+|
+|upkeep
+|turn|3
+|
+|t:|1798279125
+|move|p2a: Basculegion|Aqua Jet|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|42/143
+|-damage|p1b: Alakazam|42/143
+|split|p2
+|-damage|p2a: Basculegion|114/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|114/196|[from] item: Life Orb
+|move|p2b: Raichu|Focus Blast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Alakazam|Expanding Force|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279125
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|turn|4
+|
+|t:|1798279128
+|move|p1b: Alakazam|Psychic|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|23/202
+|-damage|p2b: Avalugg|23/202
+|move|p2b: Avalugg|Rock Slide|p1b: Alakazam|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rampardos|119/204
+|-damage|p1a: Rampardos|119/204
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279128
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798279139
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2a: Toxapex|Infestation|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|move|p2b: Avalugg|Mountain Gale|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279149
+|move|p1a: Rampardos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Rampardos
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p2b: Avalugg|Mountain Gale|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|
+|win|p2

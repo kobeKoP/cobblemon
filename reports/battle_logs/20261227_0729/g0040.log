@@ -1,0 +1,303 @@
+|t:|1798353005
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Pelipper, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, F|
+|teampreview|4
+|
+|t:|1798353005
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353007
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Floette
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Floette|90/181
+|-damage|p2a: Floette|90/181
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2a: Floette|101/181|[from] Grassy Terrain
+|-heal|p2a: Floette|101/181|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353009
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1b: Sneasler|Dire Claw|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p1a: Rillaboom|High Horsepower|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|28/160
+|-damage|p2b: Armarouge|28/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|
+|split|p2
+|-heal|p2b: Armarouge|38/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|38/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|112/181|[from] Grassy Terrain
+|-heal|p2a: Floette|112/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353009
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353010
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1a: Rillaboom|Grassy Glide|p2b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p1b: Pyroar|Hyper Voice|p2a: Floette
+|-activate|p2a: Floette|move: Wide Guard
+|move|p2a: Floette|Dazzling Gleam|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Rillaboom|106/199
+|-damage|p1a: Rillaboom|106/199
+|split|p1
+|-damage|p1b: Pyroar|104/162
+|-damage|p1b: Pyroar|104/162
+|
+|split|p1
+|-heal|p1b: Pyroar|114/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|114/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|123/181|[from] Grassy Terrain
+|-heal|p2a: Floette|123/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|118/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|118/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353010
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798353011
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Floette
+|debug|grassy terrain boost
+|-crit|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|20/181
+|-damage|p2a: Floette|20/181
+|move|p1b: Pyroar|Hyper Voice|p2a: Floette|[spread] p2a
+|-activate|p2b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|split|p1
+|-heal|p1b: Pyroar|124/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|124/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|130/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|130/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353011
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798353012
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|move|p2b: Basculegion|Aqua Jet|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|70/216
+|-damage|p1b: Stunfisk|70/216
+|-enditem|p1b: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Stunfisk|124/216|[from] item: Sitrus Berry
+|-heal|p1b: Stunfisk|124/216|[from] item: Sitrus Berry
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|81/199
+|-damage|p1a: Rillaboom|81/199
+|split|p1
+|-damage|p1b: Stunfisk|79/216
+|-damage|p1b: Stunfisk|79/216
+|
+|split|p1
+|-heal|p1a: Rillaboom|93/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|93/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|92/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|92/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353012
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|move|p1b: Stunfisk|Earth Power|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798353013
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|124/162
+|switch|p1b: Pyroar|Pyroar, L50, F|124/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|debug|Success chance: 33%
+|-singleturn|p2a: Alcremie|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|upkeep
+|turn|8
+|
+|t:|1798353013
+|move|p1b: Pyroar|Fire Blast|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|93/172
+|-damage|p2a: Alcremie|93/172
+|move|p1a: Rillaboom|Grassy Glide|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|36/172
+|-damage|p2a: Alcremie|36/172
+|split|p1
+|-damage|p1a: Rillaboom|60/199|[from] item: Rocky Helmet|[of] p2a: Alcremie
+|-damage|p1a: Rillaboom|60/199|[from] item: Rocky Helmet|[of] p2a: Alcremie
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-crit|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Pyroar|97/162
+|-damage|p1b: Pyroar|97/162
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798353013
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, F|92/216
+|switch|p1a: Stunfisk|Stunfisk, L50, F|92/216
+|turn|9
+|
+|t:|1798353014
+|move|p1b: Pyroar|Fire Blast|p2a: Alcremie|[miss]
+|-miss|p1b: Pyroar|p2a: Alcremie
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Stunfisk|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Stunfisk|52/216
+|-damage|p1a: Stunfisk|52/216
+|split|p1
+|-damage|p1b: Pyroar|70/162
+|-damage|p1b: Pyroar|70/162
+|move|p1a: Stunfisk|Earth Power|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|
+|win|p1

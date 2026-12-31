@@ -1,0 +1,59 @@
+Politoed @ Sitrus Berry
+Ability: Drizzle
+Level: 50
+EVs: 44 HP / 252 SpA / 212 Spe
+Modest Nature
+- Protect
+- Weather Ball
+- Ice Beam
+- Muddy Water
+
+Scovillain @ Scovillainite
+Ability: Chlorophyll
+Level: 50
+EVs: 252 HP / 100 Def / 156 SpD
+Calm Nature
+- Rage Powder
+- Protect
+- Overheat
+- Leech Seed
+
+Basculegion @ Choice Scarf
+Ability: Adaptability
+Level: 50
+EVs: 4 HP / 252 Atk / 252 Spe
+Adamant Nature
+- Last Respects
+- Aqua Jet
+- Wave Crash
+- Flip Turn
+
+Vaporeon @ Leftovers
+Ability: Water Absorb
+Level: 50
+EVs: 140 Def / 252 SpA / 116 Spe
+Modest Nature
+- Scald
+- Protect
+- Muddy Water
+- Calm Mind
+
+Meganium @ Meganiumite
+Ability: Overgrow
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Modest Nature
+- Leaf Storm
+- Weather Ball
+- Protect
+- Synthesis
+
+Heliolisk @ Life Orb
+Ability: Dry Skin
+Level: 50
+EVs: 4 HP / 252 SpA / 252 Spe
+Timid Nature
+- Thunderbolt
+- Protect
+- Hyper Voice
+- Weather Ball

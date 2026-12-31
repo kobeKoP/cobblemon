@@ -1,0 +1,50 @@
+Metagross @ Metagrossite
+Ability: Clear Body
+EVs: 252 Atk / 252 Spe
+Jolly Nature
+- Iron Head
+- Zen Headbutt
+- Bullet Punch
+- Protect
+
+Kingambit @ Black Glasses
+Ability: Defiant
+EVs: 252 HP / 252 Atk
+Adamant Nature
+- Kowtow Cleave
+- Sucker Punch
+- Iron Head
+- Protect
+
+Rillaboom @ Miracle Seed
+Ability: Grassy Surge
+EVs: 252 HP / 252 Atk
+- Fake Out
+- Grassy Glide
+- Wood Hammer
+- U-turn
+
+Farigiraf @ Electric Seed
+Ability: Armor Tail
+EVs: 252 HP / 252 SpA
+Quiet Nature
+- Trick Room
+- Psychic
+- Hyper Voice
+- Protect
+
+Tyranitar @ Assault Vest
+Ability: Sand Stream
+EVs: 252 HP / 252 Atk
+- Rock Slide
+- Knock Off
+- Low Kick
+- Tera Blast
+
+Talonflame @ Covert Cloak
+Ability: Gale Wings
+EVs: 252 Atk / 252 Spe
+- Brave Bird
+- Flare Blitz
+- Tailwind
+- Protect

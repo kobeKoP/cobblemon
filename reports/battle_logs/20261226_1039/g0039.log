@@ -1,0 +1,202 @@
+|t:|1798278126
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Chimecho, L50, M|
+|poke|p1|Absol, L50, M|
+|poke|p2|Golisopod, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798278126
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|1
+|
+|t:|1798278130
+|move|p2a: Basculegion|Last Respects|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Armarouge|Psychic|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|66/196
+|-damage|p2a: Basculegion|66/196
+|move|p2b: Ampharos|Thunderbolt|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|37/160
+|-damage|p1b: Armarouge|37/160
+|
+|upkeep
+|
+|t:|1798278130
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798278133
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Floette|Moonblast|p2a: Basculegion
+|-crit|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Ampharos|Thunderbolt|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|108/181
+|-damage|p1a: Floette|108/181
+|
+|upkeep
+|
+|t:|1798278133
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278136
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Pyroar|Hyper Voice|p1a: Floette|[spread] p1b
+|-activate|p1a: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2b: Ampharos|Cotton Guard|p2b: Ampharos
+|-boost|p2b: Ampharos|def|3
+|
+|upkeep
+|
+|t:|1798278136
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798278139
+|move|p2a: Pyroar|Hyper Voice|p1a: Floette|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|66/181
+|-damage|p1a: Floette|66/181
+|split|p1
+|-damage|p1b: Pyroar|83/162
+|-damage|p1b: Pyroar|83/162
+|move|p1b: Pyroar|Hyper Voice|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|89/162
+|-damage|p2a: Pyroar|89/162
+|split|p2
+|-damage|p2b: Ampharos|140/197
+|-damage|p2b: Ampharos|140/197
+|move|p1a: Floette|Moonblast|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|2/197
+|-damage|p2b: Ampharos|2/197
+|-unboost|p2b: Ampharos|spa|1
+|move|p2b: Ampharos|Thunderbolt|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|20/181
+|-damage|p1a: Floette|20/181
+|
+|upkeep
+|turn|5
+|
+|t:|1798278140
+|split|p2
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Pyroar|[spread] p1b
+|-activate|p1a: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Pyroar|4/162
+|-damage|p1b: Pyroar|4/162
+|move|p1b: Pyroar|Hyper Voice|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|16/162
+|-damage|p2a: Pyroar|16/162
+|split|p2
+|-damage|p2b: Golisopod|124/182
+|-damage|p2b: Golisopod|124/182
+|
+|upkeep
+|turn|6
+|
+|t:|1798278141
+|detailschange|p2b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p2b: Golisopod|Golisopod|Golisopite
+|move|p2b: Golisopod|Sucker Punch|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2a: Pyroar|Hyper Voice|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p2

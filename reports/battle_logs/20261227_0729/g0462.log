@@ -1,0 +1,328 @@
+|t:|1798353687
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798353687
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353689
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Sneasler|Dire Claw|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|75/160
+|-damage|p2b: Armarouge|75/160
+|-status|p2b: Armarouge|par
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Armarouge
+|-crit|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|debug|move failed because it did nothing
+|faint|p2b: Armarouge
+|
+|upkeep
+|
+|t:|1798353689
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353691
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|detailschange|p1a: Froslass|Froslass-Mega, L50, F
+|-mega|p1a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p1a: Froslass|Protect|p1a: Froslass
+|-singleturn|p1a: Froslass|Protect
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Froslass
+|-activate|p1a: Froslass|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|3
+|
+|t:|1798353694
+|split|p1
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Kingambit|162/207
+|-damage|p2a: Kingambit|162/207
+|split|p2
+|-damage|p2b: Pyroar|135/162
+|-damage|p2b: Pyroar|135/162
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|93/187
+|-damage|p1a: Garbodor|93/187
+|split|p2
+|-damage|p2a: Kingambit|128/207|[from] item: Rocky Helmet|[of] p1a: Garbodor
+|-damage|p2a: Kingambit|128/207|[from] item: Rocky Helmet|[of] p1a: Garbodor
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353697
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|-singleturn|p1a: Garbodor|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p2b: Pyroar|Hyper Voice|p1b: Alcremie|[spread] p1b
+|-activate|p1a: Garbodor|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Alcremie|126/172
+|-damage|p1b: Alcremie|126/172
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Kingambit|77/207
+|-damage|p2a: Kingambit|77/207
+|split|p2
+|-damage|p2b: Pyroar|107/162
+|-damage|p2b: Pyroar|107/162
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353699
+|move|p2b: Pyroar|Hyper Voice|p1a: Garbodor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Garbodor|48/187
+|-damage|p1a: Garbodor|48/187
+|split|p1
+|-damage|p1b: Alcremie|81/172
+|-damage|p1b: Alcremie|81/172
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Drain Punch|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|33/162
+|-damage|p2b: Pyroar|33/162
+|split|p1
+|-heal|p1a: Garbodor|85/187|[from] drain|[of] p2b: Pyroar
+|-heal|p1a: Garbodor|85/187|[from] drain|[of] p2b: Pyroar
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Kingambit|34/207
+|-damage|p2a: Kingambit|34/207
+|split|p2
+|-damage|p2b: Pyroar|6/162
+|-damage|p2b: Pyroar|6/162
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|0 fnt
+|-damage|p1a: Garbodor|0 fnt
+|split|p2
+|-damage|p2a: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p1a: Garbodor
+|-damage|p2a: Kingambit|0 fnt|[from] item: Rocky Helmet|[of] p1a: Garbodor
+|faint|p1a: Garbodor
+|faint|p2a: Kingambit
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798353699
+|split|p1
+|switch|p1a: Froslass|Froslass-Mega, L50, F|177/177
+|switch|p1a: Froslass|Froslass-Mega, L50, F|177/177
+|split|p2
+|switch|p2a: Ampharos|Ampharos-Mega, L50, F|175/175
+|switch|p2a: Ampharos|Ampharos-Mega, L50, F|175/175
+|-ability|p2a: Ampharos|Mold Breaker
+|turn|6
+|
+|t:|1798353700
+|move|p1b: Alcremie|Helping Hand|p1a: Froslass
+|-singleturn|p1a: Froslass|Helping Hand|[of] p1b: Alcremie
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p2b: Pyroar|Hyper Voice|p1b: Alcremie|[spread] p1b
+|-immune|p1a: Froslass
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Alcremie|36/172
+|-damage|p1b: Alcremie|36/172
+|move|p1a: Froslass|Blizzard|p2b: Pyroar|[spread] p2b
+|-activate|p2a: Ampharos|move: Protect
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|-enditem|p1b: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Alcremie|79/172|[from] item: Sitrus Berry
+|-heal|p1b: Alcremie|79/172|[from] item: Sitrus Berry
+|faint|p2b: Pyroar
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353701
+|move|p1a: Froslass|Aurora Veil||[still]
+|-fail|p1a: Froslass
+|move|p2a: Ampharos|Thunderbolt|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Alcremie
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353702
+|move|p1a: Froslass|Blizzard|p2a: Ampharos
+|-supereffective|p2a: Ampharos
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, F|[silent]
+|
+|win|p1

@@ -1,0 +1,170 @@
+|t:|1798240059
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798240059
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798240060
+|move|p2b: Basculegion|Wave Crash|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2a: Avalugg
+|debug|grassy terrain boost
+|-supereffective|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|split|p1
+|-damage|p1a: Rillaboom|133/199|[from] Recoil
+|-damage|p1a: Rillaboom|133/199|[from] Recoil
+|move|p2a: Avalugg|Mountain Gale|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Basculegion|122/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|122/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240060
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798240061
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Indeedee|Helping Hand|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Helping Hand|[of] p1a: Indeedee
+|move|p1b: Dragonite|Heat Wave|p2b: Basculegion|[spread] p2a,p2b
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Basculegion
+|split|p2
+|-damage|p2a: Raichu|65/167
+|-damage|p2a: Raichu|65/167
+|split|p2
+|-damage|p2b: Basculegion|72/196
+|-damage|p2b: Basculegion|72/196
+|-status|p2b: Basculegion|brn
+|move|p2b: Basculegion|Wave Crash|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|83/177
+|-damage|p1a: Indeedee|83/177
+|split|p2
+|-damage|p2b: Basculegion|40/196 brn|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Basculegion|40/196 brn|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|split|p2
+|-damage|p2b: Basculegion|9/196 brn|[from] Recoil
+|-damage|p2b: Basculegion|9/196 brn|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p2b: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798240061
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|13/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|13/202
+|turn|3
+|
+|t:|1798240061
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2a: Raichu|Zap Cannon|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Indeedee
+|move|p1b: Dragonite|Heat Wave|p2a: Raichu|[spread] p2a
+|-miss|p1b: Dragonite|p2b: Avalugg
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Raichu|7/167
+|-damage|p2a: Raichu|7/167
+|-status|p2a: Raichu|brn
+|move|p2b: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|win|p2

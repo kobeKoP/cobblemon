@@ -1,0 +1,234 @@
+|t:|1798239559
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798239559
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|turn|1
+|
+|t:|1798239560
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|168/189
+|-damage|p2a: Sylveon|168/189
+|move|p2b: Sneasler|Fake Out|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|129/167
+|-damage|p1a: Raichu|129/167
+|move|p1b: Basculegion|Wave Crash|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|cant|p2a: Sylveon|flinch
+|
+|upkeep
+|
+|t:|1798239560
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, F|151/151
+|switch|p2b: Houndoom|Houndoom, L50, F|151/151
+|turn|2
+|
+|t:|1798239561
+|move|p1b: Basculegion|Wave Crash|p2b: Houndoom
+|-supereffective|p2b: Houndoom
+|-enditem|p2b: Houndoom|Focus Sash
+|split|p2
+|-damage|p2b: Houndoom|1/151
+|-damage|p2b: Houndoom|1/151
+|split|p1
+|-damage|p1b: Basculegion|95/196|[from] Recoil
+|-damage|p1b: Basculegion|95/196|[from] Recoil
+|move|p1a: Raichu|Zap Cannon|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Houndoom
+|move|p2a: Sylveon|Hyper Voice|p1b: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Raichu|26/167
+|-damage|p1a: Raichu|26/167
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|
+|upkeep
+|
+|t:|1798239561
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Sylveon|atk|1
+|-unboost|p2b: Charizard|atk|1
+|turn|3
+|
+|t:|1798239562
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1a: Raichu|Zap Cannon|p2b: Charizard
+|-supereffective|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|move|p1b: Luxray|Supercell Slam|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|split|p1
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798239562
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|debug|Success chance: 33%
+|-singleturn|p2a: Sylveon|Protect
+|move|p1a: Raichu|Zap Cannon|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|move|p1b: Luxray|Supercell Slam|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|split|p1
+|-damage|p1b: Luxray|1/187|[from] supercellslam
+|-damage|p1b: Luxray|1/187|[from] supercellslam
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239563
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2a: Sylveon|Quick Attack|p1b: Avalugg
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|181/202
+|-damage|p1b: Avalugg|181/202
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239563
+|move|p1a: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Raichu
+|move|p2a: Sylveon|Hyper Voice|p1a: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|faint|p1b: Avalugg
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|
+|t:|1798239563
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|1/187
+|switch|p1b: Luxray|Luxray, L50, F|1/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Sylveon|atk|1
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239564
+|move|p1b: Luxray|Supercell Slam|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|43/189
+|-damage|p2a: Sylveon|43/189
+|split|p1
+|-damage|p1b: Luxray|0 fnt|[from] item: Life Orb
+|-damage|p1b: Luxray|0 fnt|[from] item: Life Orb
+|faint|p1b: Luxray
+|
+|win|p2

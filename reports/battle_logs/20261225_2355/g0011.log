@@ -1,0 +1,225 @@
+|t:|1798239343
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Salamence, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798239343
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Salamence|atk|1
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-unboost|p2b: Sneasler|atk|1
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239344
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1b: Salamence|Salamence-Mega, L50, M
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p1a: Sneasler|Fake Out|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|147/171
+|-damage|p2a: Salamence|147/171
+|move|p2b: Sneasler|Fake Out|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|148/171
+|-damage|p1b: Salamence|148/171
+|cant|p2a: Salamence|flinch
+|cant|p1b: Salamence|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239345
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Salamence|Hyper Voice|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Salamence|60/171
+|-damage|p2a: Salamence|60/171
+|split|p2
+|-damage|p2b: Pyroar|50/162
+|-damage|p2b: Pyroar|50/162
+|move|p2a: Salamence|Hyper Voice|p1a: Sneasler|[spread] p1b
+|-activate|p1a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Salamence|69/171
+|-damage|p1b: Salamence|69/171
+|
+|upkeep
+|turn|3
+|
+|t:|1798239346
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p1a: Sneasler|Dire Claw|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|move|p2b: Pyroar|Hyper Voice|p1a: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|90/156
+|-damage|p1a: Sneasler|90/156
+|split|p1
+|-damage|p1b: Salamence|8/171
+|-damage|p1b: Salamence|8/171
+|move|p1b: Salamence|Hyper Voice|p2a: Salamence|[spread] p2b
+|-activate|p2a: Salamence|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|upkeep
+|
+|t:|1798239346
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|turn|4
+|
+|t:|1798239347
+|move|p2b: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|48/156
+|-damage|p1a: Sneasler|48/156
+|cant|p1a: Sneasler|flinch
+|move|p2a: Salamence|Hyper Voice|p1b: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1a: Sneasler
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239347
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|5
+|
+|t:|1798239349
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p2b: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|7/199
+|-damage|p1a: Rillaboom|7/199
+|-status|p1a: Rillaboom|psn
+|move|p1b: Armarouge|Psychic|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p1a: Rillaboom|High Horsepower|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|19/199 psn|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|19/199 psn|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt|[from] psn
+|-damage|p1a: Rillaboom|0 fnt|[from] psn
+|faint|p1a: Rillaboom
+|upkeep
+|
+|t:|1798239349
+|split|p2
+|switch|p2b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p2b: Stunfisk|Stunfisk, L50, F|216/216
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239352
+|move|p2a: Salamence|Draco Meteor|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|18/160
+|-damage|p1b: Armarouge|18/160
+|-unboost|p2a: Salamence|spa|2
+|move|p1b: Armarouge|Psychic|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|move|p2b: Stunfisk|Earth Power|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|win|p2

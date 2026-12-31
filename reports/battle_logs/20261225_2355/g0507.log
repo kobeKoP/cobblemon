@@ -1,0 +1,214 @@
+|t:|1798275276
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798275276
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798275277
+|move|p1a: Sneasler|Fake Out|p2a: Lycanroc
+|-resisted|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|131/150
+|-damage|p2a: Lycanroc|131/150
+|cant|p2a: Lycanroc|flinch
+|move|p2b: Basculegion|Wave Crash|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798275277
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Lycanroc|atk|1
+|-unboost|p2b: Basculegion|atk|1
+|turn|2
+|
+|t:|1798275278
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p1a: Sneasler|Close Combat|p2a: Lycanroc
+|-supereffective|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Lycanroc
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Salamence|Hyper Voice|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798275278
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|turn|3
+|
+|t:|1798275280
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1a: Sneasler|Close Combat|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p1b: Salamence|Draco Meteor|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p2a: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|upkeep
+|
+|t:|1798275280
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|4
+|
+|t:|1798275281
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Armarouge|Psychic|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|91/175
+|-damage|p2b: Ampharos|91/175
+|move|p2b: Ampharos|Dragon Pulse|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|
+|upkeep
+|turn|5
+|
+|t:|1798275282
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1b: Salamence|Hyper Voice|p2b: Ampharos|[spread] p2a
+|-activate|p2b: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|70/160
+|-damage|p2a: Armarouge|70/160
+|move|p1a: Armarouge|Psychic|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p2a: Armarouge|Psychic|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|59/171
+|-damage|p1b: Salamence|59/171
+|
+|upkeep
+|turn|6
+|
+|t:|1798275283
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1b: Salamence|Draco Meteor|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|-unboost|p1b: Salamence|spa|2
+|faint|p2a: Armarouge
+|move|p1a: Armarouge|Armor Cannon|p2b: Ampharos
+|-resisted|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|34/175
+|-damage|p2b: Ampharos|34/175
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2b: Ampharos|Dragon Pulse|p1b: Salamence
+|-supereffective|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798275284
+|move|p1a: Armarouge|Armor Cannon|p2b: Ampharos
+|-resisted|p2b: Ampharos
+|-crit|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p1

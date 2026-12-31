@@ -1,0 +1,401 @@
+|t:|1798239688
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798239689
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798239690
+|move|p2a: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|110/156
+|-damage|p1a: Sneasler|110/156
+|move|p1b: Rillaboom|Grassy Glide|p2b: Avalugg
+|debug|grassy terrain boost
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|106/202
+|-damage|p2b: Avalugg|106/202
+|cant|p1a: Sneasler|flinch
+|move|p2b: Avalugg|Mountain Gale|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Rillaboom
+|
+|split|p1
+|-heal|p1a: Sneasler|119/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|119/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Avalugg|118/202|[from] Grassy Terrain
+|-heal|p2b: Avalugg|118/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239690
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|turn|2
+|
+|t:|1798239691
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Sneasler|Dire Claw|p1a: Sneasler
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|58/156
+|-damage|p1a: Sneasler|58/156
+|move|p1a: Sneasler|Close Combat|p2b: Avalugg
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Avalugg
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Dragonite|Dragon Pulse|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|47/156
+|-damage|p2a: Sneasler|47/156
+|
+|split|p1
+|-heal|p1a: Sneasler|67/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|67/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sneasler|56/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|56/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239691
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798239692
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Dragonite|Heat Wave|p2a: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|140/181
+|-damage|p2a: Floette|140/181
+|split|p2
+|-damage|p2b: Ampharos|143/197
+|-damage|p2b: Ampharos|143/197
+|move|p2b: Ampharos|Thunderbolt|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|split|p1
+|-heal|p1a: Sneasler|76/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|76/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Floette|151/181|[from] Grassy Terrain
+|-heal|p2a: Floette|151/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|155/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|155/197|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239693
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1a: Sneasler|Close Combat|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p1b: Dragonite|Dragon Pulse|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p2a: Floette|Moonblast|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Floette|162/181|[from] Grassy Terrain
+|-heal|p2a: Floette|162/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|167/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|167/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239693
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239694
+|move|p1a: Furfrou|Thunder Wave|p2a: Floette
+|-status|p2a: Floette|par
+|move|p1b: Dragonite|Dragon Pulse|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|67/197
+|-damage|p2b: Ampharos|67/197
+|move|p2b: Ampharos|Cotton Guard|p2b: Ampharos
+|-boost|p2b: Ampharos|def|3
+|move|p2a: Floette|Dazzling Gleam|p1a: Furfrou|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Furfrou|103/182
+|-damage|p1a: Furfrou|103/182
+|split|p1
+|-damage|p1b: Dragonite|97/167
+|-damage|p1b: Dragonite|97/167
+|
+|split|p1
+|-heal|p1a: Furfrou|114/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|114/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|125/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|125/182|[from] item: Leftovers
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Ampharos|79/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|79/197|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Floette|173/181 par|[from] Grassy Terrain
+|-heal|p2a: Floette|173/181 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239695
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|56/156
+|switch|p2b: Sneasler|Sneasler, L50, F|56/156
+|move|p1a: Furfrou|Snarl|p2b: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Floette
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Sneasler
+|split|p2
+|-damage|p2a: Floette|169/181 par
+|-damage|p2a: Floette|169/181 par
+|split|p2
+|-damage|p2b: Sneasler|50/156
+|-damage|p2b: Sneasler|50/156
+|-unboost|p2a: Floette|spa|1
+|-unboost|p2b: Sneasler|spa|1
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|move|p1b: Dragonite|Dragon Pulse|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|cant|p2a: Floette|par
+|
+|split|p1
+|-heal|p1a: Furfrou|136/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|136/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239695
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|79/197
+|switch|p2b: Ampharos|Ampharos, L50, M|79/197
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239697
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2b: Ampharos|Dragon Pulse|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|move|p2a: Floette|Dazzling Gleam|p1b: Dragonite|[spread] 
+|-activate|p1a: Furfrou|move: Protect
+|-activate|p1b: Dragonite|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|147/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|147/182|[from] item: Leftovers
+|upkeep
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239698
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1a: Furfrou|Charm|p2a: Floette
+|-unboost|p2a: Floette|atk|2
+|move|p1b: Dragonite|Dragon Pulse|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p2a: Floette|Moonblast|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|
+|split|p1
+|-heal|p1a: Furfrou|158/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|158/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|
+|t:|1798239704
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Ampharos|Thunderbolt|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|cant|p2a: Floette|par
+|
+|split|p1
+|-heal|p1a: Furfrou|169/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|169/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|
+|t:|1798239712
+|move|p1a: Furfrou|Snarl|p2a: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Floette
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|165/181 par
+|-damage|p2a: Floette|165/181 par
+|split|p2
+|-damage|p2b: Ampharos|67/197
+|-damage|p2b: Ampharos|67/197
+|-unboost|p2a: Floette|spa|1
+|-unboost|p2b: Ampharos|spa|1
+|move|p2b: Ampharos|Thunderbolt|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|88/182
+|-damage|p1a: Furfrou|88/182
+|move|p2a: Floette|Moonblast|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|16/182
+|-damage|p1a: Furfrou|16/182
+|
+|split|p1
+|-heal|p1a: Furfrou|27/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|27/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|
+|t:|1798239714
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Ampharos|Dragon Pulse|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p2a: Floette|Moonblast|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Furfrou|38/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|38/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|
+|t:|1798239716
+|move|p1a: Furfrou|Snarl|p2a: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Floette
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Floette|161/181 par
+|-damage|p2a: Floette|161/181 par
+|split|p2
+|-damage|p2b: Ampharos|54/197
+|-damage|p2b: Ampharos|54/197
+|-unboost|p2a: Floette|spa|1
+|-unboost|p2b: Ampharos|spa|1
+|move|p2b: Ampharos|Thunderbolt|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Furfrou
+|
+|win|p2

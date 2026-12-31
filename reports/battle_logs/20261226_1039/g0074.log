@@ -1,0 +1,196 @@
+|t:|1798278283
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798278283
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798278287
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|35/167
+|-damage|p1b: Raichu|35/167
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1a: Hatterene|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798278290
+|move|p1b: Raichu|Zap Cannon|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|-status|p2b: Armarouge|par
+|move|p2a: Sneasler|Dire Claw|p1a: Hatterene
+|-supereffective|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|6/164
+|-damage|p1a: Hatterene|6/164
+|-status|p1a: Hatterene|par
+|move|p2b: Armarouge|Psychic|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|cant|p1a: Hatterene|par
+|
+|upkeep
+|
+|t:|1798278290
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|turn|3
+|
+|t:|1798278293
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|cant|p1a: Hatterene|par
+|move|p2a: Sneasler|Close Combat|p1a: Hatterene
+|-resisted|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|0 fnt
+|-damage|p1a: Hatterene|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Hatterene
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Houndoom|Heat Wave|p2b: Tyranitar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Tyranitar
+|split|p2
+|-damage|p2a: Sneasler|89/156
+|-damage|p2a: Sneasler|89/156
+|split|p2
+|-damage|p2b: Tyranitar|175/193
+|-damage|p2b: Tyranitar|175/193
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Sneasler|80/156|[from] Sandstorm
+|-damage|p2a: Sneasler|80/156|[from] Sandstorm
+|split|p1
+|-damage|p1b: Houndoom|142/151|[from] Sandstorm
+|-damage|p1b: Houndoom|142/151|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798278293
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798278295
+|detailschange|p2b: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Pyroar|Fire Blast|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Houndoom|Heat Wave|p2b: Tyranitar|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|159/193
+|-damage|p2b: Tyranitar|159/193
+|move|p2b: Tyranitar|Rock Slide|p1a: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1a: Pyroar|18/162
+|-damage|p1a: Pyroar|18/162
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Sneasler|71/156|[from] Sandstorm
+|-damage|p2a: Sneasler|71/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Pyroar|8/162|[from] Sandstorm
+|-damage|p1a: Pyroar|8/162|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278295
+|move|p2a: Sneasler|Dire Claw|p1a: Pyroar
+|-crit|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

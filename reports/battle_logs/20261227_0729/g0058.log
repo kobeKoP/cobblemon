@@ -1,0 +1,227 @@
+|t:|1798353030
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798353030
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353032
+|move|p2a: Sneasler|Fake Out|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|128/162
+|-damage|p1b: Pyroar|128/162
+|move|p1a: Rillaboom|Fake Out|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|128/162
+|-damage|p2b: Pyroar|128/162
+|cant|p1b: Pyroar|flinch
+|cant|p2b: Pyroar|flinch
+|
+|split|p1
+|-heal|p1b: Pyroar|138/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|138/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Pyroar|138/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|138/162|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353034
+|move|p1b: Pyroar|Hyper Voice|p2b: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|92/156
+|-damage|p2a: Sneasler|92/156
+|split|p2
+|-damage|p2b: Pyroar|65/162
+|-damage|p2b: Pyroar|65/162
+|move|p2b: Pyroar|Fire Blast|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p2a: Sneasler|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|split|p2
+|-heal|p2a: Sneasler|101/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|101/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Pyroar|75/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|75/162|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353034
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798353035
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|move|p1a: Floette|Moonblast|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2a: Sneasler|110/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|110/156|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353035
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|4
+|
+|t:|1798353037
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|43/181
+|-damage|p1a: Floette|43/181
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Floette|Moonblast|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|split|p1
+|-heal|p1a: Floette|54/181|[from] Grassy Terrain
+|-heal|p1a: Floette|54/181|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353037
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|turn|5
+|
+|t:|1798353039
+|move|p1b: Kingambit|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Kingambit
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Kingambit
+|move|p1a: Floette|Dazzling Gleam|p2a: Stunfisk|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Stunfisk|132/216
+|-damage|p2a: Stunfisk|132/216
+|split|p2
+|-damage|p2b: Armarouge|94/160
+|-damage|p2b: Armarouge|94/160
+|move|p2a: Stunfisk|Earth Power|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|9/181
+|-damage|p1a: Floette|9/181
+|-unboost|p1a: Floette|spd|1
+|
+|split|p2
+|-heal|p2b: Armarouge|104/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|104/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|20/181|[from] Grassy Terrain
+|-heal|p1a: Floette|20/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Stunfisk|145/216|[from] Grassy Terrain
+|-heal|p2a: Stunfisk|145/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353040
+|move|p2b: Armarouge|Armor Cannon|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p2

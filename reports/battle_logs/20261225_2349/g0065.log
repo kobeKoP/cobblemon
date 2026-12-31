@@ -1,0 +1,234 @@
+|t:|1798239013
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798239013
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239015
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|switch|p2a: Dragonite|Dragonite, L50, F|167/167
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Armarouge|Armor Cannon|p2a: Dragonite
+|-resisted|p2a: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2a: Dragonite|135/167
+|-damage|p2a: Dragonite|135/167
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798239016
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p1a: Sneasler|Dire Claw|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|72/160
+|-damage|p2b: Armarouge|72/160
+|-status|p2b: Armarouge|slp
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|slp
+|move|p2a: Dragonite|Tailwind|p2a: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Armarouge|Psychic|p2a: Dragonite
+|split|p2
+|-damage|p2a: Dragonite|65/167
+|-damage|p2a: Dragonite|65/167
+|
+|split|p2
+|-heal|p2b: Armarouge|82/160 slp|[from] Grassy Terrain
+|-heal|p2b: Armarouge|82/160 slp|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|3
+|
+|t:|1798239017
+|move|p2a: Dragonite|Protect|p2a: Dragonite
+|-singleturn|p2a: Dragonite|Protect
+|cant|p2b: Armarouge|slp
+|move|p1a: Sneasler|Close Combat|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Armarouge
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Armarouge|Psychic|p2a: Dragonite
+|-activate|p2a: Dragonite|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239017
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p2b: Lycanroc|Lycanroc, L50, F|150/150
+|turn|4
+|
+|t:|1798239018
+|move|p2a: Dragonite|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Dragonite
+|move|p1a: Sneasler|Dire Claw|p2a: Dragonite
+|-crit|p2a: Dragonite
+|split|p2
+|-damage|p2a: Dragonite|0 fnt
+|-damage|p2a: Dragonite|0 fnt
+|faint|p2a: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p2b: Lycanroc|Psychic Fangs|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Armarouge|Psychic|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|14/150
+|-damage|p2b: Lycanroc|14/150
+|-unboost|p2b: Lycanroc|spd|1
+|
+|split|p2
+|-heal|p2b: Lycanroc|23/150|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|23/150|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239018
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|5
+|
+|t:|1798239019
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Lycanroc|Rock Slide|p1b: Armarouge|[spread] p1a
+|-activate|p1b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|132/181
+|-damage|p1a: Floette|132/181
+|move|p2a: Rillaboom|Wood Hammer|p1a: Floette
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|split|p2
+|-damage|p2a: Rillaboom|155/199|[from] Recoil
+|-damage|p2a: Rillaboom|155/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Lycanroc|32/150|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|32/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|167/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|167/199|[from] Grassy Terrain
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239019
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|6
+|
+|t:|1798239020
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Lopunny|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|145/199
+|-damage|p2a: Rillaboom|145/199
+|move|p1b: Armarouge|Psychic|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|cant|p2a: Rillaboom|flinch
+|
+|upkeep
+|turn|7
+|
+|t:|1798239021
+|move|p2b: Lycanroc|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Lycanroc
+|move|p1a: Lopunny|U-turn|p2b: Lycanroc
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|faint|p2b: Lycanroc
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|
+|win|p1

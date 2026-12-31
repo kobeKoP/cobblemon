@@ -1,0 +1,172 @@
+|t:|1798353532
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798353532
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353533
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|move|p2b: Indeedee|Follow Me|p2b: Indeedee
+|-singleturn|p2b: Indeedee|move: Follow Me
+|move|p1a: Basculegion|Wave Crash|p2b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|split|p1
+|-damage|p1a: Basculegion|106/196|[from] Recoil
+|-damage|p1a: Basculegion|106/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|move|p2a: Rampardos|Rock Slide|p1a: Basculegion|[spread] p1b
+|-miss|p2a: Rampardos|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Floette|60/181
+|-damage|p1b: Floette|60/181
+|
+|upkeep
+|
+|t:|1798353533
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|switch|p2b: Alakazam|Alakazam, L50, F|143/143
+|turn|2
+|
+|t:|1798353535
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Adaptability|Trace|[from] ability: Trace|[of] p1a: Basculegion
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2b: Alakazam|Expanding Force|p1a: Basculegion|[spread] p1b
+|-activate|p1a: Basculegion|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Floette|0 fnt
+|-damage|p1b: Floette|0 fnt
+|faint|p1b: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2a: Rampardos|Rock Slide|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|upkeep
+|
+|t:|1798353535
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|turn|3
+|
+|t:|1798353537
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Alakazam|Expanding Force|p1a: Basculegion|[spread] p1a
+|-activate|p1b: Furfrou|move: Protect
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2a: Rampardos|Rock Slide|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|upkeep
+|
+|t:|1798353537
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353538
+|move|p1a: Pyroar|Heat Wave|p2b: Alakazam|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Rampardos
+|-crit|p2a: Rampardos
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rampardos|128/204
+|-damage|p2a: Rampardos|128/204
+|split|p2
+|-damage|p2b: Alakazam|83/143
+|-damage|p2b: Alakazam|83/143
+|move|p2b: Alakazam|Expanding Force|p1b: Furfrou|[spread] p1a,p1b
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1a: Pyroar
+|faint|p1b: Furfrou
+|
+|win|p2

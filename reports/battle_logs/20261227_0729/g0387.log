@@ -1,0 +1,161 @@
+|t:|1798353576
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Alakazam, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353576
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798353577
+|move|p1a: Sneasler|Dire Claw|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|7/199
+|-damage|p2a: Rillaboom|7/199
+|move|p2a: Rillaboom|Wood Hammer|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|32/177
+|-damage|p1b: Indeedee|32/177
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Rillaboom|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p2a: Rillaboom
+|move|p1b: Indeedee|Psychic|p2b: Kingambit
+|-immune|p2b: Kingambit
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798353578
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|turn|2
+|
+|t:|1798353579
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Defiant|Trace|[from] ability: Trace|[of] p2b: Kingambit
+|move|p1b: Alakazam|Protect|p1b: Alakazam
+|-singleturn|p1b: Alakazam|Protect
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p1a: Sneasler|Close Combat|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Alakazam
+|-activate|p1b: Alakazam|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798353581
+|move|p1b: Alakazam|Expanding Force|p2b: Kingambit|[spread] p2a
+|-immune|p2b: Kingambit
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/160
+|-damage|p2a: Lycanroc|1/160
+|move|p1a: Sneasler|Close Combat|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|-enditem|p2b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p2b: Kingambit|Chople Berry|[weaken]
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Kingambit
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2a: Lycanroc|Stone Edge|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|25/143
+|-damage|p1b: Alakazam|25/143
+|
+|upkeep
+|
+|t:|1798353581
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353582
+|move|p1a: Sneasler|Close Combat|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2b: Pyroar
+|move|p1b: Alakazam|Expanding Force|p2a: Lycanroc
+|debug|psychic terrain boost
+|debug|terrain buff
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|
+|win|p1

@@ -1,0 +1,230 @@
+|t:|1798353611
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798353611
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|1
+|
+|t:|1798353612
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|move|p1b: Armarouge|Expanding Force|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Avalugg|Rock Slide|p1b: Armarouge|[spread] p1b
+|-activate|p1a: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|40/160
+|-damage|p1b: Armarouge|40/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|
+|upkeep
+|
+|t:|1798353612
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|turn|2
+|
+|t:|1798353615
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Ampharos|Dragon Pulse|p1b: Armarouge
+|-crit|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2a
+|-activate|p2b: Avalugg|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|53/175
+|-damage|p2a: Ampharos|53/175
+|
+|upkeep
+|
+|t:|1798353615
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|turn|3
+|
+|t:|1798353616
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p2a: Ampharos|Dragon Pulse|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|move|p1a: Rampardos|Rock Slide|p2a: Ampharos|[spread] 
+|-activate|p2a: Ampharos|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|turn|4
+|
+|t:|1798353618
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p1b: Dragonite|Dragon Pulse|p2a: Ampharos
+|-supereffective|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|
+|t:|1798353618
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|turn|5
+|
+|t:|1798353619
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|move|p1b: Dragonite|Dragon Pulse|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|9/202
+|-damage|p2b: Avalugg|9/202
+|move|p2a: Kingambit|Iron Head|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|155/197
+|-damage|p1a: Ampharos|155/197
+|move|p2b: Avalugg|Mountain Gale|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798353619
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|turn|6
+|
+|t:|1798353621
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p2a: Kingambit|Iron Head|p1b: Rampardos
+|-activate|p1b: Rampardos|move: Protect
+|move|p1a: Ampharos|Dragon Pulse|p2b: Avalugg
+|-activate|p2b: Avalugg|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798353623
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p1b: Rampardos|Fire Punch|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|move|p2a: Kingambit|Iron Head|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Rampardos
+|move|p1a: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|83/207
+|-damage|p2a: Kingambit|83/207
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353623
+|move|p2a: Kingambit|Kowtow Cleave|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|56/197
+|-damage|p1a: Ampharos|56/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|faint|p2a: Kingambit
+|
+|win|p1

@@ -1,0 +1,163 @@
+|t:|1798354039
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798354039
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Hatterene|atk|1
+|-unboost|p1b: Raichu|atk|1
+|turn|1
+|
+|t:|1798354041
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1b: Raichu|Focus Blast|p2b: Rampardos
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|move|p2a: Salamence|Draco Meteor|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|13/167
+|-damage|p1b: Raichu|13/167
+|-unboost|p2a: Salamence|spa|2
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Salamence
+|-supereffective|p2a: Salamence
+|-crit|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|split|p1
+|-damage|p1a: Hatterene|148/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|148/164|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798354041
+|split|p2
+|switch|p2a: Pinsir|Pinsir, L50, F|172/172
+|switch|p2a: Pinsir|Pinsir, L50, F|172/172
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798354043
+|move|p2b: Lopunny|Fake Out|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|127/164
+|-damage|p1a: Hatterene|127/164
+|move|p1b: Raichu|Focus Blast|p2b: Lopunny
+|-supereffective|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|23/153
+|-damage|p2b: Lopunny|23/153
+|-unboost|p2b: Lopunny|spd|1
+|move|p2a: Pinsir|Rock Slide|p1a: Hatterene|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Hatterene|89/164
+|-damage|p1a: Hatterene|89/164
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|-ability|p2a: Pinsir|Moxie|boost
+|-boost|p2a: Pinsir|atk|1
+|cant|p1a: Hatterene|flinch
+|
+|split|p2
+|-heal|p2b: Lopunny|32/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|32/153|[from] item: Leftovers
+|upkeep
+|
+|t:|1798354043
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798354045
+|move|p2b: Lopunny|Helping Hand|p2a: Pinsir
+|-singleturn|p2a: Pinsir|Helping Hand|[of] p2b: Lopunny
+|move|p1b: Pyroar|Fire Blast|p2a: Pinsir
+|-supereffective|p2a: Pinsir
+|split|p2
+|-damage|p2a: Pinsir|4/172
+|-damage|p2a: Pinsir|4/172
+|-status|p2a: Pinsir|brn
+|move|p2a: Pinsir|X-Scissor|p1a: Hatterene
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1a: Hatterene|2/164
+|-damage|p1a: Hatterene|2/164
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Pinsir|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pinsir|0 fnt
+|-damage|p2a: Pinsir|0 fnt
+|split|p2
+|-damage|p2b: Lopunny|0 fnt
+|-damage|p2b: Lopunny|0 fnt
+|faint|p2a: Pinsir
+|faint|p2b: Lopunny
+|split|p1
+|-damage|p1a: Hatterene|0 fnt|[from] item: Life Orb
+|-damage|p1a: Hatterene|0 fnt|[from] item: Life Orb
+|faint|p1a: Hatterene
+|
+|win|p1

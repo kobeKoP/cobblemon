@@ -1,0 +1,324 @@
+|t:|1798275479
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Farfetch’d, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798275479
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798275482
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|132/156
+|-damage|p1a: Sneasler|132/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Armarouge|Armor Cannon|p2a: Armarouge
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|94/160
+|-damage|p2a: Armarouge|94/160
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1a: Sneasler|141/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|141/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Armarouge|104/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|104/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275486
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Sneasler|Close Combat|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p2a: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2a: Armarouge|114/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|114/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275486
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|turn|3
+|
+|t:|1798275489
+|detailschange|p1a: Froslass|Froslass-Mega, L50, F
+|-mega|p1a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|move|p1a: Froslass|Shadow Ball|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798275489
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|turn|4
+|
+|t:|1798275494
+|move|p1a: Froslass|Protect|p1a: Froslass
+|-singleturn|p1a: Froslass|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|-status|p1b: Armarouge|par
+|move|p2a: Furfrou|Snarl|p1a: Froslass|[spread] p1b
+|-activate|p1a: Froslass|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798275494
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|5
+|
+|t:|1798275500
+|move|p2b: Raichu|Zap Cannon|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|68/177
+|-damage|p1a: Froslass|68/177
+|-status|p1a: Froslass|par
+|move|p2a: Furfrou|Charm|p1a: Froslass
+|-unboost|p1a: Froslass|atk|2
+|move|p1a: Froslass|Blizzard|p2a: Furfrou|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-crit|p2b: Raichu
+|split|p2
+|-damage|p2a: Furfrou|104/182
+|-damage|p2a: Furfrou|104/182
+|split|p2
+|-damage|p2b: Raichu|56/167
+|-damage|p2b: Raichu|56/167
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|59/182
+|-damage|p2a: Furfrou|59/182
+|split|p2
+|-damage|p2b: Raichu|10/167
+|-damage|p2b: Raichu|10/167
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2b: Raichu|20/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|20/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|70/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|70/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|81/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|81/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Froslass|79/177 par|[from] Grassy Terrain
+|-heal|p1a: Froslass|79/177 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798275502
+|move|p1a: Froslass|Protect|p1a: Froslass
+|-singleturn|p1a: Froslass|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Froslass
+|-activate|p1a: Froslass|move: Protect
+|move|p2a: Furfrou|Thunder Wave|p1b: Alcremie
+|-status|p1b: Alcremie|par
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|38/182
+|-damage|p2a: Furfrou|38/182
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Furfrou|49/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|49/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275502
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|7
+|
+|t:|1798275506
+|move|p2a: Furfrou|Snarl|p1b: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Froslass
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1a: Froslass|55/177 par
+|-damage|p1a: Froslass|55/177 par
+|split|p1
+|-damage|p1b: Alcremie|168/172 par
+|-damage|p1b: Alcremie|168/172 par
+|-unboost|p1a: Froslass|spa|1
+|-unboost|p1b: Alcremie|spa|1
+|move|p2b: Rillaboom|Wood Hammer|p1a: Froslass
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Froslass|0 fnt
+|-damage|p1a: Froslass|0 fnt
+|faint|p1a: Froslass
+|detailschange|p1: Froslass|Froslass, L50, F|[silent]
+|split|p2
+|-damage|p2b: Rillaboom|181/199|[from] Recoil
+|-damage|p2b: Rillaboom|181/199|[from] Recoil
+|cant|p1b: Alcremie|par
+|
+|-weather|none
+|split|p2
+|-heal|p2a: Furfrou|60/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|60/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|71/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|71/182|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|193/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|172/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|172/172 par|[from] Grassy Terrain
+|upkeep
+|turn|8
+|
+|t:|1798275515
+|move|p2a: Furfrou|Charm|p1b: Alcremie
+|-unboost|p1b: Alcremie|atk|2
+|move|p2b: Rillaboom|Wood Hammer|p1b: Alcremie
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Alcremie|1/172 par
+|-damage|p1b: Alcremie|1/172 par
+|-enditem|p1b: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Alcremie|44/172 par|[from] item: Sitrus Berry
+|-heal|p1b: Alcremie|44/172 par|[from] item: Sitrus Berry
+|split|p2
+|-damage|p2b: Rillaboom|137/199|[from] Recoil
+|-damage|p2b: Rillaboom|137/199|[from] Recoil
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|40/182
+|-damage|p2a: Furfrou|40/182
+|split|p2
+|-damage|p2b: Rillaboom|106/199
+|-damage|p2b: Rillaboom|106/199
+|
+|split|p2
+|-heal|p2a: Furfrou|51/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|51/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|62/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|62/182|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Rillaboom|118/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|118/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|54/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|54/172 par|[from] Grassy Terrain
+|upkeep
+|turn|9
+|
+|t:|1798275519
+|move|p2b: Rillaboom|Grassy Glide|p1b: Alcremie
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|win|p2

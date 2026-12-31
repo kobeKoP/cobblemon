@@ -1,0 +1,357 @@
+|t:|1798352946
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Camerupt, L50, F|
+|teampreview|4
+|
+|t:|1798352947
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798352950
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Sneasler|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|170/199
+|-damage|p1a: Rillaboom|170/199
+|move|p1b: Raichu|Zap Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|26/156
+|-damage|p2a: Sneasler|26/156
+|-status|p2a: Sneasler|par
+|cant|p1a: Rillaboom|flinch
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|41/167
+|-damage|p1b: Raichu|41/167
+|
+|split|p1
+|-heal|p1b: Raichu|51/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|51/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sneasler|35/156 par|[from] Grassy Terrain
+|-heal|p2a: Sneasler|35/156 par|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798352952
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|cant|p2a: Sneasler|par
+|move|p1a: Rillaboom|Grassy Glide|p2a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|
+|split|p1
+|-heal|p1b: Raichu|61/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|61/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|194/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352952
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798352954
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Armarouge|Psychic|p1b: Raichu
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798352954
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798352956
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|move|p1a: Indeedee|Follow Me|p1a: Indeedee
+|-singleturn|p1a: Indeedee|move: Follow Me
+|move|p1b: Pyroar|Heat Wave|p2a: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|124/160
+|-damage|p2a: Armarouge|124/160
+|split|p2
+|-damage|p2b: Lopunny|104/153
+|-damage|p2b: Lopunny|104/153
+|move|p2a: Armarouge|Psychic|p1a: Indeedee
+|debug|Follow Me redirected target of move
+|debug|psychic terrain boost
+|-resisted|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|122/177
+|-damage|p1a: Indeedee|122/177
+|
+|split|p2
+|-heal|p2b: Lopunny|113/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|113/153|[from] item: Leftovers
+|upkeep
+|turn|5
+|
+|t:|1798352958
+|move|p2b: Lopunny|Fake Out|p1a: Indeedee
+|-activate|p1a: Indeedee|move: Psychic Terrain
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1b: Pyroar|Heat Wave|p2b: Lopunny|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Lopunny|move: Wide Guard
+|move|p1a: Indeedee|Psychic|p2a: Armarouge
+|debug|psychic terrain boost
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|82/160
+|-damage|p2a: Armarouge|82/160
+|
+|split|p2
+|-heal|p2b: Lopunny|122/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|122/153|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798352959
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p1a: Indeedee|Follow Me|p1a: Indeedee
+|-singleturn|p1a: Indeedee|move: Follow Me
+|move|p1b: Pyroar|Heat Wave|p2b: Lopunny|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|-crit|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|34/160
+|-damage|p2a: Armarouge|34/160
+|split|p2
+|-damage|p2b: Lopunny|73/153
+|-damage|p2b: Lopunny|73/153
+|move|p2a: Armarouge|Psychic|p1a: Indeedee
+|debug|Follow Me redirected target of move
+|debug|Boosting from Helping Hand: 1.5
+|debug|psychic terrain boost
+|-resisted|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|37/177
+|-damage|p1a: Indeedee|37/177
+|
+|split|p2
+|-heal|p2b: Lopunny|82/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|82/153|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798352960
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|194/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|194/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1b: Pyroar|Heat Wave|p2b: Lopunny|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Lopunny|move: Wide Guard
+|move|p2b: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|140/199
+|-damage|p1a: Rillaboom|140/199
+|
+|t:|1798352960
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207|[from] U-turn
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207|[from] U-turn
+|
+|split|p2
+|-heal|p2a: Armarouge|44/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|44/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|152/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|152/199|[from] Grassy Terrain
+|upkeep
+|turn|8
+|
+|t:|1798352961
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Rillaboom|Fake Out|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|15/160
+|-damage|p2a: Armarouge|15/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p1b: Pyroar|Heat Wave|p2a: Armarouge|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Kingambit|move: Wide Guard
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|47/162
+|-damage|p1b: Pyroar|47/162
+|
+|split|p1
+|-heal|p1b: Pyroar|57/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|57/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Armarouge|25/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|25/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|164/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|164/199|[from] Grassy Terrain
+|upkeep
+|turn|9
+|
+|t:|1798352962
+|move|p1b: Pyroar|Heat Wave|p2a: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|73/207
+|-damage|p2b: Kingambit|73/207
+|faint|p2a: Armarouge
+|move|p1a: Rillaboom|High Horsepower|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|split|p1
+|-heal|p1b: Pyroar|67/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|67/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|176/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|176/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798352963
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, F|82/153
+|switch|p2a: Lopunny|Lopunny, L50, F|82/153
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798352963
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|37/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|37/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|move|p2a: Lopunny|Fake Out|p1a: Rillaboom
+|-activate|p1a: Rillaboom|move: Psychic Terrain
+|move|p1a: Rillaboom|High Horsepower|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|22/153
+|-damage|p2a: Lopunny|22/153
+|
+|split|p2
+|-heal|p2a: Lopunny|31/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|31/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798352963
+|move|p2a: Lopunny|U-turn|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Lopunny|6/153|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Lopunny|6/153|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|move|p1a: Rillaboom|High Horsepower|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|
+|win|p1

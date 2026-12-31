@@ -1,0 +1,330 @@
+|t:|1798239711
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Hippowdon, L50, F|
+|poke|p1|Manectric, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798239711
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, F|185/185
+|switch|p1b: Charizard|Charizard, L50, F|185/185
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239712
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p2b: Armarouge|Psychic|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|76/185
+|-damage|p1b: Charizard|76/185
+|split|p2
+|-damage|p2b: Armarouge|144/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|144/160|[from] item: Life Orb
+|move|p1b: Charizard|Heat Wave|p2a: Lycanroc|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2a: Lycanroc
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2a: Lycanroc|61/150
+|-damage|p2a: Lycanroc|61/150
+|split|p2
+|-damage|p2b: Armarouge|70/160
+|-damage|p2b: Armarouge|70/160
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2a: Lycanroc|70/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|70/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|80/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|80/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798239713
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Protect
+|move|p2a: Lycanroc|Rock Slide|p1a: Houndoom|[spread] p1b
+|-activate|p1a: Houndoom|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|0 fnt
+|-damage|p1b: Charizard|0 fnt
+|faint|p1b: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|move|p2b: Armarouge|Psychic|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2a: Lycanroc|79/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|79/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|90/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|90/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239713
+|split|p1
+|switch|p1b: Hippowdon|Hippowdon, L50, F|215/215
+|switch|p1b: Hippowdon|Hippowdon, L50, F|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Hippowdon
+|turn|3
+|
+|t:|1798239714
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Lycanroc|Close Combat|p1a: Sylveon
+|-resisted|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|139/189
+|-damage|p1a: Sylveon|139/189
+|-unboost|p2a: Lycanroc|def|1
+|-unboost|p2a: Lycanroc|spd|1
+|move|p1b: Hippowdon|High Horsepower|p2a: Lycanroc
+|-supereffective|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Armarouge|80/160|[from] Sandstorm
+|-damage|p2b: Armarouge|80/160|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sylveon|128/189|[from] Sandstorm
+|-damage|p1a: Sylveon|128/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Armarouge|90/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|90/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Sylveon|139/189|[from] Grassy Terrain
+|-heal|p1a: Sylveon|139/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239714
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|
+|t:|1798239715
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|move|p2a: Rillaboom|Wood Hammer|p1a: Sylveon
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|split|p2
+|-damage|p2a: Rillaboom|153/199|[from] Recoil
+|-damage|p2a: Rillaboom|153/199|[from] Recoil
+|move|p1b: Hippowdon|Stone Edge|p2b: Dragonite|[miss]
+|-miss|p1b: Hippowdon|p2b: Dragonite
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Dragonite|157/167|[from] Sandstorm
+|-damage|p2b: Dragonite|157/167|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|141/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|141/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|153/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|153/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239715
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|turn|5
+|
+|t:|1798239716
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Hippowdon|Protect|p1b: Hippowdon
+|-singleturn|p1b: Hippowdon|Protect
+|move|p1a: Houndoom|Heat Wave|p2a: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Dragonite
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Dragonite|131/167
+|-damage|p2b: Dragonite|131/167
+|faint|p2a: Rillaboom
+|move|p2b: Dragonite|Heat Wave|p1b: Hippowdon|[spread] 
+|-activate|p1b: Hippowdon|move: Protect
+|-start|p1a: Houndoom|ability: Flash Fire
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Houndoom|142/151|[from] Sandstorm
+|-damage|p1a: Houndoom|142/151|[from] Sandstorm
+|split|p2
+|-damage|p2b: Dragonite|121/167|[from] Sandstorm
+|-damage|p2b: Dragonite|121/167|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1a: Houndoom|151/151|[from] Grassy Terrain
+|-heal|p1a: Houndoom|151/151|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239716
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|90/160
+|switch|p2a: Armarouge|Armarouge, L50, M|90/160
+|turn|6
+|
+|t:|1798239717
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Dragonite|Dragon Pulse|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|39/151
+|-damage|p1a: Houndoom|39/151
+|move|p1b: Hippowdon|Yawn|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Houndoom|30/151|[from] Sandstorm
+|-damage|p1a: Houndoom|30/151|[from] Sandstorm
+|split|p2
+|-damage|p2b: Dragonite|111/167|[from] Sandstorm
+|-damage|p2b: Dragonite|111/167|[from] Sandstorm
+|split|p2
+|-damage|p2a: Armarouge|80/160|[from] Sandstorm
+|-damage|p2a: Armarouge|80/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|turn|7
+|
+|t:|1798239718
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|debug|Success chance: 33%
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p2b: Dragonite|Dragon Pulse|p1a: Houndoom
+|split|p1
+|-damage|p1a: Houndoom|0 fnt
+|-damage|p1a: Houndoom|0 fnt
+|faint|p1a: Houndoom
+|move|p1b: Hippowdon|Stone Edge|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|33/167
+|-damage|p2b: Dragonite|33/167
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239722
+|move|p1b: Hippowdon|Protect|p1b: Hippowdon
+|-singleturn|p1b: Hippowdon|Protect
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Armarouge|Armor Cannon|p1b: Hippowdon
+|-activate|p1b: Hippowdon|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239725
+|move|p2b: Dragonite|Dragon Pulse|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|136/215
+|-damage|p1b: Hippowdon|136/215
+|move|p2a: Armarouge|Armor Cannon|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|0 fnt
+|-damage|p1b: Hippowdon|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Hippowdon
+|split|p2
+|-damage|p2a: Armarouge|64/160|[from] item: Life Orb
+|-damage|p2a: Armarouge|64/160|[from] item: Life Orb
+|
+|win|p2

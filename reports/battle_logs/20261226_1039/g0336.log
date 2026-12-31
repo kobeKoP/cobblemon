@@ -1,0 +1,369 @@
+|t:|1798279423
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Gliscor, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798279423
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, F|182/182
+|switch|p1b: Gliscor|Gliscor, L50, F|182/182
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-fail|p1b: Gliscor|unboost|Attack|[from] ability: Hyper Cutter|[of] p1b: Gliscor
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798279427
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2b: Rillaboom|Fake Out|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|167/182
+|-damage|p1b: Gliscor|167/182
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|cant|p1b: Gliscor|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798279430
+|move|p2b: Rillaboom|Grassy Glide|p1b: Gliscor
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Gliscor|118/182
+|-damage|p1b: Gliscor|118/182
+|move|p2a: Salamence|Draco Meteor|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|-unboost|p2a: Salamence|spa|2
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|move|p1b: Gliscor|Tailwind|p1b: Gliscor
+|-sidestart|p1: p1|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798279430
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|-enditem|p1b: Gliscor|Psychic Seed
+|-boost|p1b: Gliscor|spd|1|[from] item: Psychic Seed
+|turn|3
+|
+|t:|1798279435
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|move|p2a: Salamence|Hyper Voice|p1a: Indeedee|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|141/177
+|-damage|p1a: Indeedee|141/177
+|split|p1
+|-damage|p1b: Gliscor|87/182
+|-damage|p1b: Gliscor|87/182
+|move|p1b: Gliscor|High Horsepower|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|81/207
+|-damage|p2b: Kingambit|81/207
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|upkeep
+|turn|4
+|
+|t:|1798279439
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Gliscor|High Horsepower|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Salamence|Hyper Voice|p1b: Gliscor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|102/177
+|-damage|p1a: Indeedee|102/177
+|split|p1
+|-damage|p1b: Gliscor|51/182
+|-damage|p1b: Gliscor|51/182
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldend|move: Trick Room
+|
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798279443
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|move|p1b: Gliscor|Acrobatics|p2b: Rillaboom
+|debug|BP doubled for no item
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|13/199
+|-damage|p2b: Rillaboom|13/199
+|move|p2a: Salamence|Draco Meteor|p1b: Gliscor
+|split|p1
+|-damage|p1b: Gliscor|0 fnt
+|-damage|p1b: Gliscor|0 fnt
+|-unboost|p2a: Salamence|spa|2
+|faint|p1b: Gliscor
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|split|p2
+|-heal|p2b: Rillaboom|25/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|25/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Indeedee|113/177|[from] Grassy Terrain
+|-heal|p1a: Indeedee|113/177|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798279443
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|6
+|
+|t:|1798279445
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|81/207
+|switch|p2b: Kingambit|Kingambit, L50, M|81/207
+|move|p1b: Toxapex|Infestation|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|75/207
+|-damage|p2b: Kingambit|75/207
+|-activate|p2b: Kingambit|move: Infestation|[of] p1b: Toxapex
+|move|p2a: Salamence|Hyper Voice|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|89/177
+|-damage|p1a: Indeedee|89/177
+|split|p1
+|-damage|p1b: Toxapex|141/157
+|-damage|p1b: Toxapex|141/157
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldend|move: Trick Room
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Indeedee|100/177|[from] Grassy Terrain
+|-heal|p1a: Indeedee|100/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|87/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|87/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|150/157|[from] Grassy Terrain
+|-heal|p1b: Toxapex|150/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|157/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|157/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Kingambit|62/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Kingambit|62/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279450
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Indeedee
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|28/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Kingambit|28/207|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|move|p1b: Toxapex|Infestation|p2a: Salamence
+|-resisted|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|168/171
+|-damage|p2a: Salamence|168/171
+|-activate|p2a: Salamence|move: Infestation|[of] p1b: Toxapex
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|40/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|40/207|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Salamence|147/171|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Salamence|147/171|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2b: Kingambit|15/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Kingambit|15/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279451
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Salamence|Draco Meteor|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|27/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|27/207|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Salamence|126/171|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Salamence|126/171|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2b: Kingambit|2/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Kingambit|2/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279453
+|move|p2a: Salamence|Hyper Voice|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|133/157
+|-damage|p1b: Toxapex|133/157
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|76/157
+|-damage|p1b: Toxapex|76/157
+|move|p1b: Toxapex|Toxic|p2a: Salamence
+|-status|p2a: Salamence|tox
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Kingambit|14/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|14/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|85/157|[from] Grassy Terrain
+|-heal|p1b: Toxapex|85/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|94/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|94/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Salamence|116/171 tox|[from] psn
+|-damage|p2a: Salamence|116/171 tox|[from] psn
+|split|p2
+|-damage|p2a: Salamence|95/171 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Salamence|95/171 tox|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2b: Kingambit|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Kingambit|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p2b: Kingambit
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798279453
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|25/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|25/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279454
+|move|p2a: Salamence|Draco Meteor|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|64/157
+|-damage|p1b: Toxapex|64/157
+|-unboost|p2a: Salamence|spa|2
+|move|p2b: Rillaboom|Wood Hammer|p1b: Toxapex
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|split|p2
+|-damage|p2b: Rillaboom|4/199|[from] Recoil
+|-damage|p2b: Rillaboom|4/199|[from] Recoil
+|
+|win|p2

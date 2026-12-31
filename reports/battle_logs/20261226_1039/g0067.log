@@ -1,0 +1,296 @@
+|t:|1798278233
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Golisopod, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798278233
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798278238
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1b: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|182/199
+|-damage|p2a: Rillaboom|182/199
+|move|p1a: Basculegion|Aqua Jet|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|cant|p2a: Rillaboom|flinch
+|
+|split|p2
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278242
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|43/167
+|-damage|p1b: Raichu|43/167
+|move|p1b: Raichu|Focus Blast|p2b: Lycanroc
+|-supereffective|p2b: Lycanroc
+|-enditem|p2b: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2b: Lycanroc|1/160
+|-damage|p2b: Lycanroc|1/160
+|move|p2b: Lycanroc|Rock Slide|p1a: Basculegion|[spread] p1b
+|-activate|p1a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|split|p2
+|-heal|p2b: Lycanroc|11/160|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|11/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278242
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|turn|3
+|
+|t:|1798278245
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Alcremie
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Alcremie|97/172
+|-damage|p1a: Alcremie|97/172
+|move|p1b: Armarouge|Psychic|p2b: Lycanroc
+|-activate|p2b: Lycanroc|move: Protect
+|
+|split|p2
+|-heal|p2b: Lycanroc|21/160|[from] Grassy Terrain
+|-heal|p2b: Lycanroc|21/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|107/172|[from] Grassy Terrain
+|-heal|p1a: Alcremie|107/172|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798278248
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p2b: Lycanroc|Stone Edge|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Psychic|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|39/162
+|-damage|p2a: Pyroar|39/162
+|move|p1a: Alcremie|Dazzling Gleam|p2b: Lycanroc|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|10/162
+|-damage|p2a: Pyroar|10/162
+|split|p2
+|-damage|p2b: Lycanroc|0 fnt
+|-damage|p2b: Lycanroc|0 fnt
+|faint|p2b: Lycanroc
+|
+|split|p2
+|-heal|p2a: Pyroar|20/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|20/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|117/172|[from] Grassy Terrain
+|-heal|p1a: Alcremie|117/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278248
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|turn|5
+|
+|t:|1798278251
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p2b: Rillaboom|Fake Out|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Armarouge
+|move|p2a: Pyroar|Hyper Voice|p1a: Alcremie
+|-activate|p1a: Alcremie|move: Protect
+|
+|split|p2
+|-heal|p2a: Pyroar|30/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|30/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|127/172|[from] Grassy Terrain
+|-heal|p1a: Alcremie|127/172|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798278251
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|6
+|
+|t:|1798278253
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, F|182/182
+|switch|p2a: Golisopod|Golisopod, L50, F|182/182
+|move|p1b: Basculegion|Last Respects|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Alcremie|Dazzling Gleam|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|128/182
+|-damage|p2a: Golisopod|128/182
+|
+|upkeep
+|
+|t:|1798278253
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|30/162
+|switch|p2b: Pyroar|Pyroar, L50, F|30/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|7
+|
+|t:|1798278256
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, F
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p2a: Golisopod|Protect|p2a: Golisopod
+|-singleturn|p2a: Golisopod|Protect
+|move|p2b: Pyroar|Dark Pulse|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|69/196
+|-damage|p1b: Basculegion|69/196
+|move|p1b: Basculegion|Wave Crash|p2a: Golisopod
+|-activate|p2a: Golisopod|move: Protect
+|move|p1a: Alcremie|Dazzling Gleam|p2b: Pyroar|[spread] p2b
+|-activate|p2a: Golisopod|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|3/162
+|-damage|p2b: Pyroar|3/162
+|
+|upkeep
+|turn|8
+|
+|t:|1798278259
+|move|p1a: Alcremie|Protect|p1a: Alcremie
+|-singleturn|p1a: Alcremie|Protect
+|move|p1b: Basculegion|Aqua Jet|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|split|p1
+|-damage|p1b: Basculegion|50/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|50/196|[from] item: Life Orb
+|move|p2a: Golisopod|Leech Life|p1b: Basculegion
+|-resisted|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|split|p2
+|-heal|p2a: Golisopod|153/182|[from] drain|[of] p1b: Basculegion
+|-heal|p2a: Golisopod|153/182|[from] drain|[of] p1b: Basculegion
+|faint|p1b: Basculegion
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798278262
+|move|p1a: Alcremie|Dazzling Gleam|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|130/182
+|-damage|p2a: Golisopod|130/182
+|move|p2a: Golisopod|Iron Head|p1a: Alcremie
+|-supereffective|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|0 fnt
+|-damage|p1a: Alcremie|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Alcremie
+|
+|win|p2

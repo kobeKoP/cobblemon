@@ -1,0 +1,244 @@
+|t:|1798278288
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Hatterene, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798278288
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|switch|p2a: Hatterene|Hatterene, L50, F|164/164
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798278293
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|135/156
+|-damage|p1a: Sneasler|135/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Armarouge|Psychic|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|64/167
+|-damage|p2b: Raichu|64/167
+|-unboost|p2b: Raichu|spd|1
+|move|p2a: Hatterene|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|-damage|p2a: Hatterene|148/164|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798278294
+|split|p1
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Tyranitar
+|turn|2
+|
+|t:|1798278296
+|detailschange|p1a: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1a: Tyranitar|Tyranitar|Tyranitarite
+|move|p2b: Raichu|Focus Blast|p1a: Tyranitar
+|-supereffective|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|9/193
+|-damage|p1a: Tyranitar|9/193
+|-unboost|p1a: Tyranitar|spd|1
+|move|p1a: Tyranitar|Rock Slide|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Hatterene|84/164
+|-damage|p2a: Hatterene|84/164
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p1b: Armarouge|Armor Cannon|p2a: Hatterene
+|split|p2
+|-damage|p2a: Hatterene|0 fnt
+|-damage|p2a: Hatterene|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Hatterene
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|-damage|p1b: Armarouge|150/160|[from] Sandstorm
+|upkeep
+|
+|t:|1798278296
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278298
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Pyroar|Dark Pulse|p1a: Tyranitar
+|-resisted|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|0 fnt
+|-damage|p1a: Tyranitar|0 fnt
+|faint|p1a: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, M|[silent]
+|move|p2b: Houndoom|Snarl|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Wide Guard
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pyroar|152/162|[from] Sandstorm
+|-damage|p2a: Pyroar|152/162|[from] Sandstorm
+|split|p2
+|-damage|p2b: Houndoom|142/151|[from] Sandstorm
+|-damage|p2b: Houndoom|142/151|[from] Sandstorm
+|split|p1
+|-damage|p1b: Armarouge|140/160|[from] Sandstorm
+|-damage|p1b: Armarouge|140/160|[from] Sandstorm
+|upkeep
+|
+|t:|1798278298
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|switch|p1a: Furfrou|Furfrou, L50, M|182/182
+|turn|4
+|
+|t:|1798278301
+|move|p1b: Armarouge|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Armarouge
+|move|p2a: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Furfrou|Thunder Wave|p2a: Pyroar
+|-status|p2a: Pyroar|par
+|move|p2b: Houndoom|Dark Pulse|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|104/182
+|-damage|p1a: Furfrou|104/182
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Furfrou|93/182|[from] Sandstorm
+|-damage|p1a: Furfrou|93/182|[from] Sandstorm
+|split|p2
+|-damage|p2b: Houndoom|133/151|[from] Sandstorm
+|-damage|p2b: Houndoom|133/151|[from] Sandstorm
+|split|p2
+|-damage|p2a: Pyroar|142/162 par|[from] Sandstorm
+|-damage|p2a: Pyroar|142/162 par|[from] Sandstorm
+|split|p1
+|-heal|p1a: Furfrou|104/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|104/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278309
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p2b: Houndoom|Dark Pulse|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|move|p2a: Pyroar|Dark Pulse|p1a: Furfrou
+|-activate|p1a: Furfrou|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Furfrou|93/182|[from] Sandstorm
+|-damage|p1a: Furfrou|93/182|[from] Sandstorm
+|split|p2
+|-damage|p2b: Houndoom|124/151|[from] Sandstorm
+|-damage|p2b: Houndoom|124/151|[from] Sandstorm
+|split|p2
+|-damage|p2a: Pyroar|132/162 par|[from] Sandstorm
+|-damage|p2a: Pyroar|132/162 par|[from] Sandstorm
+|split|p1
+|-heal|p1a: Furfrou|104/182|[from] item: Leftovers
+|-heal|p1a: Furfrou|104/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278320
+|move|p1a: Furfrou|Thunder Wave|p2b: Houndoom
+|-status|p2b: Houndoom|par
+|move|p2a: Pyroar|Dark Pulse|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|57/182
+|-damage|p1a: Furfrou|57/182
+|move|p2b: Houndoom|Dark Pulse|p1a: Furfrou
+|split|p1
+|-damage|p1a: Furfrou|0 fnt
+|-damage|p1a: Furfrou|0 fnt
+|faint|p1a: Furfrou
+|
+|win|p2

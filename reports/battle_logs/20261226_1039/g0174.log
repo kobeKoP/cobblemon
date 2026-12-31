@@ -1,0 +1,268 @@
+|t:|1798278660
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798278660
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Kingambit|atk|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798278664
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Draco Meteor|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p1b: Indeedee|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798278664
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|2
+|
+|t:|1798278668
+|move|p1b: Avalugg|Protect|p1b: Avalugg
+|-singleturn|p1b: Avalugg|Protect
+|move|p2a: Sneasler|Close Combat|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|131/207
+|-damage|p2b: Kingambit|131/207
+|faint|p2a: Sneasler
+|move|p2b: Kingambit|Iron Head|p1b: Avalugg
+|-activate|p1b: Avalugg|move: Protect
+|
+|upkeep
+|
+|t:|1798278668
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|turn|3
+|
+|t:|1798278674
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Salamence|Hyper Voice|p2b: Kingambit|[spread] p2b
+|-activate|p2a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|84/207
+|-damage|p2b: Kingambit|84/207
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|72/171
+|-damage|p1a: Salamence|72/171
+|
+|upkeep
+|turn|4
+|
+|t:|1798278676
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Pyroar|Heat Wave|p2b: Kingambit|[spread] p2a
+|-activate|p2b: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|118/182
+|-damage|p2a: Furfrou|118/182
+|-status|p2a: Furfrou|brn
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2a: Furfrou|Thunder Wave|p1a: Salamence
+|-status|p1a: Salamence|par
+|
+|split|p2
+|-heal|p2a: Furfrou|129/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|129/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|118/182 brn|[from] brn
+|-damage|p2a: Furfrou|118/182 brn|[from] brn
+|upkeep
+|turn|5
+|
+|t:|1798278679
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1b: Pyroar|Heat Wave|p2b: Kingambit|[spread] p2b
+|-activate|p2a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|split|p2
+|-heal|p2a: Furfrou|129/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|129/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|118/182 brn|[from] brn
+|-damage|p2a: Furfrou|118/182 brn|[from] brn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798278679
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|turn|6
+|
+|t:|1798278682
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Salamence|Draco Meteor|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2a: Furfrou
+|move|p2b: Dragonite|Heat Wave|p1b: Avalugg|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Salamence
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Salamence|41/171 par
+|-damage|p1a: Salamence|41/171 par
+|split|p1
+|-damage|p1b: Avalugg|87/202
+|-damage|p1b: Avalugg|87/202
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278684
+|move|p1a: Salamence|Hyper Voice|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|143/167
+|-damage|p2b: Dragonite|143/167
+|move|p2b: Dragonite|Heat Wave|p1a: Salamence|[spread] p1b
+|-miss|p2b: Dragonite|p1a: Salamence
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Avalugg|0 fnt
+|-damage|p1b: Avalugg|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Avalugg
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798278684
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278693
+|move|p1b: Pyroar|Dark Pulse|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|102/167
+|-damage|p2b: Dragonite|102/167
+|move|p2b: Dragonite|Dragon Pulse|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|35/162
+|-damage|p1b: Pyroar|35/162
+|move|p1a: Salamence|Draco Meteor|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, M|[silent]
+|
+|win|p1

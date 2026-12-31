@@ -1,0 +1,226 @@
+|t:|1798353815
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Castform, L50, M|
+|teampreview|4
+|
+|t:|1798353815
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353817
+|move|p1a: Basculegion|Aqua Jet|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|35/160
+|-damage|p2b: Armarouge|35/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Rillaboom
+|move|p2b: Armarouge|Psychic|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|36/162
+|-damage|p1b: Pyroar|36/162
+|
+|split|p1
+|-heal|p1b: Pyroar|46/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|46/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|45/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|45/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353817
+|split|p1
+|switch|p1a: Golisopod|Golisopod, L50, M|182/182
+|switch|p1a: Golisopod|Golisopod, L50, M|182/182
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798353818
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|detailschange|p1a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p1a: Golisopod|Golisopod|Golisopite
+|move|p1b: Pyroar|Fire Blast|p2b: Alcremie
+|split|p2
+|-damage|p2b: Alcremie|91/172
+|-damage|p2b: Alcremie|91/172
+|move|p2a: Floette|Moonblast|p1b: Pyroar
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Golisopod|Iron Head|p2b: Alcremie
+|-supereffective|p2b: Alcremie
+|split|p2
+|-damage|p2b: Alcremie|0 fnt
+|-damage|p2b: Alcremie|0 fnt
+|split|p1
+|-damage|p1a: Golisopod|152/182|[from] item: Rocky Helmet|[of] p2b: Alcremie
+|-damage|p1a: Golisopod|152/182|[from] item: Rocky Helmet|[of] p2b: Alcremie
+|faint|p2b: Alcremie
+|
+|split|p1
+|-heal|p1a: Golisopod|163/182|[from] Grassy Terrain
+|-heal|p1a: Golisopod|163/182|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353818
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|45/160
+|switch|p2b: Armarouge|Armarouge, L50, M|45/160
+|turn|3
+|
+|t:|1798353820
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p1a: Golisopod|Sucker Punch|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p1b: Toxapex|Infestation|p2a: Floette
+|-activate|p2a: Floette|move: Protect
+|
+|split|p1
+|-heal|p1a: Golisopod|174/182|[from] Grassy Terrain
+|-heal|p1a: Golisopod|174/182|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353821
+|move|p2a: Floette|Dazzling Gleam|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Golisopod
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1a: Golisopod|138/182
+|-damage|p1a: Golisopod|138/182
+|split|p1
+|-damage|p1b: Toxapex|133/157
+|-damage|p1b: Toxapex|133/157
+|move|p1a: Golisopod|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|23/181
+|-damage|p2a: Floette|23/181
+|move|p1b: Toxapex|Toxic|p2a: Floette
+|-status|p2a: Floette|tox
+|
+|split|p2
+|-heal|p2a: Floette|34/181 tox|[from] Grassy Terrain
+|-heal|p2a: Floette|34/181 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Golisopod|149/182|[from] Grassy Terrain
+|-heal|p1a: Golisopod|149/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|142/157|[from] Grassy Terrain
+|-heal|p1b: Toxapex|142/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|151/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|151/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Floette|23/181 tox|[from] psn
+|-damage|p2a: Floette|23/181 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353822
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Floette|Dazzling Gleam|p1a: Golisopod|[spread] 
+|-activate|p1a: Golisopod|move: Wide Guard
+|-activate|p1b: Toxapex|move: Wide Guard
+|move|p1a: Golisopod|Leech Life|p2a: Floette
+|-resisted|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|split|p1
+|-heal|p1a: Golisopod|161/182|[from] drain|[of] p2a: Floette
+|-heal|p1a: Golisopod|161/182|[from] drain|[of] p2a: Floette
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p1

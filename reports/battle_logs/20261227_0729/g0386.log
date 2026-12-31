@@ -1,0 +1,202 @@
+|t:|1798353572
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798353572
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798353573
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|1/199
+|-damage|p1a: Rillaboom|1/199
+|move|p1a: Rillaboom|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Indeedee|Psychic|p1a: Rillaboom
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|upkeep
+|
+|t:|1798353574
+|split|p2
+|switch|p2a: Alakazam|Alakazam, L50, F|143/143
+|switch|p2a: Alakazam|Alakazam, L50, F|143/143
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|2
+|
+|t:|1798353575
+|detailschange|p2a: Alakazam|Alakazam-Mega, L50, F
+|-mega|p2a: Alakazam|Alakazam|Alakazite
+|-ability|p2a: Alakazam|Defiant|Trace|[from] ability: Trace|[of] p1b: Kingambit
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Alakazam|Expanding Force|p1a: Lycanroc|[spread] 
+|-activate|p1a: Lycanroc|move: Protect
+|-immune|p1b: Kingambit
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Alakazam
+|-supereffective|p2a: Alakazam
+|split|p2
+|-damage|p2a: Alakazam|0 fnt
+|-damage|p2a: Alakazam|0 fnt
+|faint|p2a: Alakazam
+|detailschange|p2: Alakazam|Alakazam, L50, F|[silent]
+|move|p2b: Indeedee|Trick Room|p2b: Indeedee
+|-fieldstart|move: Trick Room|[of] p2b: Indeedee
+|
+|upkeep
+|
+|t:|1798353575
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|turn|3
+|
+|t:|1798353578
+|move|p2a: Ampharos|Thunderbolt|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|98/207
+|-damage|p1b: Kingambit|98/207
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|19/177
+|-damage|p2b: Indeedee|19/177
+|split|p1
+|-damage|p1b: Kingambit|64/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Kingambit|64/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|move|p2b: Indeedee|Psychic|p1a: Lycanroc
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Lycanroc|72/160
+|-damage|p1a: Lycanroc|72/160
+|move|p1a: Lycanroc|Stone Edge|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|106/197
+|-damage|p2a: Ampharos|106/197
+|
+|upkeep
+|turn|4
+|
+|t:|1798353579
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p2b: Indeedee|Psychic|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|
+|upkeep
+|
+|t:|1798353579
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798353580
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|debug|Success chance: 33%
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Ampharos|Dragon Pulse|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|81/162
+|-damage|p1b: Pyroar|81/162
+|move|p2b: Indeedee|Psychic|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|move|p1b: Pyroar|Hyper Voice|p2b: Indeedee|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|46/197
+|-damage|p2a: Ampharos|46/197
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353581
+|move|p2a: Ampharos|Thunderbolt|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|move|p1b: Pyroar|Hyper Voice|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|
+|win|p1

@@ -1,0 +1,215 @@
+|t:|1798238996
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798238996
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798238997
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Indeedee|atk|1
+|move|p2a: Rillaboom|Fake Out|p1a: Luxray
+|-activate|p1a: Luxray|move: Psychic Terrain
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p2b: Indeedee|Psychic|p1a: Luxray
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Luxray|109/187
+|-damage|p1a: Luxray|109/187
+|
+|upkeep
+|
+|t:|1798238997
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|turn|2
+|
+|t:|1798238999
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p1b: Armarouge|Armor Cannon|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|move|p1a: Luxray|Superpower|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|move|p2b: Indeedee|Psychic|p1a: Luxray
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Luxray|24/187
+|-damage|p1a: Luxray|24/187
+|
+|upkeep
+|turn|3
+|
+|t:|1798239000
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p2a: Lycanroc|Rock Slide|p1a: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1a: Kingambit|189/207
+|-damage|p1a: Kingambit|189/207
+|split|p1
+|-damage|p1b: Armarouge|20/160
+|-damage|p1b: Armarouge|20/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p1b: Armarouge|Psychic|p2a: Lycanroc
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Lycanroc|13/160
+|-damage|p2a: Lycanroc|13/160
+|
+|upkeep
+|turn|4
+|
+|t:|1798239001
+|move|p2b: Pyroar|Heat Wave|p1a: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1a: Kingambit|63/207
+|-damage|p1a: Kingambit|63/207
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2a: Lycanroc|Stone Edge|p1a: Kingambit
+|-resisted|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|29/207
+|-damage|p1a: Kingambit|29/207
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|39/162
+|-damage|p2b: Pyroar|39/162
+|
+|upkeep
+|
+|t:|1798239001
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|turn|5
+|
+|t:|1798239001
+|move|p2b: Pyroar|Heat Wave|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|137/197
+|-damage|p1b: Ampharos|137/197
+|faint|p1a: Kingambit
+|move|p2a: Lycanroc|Stone Edge|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|32/197
+|-damage|p1b: Ampharos|32/197
+|move|p1b: Ampharos|Dragon Pulse|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798239001
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, F|24/187
+|switch|p1a: Luxray|Luxray, L50, F|24/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Lycanroc|atk|1
+|-unboost|p2b: Indeedee|atk|1
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|6
+|
+|t:|1798239002
+|move|p2a: Lycanroc|Rock Slide|p1a: Luxray|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Luxray
+|faint|p1b: Ampharos
+|
+|win|p2

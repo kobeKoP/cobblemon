@@ -1,0 +1,215 @@
+|t:|1798240053
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798240053
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798240054
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p1b: Indeedee|Follow Me|p1b: Indeedee
+|-singleturn|p1b: Indeedee|move: Follow Me
+|move|p2a: Basculegion|Wave Crash|p1b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|split|p2
+|-damage|p2a: Basculegion|106/196|[from] Recoil
+|-damage|p2a: Basculegion|106/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|87/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|87/196|[from] item: Life Orb
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] 
+|-activate|p2a: Basculegion|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|
+|t:|1798240054
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798240055
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|75/202
+|-damage|p2b: Avalugg|75/202
+|move|p2b: Avalugg|Mountain Gale|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798240056
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p1b: Dragonite|Heat Wave|p2a: Basculegion|[spread] 
+|-activate|p2a: Basculegion|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|move|p2a: Basculegion|Wave Crash|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798240057
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2b: Avalugg
+|
+|upkeep
+|
+|t:|1798240057
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|5
+|
+|t:|1798240059
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2b: Raichu|Fake Out|p1b: Dragonite
+|-hint|Psychic Terrain doesn't affect airborne Pokémon.
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|161/167
+|-damage|p1b: Dragonite|161/167
+|cant|p1b: Dragonite|flinch
+|move|p2a: Basculegion|Wave Crash|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|78/167
+|-damage|p1b: Dragonite|78/167
+|split|p2
+|-damage|p2a: Basculegion|60/196|[from] Recoil
+|-damage|p2a: Basculegion|60/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|41/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|41/196|[from] item: Life Orb
+|
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|
+|t:|1798240059
+|move|p2b: Raichu|Focus Blast|p1a: Rampardos
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|move|p1b: Dragonite|Dragon Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|46/167
+|-damage|p2b: Raichu|46/167
+|move|p2a: Basculegion|Last Respects|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|22/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|22/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798240059
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798240060
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|split|p2
+|-damage|p2a: Basculegion|0 fnt|[from] Recoil
+|-damage|p2a: Basculegion|0 fnt|[from] Recoil
+|faint|p2a: Basculegion
+|
+|win|p2

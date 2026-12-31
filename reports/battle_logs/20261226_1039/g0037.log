@@ -1,0 +1,235 @@
+|t:|1798278116
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Chimecho, L50, M|
+|poke|p1|Absol, L50, M|
+|poke|p2|Golisopod, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798278116
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Absol|Absol, L50, M|140/140
+|switch|p1b: Absol|Absol, L50, M|140/140
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|1
+|
+|t:|1798278118
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Absol|Night Slash|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|split|p1
+|-damage|p1a: Basculegion|131/196|[from] Recoil
+|-damage|p1a: Basculegion|131/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|112/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|112/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798278118
+|split|p2
+|switch|p2b: Golisopod|Golisopod, L50, M|182/182
+|switch|p2b: Golisopod|Golisopod, L50, M|182/182
+|turn|2
+|
+|t:|1798278120
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p2b: Golisopod|Golisopod-Mega, L50, M
+|-mega|p2b: Golisopod|Golisopod|Golisopite
+|move|p1b: Absol|Night Slash|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|-crit|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Golisopod|Leech Life|p1b: Absol
+|-supereffective|p1b: Absol
+|split|p1
+|-damage|p1b: Absol|0 fnt
+|-damage|p1b: Absol|0 fnt
+|faint|p1b: Absol
+|
+|upkeep
+|
+|t:|1798278120
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798278124
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p1b: Floette|Protect|p1b: Floette
+|-singleturn|p1b: Floette|Protect
+|move|p2b: Golisopod|Protect|p2b: Golisopod
+|-singleturn|p2b: Golisopod|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Floette|[spread] 
+|-activate|p1a: Armarouge|move: Protect
+|-activate|p1b: Floette|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798278129
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1b: Floette|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Floette|move: Wide Guard
+|move|p1b: Floette|Moonblast|p2a: Pyroar
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|72/162
+|-damage|p2a: Pyroar|72/162
+|-unboost|p2a: Pyroar|spa|1
+|move|p2b: Golisopod|Leech Life|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|66/160
+|-damage|p1a: Armarouge|66/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|
+|upkeep
+|turn|5
+|
+|t:|1798278131
+|move|p1a: Armarouge|Wide Guard|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1a: Armarouge|[spread] 
+|-activate|p1a: Armarouge|move: Wide Guard
+|-activate|p1b: Floette|move: Wide Guard
+|move|p1b: Floette|Moonblast|p2a: Pyroar
+|-resisted|p2a: Pyroar
+|-crit|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Golisopod|Leech Life|p1b: Floette
+|-resisted|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|142/181
+|-damage|p1b: Floette|142/181
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278132
+|move|p2b: Golisopod|Sucker Punch|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|move|p1b: Floette|Calm Mind|p1b: Floette
+|-boost|p1b: Floette|spa|1
+|-boost|p1b: Floette|spd|1
+|
+|upkeep
+|
+|t:|1798278132
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|112/196
+|switch|p1a: Basculegion|Basculegion, L50, M|112/196
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278142
+|move|p1a: Basculegion|Aqua Jet|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|138/182
+|-damage|p2b: Golisopod|138/182
+|split|p1
+|-damage|p1a: Basculegion|93/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|93/196|[from] item: Life Orb
+|move|p2b: Golisopod|Sucker Punch||[still]
+|-fail|p2b: Golisopod
+|move|p1b: Floette|Moonblast|p2b: Golisopod
+|-resisted|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|61/182
+|-damage|p2b: Golisopod|61/182
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278147
+|move|p2b: Golisopod|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Floette|Moonblast|p2b: Golisopod
+|-resisted|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|0 fnt
+|-damage|p2b: Golisopod|0 fnt
+|faint|p2b: Golisopod
+|detailschange|p2: Golisopod|Golisopod, L50, M|[silent]
+|
+|win|p1

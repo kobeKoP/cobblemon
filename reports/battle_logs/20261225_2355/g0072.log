@@ -1,0 +1,319 @@
+|t:|1798239416
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Absol, L50, F|
+|teampreview|4
+|
+|t:|1798239416
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798239417
+|split|p1
+|switch|p1a: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p1a: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Tyranitar
+|move|p2a: Basculegion|Last Respects|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-crit|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Armarouge|Psychic|p2a: Basculegion
+|-crit|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|15/196
+|-damage|p2a: Basculegion|15/196
+|move|p2b: Armarouge|Psychic|p1a: Tyranitar
+|-immune|p1a: Tyranitar
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Armarouge|0 fnt|[from] Sandstorm
+|-damage|p1b: Armarouge|0 fnt|[from] Sandstorm
+|split|p2
+|-damage|p2a: Basculegion|3/196|[from] Sandstorm
+|-damage|p2a: Basculegion|3/196|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|faint|p1b: Armarouge
+|upkeep
+|
+|t:|1798239417
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|turn|2
+|
+|t:|1798239418
+|detailschange|p1a: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p1a: Tyranitar|Tyranitar|Tyranitarite
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Sneasler|Dire Claw|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1a: Tyranitar|Dragon Dance|p1a: Tyranitar
+|-boost|p1a: Tyranitar|atk|1
+|-boost|p1a: Tyranitar|spe|1
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|140/160|[from] Sandstorm
+|-damage|p2b: Armarouge|140/160|[from] Sandstorm
+|upkeep
+|
+|t:|1798239418
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239419
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Pyroar|Fire Blast|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|33/156
+|-damage|p1b: Sneasler|33/156
+|move|p1a: Tyranitar|Rock Slide|p2b: Armarouge|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|move|p1b: Sneasler|Dire Claw|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|54/162
+|-damage|p2a: Pyroar|54/162
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pyroar|44/162|[from] Sandstorm
+|-damage|p2a: Pyroar|44/162|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Sneasler|24/156|[from] Sandstorm
+|-damage|p1b: Sneasler|24/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|130/160|[from] Sandstorm
+|-damage|p2b: Armarouge|130/160|[from] Sandstorm
+|upkeep
+|turn|4
+|
+|t:|1798239420
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Pyroar|Fire Blast|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p1a: Tyranitar|Rock Slide|p2a: Pyroar|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pyroar|34/162|[from] Sandstorm
+|-damage|p2a: Pyroar|34/162|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Sneasler|15/156|[from] Sandstorm
+|-damage|p1b: Sneasler|15/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|120/160|[from] Sandstorm
+|-damage|p2b: Armarouge|120/160|[from] Sandstorm
+|upkeep
+|turn|5
+|
+|t:|1798239421
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Pyroar|Fire Blast|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|86/182
+|-damage|p1b: Furfrou|86/182
+|move|p1a: Tyranitar|Rock Slide|p2b: Armarouge|[spread] 
+|-activate|p2a: Pyroar|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Furfrou|97/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|97/182|[from] item: Leftovers
+|upkeep
+|turn|6
+|
+|t:|1798239422
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|move|p2a: Pyroar|Fire Blast|p1b: Furfrou|[miss]
+|-miss|p2a: Pyroar|p1b: Furfrou
+|move|p1a: Tyranitar|Rock Slide|p2a: Pyroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|split|p2
+|-damage|p2b: Floette|97/181
+|-damage|p2b: Floette|97/181
+|faint|p2a: Pyroar
+|move|p1b: Furfrou|Snarl|p2b: Floette
+|-resisted|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|91/181
+|-damage|p2b: Floette|91/181
+|-unboost|p2b: Floette|spa|1
+|
+|split|p1
+|-heal|p1b: Furfrou|108/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|108/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239422
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|120/160
+|switch|p2a: Armarouge|Armarouge, L50, M|120/160
+|turn|7
+|
+|t:|1798239423
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Tyranitar|Rock Slide|p2b: Floette|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Floette|move: Wide Guard
+|move|p1b: Furfrou|Snarl|p2a: Armarouge|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Floette|move: Wide Guard
+|move|p2b: Floette|Dazzling Gleam|p1b: Furfrou|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Tyranitar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Tyranitar|109/193
+|-damage|p1a: Tyranitar|109/193
+|split|p1
+|-damage|p1b: Furfrou|50/182
+|-damage|p1b: Furfrou|50/182
+|
+|split|p1
+|-heal|p1b: Furfrou|61/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|61/182|[from] item: Leftovers
+|upkeep
+|turn|8
+|
+|t:|1798239424
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p1a: Tyranitar|Rock Slide|p2b: Floette|[spread] 
+|-activate|p2a: Armarouge|move: Wide Guard
+|-activate|p2b: Floette|move: Wide Guard
+|move|p1b: Furfrou|Thunder Wave|p2a: Armarouge
+|-status|p2a: Armarouge|par
+|move|p2b: Floette|Dazzling Gleam|p1b: Furfrou|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Tyranitar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Tyranitar|13/193
+|-damage|p1a: Tyranitar|13/193
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|
+|upkeep
+|
+|t:|1798239424
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|15/156
+|switch|p1b: Sneasler|Sneasler, L50, M|15/156
+|turn|9
+|
+|t:|1798239425
+|move|p1a: Tyranitar|Rock Slide|p2a: Armarouge|[spread] p2a
+|-miss|p1a: Tyranitar|p2b: Floette
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Armarouge
+|move|p1b: Sneasler|Dire Claw|p2b: Floette
+|-supereffective|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p1

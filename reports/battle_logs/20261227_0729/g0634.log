@@ -1,0 +1,228 @@
+|t:|1798354042
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798354042
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Hatterene|atk|1
+|-unboost|p1b: Rillaboom|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798354044
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1b: Rillaboom|Fake Out|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|155/171
+|-damage|p2b: Salamence|155/171
+|cant|p2b: Salamence|flinch
+|move|p2a: Rampardos|Fire Punch|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p1a: Hatterene|Dazzling Gleam|p2b: Salamence|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2a: Rampardos|75/204
+|-damage|p2a: Rampardos|75/204
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|split|p1
+|-damage|p1a: Hatterene|148/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|148/164|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Rampardos|87/204|[from] Grassy Terrain
+|-heal|p2a: Rampardos|87/204|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|158/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|158/164|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798354044
+|split|p2
+|switch|p2b: Pinsir|Pinsir, L50, F|172/172
+|switch|p2b: Pinsir|Pinsir, L50, F|172/172
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|turn|2
+|
+|t:|1798354046
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Focus Blast|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|move|p2b: Pinsir|Rock Slide|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Hatterene|119/164
+|-damage|p1a: Hatterene|119/164
+|split|p1
+|-damage|p1b: Raichu|116/167
+|-damage|p1b: Raichu|116/167
+|cant|p1a: Hatterene|flinch
+|
+|split|p1
+|-heal|p1b: Raichu|126/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|126/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|129/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|129/164|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798354046
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798354048
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Lopunny|Helping Hand|p2b: Pinsir
+|-singleturn|p2b: Pinsir|Helping Hand|[of] p2a: Lopunny
+|move|p2b: Pinsir|X-Scissor|p1b: Pyroar
+|debug|Boosting from Helping Hand: 1.5
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|78/162
+|-damage|p1b: Pyroar|78/162
+|move|p1a: Hatterene|Dazzling Gleam|p2b: Pinsir|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Lopunny|82/153
+|-damage|p2a: Lopunny|82/153
+|split|p2
+|-damage|p2b: Pinsir|94/172
+|-damage|p2b: Pinsir|94/172
+|split|p1
+|-damage|p1a: Hatterene|113/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|113/164|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1b: Pyroar|88/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|88/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|91/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|91/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|100/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|100/153|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Pinsir|104/172|[from] Grassy Terrain
+|-heal|p2b: Pinsir|104/172|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|123/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|123/164|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798354051
+|move|p1b: Pyroar|Fire Blast|p2b: Pinsir
+|-supereffective|p2b: Pinsir
+|split|p2
+|-damage|p2b: Pinsir|0 fnt
+|-damage|p2b: Pinsir|0 fnt
+|faint|p2b: Pinsir
+|move|p2a: Lopunny|U-turn|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|99/164
+|-damage|p1a: Hatterene|99/164
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|3/153
+|-damage|p2a: Lopunny|3/153
+|split|p1
+|-damage|p1a: Hatterene|83/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|83/164|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1b: Pyroar|98/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|98/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|12/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|12/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|21/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|21/153|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Hatterene|93/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|93/164|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798354051
+|move|p1b: Pyroar|Fire Blast|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|
+|win|p1

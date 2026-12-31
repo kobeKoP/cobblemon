@@ -1,0 +1,377 @@
+{
+ "puzzles": {
+  "greedy": [
+   {
+    "id": "ko_low_threat",
+    "why": "finish the weakened sweeper instead of chipping the wall",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_friendly_fire",
+    "why": "do not Earthquake into your own low-HP partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "fakeout_the_setter",
+    "why": "Fake Out the Trick Room setter on turn 1 when you are the fast team",
+    "pass": 0,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "armor_tail",
+    "why": "Armor Tail blocks priority: no Fake Out into Farigiraf or its partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "lightning_rod",
+    "why": "Electric moves are pulled into Lightning Rod (and boost it): use another move",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "ground_immunity",
+    "why": "no Earthquake when both foes are immune (Levitate + Flying)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "tailwind_when_slower",
+    "why": "Prankster Tailwind when the opponents outspeed your attacker",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "set_trick_room",
+    "why": "slow team vs fast team: set Trick Room",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "keep_trick_room",
+    "why": "Trick Room is already up for your slow team: do not reverse it",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "spread_double_ko",
+    "why": "Rock Slide KOs both weakened flyers at once",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "focus_the_sweeper",
+    "why": "a +1/+1/+1 Volcarona must be focused down by both attackers",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "priority_finish",
+    "why": "the faster, weakened Dragapult is finished with priority (Sucker Punch / Grassy Glide)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_spore_on_grass",
+    "why": "Grass types are immune to Spore",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "mega_evolve",
+    "why": "Mega Evolve on turn 1",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_double_protect",
+    "why": "Protect fails twice in a row",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   }
+  ],
+  "lite": [
+   {
+    "id": "ko_low_threat",
+    "why": "finish the weakened sweeper instead of chipping the wall",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_friendly_fire",
+    "why": "do not Earthquake into your own low-HP partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "fakeout_the_setter",
+    "why": "Fake Out the Trick Room setter on turn 1 when you are the fast team",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "armor_tail",
+    "why": "Armor Tail blocks priority: no Fake Out into Farigiraf or its partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "lightning_rod",
+    "why": "Electric moves are pulled into Lightning Rod (and boost it): use another move",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "ground_immunity",
+    "why": "no Earthquake when both foes are immune (Levitate + Flying)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "tailwind_when_slower",
+    "why": "Prankster Tailwind when the opponents outspeed your attacker",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "set_trick_room",
+    "why": "slow team vs fast team: set Trick Room",
+    "pass": 0,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "keep_trick_room",
+    "why": "Trick Room is already up for your slow team: do not reverse it",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "spread_double_ko",
+    "why": "Rock Slide KOs both weakened flyers at once",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "focus_the_sweeper",
+    "why": "a +1/+1/+1 Volcarona must be focused down by both attackers",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "priority_finish",
+    "why": "the faster, weakened Dragapult is finished with priority (Sucker Punch / Grassy Glide)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_spore_on_grass",
+    "why": "Grass types are immune to Spore",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "mega_evolve",
+    "why": "Mega Evolve on turn 1",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_double_protect",
+    "why": "Protect fails twice in a row",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   }
+  ],
+  "pro": [
+   {
+    "id": "ko_low_threat",
+    "why": "finish the weakened sweeper instead of chipping the wall",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_friendly_fire",
+    "why": "do not Earthquake into your own low-HP partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "fakeout_the_setter",
+    "why": "Fake Out the Trick Room setter on turn 1 when you are the fast team",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "armor_tail",
+    "why": "Armor Tail blocks priority: no Fake Out into Farigiraf or its partner",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "lightning_rod",
+    "why": "Electric moves are pulled into Lightning Rod (and boost it): use another move",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "ground_immunity",
+    "why": "no Earthquake when both foes are immune (Levitate + Flying)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "tailwind_when_slower",
+    "why": "Prankster Tailwind when the opponents outspeed your attacker",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "set_trick_room",
+    "why": "slow team vs fast team: set Trick Room",
+    "pass": 0,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "keep_trick_room",
+    "why": "Trick Room is already up for your slow team: do not reverse it",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "spread_double_ko",
+    "why": "Rock Slide KOs both weakened flyers at once",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "focus_the_sweeper",
+    "why": "a +1/+1/+1 Volcarona must be focused down by both attackers",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "priority_finish",
+    "why": "the faster, weakened Dragapult is finished with priority (Sucker Punch / Grassy Glide)",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_spore_on_grass",
+    "why": "Grass types are immune to Spore",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "mega_evolve",
+    "why": "Mega Evolve on turn 1",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   },
+   {
+    "id": "no_double_protect",
+    "why": "Protect fails twice in a row",
+    "pass": 1,
+    "reps": 1,
+    "err": 0
+   }
+  ]
+ },
+ "speeds": {
+  "greedy": 10.858295251573969,
+  "lite": 3.757342649990139,
+  "pro": 0.5615390881790708
+ },
+ "stability": null,
+ "ladder": {
+  "names": [
+   "greedy",
+   "lite",
+   "pro"
+  ],
+  "wins": [
+   [
+    0.0,
+    2.0,
+    2.0
+   ],
+   [
+    2.0,
+    0.0,
+    2.0
+   ],
+   [
+    2.0,
+    2.0,
+    0.0
+   ]
+  ],
+  "games": [
+   [
+    0.0,
+    4.0,
+    4.0
+   ],
+   [
+    4.0,
+    0.0,
+    4.0
+   ],
+   [
+    4.0,
+    4.0,
+    0.0
+   ]
+  ],
+  "elo": [
+   1500.0,
+   1500.0,
+   1500.0
+  ]
+ }
+}

@@ -1,0 +1,203 @@
+|t:|1798239394
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798239394
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|turn|1
+|
+|t:|1798239395
+|move|p2a: Kingambit|Sucker Punch|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Armarouge|Armor Cannon|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Kingambit
+|move|p2b: Stunfisk|Earth Power|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|
+|upkeep
+|
+|t:|1798239395
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798239396
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Pyroar|Hyper Voice|p1a: Floette|[spread] 
+|-activate|p1a: Floette|move: Wide Guard
+|-activate|p1b: Armarouge|move: Wide Guard
+|move|p1a: Floette|Dazzling Gleam|p2b: Stunfisk|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|106/162
+|-damage|p2a: Pyroar|106/162
+|split|p2
+|-damage|p2b: Stunfisk|138/216
+|-damage|p2b: Stunfisk|138/216
+|move|p2b: Stunfisk|Yawn|p1a: Floette
+|-start|p1a: Floette|move: Yawn|[of] p2b: Stunfisk
+|
+|upkeep
+|turn|3
+|
+|t:|1798239397
+|move|p2a: Pyroar|Hyper Voice|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|142/181
+|-damage|p1a: Floette|142/181
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p1a: Floette|Moonblast|p2a: Pyroar
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|14/162
+|-damage|p2a: Pyroar|14/162
+|-unboost|p2a: Pyroar|spa|1
+|move|p2b: Stunfisk|Earth Power|p1a: Floette
+|-crit|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|70/181
+|-damage|p1a: Floette|70/181
+|
+|-end|p1a: Floette|move: Yawn|[silent]
+|-status|p1a: Floette|slp
+|upkeep
+|
+|t:|1798239397
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|switch|p1b: Garbodor|Garbodor, L50, F|187/187
+|turn|4
+|
+|t:|1798239398
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|cant|p1a: Floette|slp
+|move|p1b: Garbodor|Toxic|p2b: Stunfisk
+|-status|p2b: Stunfisk|tox
+|move|p2b: Stunfisk|Earth Power|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|21/181 slp
+|-damage|p1a: Floette|21/181 slp
+|
+|split|p2
+|-damage|p2b: Stunfisk|125/216 tox|[from] psn
+|-damage|p2b: Stunfisk|125/216 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798239399
+|move|p1b: Garbodor|Protect|p1b: Garbodor
+|-singleturn|p1b: Garbodor|Protect
+|move|p2a: Armarouge|Psychic|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2b: Stunfisk|Earth Power|p1b: Garbodor
+|-activate|p1b: Garbodor|move: Protect
+|
+|split|p2
+|-damage|p2b: Stunfisk|99/216 tox|[from] psn
+|-damage|p2b: Stunfisk|99/216 tox|[from] psn
+|upkeep
+|-enditem|p2b: Stunfisk|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Stunfisk|153/216 tox|[from] item: Sitrus Berry
+|-heal|p2b: Stunfisk|153/216 tox|[from] item: Sitrus Berry
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239400
+|move|p1b: Garbodor|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Garbodor
+|move|p2a: Armarouge|Psychic|p1b: Garbodor
+|-supereffective|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|43/187
+|-damage|p1b: Garbodor|43/187
+|move|p2b: Stunfisk|Thunderbolt|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|0 fnt
+|-damage|p1b: Garbodor|0 fnt
+|faint|p1b: Garbodor
+|
+|win|p2

@@ -1,0 +1,275 @@
+|t:|1798353158
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, F|
+|poke|p2|Tyranitar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353158
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|1
+|
+|t:|1798353160
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Sneasler|Fake Out|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|154/181
+|-damage|p1b: Floette|154/181
+|move|p1a: Basculegion|Wave Crash|p2b: Tyranitar
+|-supereffective|p2b: Tyranitar
+|-crit|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|0 fnt
+|-damage|p2b: Tyranitar|0 fnt
+|faint|p2b: Tyranitar
+|split|p1
+|-damage|p1a: Basculegion|132/196|[from] Recoil
+|-damage|p1a: Basculegion|132/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|113/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|113/196|[from] item: Life Orb
+|cant|p1b: Floette|flinch
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Basculegion|101/196|[from] Sandstorm
+|-damage|p1a: Basculegion|101/196|[from] Sandstorm
+|split|p1
+|-damage|p1b: Floette|143/181|[from] Sandstorm
+|-damage|p1b: Floette|143/181|[from] Sandstorm
+|upkeep
+|
+|t:|1798353160
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|2
+|
+|t:|1798353161
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|move|p2a: Sneasler|Dire Claw|p1a: Basculegion
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|44/196
+|-damage|p1a: Basculegion|44/196
+|-status|p1a: Basculegion|par
+|move|p2b: Ampharos|Thunderbolt|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Sneasler|138/156|[from] Sandstorm
+|-damage|p2a: Sneasler|138/156|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|-damage|p2b: Ampharos|185/197|[from] Sandstorm
+|upkeep
+|
+|t:|1798353162
+|split|p1
+|switch|p1a: Floette|Floette-Mega, L50, F|143/181
+|switch|p1a: Floette|Floette-Mega, L50, F|143/181
+|-ability|p1a: Floette|Fairy Aura
+|turn|3
+|
+|t:|1798353163
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|move|p1b: Skarmory|Brave Bird|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Skarmory|125/171|[from] Recoil
+|-damage|p1b: Skarmory|125/171|[from] Recoil
+|move|p2b: Ampharos|Thunderbolt|p1b: Skarmory
+|-supereffective|p1b: Skarmory
+|-crit|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|0 fnt
+|-damage|p1b: Skarmory|0 fnt
+|faint|p1b: Skarmory
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Floette|132/181|[from] Sandstorm
+|-damage|p1a: Floette|132/181|[from] Sandstorm
+|split|p2
+|-damage|p2b: Ampharos|173/197|[from] Sandstorm
+|-damage|p2b: Ampharos|173/197|[from] Sandstorm
+|upkeep
+|
+|t:|1798353163
+|split|p2
+|switch|p2a: Sandaconda|Sandaconda, L50, M|179/179
+|switch|p2a: Sandaconda|Sandaconda, L50, M|179/179
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353165
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1b: Pyroar|Heat Wave|p2a: Sandaconda|[spread] p2a
+|-activate|p2b: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sandaconda|125/179
+|-damage|p2a: Sandaconda|125/179
+|move|p1a: Floette|Dazzling Gleam|p2b: Ampharos|[spread] p2a
+|-activate|p2b: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|-crit|p2a: Sandaconda
+|split|p2
+|-damage|p2a: Sandaconda|23/179
+|-damage|p2a: Sandaconda|23/179
+|move|p2a: Sandaconda|High Horsepower|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|10/162
+|-damage|p1b: Pyroar|10/162
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Pyroar|0 fnt|[from] Sandstorm
+|-damage|p1b: Pyroar|0 fnt|[from] Sandstorm
+|split|p1
+|-damage|p1a: Floette|121/181|[from] Sandstorm
+|-damage|p1a: Floette|121/181|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Ampharos|161/197|[from] Sandstorm
+|-damage|p2b: Ampharos|161/197|[from] Sandstorm
+|faint|p1b: Pyroar
+|split|p2
+|-heal|p2a: Sandaconda|34/179|[from] item: Leftovers
+|-heal|p2a: Sandaconda|34/179|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353166
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Sandaconda|High Horsepower|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|move|p2b: Ampharos|Thunderbolt|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|
+|-weather|none
+|split|p2
+|-heal|p2a: Sandaconda|45/179|[from] item: Leftovers
+|-heal|p2a: Sandaconda|45/179|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353167
+|move|p1a: Floette|Dazzling Gleam|p2a: Sandaconda|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-crit|p2a: Sandaconda
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sandaconda|0 fnt
+|-damage|p2a: Sandaconda|0 fnt
+|split|p2
+|-damage|p2b: Ampharos|73/197
+|-damage|p2b: Ampharos|73/197
+|-weather|Sandstorm|[from] ability: Sand Spit|[of] p2a: Sandaconda
+|faint|p2a: Sandaconda
+|move|p2b: Ampharos|Thunderbolt|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|45/181
+|-damage|p1a: Floette|45/181
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Floette|34/181|[from] Sandstorm
+|-damage|p1a: Floette|34/181|[from] Sandstorm
+|split|p2
+|-damage|p2b: Ampharos|61/197|[from] Sandstorm
+|-damage|p2b: Ampharos|61/197|[from] Sandstorm
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353168
+|move|p1a: Floette|Dazzling Gleam|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|
+|win|p1

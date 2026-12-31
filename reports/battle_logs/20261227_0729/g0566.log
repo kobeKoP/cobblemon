@@ -1,0 +1,239 @@
+|t:|1798353910
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kommo-o, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Meganium, L50, F|
+|teampreview|4
+|
+|t:|1798353910
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p1a: Pidgeot|Pidgeot, L50, M|158/158
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353913
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|133/156
+|-damage|p2a: Sneasler|133/156
+|cant|p2a: Sneasler|flinch
+|move|p1a: Pidgeot|Hurricane|p2b: Rillaboom|[miss]
+|-miss|p1a: Pidgeot|p2b: Rillaboom
+|move|p2b: Rillaboom|Wood Hammer|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|split|p2
+|-damage|p2b: Rillaboom|144/199|[from] Recoil
+|-damage|p2b: Rillaboom|144/199|[from] Recoil
+|
+|split|p2
+|-heal|p2a: Sneasler|142/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|142/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Rillaboom|156/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|156/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353913
+|split|p1
+|switch|p1b: Kommo-o|Kommo-o, L50, M|177/177
+|switch|p1b: Kommo-o|Kommo-o, L50, M|177/177
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353914
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|move|p2b: Rillaboom|Grassy Glide|p1a: Ampharos
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Ampharos|91/197
+|-damage|p1a: Ampharos|91/197
+|move|p2a: Sneasler|Close Combat|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Ampharos
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Kommo-o|Flamethrower|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|split|p1
+|-damage|p1b: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|160/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Sneasler|151/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|151/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kommo-o|171/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|171/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353914
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|split|p1
+|switch|p1a: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p1a: Pidgeot|Pidgeot, L50, M|158/158
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353916
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p2a: Sneasler|Close Combat|p1a: Pidgeot
+|split|p1
+|-damage|p1a: Pidgeot|5/158
+|-damage|p1a: Pidgeot|5/158
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|move|p2b: Houndoom|Dark Pulse|p1b: Kommo-o
+|-resisted|p1b: Kommo-o
+|split|p1
+|-damage|p1b: Kommo-o|135/177
+|-damage|p1b: Kommo-o|135/177
+|move|p1a: Pidgeot|Hurricane|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p1b: Kommo-o|Aura Sphere|p2b: Houndoom
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, M|[silent]
+|split|p1
+|-damage|p1b: Kommo-o|118/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|118/177|[from] item: Life Orb
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Kommo-o|129/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|129/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353916
+|split|p2
+|switch|p2a: Meganium|Meganium, L50, F|158/158
+|switch|p2a: Meganium|Meganium, L50, F|158/158
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353917
+|move|p1a: Pidgeot|Hurricane|p2a: Meganium
+|-supereffective|p2a: Meganium
+|split|p2
+|-damage|p2a: Meganium|38/158
+|-damage|p2a: Meganium|38/158
+|move|p1b: Kommo-o|Flamethrower|p2a: Meganium
+|-supereffective|p2a: Meganium
+|split|p2
+|-damage|p2a: Meganium|0 fnt
+|-damage|p2a: Meganium|0 fnt
+|faint|p2a: Meganium
+|split|p1
+|-damage|p1b: Kommo-o|112/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|112/177|[from] item: Life Orb
+|
+|win|p1

@@ -1,0 +1,206 @@
+|t:|1798353441
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Skarmory, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353441
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798353442
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1b: Sylveon|Detect|p1b: Sylveon
+|-singleturn|p1b: Sylveon|Protect
+|move|p2b: Raichu|Fake Out|p1b: Sylveon
+|-activate|p1b: Sylveon|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Stunfisk
+|-supereffective|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|-status|p2a: Basculegion|par|[from] ability: Static|[of] p1a: Stunfisk
+|faint|p1a: Stunfisk
+|split|p2
+|-damage|p2a: Basculegion|125/196 par|[from] Recoil
+|-damage|p2a: Basculegion|125/196 par|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|106/196 par|[from] item: Life Orb
+|-damage|p2a: Basculegion|106/196 par|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353443
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, F|151/151
+|switch|p1a: Houndoom|Houndoom, L50, F|151/151
+|turn|2
+|
+|t:|1798353444
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Houndoom
+|-activate|p1a: Houndoom|move: Protect
+|move|p1b: Sylveon|Hyper Voice|p2a: Basculegion|[spread] p2a
+|-activate|p2b: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798353444
+|split|p2
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|switch|p2a: Skarmory|Skarmory, L50, F|171/171
+|turn|3
+|
+|t:|1798353446
+|move|p2b: Raichu|Zap Cannon|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|98/189
+|-damage|p1b: Sylveon|98/189
+|-status|p1b: Sylveon|par
+|move|p1a: Houndoom|Heat Wave|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Skarmory
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Skarmory|57/171
+|-damage|p2a: Skarmory|57/171
+|split|p2
+|-damage|p2b: Raichu|92/167
+|-damage|p2b: Raichu|92/167
+|move|p2a: Skarmory|Tailwind|p2a: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Sylveon|Hyper Voice|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Skarmory
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Skarmory|18/171
+|-damage|p2a: Skarmory|18/171
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353446
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|4
+|
+|t:|1798353448
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Skarmory|Brave Bird|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|19/189 par
+|-damage|p1b: Sylveon|19/189 par
+|split|p2
+|-damage|p2a: Skarmory|0 fnt|[from] Recoil
+|-damage|p2a: Skarmory|0 fnt|[from] Recoil
+|faint|p2a: Skarmory
+|move|p1a: Houndoom|Dark Pulse|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p1b: Sylveon|Hyper Voice|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353449
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|move|p2b: Armarouge|Psychic|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|88/185
+|-damage|p1b: Charizard|88/185
+|move|p1a: Houndoom|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-crit|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353450
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p2b: Armarouge|Psychic|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|9/185
+|-damage|p1b: Charizard|9/185
+|move|p1a: Houndoom|Dark Pulse|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|win|p1

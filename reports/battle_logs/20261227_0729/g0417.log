@@ -1,0 +1,240 @@
+|t:|1798353618
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798353618
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Indeedee|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798353620
+|move|p2b: Luxray|Volt Switch|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|133/177
+|-damage|p1b: Indeedee|133/177
+|split|p2
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|
+|t:|1798353620
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197|[from] Volt Switch
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197|[from] Volt Switch
+|move|p1a: Rillaboom|Wood Hammer|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|94/197
+|-damage|p2b: Ampharos|94/197
+|split|p1
+|-damage|p1a: Rillaboom|165/199|[from] Recoil
+|-damage|p1a: Rillaboom|165/199|[from] Recoil
+|move|p1b: Indeedee|Psychic|p2b: Ampharos
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2b: Ampharos|12/197
+|-damage|p2b: Ampharos|12/197
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|upkeep
+|
+|t:|1798353620
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353622
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1b: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2b
+|-activate|p2a: Kingambit|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Ampharos
+|
+|upkeep
+|
+|t:|1798353622
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|169/187
+|switch|p2b: Luxray|Luxray, L50, F|169/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Lycanroc|atk|1
+|-unboost|p1b: Pyroar|atk|1
+|turn|3
+|
+|t:|1798353623
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|165/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|165/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2b: Luxray|Superpower|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|90/199
+|-damage|p1b: Rillaboom|90/199
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|split|p2
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|split|p2
+|-heal|p2b: Luxray|162/187|[from] Grassy Terrain
+|-heal|p2b: Luxray|162/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|185/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|185/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353623
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353625
+|move|p2a: Kingambit|Sucker Punch|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|63/162
+|-damage|p1b: Pyroar|63/162
+|move|p1b: Pyroar|Fire Blast|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|48/187
+|-damage|p2b: Luxray|48/187
+|move|p1a: Lycanroc|Stone Edge|p2b: Luxray
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|
+|split|p1
+|-heal|p1b: Pyroar|73/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|73/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|197/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|197/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353625
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798353626
+|move|p2a: Kingambit|Sucker Punch|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2b: Pyroar|Dark Pulse|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|107/160
+|-damage|p1a: Lycanroc|107/160
+|cant|p1a: Lycanroc|flinch
+|
+|split|p1
+|-heal|p1a: Lycanroc|117/160|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|117/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|207/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|207/207|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353626
+|move|p2b: Pyroar|Dark Pulse|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|64/160
+|-damage|p1a: Lycanroc|64/160
+|move|p1a: Lycanroc|Stone Edge|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|10/162
+|-damage|p2b: Pyroar|10/162
+|move|p2a: Kingambit|Iron Head|p1a: Lycanroc
+|-supereffective|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|
+|win|p2

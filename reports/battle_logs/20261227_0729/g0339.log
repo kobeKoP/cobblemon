@@ -1,0 +1,219 @@
+|t:|1798353510
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Dragonite, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353510
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Rampardos|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798353512
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2b: Rampardos|Protect|p2b: Rampardos
+|-singleturn|p2b: Rampardos|Protect
+|move|p2a: Sneasler|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|147/171
+|-damage|p1a: Salamence|147/171
+|move|p1b: Basculegion|Aqua Jet|p2b: Rampardos
+|-activate|p2b: Rampardos|move: Protect
+|cant|p1a: Salamence|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798353514
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Rampardos|Head Smash|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|split|p2
+|-damage|p2b: Rampardos|130/204|[from] Recoil
+|-damage|p2b: Rampardos|130/204|[from] Recoil
+|split|p2
+|-damage|p2b: Rampardos|110/204|[from] item: Life Orb
+|-damage|p2b: Rampardos|110/204|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353514
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798353516
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|move|p1b: Basculegion|Aqua Jet|p2b: Rampardos
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Armarouge|Psychic|p2a: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2a: Dragonite|121/167
+|-damage|p2a: Dragonite|121/167
+|
+|upkeep
+|
+|t:|1798353516
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|turn|4
+|
+|t:|1798353518
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p2b: Sneasler|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|131/160
+|-damage|p1a: Armarouge|131/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|move|p1b: Basculegion|Last Respects|p2a: Dragonite
+|split|p2
+|-damage|p2a: Dragonite|0 fnt
+|-damage|p2a: Dragonite|0 fnt
+|faint|p2a: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, M|[silent]
+|split|p1
+|-damage|p1b: Basculegion|158/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|158/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353518
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|turn|5
+|
+|t:|1798353520
+|move|p1a: Armarouge|Armor Cannon|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|5/156
+|-damage|p2b: Sneasler|5/156
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p1b: Basculegion|Wave Crash|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Basculegion|126/196|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1b: Basculegion|126/196|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|faint|p2a: Indeedee
+|split|p1
+|-damage|p1b: Basculegion|68/196|[from] Recoil
+|-damage|p1b: Basculegion|68/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|49/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|49/196|[from] item: Life Orb
+|move|p2b: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798353520
+|split|p1
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353520
+|move|p2b: Sneasler|Close Combat|p1a: Avalugg
+|-supereffective|p1a: Avalugg
+|-ability|p1a: Avalugg|Sturdy
+|split|p1
+|-damage|p1a: Avalugg|1/202
+|-damage|p1a: Avalugg|1/202
+|-unboost|p2b: Sneasler|def|1
+|-unboost|p2b: Sneasler|spd|1
+|move|p1b: Basculegion|Last Respects|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|30/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|30/196|[from] item: Life Orb
+|
+|win|p1

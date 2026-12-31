@@ -1,0 +1,145 @@
+|t:|1798279014
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, F|
+|teampreview|4
+|
+|t:|1798279014
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798279017
+|move|p2a: Rillaboom|Grassy Glide|p1a: Rampardos
+|debug|grassy terrain boost
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|
+|split|p1
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279018
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|turn|2
+|
+|t:|1798279021
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p2b: Kingambit|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2a: Ampharos|Dragon Pulse|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|85/197
+|-damage|p1a: Ampharos|85/197
+|move|p1a: Ampharos|Dragon Pulse|p2a: Ampharos
+|-supereffective|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|67/175
+|-damage|p2a: Ampharos|67/175
+|
+|split|p2
+|-heal|p2a: Ampharos|77/175|[from] Grassy Terrain
+|-heal|p2a: Ampharos|77/175|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|97/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|97/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279021
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|turn|3
+|
+|t:|1798279023
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Mold Breaker|Trace|[from] ability: Trace|[of] p2a: Ampharos
+|-ability|p1b: Alakazam|Mold Breaker
+|move|p2b: Kingambit|Sucker Punch|p1b: Alakazam
+|-supereffective|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p2a: Ampharos|Dragon Pulse|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|
+|win|p2

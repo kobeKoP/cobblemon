@@ -1,0 +1,217 @@
+|t:|1798275187
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Lycanroc-Midnight, L50, M|
+|teampreview|4
+|
+|t:|1798275187
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, F|182/182
+|switch|p2b: Gliscor|Gliscor, L50, F|182/182
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275188
+|move|p2a: Sneasler|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|170/199
+|-damage|p1a: Rillaboom|170/199
+|move|p1b: Sneasler|Fake Out|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|158/182
+|-damage|p2b: Gliscor|158/182
+|cant|p2b: Gliscor|flinch
+|cant|p1a: Rillaboom|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|182/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275190
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Gliscor|High Horsepower|p1b: Ampharos
+|-supereffective|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|33/197
+|-damage|p1b: Ampharos|33/197
+|move|p1a: Rillaboom|High Horsepower|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|194/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|45/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|45/197|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798275191
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p2a: Sneasler|Dire Claw|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|20/199
+|-damage|p1a: Rillaboom|20/199
+|-status|p1a: Rillaboom|par
+|move|p2b: Gliscor|High Horsepower|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|move|p1a: Rillaboom|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Ampharos|57/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|57/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|32/199 par|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|32/199 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275191
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|150/150
+|switch|p2a: Houndoom|Houndoom, L50, M|150/150
+|turn|4
+|
+|t:|1798275192
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p1b: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Ampharos
+|move|p2a: Houndoom|Heat Wave|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1a: Rillaboom
+|faint|p1b: Ampharos
+|move|p2b: Gliscor|Tailwind|p2b: Gliscor
+|-sidestart|p2: p2|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275192
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|-ability|p1a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798275194
+|move|p1b: Sneasler|Fake Out|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|119/150
+|-damage|p2a: Houndoom|119/150
+|cant|p2a: Houndoom|flinch
+|move|p1a: Pyroar|Hyper Voice|p2a: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|64/150
+|-damage|p2a: Houndoom|64/150
+|split|p2
+|-damage|p2b: Gliscor|92/182
+|-damage|p2b: Gliscor|92/182
+|move|p2b: Gliscor|High Horsepower|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|split|p2
+|-heal|p2a: Houndoom|73/150|[from] Grassy Terrain
+|-heal|p2a: Houndoom|73/150|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275194
+|move|p2a: Houndoom|Dark Pulse|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|50/162
+|-damage|p1a: Pyroar|50/162
+|move|p1a: Pyroar|Hyper Voice|p2b: Gliscor|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|10/150
+|-damage|p2a: Houndoom|10/150
+|split|p2
+|-damage|p2b: Gliscor|16/182
+|-damage|p2b: Gliscor|16/182
+|move|p2b: Gliscor|High Horsepower|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

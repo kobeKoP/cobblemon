@@ -1,0 +1,210 @@
+|t:|1798353431
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Manectric, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798353431
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353432
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|move|p1a: Rillaboom|Grassy Glide|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|44/167
+|-damage|p2a: Raichu|44/167
+|move|p1b: Sylveon|Hyper Beam|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|-mustrecharge|p1b: Sylveon
+|faint|p2a: Raichu
+|move|p2b: Camerupt|Heat Wave|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|29/199
+|-damage|p1a: Rillaboom|29/199
+|split|p1
+|-damage|p1b: Sylveon|137/189
+|-damage|p1b: Sylveon|137/189
+|
+|split|p1
+|-heal|p1a: Rillaboom|41/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|41/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sylveon|148/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|148/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353432
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|turn|2
+|
+|t:|1798353433
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|move|p2a: Armarouge|Armor Cannon|p1b: Sylveon
+|-crit|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|9/189
+|-damage|p1b: Sylveon|9/189
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|cant|p1b: Sylveon|recharge
+|move|p2b: Camerupt|Heat Wave|p1a: Houndoom|[spread] p1b
+|-start|p1a: Houndoom|ability: Flash Fire
+|debug|Spread modifier: 0.75
+|-crit|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|0 fnt
+|-damage|p1b: Sylveon|0 fnt
+|faint|p1b: Sylveon
+|
+|upkeep
+|
+|t:|1798353433
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798353435
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Houndoom|Dark Pulse|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1b: Charizard|Solar Beam||[still]
+|-prepare|p1b: Charizard|Solar Beam
+|-anim|p1b: Charizard|Solar Beam|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353435
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|turn|4
+|
+|t:|1798353438
+|move|p1a: Houndoom|Snarl|p2b: Camerupt|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|28/160
+|-damage|p2a: Armarouge|28/160
+|split|p2
+|-damage|p2b: Camerupt|138/177
+|-damage|p2b: Camerupt|138/177
+|-unboost|p2a: Armarouge|spa|1
+|-unboost|p2b: Camerupt|spa|1
+|move|p2a: Armarouge|Psychic|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|128/185
+|-damage|p1b: Charizard|128/185
+|debug|BP: 100
+|move|p1b: Charizard|Weather Ball|p2a: Armarouge
+|debug|Sunny Day fire boost
+|-resisted|p2a: Armarouge
+|-crit|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|move|p2b: Camerupt|Ancient Power|p1b: Charizard
+|-supereffective|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|40/185
+|-damage|p1b: Charizard|40/185
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Camerupt|149/177|[from] Grassy Terrain
+|-heal|p2b: Camerupt|149/177|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353438
+|move|p1a: Houndoom|Dark Pulse|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|68/177
+|-damage|p2b: Camerupt|68/177
+|move|p1b: Charizard|Heat Wave|p2b: Camerupt
+|debug|Sunny Day fire boost
+|-resisted|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Camerupt
+|
+|win|p1

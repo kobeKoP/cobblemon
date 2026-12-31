@@ -1,0 +1,197 @@
+|t:|1798353546
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798353546
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Rampardos|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353547
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1a: Rillaboom|Fake Out|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|156/171
+|-damage|p2a: Salamence|156/171
+|cant|p2a: Salamence|flinch
+|move|p2b: Basculegion|Wave Crash|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|split|p2
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|-damage|p2b: Basculegion|129/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|110/196|[from] item: Life Orb
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Basculegion|122/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|122/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353547
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798353548
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Salamence|Hyper Voice|p1b: Dragonite|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Indeedee|104/177
+|-damage|p1a: Indeedee|104/177
+|split|p1
+|-damage|p1b: Dragonite|134/167
+|-damage|p1b: Dragonite|134/167
+|move|p1b: Dragonite|Dragon Pulse|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|move|p2b: Basculegion|Last Respects|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|split|p2
+|-damage|p2b: Basculegion|103/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|103/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353548
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|3
+|
+|t:|1798353550
+|move|p2b: Basculegion|Wave Crash|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Basculegion|71/196|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Basculegion|71/196|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|split|p2
+|-damage|p2b: Basculegion|37/196|[from] Recoil
+|-damage|p2b: Basculegion|37/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|18/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|18/196|[from] item: Life Orb
+|move|p1b: Rillaboom|Wood Hammer|p2a: Avalugg
+|debug|grassy terrain boost
+|-supereffective|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|split|p1
+|-damage|p1b: Rillaboom|133/199|[from] Recoil
+|-damage|p1b: Rillaboom|133/199|[from] Recoil
+|move|p2a: Avalugg|Rock Slide|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|51/199
+|-damage|p1b: Rillaboom|51/199
+|
+|split|p2
+|-heal|p2b: Basculegion|30/196|[from] Grassy Terrain
+|-heal|p2b: Basculegion|30/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|63/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|63/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353551
+|move|p1b: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p2a: Avalugg|Rock Slide|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|win|p2

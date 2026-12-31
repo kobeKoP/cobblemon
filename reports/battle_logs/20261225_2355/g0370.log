@@ -1,0 +1,220 @@
+|t:|1798239970
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Dragonite, L50, M|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Camerupt, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798239970
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Rampardos|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239971
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|move|p2b: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Basculegion|145/196|[from] Recoil
+|-damage|p2b: Basculegion|145/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|126/196|[from] item: Life Orb
+|move|p1b: Rampardos|Head Smash|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|
+|upkeep
+|
+|t:|1798239971
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798239972
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|move|p2b: Basculegion|Aqua Jet|p1a: Indeedee
+|-activate|p1a: Indeedee|move: Psychic Terrain
+|move|p2a: Salamence|Draco Meteor|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|43/167
+|-damage|p1b: Dragonite|43/167
+|-unboost|p2a: Salamence|spa|2
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|upkeep
+|turn|3
+|
+|t:|1798239973
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p1a: Indeedee|Psychic|p2b: Basculegion
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2b: Basculegion|32/196
+|-damage|p2b: Basculegion|32/196
+|move|p2b: Basculegion|Last Respects|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|move|p2a: Salamence|Tailwind|p2a: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|
+|upkeep
+|turn|4
+|
+|t:|1798239974
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, F|202/202
+|move|p1a: Indeedee|Psychic|p2b: Basculegion
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p1b: Dragonite|Dragon Pulse|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|
+|upkeep
+|
+|t:|1798239974
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, M|171/171
+|switch|p2b: Salamence|Salamence-Mega, L50, M|171/171
+|turn|5
+|
+|t:|1798239975
+|move|p2a: Avalugg|Protect|p2a: Avalugg
+|-singleturn|p2a: Avalugg|Protect
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p1a: Indeedee|Psychic|p2a: Avalugg
+|-activate|p2a: Avalugg|move: Protect
+|move|p2b: Salamence|Hyper Voice|p1b: Dragonite|[spread] p1a
+|-activate|p1b: Dragonite|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|107/177
+|-damage|p1a: Indeedee|107/177
+|
+|upkeep
+|turn|6
+|
+|t:|1798239976
+|move|p1b: Dragonite|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Dragonite
+|move|p2a: Avalugg|Rock Slide|p1b: Dragonite|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Dragonite
+|split|p1
+|-damage|p1a: Indeedee|58/177
+|-damage|p1a: Indeedee|58/177
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|move|p1a: Indeedee|Psychic|p2a: Avalugg
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|move|p2b: Salamence|Hyper Voice|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|faint|p1a: Indeedee
+|
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Trick Room
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798239976
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, M|177/177
+|switch|p2a: Camerupt|Camerupt, L50, M|177/177
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239977
+|move|p2b: Salamence|Draco Meteor|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|-unboost|p2b: Salamence|spa|2
+|faint|p1b: Rampardos
+|
+|win|p2

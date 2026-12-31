@@ -1,0 +1,368 @@
+|t:|1798239862
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798239862
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|switch|p2b: Camerupt|Camerupt, L50, F|177/177
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239863
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1b: Raichu|Fake Out|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|162/177
+|-damage|p2b: Camerupt|162/177
+|move|p1a: Rillaboom|Fake Out|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|157/171
+|-damage|p2a: Salamence|157/171
+|cant|p2a: Salamence|flinch
+|cant|p2b: Camerupt|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Camerupt|173/177|[from] Grassy Terrain
+|-heal|p2b: Camerupt|173/177|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239864
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|move|p1b: Raichu|Focus Blast|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|120/160
+|-damage|p2b: Armarouge|120/160
+|-unboost|p2b: Armarouge|spd|1
+|move|p2a: Salamence|Hyper Voice|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Raichu
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Raichu|120/167
+|-damage|p1b: Raichu|120/167
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Raichu|130/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|130/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Armarouge|130/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|130/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239864
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1a: Lycanroc|Lycanroc, L50, F|150/150
+|turn|3
+|
+|t:|1798239865
+|move|p1b: Raichu|Zap Cannon|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|36/171
+|-damage|p2a: Salamence|36/171
+|-status|p2a: Salamence|par
+|move|p1a: Lycanroc|Rock Slide|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Salamence
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|26/160
+|-damage|p2b: Armarouge|26/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|move|p2b: Armarouge|Armor Cannon|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|split|p2
+|-heal|p2b: Armarouge|36/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|36/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239865
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|turn|4
+|
+|t:|1798239867
+|split|p2
+|switch|p2b: Camerupt|Camerupt, L50, F|173/177
+|switch|p2b: Camerupt|Camerupt, L50, F|173/177
+|move|p1a: Lycanroc|Protect|p1a: Lycanroc
+|-singleturn|p1a: Lycanroc|Protect
+|move|p2a: Lopunny|Fake Out|p1a: Lycanroc
+|-activate|p1a: Lycanroc|move: Protect
+|move|p1b: Furfrou|Snarl|p2b: Camerupt|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Lopunny|143/153
+|-damage|p2a: Lopunny|143/153
+|split|p2
+|-damage|p2b: Camerupt|157/177
+|-damage|p2b: Camerupt|157/177
+|-unboost|p2a: Lopunny|spa|1
+|-unboost|p2b: Camerupt|spa|1
+|
+|split|p2
+|-heal|p2a: Lopunny|152/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|152/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lopunny|153/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|153/153|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Camerupt|168/177|[from] Grassy Terrain
+|-heal|p2b: Camerupt|168/177|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798239868
+|move|p2a: Lopunny|Protect|p2a: Lopunny
+|-singleturn|p2a: Lopunny|Protect
+|move|p1b: Furfrou|Thunder Wave|p2a: Lopunny
+|-activate|p2a: Lopunny|move: Protect
+|move|p1a: Lycanroc|Close Combat|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|75/177
+|-damage|p2b: Camerupt|75/177
+|-unboost|p1a: Lycanroc|def|1
+|-unboost|p1a: Lycanroc|spd|1
+|move|p2b: Camerupt|Earth Power|p1a: Lycanroc
+|-supereffective|p1a: Lycanroc
+|-enditem|p1a: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1a: Lycanroc|1/150
+|-damage|p1a: Lycanroc|1/150
+|-unboost|p1a: Lycanroc|spd|1
+|
+|split|p1
+|-heal|p1a: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|10/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Camerupt|86/177|[from] Grassy Terrain
+|-heal|p2b: Camerupt|86/177|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798239869
+|move|p1b: Furfrou|Snarl|p2a: Lopunny|[spread] p2a
+|-miss|p1b: Furfrou|p2b: Camerupt
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Lopunny|142/153
+|-damage|p2a: Lopunny|142/153
+|-unboost|p2a: Lopunny|spa|1
+|move|p1a: Lycanroc|Close Combat|p2b: Camerupt
+|split|p2
+|-damage|p2b: Camerupt|0 fnt
+|-damage|p2b: Camerupt|0 fnt
+|-unboost|p1a: Lycanroc|def|1
+|-unboost|p1a: Lycanroc|spd|1
+|faint|p2b: Camerupt
+|move|p2a: Lopunny|U-turn|p1a: Lycanroc
+|split|p1
+|-damage|p1a: Lycanroc|0 fnt
+|-damage|p1a: Lycanroc|0 fnt
+|faint|p1a: Lycanroc
+|
+|t:|1798239869
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|36/160|[from] U-turn
+|switch|p2a: Armarouge|Armarouge, L50, M|36/160|[from] U-turn
+|
+|upkeep
+|
+|t:|1798239869
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, F|142/153
+|switch|p2b: Lopunny|Lopunny, L50, F|142/153
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239879
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Lopunny|Fake Out|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Lopunny|151/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|151/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239893
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Furfrou|Snarl|p2b: Lopunny|[spread] p2b
+|-activate|p2a: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Lopunny|141/153
+|-damage|p2b: Lopunny|141/153
+|-unboost|p2b: Lopunny|spa|1
+|
+|split|p2
+|-heal|p2b: Lopunny|150/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|150/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239907
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Lopunny|153/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|153/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239921
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p1b: Furfrou|Charm|p2b: Lopunny
+|-unboost|p2b: Lopunny|atk|2
+|move|p2a: Armarouge|Psychic|p1b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Furfrou|43/182
+|-damage|p1b: Furfrou|43/182
+|
+|split|p1
+|-heal|p1b: Furfrou|54/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|54/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239924
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p1b: Furfrou|Snarl|p2b: Lopunny|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|6/160
+|-damage|p2a: Armarouge|6/160
+|split|p2
+|-damage|p2b: Lopunny|144/153
+|-damage|p2b: Lopunny|144/153
+|-unboost|p2a: Armarouge|spa|1
+|-unboost|p2b: Lopunny|spa|1
+|move|p2a: Armarouge|Psychic|p1b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|faint|p1b: Furfrou
+|
+|win|p2

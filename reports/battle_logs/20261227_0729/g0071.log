@@ -1,0 +1,213 @@
+|t:|1798353052
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353053
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353054
+|move|p2a: Basculegion|Aqua Jet|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|96/216
+|-damage|p1b: Stunfisk|96/216
+|-enditem|p1b: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Stunfisk|150/216|[from] item: Sitrus Berry
+|-heal|p1b: Stunfisk|150/216|[from] item: Sitrus Berry
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Stunfisk|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|
+|split|p2
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|163/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|163/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353054
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798353056
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1a: Pyroar|Hyper Voice|p2a: Raichu|[spread] p2b
+|-activate|p2a: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p1b: Stunfisk|Earth Power|p2a: Raichu
+|-activate|p2a: Raichu|move: Protect
+|
+|split|p1
+|-heal|p1b: Stunfisk|176/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|176/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353056
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|turn|3
+|
+|t:|1798353057
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|move|p2a: Raichu|Zap Cannon|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|113/175
+|-damage|p1a: Ampharos|113/175
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|move|p2b: Ampharos|Thunderbolt|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|58/175
+|-damage|p1a: Ampharos|58/175
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|move|p1b: Stunfisk|Earth Power|p2b: Ampharos
+|-supereffective|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|59/197
+|-damage|p2b: Ampharos|59/197
+|
+|split|p1
+|-heal|p1a: Ampharos|68/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|68/175|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|71/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|71/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|189/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|189/216|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353059
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p2a: Raichu|Focus Blast|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p1b: Stunfisk|Earth Power|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|
+|split|p1
+|-heal|p1a: Ampharos|78/175|[from] Grassy Terrain
+|-heal|p1a: Ampharos|78/175|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|83/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|83/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Stunfisk|202/216|[from] Grassy Terrain
+|-heal|p1b: Stunfisk|202/216|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353060
+|move|p2b: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Ampharos
+|move|p2a: Raichu|Focus Blast|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|9/175
+|-damage|p1a: Ampharos|9/175
+|move|p1a: Ampharos|Dragon Pulse|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|move|p1b: Stunfisk|Earth Power|p2a: Raichu
+|-supereffective|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|win|p1

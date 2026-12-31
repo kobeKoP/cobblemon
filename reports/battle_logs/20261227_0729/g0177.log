@@ -1,0 +1,326 @@
+|t:|1798353226
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kommo-o, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pidgeot, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798353226
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Kommo-o|Kommo-o, L50, M|177/177
+|switch|p1b: Kommo-o|Kommo-o, L50, M|177/177
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353228
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|133/160
+|-damage|p2b: Armarouge|133/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2a: Rillaboom|Fake Out|p1b: Kommo-o
+|split|p1
+|-damage|p1b: Kommo-o|155/177
+|-damage|p1b: Kommo-o|155/177
+|cant|p2b: Armarouge|flinch
+|cant|p1b: Kommo-o|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|143/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|143/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kommo-o|166/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|166/177|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353230
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|move|p2b: Armarouge|Psychic|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|68/197
+|-damage|p1a: Ampharos|68/197
+|split|p2
+|-damage|p2b: Armarouge|127/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|127/160|[from] item: Life Orb
+|move|p2a: Rillaboom|High Horsepower|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|move|p1b: Kommo-o|Clanging Scales|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rillaboom|73/199
+|-damage|p2a: Rillaboom|73/199
+|split|p2
+|-damage|p2b: Armarouge|24/160
+|-damage|p2b: Armarouge|24/160
+|-unboost|p1b: Kommo-o|def|1
+|split|p1
+|-damage|p1b: Kommo-o|149/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|149/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2b: Armarouge|34/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|34/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kommo-o|160/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|160/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|85/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|85/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353230
+|split|p1
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Tyranitar
+|turn|3
+|
+|t:|1798353232
+|detailschange|p1a: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1a: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Rillaboom|Grassy Glide|p1a: Tyranitar
+|debug|grassy terrain boost
+|-supereffective|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|73/193
+|-damage|p1a: Tyranitar|73/193
+|move|p2b: Armarouge|Psychic|p1b: Kommo-o
+|-supereffective|p1b: Kommo-o
+|split|p1
+|-damage|p1b: Kommo-o|0 fnt
+|-damage|p1b: Kommo-o|0 fnt
+|faint|p1b: Kommo-o
+|split|p2
+|-damage|p2b: Armarouge|18/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|18/160|[from] item: Life Orb
+|move|p1a: Tyranitar|Knock Off|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-enditem|p2a: Rillaboom|Miracle Seed|[from] move: Knock Off|[of] p1a: Tyranitar
+|faint|p2a: Rillaboom
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Armarouge|8/160|[from] Sandstorm
+|-damage|p2b: Armarouge|8/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Armarouge|18/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|18/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Tyranitar|85/193|[from] Grassy Terrain
+|-heal|p1a: Tyranitar|85/193|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353232
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353233
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Sneasler|[spread] p1a
+|-activate|p1b: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|70/193
+|-damage|p1a: Tyranitar|70/193
+|move|p1a: Tyranitar|Rock Slide|p2a: Pyroar|[spread] 
+|-activate|p2b: Armarouge|move: Protect
+|-miss|p1a: Tyranitar|p2a: Pyroar
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pyroar|152/162|[from] Sandstorm
+|-damage|p2a: Pyroar|152/162|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|8/160|[from] Sandstorm
+|-damage|p2b: Armarouge|8/160|[from] Sandstorm
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2a: Pyroar|162/162|[from] Grassy Terrain
+|-heal|p2a: Pyroar|162/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|18/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|18/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Tyranitar|82/193|[from] Grassy Terrain
+|-heal|p1a: Tyranitar|82/193|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353235
+|split|p2
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|switch|p2a: Dragonite|Dragonite, L50, M|167/167
+|move|p1b: Sneasler|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Sneasler
+|move|p2b: Armarouge|Armor Cannon|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2b: Armarouge|2/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|2/160|[from] item: Life Orb
+|move|p1a: Tyranitar|Rock Slide|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Dragonite
+|debug|Multiscale weaken
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Dragonite|107/167
+|-damage|p2a: Dragonite|107/167
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Armarouge
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2a: Dragonite|97/167|[from] Sandstorm
+|-damage|p2a: Dragonite|97/167|[from] Sandstorm
+|split|p1
+|-heal|p1a: Tyranitar|94/193|[from] Grassy Terrain
+|-heal|p1a: Tyranitar|94/193|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353235
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353236
+|detailschange|p2a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Dragonite|Protect|p2a: Dragonite
+|-singleturn|p2a: Dragonite|Protect
+|move|p2b: Pyroar|Fire Blast|p1a: Tyranitar
+|-resisted|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|67/193
+|-damage|p1a: Tyranitar|67/193
+|-status|p1a: Tyranitar|brn
+|move|p1a: Tyranitar|Rock Slide|p2a: Dragonite|[spread] p2b
+|-activate|p2a: Dragonite|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|93/162
+|-damage|p2b: Pyroar|93/162
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Pyroar|83/162|[from] Sandstorm
+|-damage|p2b: Pyroar|83/162|[from] Sandstorm
+|split|p2
+|-damage|p2a: Dragonite|87/167|[from] Sandstorm
+|-damage|p2a: Dragonite|87/167|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Tyranitar|55/193 brn|[from] brn
+|-damage|p1a: Tyranitar|55/193 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353237
+|move|p2b: Pyroar|Fire Blast|p1a: Tyranitar
+|-resisted|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|29/193 brn
+|-damage|p1a: Tyranitar|29/193 brn
+|move|p2a: Dragonite|Dragon Pulse|p1a: Tyranitar
+|split|p1
+|-damage|p1a: Tyranitar|0 fnt
+|-damage|p1a: Tyranitar|0 fnt
+|faint|p1a: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, M|[silent]
+|
+|win|p2

@@ -1,0 +1,221 @@
+|t:|1798275248
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Glalie, L50, F|
+|teampreview|4
+|
+|t:|1798275248
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275249
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|move|p1b: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|130/160
+|-damage|p2b: Armarouge|130/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p1a: Rillaboom|Grassy Glide|p2a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/150
+|-damage|p2a: Lycanroc|1/150
+|cant|p2b: Armarouge|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|140/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|140/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275250
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|move|p1a: Rillaboom|Grassy Glide|p2a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Armarouge|150/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|150/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275250
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|turn|3
+|
+|t:|1798275251
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|10/150
+|-damage|p1b: Houndoom|10/150
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Houndoom|Dark Pulse|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Houndoom|19/150|[from] Grassy Terrain
+|-heal|p1b: Houndoom|19/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Basculegion|189/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|189/196|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798275252
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|detailschange|p1: Houndoom|Houndoom, L50, M|[silent]
+|split|p2
+|-damage|p2a: Basculegion|170/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|170/196|[from] item: Life Orb
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2a: Basculegion|182/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|182/196|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275252
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|5
+|
+|t:|1798275254
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p2a: Basculegion|Last Respects|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|56/157
+|-damage|p1b: Toxapex|56/157
+|split|p2
+|-damage|p2a: Basculegion|163/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|163/196|[from] item: Life Orb
+|move|p1b: Toxapex|Toxic|p2b: Armarouge
+|-status|p2b: Armarouge|tox
+|
+|split|p2
+|-heal|p2a: Basculegion|175/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|175/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|65/157|[from] Grassy Terrain
+|-heal|p1b: Toxapex|65/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Toxapex|74/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|74/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Armarouge|150/160 tox|[from] psn
+|-damage|p2b: Armarouge|150/160 tox|[from] psn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275254
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p2b: Armarouge|Psychic|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|win|p2

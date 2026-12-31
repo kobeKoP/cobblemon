@@ -1,0 +1,260 @@
+|t:|1798353351
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, F|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Hippowdon, L50, M|
+|poke|p1|Manectric, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798353351
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|split|p1
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Hippowdon
+|turn|1
+|
+|t:|1798353353
+|move|p1a: Sylveon|Detect|p1a: Sylveon
+|-singleturn|p1a: Sylveon|Protect
+|move|p2a: Rillaboom|Fake Out|p1b: Hippowdon
+|-crit|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|184/215
+|-damage|p1b: Hippowdon|184/215
+|move|p2b: Sneasler|Dire Claw|p1a: Sylveon
+|-activate|p1a: Sylveon|move: Protect
+|cant|p1b: Hippowdon|flinch
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|split|p1
+|-damage|p1a: Sylveon|178/189|[from] Sandstorm
+|-damage|p1a: Sylveon|178/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Sylveon|189/189|[from] Grassy Terrain
+|-heal|p1a: Sylveon|189/189|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Hippowdon|197/215|[from] Grassy Terrain
+|-heal|p1b: Hippowdon|197/215|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Hippowdon|210/215|[from] item: Leftovers
+|-heal|p1b: Hippowdon|210/215|[from] item: Leftovers
+|upkeep
+|turn|2
+|
+|t:|1798353354
+|move|p1b: Hippowdon|Protect|p1b: Hippowdon
+|-singleturn|p1b: Hippowdon|Protect
+|move|p2b: Sneasler|Dire Claw|p1a: Sylveon
+|-supereffective|p1a: Sylveon
+|-crit|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|move|p2a: Rillaboom|Wood Hammer|p1b: Hippowdon
+|-activate|p1b: Hippowdon|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|187/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Hippowdon|215/215|[from] Grassy Terrain
+|-heal|p1b: Hippowdon|215/215|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353354
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|switch|p1a: Charizard|Charizard, L50, F|185/185
+|turn|3
+|
+|t:|1798353356
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|detailschange|p1a: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p1a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1a: Charizard
+|move|p2a: Rillaboom|Grassy Glide|p1b: Houndoom
+|debug|grassy terrain boost
+|-resisted|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|79/151
+|-damage|p1b: Houndoom|79/151
+|move|p2b: Sneasler|Dire Claw|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|77/185
+|-damage|p1a: Charizard|77/185
+|-status|p1a: Charizard|slp
+|cant|p1a: Charizard|slp
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Houndoom|88/151|[from] Grassy Terrain
+|-heal|p1b: Houndoom|88/151|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|4
+|
+|t:|1798353358
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p2b: Lycanroc|Lycanroc, L50, F|150/150
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|-singleturn|p1b: Houndoom|Protect
+|cant|p1a: Charizard|slp
+|move|p2a: Rillaboom|Wood Hammer|p1b: Houndoom
+|-activate|p1b: Houndoom|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Houndoom|97/151|[from] Grassy Terrain
+|-heal|p1b: Houndoom|97/151|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|5
+|
+|t:|1798353359
+|-curestatus|p1a: Charizard|slp|[msg]
+|move|p1a: Charizard|Protect|p1a: Charizard
+|-singleturn|p1a: Charizard|Protect
+|move|p2b: Lycanroc|Rock Slide|p1b: Houndoom|[spread] p1b
+|-activate|p1a: Charizard|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|move|p2a: Rillaboom|High Horsepower|p1a: Charizard
+|-activate|p1a: Charizard|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353359
+|split|p1
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p1b: Hippowdon|Hippowdon, L50, M|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Hippowdon
+|turn|6
+|
+|t:|1798353360
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|move|p1a: Charizard|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Charizard
+|move|p2a: Rillaboom|Wood Hammer|p1b: Hippowdon
+|-supereffective|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|0 fnt
+|-damage|p1b: Hippowdon|0 fnt
+|faint|p1b: Hippowdon
+|split|p2
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|-damage|p2a: Rillaboom|128/199|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|-damage|p2b: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Charizard|66/185|[from] Sandstorm
+|-damage|p1a: Charizard|66/185|[from] Sandstorm
+|split|p2
+|-damage|p2a: Rillaboom|116/199|[from] Sandstorm
+|-damage|p2a: Rillaboom|116/199|[from] Sandstorm
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353361
+|move|p2b: Sneasler|Fake Out|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|33/185
+|-damage|p1a: Charizard|33/185
+|cant|p1a: Charizard|flinch
+|move|p2a: Rillaboom|Wood Hammer|p1a: Charizard
+|-resisted|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|detailschange|p1: Charizard|Charizard, L50, F|[silent]
+|split|p2
+|-damage|p2a: Rillaboom|105/199|[from] Recoil
+|-damage|p2a: Rillaboom|105/199|[from] Recoil
+|
+|win|p2

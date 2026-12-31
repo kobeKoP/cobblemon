@@ -1,0 +1,231 @@
+|t:|1798278427
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798278427
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798278431
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|132/156
+|-damage|p2a: Sneasler|132/156
+|move|p2b: Basculegion|Aqua Jet|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|81/167
+|-damage|p1b: Raichu|81/167
+|split|p2
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|177/196|[from] item: Life Orb
+|cant|p2a: Sneasler|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798278434
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|move|p2b: Basculegion|Aqua Jet|p1b: Basculegion
+|-resisted|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|151/196
+|-damage|p1b: Basculegion|151/196
+|split|p2
+|-damage|p2b: Basculegion|158/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|158/196|[from] item: Life Orb
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2a: Sneasler|Close Combat|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|-enditem|p1a: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p1a: Kingambit|Chople Berry|[weaken]
+|split|p1
+|-damage|p1a: Kingambit|1/207
+|-damage|p1a: Kingambit|1/207
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|upkeep
+|turn|3
+|
+|t:|1798278437
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p1b: Basculegion|Last Respects|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|132/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|132/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798278437
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|turn|4
+|
+|t:|1798278440
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p1b: Basculegion|Aqua Jet|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2a: Sneasler|Close Combat|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Kingambit
+|
+|upkeep
+|
+|t:|1798278441
+|split|p1
+|switch|p1a: Raichu|Raichu-Mega-Y, L50, F|81/167
+|switch|p1a: Raichu|Raichu-Mega-Y, L50, F|81/167
+|turn|5
+|
+|t:|1798278443
+|move|p1b: Basculegion|Aqua Jet|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|113/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|113/196|[from] item: Life Orb
+|move|p1a: Raichu|Zap Cannon|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|24/151
+|-damage|p2b: Houndoom|24/151
+|-status|p2b: Houndoom|par
+|move|p2b: Houndoom|Dark Pulse|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798278443
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|switch|p2a: Lopunny|Lopunny, L50, F|153/153
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|turn|6
+|
+|t:|1798278446
+|move|p2a: Lopunny|Fake Out|p1a: Alcremie
+|split|p1
+|-damage|p1a: Alcremie|154/172
+|-damage|p1a: Alcremie|154/172
+|split|p2
+|-damage|p2a: Lopunny|128/153|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|-damage|p2a: Lopunny|128/153|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|move|p1b: Basculegion|Aqua Jet|p2b: Houndoom
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|split|p1
+|-damage|p1b: Basculegion|94/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|94/196|[from] item: Life Orb
+|cant|p1a: Alcremie|flinch
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278448
+|move|p1a: Alcremie|Helping Hand|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Helping Hand|[of] p1a: Alcremie
+|move|p2a: Lopunny|U-turn|p1b: Basculegion
+|-resisted|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|78/196
+|-damage|p1b: Basculegion|78/196
+|move|p1b: Basculegion|Wave Crash|p2a: Lopunny
+|debug|Boosting from Helping Hand: 1.5
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|split|p1
+|-damage|p1b: Basculegion|36/196|[from] Recoil
+|-damage|p1b: Basculegion|36/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|17/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|17/196|[from] item: Life Orb
+|
+|win|p1

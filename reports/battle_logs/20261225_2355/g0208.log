@@ -1,0 +1,272 @@
+|t:|1798239637
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Charizard, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798239637
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239638
+|move|p2b: Sylveon|Detect|p2b: Sylveon
+|-singleturn|p2b: Sylveon|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|36/171
+|-damage|p1b: Skarmory|36/171
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|split|p2
+|-damage|p2a: Basculegion|119/196|[from] Recoil
+|-damage|p2a: Basculegion|119/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|100/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|100/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2b: Sylveon
+|-activate|p2b: Sylveon|move: Protect
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|112/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|112/196|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239639
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1b: Skarmory|Roost|p1b: Skarmory
+|split|p1
+|-heal|p1b: Skarmory|122/171
+|-heal|p1b: Skarmory|122/171
+|-singleturn|p1b: Skarmory|move: Roost
+|move|p2b: Sylveon|Hyper Beam|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-mustrecharge|p2b: Sylveon
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Skarmory|132/171|[from] Grassy Terrain
+|-heal|p1b: Skarmory|132/171|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239639
+|split|p2
+|switch|p2a: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p2a: Hippowdon|Hippowdon, L50, M|215/215
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2a: Hippowdon
+|turn|3
+|
+|t:|1798239640
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, F|185/185
+|switch|p2a: Charizard|Charizard, L50, F|185/185
+|move|p1b: Skarmory|Brave Bird|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|107/189
+|-damage|p2b: Sylveon|107/189
+|split|p1
+|-damage|p1b: Skarmory|105/171|[from] Recoil
+|-damage|p1b: Skarmory|105/171|[from] Recoil
+|move|p1a: Ampharos|Cotton Guard|p1a: Ampharos
+|-boost|p1a: Ampharos|def|3
+|cant|p2b: Sylveon|recharge
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Ampharos|185/197|[from] Sandstorm
+|-damage|p1a: Ampharos|185/197|[from] Sandstorm
+|split|p2
+|-damage|p2a: Charizard|174/185|[from] Sandstorm
+|-damage|p2a: Charizard|174/185|[from] Sandstorm
+|split|p2
+|-damage|p2b: Sylveon|96/189|[from] Sandstorm
+|-damage|p2b: Sylveon|96/189|[from] Sandstorm
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Ampharos|197/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|197/197|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Sylveon|107/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|107/189|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239641
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|move|p2a: Charizard|Protect|p2a: Charizard
+|-singleturn|p2a: Charizard|Protect
+|move|p1b: Skarmory|Roost|p1b: Skarmory
+|split|p1
+|-heal|p1b: Skarmory|171/171
+|-heal|p1b: Skarmory|171/171
+|-singleturn|p1b: Skarmory|move: Roost
+|move|p1a: Ampharos|Thunderbolt|p2a: Charizard
+|-activate|p2a: Charizard|move: Protect
+|move|p2b: Sylveon|Hyper Beam|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|-mustrecharge|p2b: Sylveon
+|faint|p1a: Ampharos
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Sylveon|118/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|118/189|[from] Grassy Terrain
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798239641
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239642
+|move|p1a: Pyroar|Fire Blast|p2b: Sylveon
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2b: Sylveon|12/189
+|-damage|p2b: Sylveon|12/189
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1b: Skarmory
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Skarmory
+|-crit|p1b: Skarmory
+|-ability|p1b: Skarmory|Sturdy
+|split|p1
+|-damage|p1b: Skarmory|1/171
+|-damage|p1b: Skarmory|1/171
+|cant|p2b: Sylveon|recharge
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Sylveon|23/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|23/189|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798239643
+|split|p2
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Hippowdon
+|move|p1a: Pyroar|Fire Blast|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|133/215
+|-damage|p2b: Hippowdon|133/215
+|move|p1b: Skarmory|Brave Bird|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|84/215
+|-damage|p2b: Hippowdon|84/215
+|split|p1
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|-damage|p1b: Skarmory|0 fnt|[from] Recoil
+|faint|p1b: Skarmory
+|move|p2a: Charizard|Heat Wave|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|82/162
+|-damage|p1a: Pyroar|82/162
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1a: Pyroar|72/162|[from] Sandstorm
+|-damage|p1a: Pyroar|72/162|[from] Sandstorm
+|split|p2
+|-damage|p2a: Charizard|163/185|[from] Sandstorm
+|-damage|p2a: Charizard|163/185|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-heal|p2b: Hippowdon|97/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|97/215|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239643
+|move|p1a: Pyroar|Fire Blast|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|13/215
+|-damage|p2b: Hippowdon|13/215
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

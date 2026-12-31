@@ -1,0 +1,401 @@
+|t:|1798279344
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798279344
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Armarouge|atk|1
+|turn|1
+|
+|t:|1798279346
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Sneasler|Fake Out|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|126/196|[from] item: Life Orb
+|move|p1b: Luxray|Supercell Slam|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|split|p1
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|-damage|p1b: Luxray|94/187|[from] supercellslam
+|
+|upkeep
+|
+|t:|1798279346
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798279350
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|move|p1a: Pyroar|Hyper Voice|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|114/175
+|-damage|p2a: Ampharos|114/175
+|split|p2
+|-damage|p2b: Armarouge|90/160
+|-damage|p2b: Armarouge|90/160
+|move|p2b: Armarouge|Psychic|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|
+|upkeep
+|
+|t:|1798279350
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|turn|3
+|
+|t:|1798279352
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p1a: Pyroar|Hyper Voice|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|59/175
+|-damage|p2a: Ampharos|59/175
+|split|p2
+|-damage|p2b: Armarouge|17/160
+|-damage|p2b: Armarouge|17/160
+|move|p2b: Armarouge|Armor Cannon|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p2a: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|12/162
+|-damage|p1a: Pyroar|12/162
+|
+|upkeep
+|turn|4
+|
+|t:|1798279354
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Pyroar|Hyper Voice|p2a: Ampharos|[spread] p2b
+|-activate|p2a: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|upkeep
+|
+|t:|1798279355
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|turn|5
+|
+|t:|1798279357
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Pyroar|Hyper Voice|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|10/175
+|-damage|p2a: Ampharos|10/175
+|split|p2
+|-damage|p2b: Furfrou|121/182
+|-damage|p2b: Furfrou|121/182
+|move|p2b: Furfrou|Snarl|p1b: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Kingambit|201/207
+|-damage|p1b: Kingambit|201/207
+|-unboost|p1b: Kingambit|spa|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|faint|p1a: Pyroar
+|move|p2a: Ampharos|Agility|p2a: Ampharos
+|-boost|p2a: Ampharos|spe|2
+|
+|split|p2
+|-heal|p2b: Furfrou|132/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|132/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798279359
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|
+|split|p2
+|-heal|p2b: Furfrou|143/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|143/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279360
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Ampharos|Agility|p2a: Ampharos
+|-boost|p2a: Ampharos|spe|2
+|move|p2b: Furfrou|Thunder Wave|p1b: Kingambit
+|-status|p1b: Kingambit|par
+|
+|split|p2
+|-heal|p2b: Furfrou|154/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|154/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279362
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p2b: Furfrou|Snarl|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|165/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|165/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279364
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|
+|split|p2
+|-heal|p2b: Furfrou|176/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|176/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798279364
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|126/196
+|switch|p2a: Basculegion|Basculegion, L50, M|126/196
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279387
+|move|p2b: Furfrou|Charm|p1b: Kingambit
+|-unboost|p1b: Kingambit|atk|2
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|move|p2a: Basculegion|Wave Crash|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|35/207 par
+|-damage|p1b: Kingambit|35/207 par
+|split|p2
+|-damage|p2a: Basculegion|71/196|[from] Recoil
+|-damage|p2a: Basculegion|71/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|52/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|52/196|[from] item: Life Orb
+|move|p1b: Kingambit|Iron Head|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|
+|split|p2
+|-heal|p2b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798279393
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798279400
+|move|p2b: Furfrou|Snarl|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|26/207 par
+|-damage|p1b: Kingambit|26/207 par
+|-unboost|p1b: Kingambit|spa|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|4/182
+|-damage|p2b: Furfrou|4/182
+|
+|split|p2
+|-heal|p2b: Furfrou|15/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|15/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798279405
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|
+|split|p2
+|-heal|p2b: Furfrou|26/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|26/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798279410
+|cant|p1b: Kingambit|par
+|move|p2b: Furfrou|Snarl|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|18/207 par
+|-damage|p1b: Kingambit|18/207 par
+|-unboost|p1b: Kingambit|spa|1
+|-ability|p1b: Kingambit|Defiant|boost
+|-boost|p1b: Kingambit|atk|2
+|
+|split|p2
+|-heal|p2b: Furfrou|37/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|37/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798279414
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2b: Furfrou|48/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|48/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798279418
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|debug|Success chance: 33%
+|-singleturn|p2b: Furfrou|Protect
+|cant|p1b: Kingambit|par
+|
+|split|p2
+|-heal|p2b: Furfrou|59/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|59/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798279423
+|move|p2b: Furfrou|Snarl|p1b: Kingambit
+|-resisted|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|10/207 par
+|-damage|p1b: Kingambit|10/207 par
+|-unboost|p1b: Kingambit|spa|1
+|-boost|p1b: Kingambit|atk|0
+|move|p1b: Kingambit|Iron Head|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|
+|win|p1

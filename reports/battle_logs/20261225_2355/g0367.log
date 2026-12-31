@@ -1,0 +1,221 @@
+|t:|1798239963
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Dragonite, L50, F|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798239963
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|switch|p2b: Rampardos|Rampardos, L50, F|204/204
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Sneasler|atk|1
+|-unboost|p2b: Rampardos|atk|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798239964
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Sneasler|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|147/171
+|-damage|p1a: Salamence|147/171
+|move|p1b: Basculegion|Aqua Jet|p2b: Dragonite
+|-resisted|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|149/167
+|-damage|p2b: Dragonite|149/167
+|split|p1
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|177/196|[from] item: Life Orb
+|cant|p1a: Salamence|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239965
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2a: Sneasler|Dire Claw|p1b: Basculegion
+|-resisted|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|117/196
+|-damage|p1b: Basculegion|117/196
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-activate|p1a: Salamence|move: Protect
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|66/196|[from] Recoil
+|-damage|p1b: Basculegion|66/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|47/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|47/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239966
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|switch|p2a: Rampardos|Rampardos, L50, F|204/204
+|turn|3
+|
+|t:|1798239966
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p1a: Salamence|Draco Meteor|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p1b: Basculegion|Wave Crash|p2a: Rampardos
+|-activate|p2a: Rampardos|move: Protect
+|
+|upkeep
+|
+|t:|1798239966
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|4
+|
+|t:|1798239967
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Basculegion|Wave Crash|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|3/177
+|-damage|p2b: Indeedee|3/177
+|split|p1
+|-damage|p1b: Basculegion|15/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Basculegion|15/196|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|split|p1
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|-damage|p1b: Basculegion|0 fnt|[from] Recoil
+|faint|p1b: Basculegion
+|move|p2b: Indeedee|Psychic|p1a: Salamence
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Salamence|66/171
+|-damage|p1a: Salamence|66/171
+|move|p2a: Rampardos|Rock Slide|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239967
+|split|p1
+|switch|p1a: Camerupt|Camerupt, L50, F|177/177
+|switch|p1a: Camerupt|Camerupt, L50, F|177/177
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|5
+|
+|t:|1798239968
+|move|p2a: Rampardos|Protect|p2a: Rampardos
+|-singleturn|p2a: Rampardos|Protect
+|move|p1a: Camerupt|Earthquake|p2a: Rampardos|[spread] p1b,p2b
+|-activate|p2a: Rampardos|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Avalugg
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Avalugg|142/202
+|-damage|p1b: Avalugg|142/202
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|faint|p2b: Indeedee
+|move|p1b: Avalugg|Rock Slide|p2a: Rampardos
+|-activate|p2a: Rampardos|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239970
+|move|p1a: Camerupt|Earthquake|p2a: Rampardos|[spread] p1b,p2a
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Avalugg
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rampardos
+|split|p1
+|-damage|p1b: Avalugg|92/202
+|-damage|p1b: Avalugg|92/202
+|split|p2
+|-damage|p2a: Rampardos|66/204
+|-damage|p2a: Rampardos|66/204
+|move|p1b: Avalugg|Mountain Gale|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Rampardos
+|
+|win|p1

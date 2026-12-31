@@ -1,0 +1,242 @@
+|t:|1798278004
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Camerupt, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798278004
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-unboost|p2b: Sneasler|atk|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798278009
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2b: Sneasler|Fake Out|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|111/156
+|-damage|p1b: Sneasler|111/156
+|cant|p1b: Sneasler|flinch
+|move|p2a: Salamence|Hyper Voice|p1a: Salamence|[spread] p1b
+|-activate|p1a: Salamence|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|upkeep
+|
+|t:|1798278009
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|2
+|
+|t:|1798278012
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p1b: Rillaboom|Fake Out|p2a: Salamence
+|-crit|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|137/171
+|-damage|p2a: Salamence|137/171
+|cant|p2a: Salamence|flinch
+|move|p1a: Salamence|Hyper Voice|p2a: Salamence|[spread] p2a
+|-activate|p2b: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Salamence|44/171
+|-damage|p2a: Salamence|44/171
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|3
+|
+|t:|1798278014
+|move|p2b: Sneasler|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Sneasler
+|move|p1b: Rillaboom|Grassy Glide|p2a: Salamence
+|debug|grassy terrain boost
+|-resisted|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|28/171
+|-damage|p2a: Salamence|28/171
+|move|p1a: Salamence|Hyper Voice|p2b: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|faint|p2b: Sneasler
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278015
+|split|p2
+|switch|p2b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p2b: Stunfisk|Stunfisk, L50, F|216/216
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798278018
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|move|p2a: Pyroar|Heat Wave|p1a: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Salamence
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1a: Salamence|139/171
+|-damage|p1a: Salamence|139/171
+|split|p1
+|-damage|p1b: Armarouge|125/160
+|-damage|p1b: Armarouge|125/160
+|move|p1a: Salamence|Draco Meteor|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2a: Pyroar
+|move|p2b: Stunfisk|Yawn|p1a: Salamence
+|-start|p1a: Salamence|move: Yawn|[of] p2b: Stunfisk
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Armarouge|135/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|135/160|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798278020
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Stunfisk|Earth Power|p1b: Rillaboom
+|-resisted|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|157/199
+|-damage|p1b: Rillaboom|157/199
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|169/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|169/199|[from] Grassy Terrain
+|-end|p1a: Salamence|move: Yawn|[silent]
+|-status|p1a: Salamence|slp
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278021
+|move|p1b: Rillaboom|Fake Out|p2b: Stunfisk
+|split|p2
+|-damage|p2b: Stunfisk|185/216
+|-damage|p2b: Stunfisk|185/216
+|cant|p1a: Salamence|slp
+|cant|p2b: Stunfisk|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|181/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Stunfisk|198/216|[from] Grassy Terrain
+|-heal|p2b: Stunfisk|198/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278021
+|cant|p1a: Salamence|slp
+|move|p1b: Rillaboom|Wood Hammer|p2b: Stunfisk
+|-supereffective|p2b: Stunfisk
+|split|p2
+|-damage|p2b: Stunfisk|0 fnt
+|-damage|p2b: Stunfisk|0 fnt
+|faint|p2b: Stunfisk
+|split|p1
+|-damage|p1b: Rillaboom|116/199|[from] Recoil
+|-damage|p1b: Rillaboom|116/199|[from] Recoil
+|
+|win|p1

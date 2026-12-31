@@ -1,0 +1,4 @@
+   0.1m pro vs oracle {'name': 'search', 'k': 10, 'kOpp': 8, 'tactical': True, 
+'maxExtra': 10, 'maxExtraOpp': 6, 'samples': 4, 'depth': 2, 'endgame': True}: 8
+pairings x 2 sides x 10 games
+   0.1m   0/16 jobs

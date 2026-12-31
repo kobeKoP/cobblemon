@@ -1,0 +1,267 @@
+|t:|1798238975
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798238975
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Sylveon|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Sylveon|atk|1
+|turn|1
+|
+|t:|1798238977
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Rillaboom|Fake Out|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|188/202
+|-damage|p1b: Incineroar|188/202
+|cant|p1b: Incineroar|flinch
+|move|p1a: Salamence|Hyper Voice|p2b: Sylveon|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Sylveon|123/189
+|-damage|p2b: Sylveon|123/189
+|faint|p2a: Rillaboom
+|move|p2b: Sylveon|Hyper Voice|p1a: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|split|p1
+|-damage|p1b: Incineroar|103/202
+|-damage|p1b: Incineroar|103/202
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|
+|split|p1
+|-heal|p1b: Incineroar|115/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|115/202|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Sylveon|134/189|[from] Grassy Terrain
+|-heal|p2b: Sylveon|134/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238977
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|2
+|
+|t:|1798238978
+|move|p1a: Basculegion|Aqua Jet|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|48/189
+|-damage|p2b: Sylveon|48/189
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2a: Houndoom|Dark Pulse|p1b: Incineroar
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|83/202
+|-damage|p1b: Incineroar|83/202
+|-enditem|p1b: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Incineroar|133/202|[from] item: Sitrus Berry
+|-heal|p1b: Incineroar|133/202|[from] item: Sitrus Berry
+|move|p1b: Incineroar|Flare Blitz|p2b: Sylveon
+|split|p2
+|-damage|p2b: Sylveon|0 fnt
+|-damage|p2b: Sylveon|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Sylveon
+|split|p1
+|-damage|p1b: Incineroar|117/202|[from] Recoil
+|-damage|p1b: Incineroar|117/202|[from] Recoil
+|
+|split|p1
+|-heal|p1a: Basculegion|189/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|189/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Incineroar|129/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|129/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238978
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798238979
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2b: Charizard|Protect|p2b: Charizard
+|-singleturn|p2b: Charizard|Protect
+|move|p2a: Houndoom|Dark Pulse|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|31/196
+|-damage|p1a: Basculegion|31/196
+|cant|p1a: Basculegion|flinch
+|move|p1b: Incineroar|Throat Chop|p2b: Charizard
+|-activate|p2b: Charizard|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Basculegion|43/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|43/196|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Incineroar|141/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|141/202|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798238980
+|move|p2a: Houndoom|Heat Wave|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Basculegion
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|split|p1
+|-damage|p1b: Incineroar|96/202
+|-damage|p1b: Incineroar|96/202
+|faint|p1a: Basculegion
+|debug|BP: 100
+|move|p2b: Charizard|Weather Ball|p1b: Incineroar
+|debug|Sunny Day fire boost
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|9/202
+|-damage|p1b: Incineroar|9/202
+|move|p1b: Incineroar|Throat Chop|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|121/185
+|-damage|p2b: Charizard|121/185
+|-start|p2b: Charizard|Throat Chop|[silent]
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Incineroar|21/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|21/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798238980
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|5
+|
+|t:|1798238981
+|move|p1b: Incineroar|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p1b: Incineroar
+|move|p2a: Houndoom|Heat Wave|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1a: Armarouge|111/160
+|-damage|p1a: Armarouge|111/160
+|split|p1
+|-damage|p1b: Incineroar|0 fnt
+|-damage|p1b: Incineroar|0 fnt
+|faint|p1b: Incineroar
+|move|p1a: Armarouge|Armor Cannon|p2b: Charizard
+|debug|Sunny Day fire boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|40/185
+|-damage|p2b: Charizard|40/185
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2b: Charizard|Heat Wave|p1a: Armarouge|[miss]
+|-miss|p2b: Charizard|p1a: Armarouge
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Armarouge|121/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|121/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-end|p2b: Charizard|Throat Chop|[silent]
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798238981
+|move|p2a: Houndoom|Dark Pulse|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|win|p2

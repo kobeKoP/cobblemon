@@ -1,0 +1,318 @@
+|t:|1798275678
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Glalie, L50, F|
+|teampreview|4
+|
+|t:|1798275678
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Raichu|atk|1
+|-unboost|p2b: Rillaboom|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798275682
+|split|p2
+|switch|p2b: Glalie|Glalie, L50, F|187/187
+|switch|p2b: Glalie|Glalie, L50, F|187/187
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Rampardos|Protect|p1b: Rampardos
+|-singleturn|p1b: Rampardos|Protect
+|move|p2a: Raichu|Fake Out|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|162/171
+|-damage|p1a: Salamence|162/171
+|cant|p1a: Salamence|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spd|2
+|-unboost|p2b: Glalie|def|1
+|upkeep
+|turn|2
+|
+|t:|1798275685
+|move|p2b: Glalie|Frost Breath|p1a: Salamence|[miss]
+|-miss|p2b: Glalie|p1a: Salamence
+|move|p2a: Raichu|Focus Blast|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|move|p1a: Salamence|Draco Meteor|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|8/167
+|-damage|p2a: Raichu|8/167
+|-unboost|p1a: Salamence|spa|2
+|
+|split|p2
+|-heal|p2a: Raichu|18/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|18/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spe|2
+|-unboost|p2b: Glalie|atk|1
+|upkeep
+|
+|t:|1798275685
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|turn|3
+|
+|t:|1798275688
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1b: Lopunny|Fake Out|p2b: Glalie
+|split|p2
+|-damage|p2b: Glalie|147/187
+|-damage|p2b: Glalie|147/187
+|cant|p2b: Glalie|flinch
+|move|p1a: Salamence|Hyper Voice|p2a: Raichu|[spread] p2b
+|-activate|p2a: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Glalie|123/187
+|-damage|p2b: Glalie|123/187
+|
+|split|p2
+|-heal|p2b: Glalie|134/187|[from] Grassy Terrain
+|-heal|p2b: Glalie|134/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Raichu|28/167|[from] Grassy Terrain
+|-heal|p2a: Raichu|28/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|atk|2
+|-unboost|p2b: Glalie|spa|1
+|upkeep
+|turn|4
+|
+|t:|1798275691
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|move|p2b: Glalie|Frost Breath|p1a: Armarouge
+|debug|Negating (sp)atk boost/penalty.
+|-resisted|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|130/160
+|-damage|p1a: Armarouge|130/160
+|move|p2a: Raichu|Focus Blast|p1b: Lopunny
+|-supereffective|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|5/153
+|-damage|p1b: Lopunny|5/153
+|move|p1b: Lopunny|U-turn|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|t:|1798275691
+|split|p1
+|switch|p1b: Salamence|Salamence-Mega, L50, F|162/171|[from] U-turn
+|switch|p1b: Salamence|Salamence-Mega, L50, F|162/171|[from] U-turn
+|
+|split|p2
+|-heal|p2b: Glalie|145/187|[from] Grassy Terrain
+|-heal|p2b: Glalie|145/187|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Armarouge|140/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|140/160|[from] Grassy Terrain
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spa|2
+|-unboost|p2b: Glalie|spd|1
+|upkeep
+|
+|t:|1798275691
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|5
+|
+|t:|1798275694
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|move|p2b: Glalie|Frost Breath|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|move|p1a: Armarouge|Armor Cannon|p2a: Armarouge
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|95/160
+|-damage|p2a: Armarouge|95/160
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|
+|split|p2
+|-heal|p2b: Glalie|156/187|[from] Grassy Terrain
+|-heal|p2b: Glalie|156/187|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Armarouge|105/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|105/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Armarouge|150/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|150/160|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spd|2
+|-unboost|p2b: Glalie|spa|1
+|upkeep
+|turn|6
+|
+|t:|1798275696
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|5/153
+|switch|p1b: Lopunny|Lopunny, L50, F|5/153
+|move|p2b: Glalie|Frost Breath|p1b: Lopunny
+|-crit|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|0 fnt
+|-damage|p1b: Lopunny|0 fnt
+|faint|p1b: Lopunny
+|move|p1a: Armarouge|Armor Cannon|p2b: Glalie
+|-supereffective|p2b: Glalie
+|split|p2
+|-damage|p2b: Glalie|36/187
+|-damage|p2b: Glalie|36/187
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|move|p2a: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|12/160
+|-damage|p1a: Armarouge|12/160
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|
+|-ability|p2b: Glalie|Moody|boost
+|-boost|p2b: Glalie|spa|2
+|-unboost|p2b: Glalie|atk|1
+|upkeep
+|
+|t:|1798275696
+|split|p1
+|switch|p1b: Salamence|Salamence-Mega, L50, F|162/171
+|switch|p1b: Salamence|Salamence-Mega, L50, F|162/171
+|turn|7
+|
+|t:|1798275698
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|move|p2b: Glalie|Frost Breath|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Glalie
+|split|p2
+|-damage|p2b: Glalie|0 fnt
+|-damage|p2b: Glalie|0 fnt
+|faint|p2b: Glalie
+|move|p2a: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Armarouge
+|
+|upkeep
+|
+|t:|1798275698
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275709
+|move|p1b: Salamence|Protect|p1b: Salamence
+|debug|Success chance: 33%
+|-singleturn|p1b: Salamence|Protect
+|move|p2a: Armarouge|Psychic|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|move|p2b: Rillaboom|Wood Hammer|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Armarouge|115/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|115/160|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798275718
+|move|p1b: Salamence|Hyper Voice|p2a: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2a: Armarouge
+|faint|p2b: Rillaboom
+|
+|win|p1

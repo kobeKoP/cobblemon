@@ -1,0 +1,216 @@
+|t:|1798239487
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798239487
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|turn|1
+|
+|t:|1798239488
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2b: Kingambit
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|201/207
+|-damage|p2b: Kingambit|201/207
+|move|p2a: Sneasler|Close Combat|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|5/167
+|-damage|p1a: Raichu|5/167
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Basculegion|Wave Crash|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|split|p1
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|-damage|p1b: Basculegion|145/196|[from] Recoil
+|cant|p2b: Kingambit|flinch
+|
+|upkeep
+|
+|t:|1798239488
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|turn|2
+|
+|t:|1798239489
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2b: Kingambit|Sucker Punch|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p2a: Ampharos|Agility|p2a: Ampharos
+|-boost|p2a: Ampharos|spe|2
+|
+|upkeep
+|
+|t:|1798239489
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239491
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|switch|p1b: Luxray|Luxray, L50, M|187/187
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Ampharos|atk|1
+|-unboost|p2b: Kingambit|atk|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Pyroar|Fire Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Luxray
+|-resisted|p1b: Luxray
+|split|p1
+|-damage|p1b: Luxray|121/187
+|-damage|p1b: Luxray|121/187
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|
+|upkeep
+|turn|4
+|
+|t:|1798239492
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|145/196
+|switch|p1b: Basculegion|Basculegion, L50, M|145/196
+|move|p1a: Pyroar|Fire Blast|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|9/207
+|-damage|p2b: Kingambit|9/207
+|move|p2a: Ampharos|Dragon Pulse|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|13/196
+|-damage|p1b: Basculegion|13/196
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|upkeep
+|
+|t:|1798239492
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, M|121/187
+|switch|p1a: Luxray|Luxray, L50, M|121/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Ampharos|atk|1
+|-unboost|p2b: Kingambit|atk|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|turn|5
+|
+|t:|1798239493
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p2a: Ampharos|Dragon Pulse|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|move|p1a: Luxray|Volt Switch|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|upkeep
+|turn|6
+|
+|t:|1798239494
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|move|p1b: Basculegion|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Basculegion
+|move|p2a: Ampharos|Dragon Pulse|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p1a: Luxray|Volt Switch|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|124/182
+|-damage|p2b: Furfrou|124/182
+|split|p1
+|-damage|p1a: Luxray|103/187|[from] item: Life Orb
+|-damage|p1a: Luxray|103/187|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2b: Furfrou|135/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|135/182|[from] item: Leftovers
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798239494
+|move|p2a: Ampharos|Dragon Pulse|p1a: Luxray
+|-crit|p1a: Luxray
+|split|p1
+|-damage|p1a: Luxray|0 fnt
+|-damage|p1a: Luxray|0 fnt
+|faint|p1a: Luxray
+|
+|win|p2

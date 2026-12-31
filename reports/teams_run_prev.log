@@ -1,0 +1,132 @@
+     0s 1. one optimised roster per archetype
+   544s   trickroom: Indeedee-Female, Hatterene, Sneasler, Kingambit, 
+Rillaboom, Lycanroc-Midnight, Houndoom, Avalugg-Hisui, Pyroar, Castform
+   969s   tailwind: Mega Salamence, Gliscor, Sneasler, Kingambit, Rillaboom, 
+Mega Houndoom, Toxapex, Stunfisk, Meganium, Lycanroc-Midnight
+  1416s   rain: Pelipper, Sneasler, Rillaboom, Mega Floette, Armarouge, 
+Alcremie, Garbodor, Lopunny, Emolga, Castform
+  1846s   sun: Mega Charizard Y, Basculegion-Male, Sylveon, Sneasler, Rotom, 
+Houndoom, Hippowdon, Lopunny, Manectric, Stunfisk
+  2366s   sand: Mega Tyranitar, Sneasler, Rillaboom, Kingambit, Armarouge, Mega
+Ampharos, Lycanroc-Midday, Glalie, Furfrou, Forretress
+  2858s   snow: Mega Froslass, Sneasler, Kingambit, Rillaboom, Armarouge, 
+Garbodor, Pinsir, Avalugg-Hisui, Castform, Alcremie
+  3055s   fakeout_pressure: Incineroar, Sneasler, Kingambit, Mega Salamence, 
+Armarouge, Rampardos, Pinsir, Avalugg-Hisui, Lopunny, Pidgeot
+  3269s   redirection: Indeedee-Female, Sneasler, Mega Dragonite, Armarouge, 
+Rampardos, Glalie, Stunfisk, Mega Malamar, Ampharos, Mega Alakazam
+  3295s   psyterrain: Indeedee-Female, Sneasler, Mega Dragonite, Armarouge, 
+Rampardos, Glalie, Stunfisk, Mega Malamar, Ampharos, Mega Alakazam
+  3295s 2. draftable variants from seat 3
+  3327s 36 candidate rosters
+  3327s 3. screening round robin (36 rosters, lite_v1 AI, 24 games per pairing)
+  3515s   63/630 pairings done
+  3660s   126/630 pairings done
+  3838s   189/630 pairings done
+  4041s   252/630 pairings done
+  4371s   315/630 pairings done
+  4544s   378/630 pairings done
+  4751s   441/630 pairings done
+  5396s   504/630 pairings done
+  5803s   567/630 pairings done
+  6015s   630/630 pairings done
+  6016s 4. final round robin (top 8, pro AI, 40 games per pairing)
+  6092s   2/28 pairings done
+  6155s   4/28 pairings done
+  6221s   6/28 pairings done
+  6281s   8/28 pairings done
+  6361s   10/28 pairings done
+  6457s   12/28 pairings done
+  6555s   14/28 pairings done
+  6604s   16/28 pairings done
+  6656s   18/28 pairings done
+  6724s   20/28 pairings done
+  6893s   22/28 pairings done
+  6953s   24/28 pairings done
+  7076s   26/28 pairings done
+  7239s   28/28 pairings done
+  7239s 5. field test vs bot-drafted opponents + best cores
+  7534s   16/168 jobs
+  7614s   32/168 jobs
+  7720s   48/168 jobs
+  7774s   64/168 jobs
+  7859s   80/168 jobs
+  7945s   96/168 jobs
+  8006s   112/168 jobs
+  8067s   128/168 jobs
+  8135s   144/168 jobs
+  8328s   160/168 jobs
+  8457s 6. names, plans, draftability
+# 1 Mega Salamence Tailwind Offense            elo   1569 field   59% draft 
+6.6/10  (final)
+# 2 Mega Salamence + Sneasler Tailwind Offense elo   1522 field   68% draft 
+6.4/10  (final)
+# 3 Mega Raichu Y Fake Out Balance             elo   1474 field   52% draft 
+6.1/10  (final)
+# 4 Mega Raichu Y Rain                         elo   1474 field   46% draft 
+7.7/10  (final)
+# 5 Mega Floette Setup Sweep                   elo   1526 field   43% draft 
+6.6/10  (final)
+# 6 Mega Raichu Y Trick Room                   elo   1458 field   43% draft 
+8.1/10  (final)
+# 7 Mega Tyranitar Sand                        elo   1458 field   52% draft 
+6.8/10  (final)
+# 8 Mega Raichu Y Tailwind Offense             elo   1520 field   62% draft 
+7.0/10  (final)
+# 9 Mega Raichu Y + Incineroar Fake Out Balance elo   1549 field    0% draft 
+7.0/10  
+#10 Mega Raichu Y Speed-Control Balance        elo   1548 field    0% draft 
+7.4/10  
+#11 Mega Raichu Y + Basculegion-Male Tailwind Offense elo   1546 field    0% 
+draft 7.3/10  
+#12 Mega Charizard Y Speed-Control Balance     elo   1545 field    0% draft 
+7.8/10  
+#13 Mega Floette + Sneasler Setup Sweep        elo   1542 field    0% draft 
+6.7/10  
+#14 Mega Floette + Sneasler Setup Sweep        elo   1540 field    0% draft 
+6.5/10  
+#15 Mega Dragonite Tailwind Offense            elo   1526 field    0% draft 
+6.7/10  
+#16 Mega Charizard Y Sun                       elo   1513 field    0% draft 
+7.8/10  
+#17 Mega Salamence Trick Room                  elo   1503 field    0% draft 
+6.4/10  
+#18 Mega Dragonite + Sneasler Tailwind Offense elo   1496 field    0% draft 
+6.7/10  
+#19 Mega Raichu Y + Rillaboom Fake Out Balance elo   1494 field    0% draft 
+6.5/10  
+#20 Mega Ampharos Fake Out Balance             elo   1492 field    0% draft 
+6.3/10  
+#21 Mega Salamence + Basculegion-Male Tailwind Offense elo   1481 field    0% 
+draft 7.3/10  
+#22 Mega Raichu Y + Basculegion-Male Speed-Control Balance elo   1481 field    
+0% draft 6.9/10  
+#23 Mega Dragonite Trick Room                  elo   1479 field    0% draft 
+8.0/10  
+#24 Mega Raichu Y + Incineroar Fake Out Balance elo   1475 field    0% draft 
+6.3/10  
+#25 Mega Dragonite + Rillaboom Trick Room      elo   1472 field    0% draft 
+7.8/10  
+#26 Sneasler Trick Room                        elo   1466 field    0% draft 
+7.3/10  
+#27 Mega Charizard Y Fake Out Balance          elo   1456 field    0% draft 
+6.0/10  
+#28 Mega Salamence + Sneasler Tailwind Offense elo   1456 field    0% draft 
+6.8/10  
+#29 Mega Salamence + Sneasler Tailwind Offense elo   1454 field    0% draft 
+6.5/10  
+#30 Mega Tyranitar Fake Out Balance            elo   1452 field    0% draft 
+7.2/10  
+#31 Mega Salamence + Incineroar Trick Room     elo   1446 field    0% draft 
+7.5/10  
+#32 Mega Froslass Snow                         elo   1440 field    0% draft 
+7.1/10  
+#33 Mega Floette Rain                          elo   1434 field    0% draft 
+7.5/10  
+#34 Mega Raichu Y + Rillaboom Fake Out Balance elo   1411 field    0% draft 
+6.8/10  
+#35 Sneasler Fake Out Balance                  elo   1376 field    0% draft 
+6.2/10  
+#36 Mega Salamence + Rillaboom Tailwind Offense elo   1369 field    0% draft 
+8.0/10  
+catalogue: C:\Cobblemon\reports\20261224_1555_team_catalogue.json  (8549s)

@@ -1,0 +1,231 @@
+|t:|1798353776
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798353776
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798353778
+|split|p2
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2a: Indeedee
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1b: Sneasler|Fake Out|p2b: Salamence
+|-hint|Psychic Terrain doesn't affect airborne Pokémon.
+|split|p2
+|-damage|p2b: Salamence|147/171
+|-damage|p2b: Salamence|147/171
+|cant|p2b: Salamence|flinch
+|move|p1a: Rillaboom|Grassy Glide|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|135/177
+|-damage|p2a: Indeedee|135/177
+|split|p1
+|-damage|p1a: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1a: Rillaboom|166/199|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|
+|upkeep
+|turn|2
+|
+|t:|1798353779
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|move|p1b: Sneasler|Close Combat|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|24/177
+|-damage|p2a: Indeedee|24/177
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|split|p1
+|-damage|p1b: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|-damage|p1b: Sneasler|130/156|[from] item: Rocky Helmet|[of] p2a: Indeedee
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Indeedee|Psychic|p1b: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|upkeep
+|
+|t:|1798353779
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798353781
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2b: Salamence|Protect|p2b: Salamence
+|-singleturn|p2b: Salamence|Protect
+|move|p1a: Armarouge|Psychic|p2a: Indeedee
+|debug|psychic terrain boost
+|-resisted|p2a: Indeedee
+|split|p2
+|-damage|p2a: Indeedee|0 fnt
+|-damage|p2a: Indeedee|0 fnt
+|faint|p2a: Indeedee
+|move|p1b: Floette|Calm Mind|p1b: Floette
+|-boost|p1b: Floette|spa|1
+|-boost|p1b: Floette|spd|1
+|
+|upkeep
+|
+|t:|1798353781
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798353783
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Salamence|Draco Meteor|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2b: Salamence|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798353783
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|5
+|
+|t:|1798353785
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p2a: Basculegion|Last Respects|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-crit|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2b: Toxapex|[spread] p2a
+|-activate|p2b: Toxapex|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|24/196
+|-damage|p2a: Basculegion|24/196
+|
+|-sideend|p2: p2|move: Tailwind
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353787
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Basculegion|Aqua Jet|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Floette|Dazzling Gleam|p2b: Toxapex|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Toxapex|122/157
+|-damage|p2b: Toxapex|122/157
+|faint|p2a: Basculegion
+|move|p2b: Toxapex|Toxic|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2b: Toxapex|131/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|131/157|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798353787
+|move|p1a: Armarouge|Psychic|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|15/157
+|-damage|p2b: Toxapex|15/157
+|move|p1b: Floette|Moonblast|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

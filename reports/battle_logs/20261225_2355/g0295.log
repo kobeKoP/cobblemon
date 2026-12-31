@@ -1,0 +1,309 @@
+|t:|1798239782
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798239782
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|turn|1
+|
+|t:|1798239784
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p2a: Rillaboom|Fake Out|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|187/202
+|-damage|p1b: Incineroar|187/202
+|move|p1a: Salamence|Draco Meteor|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|28/199
+|-damage|p2a: Rillaboom|28/199
+|-unboost|p1a: Salamence|spa|2
+|move|p2b: Dragonite|Dragon Pulse|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|cant|p1b: Incineroar|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|40/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|40/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Incineroar|199/202|[from] Grassy Terrain
+|-heal|p1b: Incineroar|199/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239784
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|turn|2
+|
+|t:|1798239785
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|move|p2a: Rillaboom|High Horsepower|p1b: Incineroar
+|-supereffective|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|133/202
+|-damage|p1b: Incineroar|133/202
+|move|p1b: Incineroar|Throat Chop|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p1a: Indeedee|Trick Room|p1a: Indeedee
+|-fieldstart|move: Trick Room|[of] p1a: Indeedee
+|
+|upkeep
+|
+|t:|1798239785
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|turn|3
+|
+|t:|1798239787
+|move|p1b: Incineroar|Flare Blitz|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|115/182
+|-damage|p2a: Furfrou|115/182
+|-status|p2a: Furfrou|brn
+|split|p1
+|-damage|p1b: Incineroar|111/202|[from] Recoil
+|-damage|p1b: Incineroar|111/202|[from] Recoil
+|move|p1a: Indeedee|Psychic|p2b: Dragonite
+|debug|psychic terrain boost
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|140/167
+|-damage|p2b: Dragonite|140/167
+|move|p2b: Dragonite|Dragon Pulse|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|17/202
+|-damage|p1b: Incineroar|17/202
+|-enditem|p1b: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Incineroar|67/202|[from] item: Sitrus Berry
+|-heal|p1b: Incineroar|67/202|[from] item: Sitrus Berry
+|move|p2a: Furfrou|Snarl|p1a: Indeedee|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Indeedee
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1a: Indeedee|155/177
+|-damage|p1a: Indeedee|155/177
+|split|p1
+|-damage|p1b: Incineroar|62/202
+|-damage|p1b: Incineroar|62/202
+|-unboost|p1a: Indeedee|spa|1
+|-unboost|p1b: Incineroar|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|126/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|126/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|115/182 brn|[from] brn
+|-damage|p2a: Furfrou|115/182 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798239788
+|move|p2b: Dragonite|Protect|p2b: Dragonite
+|-singleturn|p2b: Dragonite|Protect
+|move|p1a: Indeedee|Psychic|p2a: Furfrou
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Furfrou|66/182 brn
+|-damage|p2a: Furfrou|66/182 brn
+|move|p1b: Incineroar|Throat Chop|p2b: Dragonite
+|-activate|p2b: Dragonite|move: Protect
+|move|p2a: Furfrou|Thunder Wave|p1a: Indeedee
+|-status|p1a: Indeedee|par
+|
+|split|p2
+|-heal|p2a: Furfrou|77/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|77/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|66/182 brn|[from] brn
+|-damage|p2a: Furfrou|66/182 brn|[from] brn
+|upkeep
+|turn|5
+|
+|t:|1798239789
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|move|p1a: Indeedee|Psychic|p2a: Furfrou
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Furfrou|17/182 brn
+|-damage|p2a: Furfrou|17/182 brn
+|move|p2b: Dragonite|Dragon Pulse|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|42/160
+|-damage|p1b: Armarouge|42/160
+|move|p2a: Furfrou|Snarl|p1b: Armarouge|[spread] p1a
+|-miss|p2a: Furfrou|p1b: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|135/177 par
+|-damage|p1a: Indeedee|135/177 par
+|-unboost|p1a: Indeedee|spa|1
+|
+|split|p2
+|-heal|p2a: Furfrou|28/182 brn|[from] item: Leftovers
+|-heal|p2a: Furfrou|28/182 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Furfrou|17/182 brn|[from] brn
+|-damage|p2a: Furfrou|17/182 brn|[from] brn
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|turn|6
+|
+|t:|1798239790
+|move|p1a: Indeedee|Helping Hand|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Helping Hand|[of] p1a: Indeedee
+|move|p2b: Dragonite|Protect|p2b: Dragonite
+|-singleturn|p2b: Dragonite|Protect
+|move|p1b: Armarouge|Expanding Force|p2b: Dragonite|[spread] p2a
+|-activate|p2b: Dragonite|move: Protect
+|debug|Boosting from Helping Hand: 1.5
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|faint|p2a: Furfrou
+|
+|-fieldend|move: Trick Room
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798239790
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|turn|7
+|
+|t:|1798239791
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Lycanroc|Rock Slide|p1b: Armarouge|[spread] 
+|-activate|p1a: Indeedee|move: Wide Guard
+|-activate|p1b: Armarouge|move: Wide Guard
+|move|p2b: Dragonite|Dragon Pulse|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|48/177 par
+|-damage|p1a: Indeedee|48/177 par
+|cant|p1a: Indeedee|par
+|
+|upkeep
+|turn|8
+|
+|t:|1798239793
+|move|p2a: Lycanroc|Rock Slide|p1a: Indeedee|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1a: Indeedee|2/177 par
+|-damage|p1a: Indeedee|2/177 par
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Armarouge
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|cant|p1a: Indeedee|flinch
+|
+|upkeep
+|
+|t:|1798239793
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|62/202
+|switch|p1b: Incineroar|Incineroar, L50, F|62/202
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Lycanroc|atk|1
+|-unboost|p2b: Dragonite|atk|1
+|turn|9
+|
+|t:|1798239793
+|move|p1b: Incineroar|Fake Out|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|123/167
+|-damage|p2b: Dragonite|123/167
+|move|p2a: Lycanroc|Rock Slide|p1a: Indeedee|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Incineroar
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Incineroar|0 fnt
+|-damage|p1b: Incineroar|0 fnt
+|faint|p1a: Indeedee
+|faint|p1b: Incineroar
+|
+|win|p2

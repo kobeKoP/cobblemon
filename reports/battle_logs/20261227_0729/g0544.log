@@ -1,0 +1,153 @@
+|t:|1798353869
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798353869
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Gliscor|Gliscor, L50, F|182/182
+|switch|p1a: Gliscor|Gliscor, L50, F|182/182
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|1
+|
+|t:|1798353871
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Raichu|Fake Out|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p2b: Basculegion|Wave Crash|p1a: Gliscor
+|-supereffective|p1a: Gliscor
+|split|p1
+|-damage|p1a: Gliscor|0 fnt
+|-damage|p1a: Gliscor|0 fnt
+|faint|p1a: Gliscor
+|split|p2
+|-damage|p2b: Basculegion|136/196|[from] Recoil
+|-damage|p2b: Basculegion|136/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|117/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|117/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353871
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|turn|2
+|
+|t:|1798353872
+|move|p2a: Raichu|Zap Cannon|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|11/156
+|-damage|p1b: Sneasler|11/156
+|-status|p1b: Sneasler|par
+|move|p2b: Basculegion|Wave Crash|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|split|p2
+|-damage|p2b: Basculegion|113/196|[from] Recoil
+|-damage|p2b: Basculegion|113/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|94/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|94/196|[from] item: Life Orb
+|move|p1a: Toxapex|Toxic|p2b: Basculegion
+|-status|p2b: Basculegion|tox
+|
+|split|p2
+|-damage|p2b: Basculegion|82/196 tox|[from] psn
+|-damage|p2b: Basculegion|82/196 tox|[from] psn
+|upkeep
+|
+|t:|1798353872
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|turn|3
+|
+|t:|1798353874
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p2a: Raichu|Focus Blast|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|detailschange|p1: Houndoom|Houndoom, L50, M|[silent]
+|move|p1a: Toxapex|Infestation|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|153/160
+|-damage|p2b: Armarouge|153/160
+|-activate|p2b: Armarouge|move: Infestation|[of] p1a: Toxapex
+|
+|split|p2
+|-damage|p2b: Armarouge|133/160|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Armarouge|133/160|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353874
+|move|p2a: Raichu|Zap Cannon|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|13/157
+|-damage|p1a: Toxapex|13/157
+|-status|p1a: Toxapex|par
+|move|p2b: Armarouge|Psychic|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

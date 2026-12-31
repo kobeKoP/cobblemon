@@ -1,0 +1,70 @@
+# Cobblemon Draft League — Season 4
+# Everything tournament-specific lives here. A new season = copy this folder and edit.
+name: Cobblemon Draft League Season 4
+draftboard: draftboard.csv
+
+draft:
+  type: snake            # snake | linear
+  players: 7
+  budget: 90
+  roster_min: 10
+  roster_max: 12
+  exclusive_picks: true  # once taken, nobody else can have it
+
+battle:
+  game_type: doubles
+  level: 50
+  bring: 6               # bring 6 of the roster to a match
+  pick: 4                # 4v4 games
+  best_of: 5
+  timer: { team_preview_s: 150, move_s: 90 }
+
+mutable_between_matches: [items, moves, ivs]
+# EVs/natures are NOT changeable between matches (confirmed)
+locked_after_draft: [roster, evs, nature, ability]
+
+gimmicks:
+  tera: false
+  mega: true
+  max_mega_per_battle: 1
+  dynamax: false
+  z_moves: false
+
+clauses:
+  species_clause: evolution_line   # max 1 per evolution line (Gengar + Mega Gengar not allowed together)
+  item_clause: 1                   # no duplicate held items
+  sleep_clause: true
+  ohko_clause: true
+  evasion_clause: true
+
+banned:
+  species: [ditto]
+  items: [teracrystal]
+  moves: []
+  abilities: []
+
+# Gentleman's agreement: "no cheese". Encoded as banned combinations; extend as needed.
+banned_combos:
+  - { name: Sash + Endeavor, item: focussash, move: endeavor }
+  - { name: Prankster + Assist, ability: prankster, move: assist }
+  - { name: Infinite Berry Recycle, move: recycle, item_is_berry: true }
+  - { name: Harvest Berry loop, ability: harvest, item_is_berry: true, note: "review manually" }
+
+# Engine format used for simulation (Showdown mod + rules). Cobblemon runs standard Gen 9 mechanics.
+engine:
+  mod: gen9
+  base_format: gen9doublescustomgame
+  extra_rules: ["Standard NatDex", "Picked Team Size = 4", "Adjust Level = 50", "Item Clause = 1", "Terastal Clause"]
+
+# Usage statistics used as priors for movesets/items/spreads (Smogon chaos JSON files).
+# First source that has a Pokémon wins; weights blend nothing yet (reserved).
+usage:
+  dir: data/usage/2026-11
+  sources:
+    - gen9championsvgc2026regmc-1760
+    - gen9championsvgc2026regmcbo3-1760
+    - gen9championsvgc2026regmc-1500
+    - gen9nationaldexdoubles-1500
+    - gen9doublesou-1695
+  # Champions uses stat points (0-32, 66 total); converted to EVs: ev = 8*sp - 4
+  spread_format: champions_sp

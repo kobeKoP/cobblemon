@@ -1,0 +1,219 @@
+|t:|1798275417
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, M|
+|poke|p2|Glalie, L50, M|
+|teampreview|4
+|
+|t:|1798275417
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Incineroar|Incineroar, L50, F|202/202
+|switch|p1a: Incineroar|Incineroar, L50, F|202/202
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1a: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|turn|1
+|
+|t:|1798275419
+|split|p2
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Raichu|Fake Out|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|164/171
+|-damage|p1b: Salamence|164/171
+|move|p1a: Incineroar|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|140/167
+|-damage|p2b: Raichu|140/167
+|cant|p1b: Salamence|flinch
+|
+|split|p2
+|-heal|p2b: Raichu|150/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|150/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|def|1
+|upkeep
+|turn|2
+|
+|t:|1798275420
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|move|p2b: Raichu|Focus Blast|p1a: Incineroar
+|-supereffective|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|66/202
+|-damage|p1a: Incineroar|66/202
+|-enditem|p1a: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Incineroar|116/202|[from] item: Sitrus Berry
+|-heal|p1a: Incineroar|116/202|[from] item: Sitrus Berry
+|move|p1a: Incineroar|Flare Blitz|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|13/199
+|-damage|p2a: Rillaboom|13/199
+|split|p1
+|-damage|p1a: Incineroar|55/202|[from] Recoil
+|-damage|p1a: Incineroar|55/202|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Raichu|160/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|160/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|25/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|25/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Incineroar|67/202|[from] Grassy Terrain
+|-heal|p1a: Incineroar|67/202|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798275421
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|move|p2b: Raichu|Zap Cannon|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|72/177
+|-damage|p1b: Indeedee|72/177
+|-status|p1b: Indeedee|par
+|move|p2a: Rillaboom|Wood Hammer|p1a: Incineroar
+|-resisted|p1a: Incineroar
+|split|p1
+|-damage|p1a: Incineroar|0 fnt
+|-damage|p1a: Incineroar|0 fnt
+|faint|p1a: Incineroar
+|split|p2
+|-damage|p2a: Rillaboom|3/199|[from] Recoil
+|-damage|p2a: Rillaboom|3/199|[from] Recoil
+|
+|upkeep
+|
+|t:|1798275421
+|split|p1
+|switch|p1a: Salamence|Salamence-Mega, L50, F|164/171
+|switch|p1a: Salamence|Salamence-Mega, L50, F|164/171
+|turn|4
+|
+|t:|1798275422
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Salamence
+|-activate|p1a: Salamence|move: Protect
+|move|p2a: Rillaboom|Wood Hammer|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Rillaboom|0 fnt|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|faint|p2a: Rillaboom
+|
+|upkeep
+|
+|t:|1798275422
+|split|p2
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|switch|p2a: Glalie|Glalie, L50, M|187/187
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|turn|5
+|
+|t:|1798275423
+|move|p2a: Glalie|Freeze-Dry|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p2b: Raichu|Zap Cannon|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|17/157
+|-damage|p1b: Toxapex|17/157
+|-status|p1b: Toxapex|par
+|move|p1b: Toxapex|Toxic|p2a: Glalie
+|-status|p2a: Glalie|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|26/157 par|[from] item: Leftovers
+|-heal|p1b: Toxapex|26/157 par|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Glalie|176/187 tox|[from] psn
+|-damage|p2a: Glalie|176/187 tox|[from] psn
+|-ability|p2a: Glalie|Moody|boost
+|-boost|p2a: Glalie|spe|2
+|-unboost|p2a: Glalie|spa|1
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275423
+|move|p2a: Glalie|Freeze-Dry|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|win|p2

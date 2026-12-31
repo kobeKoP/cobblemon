@@ -1,0 +1,305 @@
+|t:|1798275564
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798275564
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|switch|p1b: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275567
+|split|p1
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|switch|p1a: Garbodor|Garbodor, L50, F|187/187
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|move|p2b: Armarouge|Armor Cannon|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|97/187
+|-damage|p1a: Garbodor|97/187
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1b: Armarouge|Armor Cannon|p2a: Ampharos
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Ampharos
+|
+|split|p1
+|-heal|p1a: Garbodor|108/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|108/187|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275567
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275571
+|move|p1a: Garbodor|Protect|p1a: Garbodor
+|-singleturn|p1a: Garbodor|Protect
+|move|p1b: Armarouge|Psychic|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|53/157
+|-damage|p2a: Toxapex|53/157
+|move|p2b: Armarouge|Armor Cannon|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|61/160
+|-damage|p1b: Armarouge|61/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p2a: Toxapex|Toxic|p1b: Armarouge
+|-status|p1b: Armarouge|tox
+|
+|split|p1
+|-heal|p1b: Armarouge|71/160 tox|[from] Grassy Terrain
+|-heal|p1b: Armarouge|71/160 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|119/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|119/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|62/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|62/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|71/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|71/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Armarouge|61/160 tox|[from] psn
+|-damage|p1b: Armarouge|61/160 tox|[from] psn
+|upkeep
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275574
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|debug|Adding Stench flinch
+|move|p1a: Garbodor|Gunk Shot|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1b: Armarouge|71/160 tox|[from] Grassy Terrain
+|-heal|p1b: Armarouge|71/160 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|130/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|130/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|80/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|80/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|89/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|89/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Armarouge|51/160 tox|[from] psn
+|-damage|p1b: Armarouge|51/160 tox|[from] psn
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275577
+|move|p1b: Armarouge|Armor Cannon|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|25/160
+|-damage|p2b: Armarouge|25/160
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|move|p2b: Armarouge|Psychic|p1a: Garbodor
+|-supereffective|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|0 fnt
+|-damage|p1a: Garbodor|0 fnt
+|faint|p1a: Garbodor
+|move|p2a: Toxapex|Infestation|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|38/160 tox
+|-damage|p1b: Armarouge|38/160 tox
+|-activate|p1b: Armarouge|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2b: Armarouge|35/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|35/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Armarouge|48/160 tox|[from] Grassy Terrain
+|-heal|p1b: Armarouge|48/160 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|98/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|98/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|107/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|107/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Armarouge|18/160 tox|[from] psn
+|-damage|p1b: Armarouge|18/160 tox|[from] psn
+|split|p1
+|-damage|p1b: Armarouge|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Armarouge|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Armarouge
+|upkeep
+|
+|t:|1798275578
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|turn|5
+|
+|t:|1798275581
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Floette|Dazzling Gleam|p2a: Toxapex|[spread] p2a
+|-activate|p2b: Armarouge|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|82/157
+|-damage|p2a: Toxapex|82/157
+|move|p1b: Rillaboom|Wood Hammer|p2a: Toxapex
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|split|p1
+|-damage|p1b: Rillaboom|172/199|[from] Recoil
+|-damage|p1b: Rillaboom|172/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Armarouge|45/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|45/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|184/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|184/199|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798275581
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|turn|6
+|
+|t:|1798275584
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1a: Floette|Dazzling Gleam|p2b: Armarouge|[spread] 
+|-activate|p2a: Kingambit|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|move|p1b: Rillaboom|Grassy Glide|p2a: Kingambit
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|178/207
+|-damage|p2a: Kingambit|178/207
+|move|p2a: Kingambit|Iron Head|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|25/181
+|-damage|p1a: Floette|25/181
+|
+|upkeep
+|turn|7
+|
+|t:|1798275588
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p2b: Armarouge|Armor Cannon|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1b: Rillaboom
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798275592
+|move|p2a: Kingambit|Sucker Punch|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p2

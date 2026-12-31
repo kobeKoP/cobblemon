@@ -1,0 +1,381 @@
+|t:|1798275976
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Politoed, L50, M|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798275976
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Scovillain|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275979
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1b: Salamence|Hyper Voice|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275979
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|turn|2
+|
+|t:|1798275983
+|move|p2a: Heliolisk|Thunderbolt|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|61/171
+|-damage|p1b: Salamence|61/171
+|split|p2
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|move|p1b: Salamence|Hyper Voice|p2a: Heliolisk|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Heliolisk
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Scovillain
+|split|p2
+|-damage|p2a: Heliolisk|83/138
+|-damage|p2a: Heliolisk|83/138
+|split|p2
+|-damage|p2b: Scovillain|32/172
+|-damage|p2b: Scovillain|32/172
+|-status|p1b: Salamence|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|move|p1a: Rillaboom|High Horsepower|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|0 fnt
+|-damage|p2b: Scovillain|0 fnt
+|-status|p1a: Rillaboom|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|faint|p2b: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, M|[silent]
+|
+|split|p2
+|-heal|p2a: Heliolisk|91/138|[from] Grassy Terrain
+|-heal|p2a: Heliolisk|91/138|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-damage|p1b: Salamence|51/171 brn|[from] brn
+|-damage|p1b: Salamence|51/171 brn|[from] brn
+|split|p1
+|-damage|p1a: Rillaboom|187/199 brn|[from] brn
+|-damage|p1a: Rillaboom|187/199 brn|[from] brn
+|upkeep
+|
+|t:|1798275983
+|split|p2
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|switch|p2b: Politoed|Politoed, L50, M|171/171
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Politoed
+|turn|3
+|
+|t:|1798275986
+|move|p2a: Heliolisk|Protect|p2a: Heliolisk
+|-singleturn|p2a: Heliolisk|Protect
+|move|p1b: Salamence|Protect|p1b: Salamence
+|-singleturn|p1b: Salamence|Protect
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1b: Salamence
+|-activate|p1b: Salamence|move: Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Heliolisk
+|-activate|p2a: Heliolisk|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Heliolisk|108/138|[from] ability: Dry Skin
+|-heal|p2a: Heliolisk|108/138|[from] ability: Dry Skin
+|split|p2
+|-heal|p2a: Heliolisk|116/138|[from] Grassy Terrain
+|-heal|p2a: Heliolisk|116/138|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|199/199 brn|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|199/199 brn|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Salamence|41/171 brn|[from] brn
+|-damage|p1b: Salamence|41/171 brn|[from] brn
+|split|p1
+|-damage|p1a: Rillaboom|187/199 brn|[from] brn
+|-damage|p1a: Rillaboom|187/199 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798275989
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|move|p2a: Heliolisk|Hyper Voice|p1b: Salamence|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Rampardos
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rampardos|142/204
+|-damage|p1a: Rampardos|142/204
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|split|p2
+|-damage|p2a: Heliolisk|103/138|[from] item: Life Orb
+|-damage|p2a: Heliolisk|103/138|[from] item: Life Orb
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1a: Rampardos
+|debug|rain water boost
+|-supereffective|p1a: Rampardos
+|split|p1
+|-damage|p1a: Rampardos|0 fnt
+|-damage|p1a: Rampardos|0 fnt
+|faint|p1a: Rampardos
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Heliolisk|120/138|[from] ability: Dry Skin
+|-heal|p2a: Heliolisk|120/138|[from] ability: Dry Skin
+|split|p2
+|-heal|p2a: Heliolisk|128/138|[from] Grassy Terrain
+|-heal|p2a: Heliolisk|128/138|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275989
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|187/199 brn
+|switch|p1a: Rillaboom|Rillaboom, L50, F|187/199 brn
+|turn|5
+|
+|t:|1798275993
+|move|p1b: Lopunny|Fake Out|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|97/138
+|-damage|p2a: Heliolisk|97/138
+|cant|p2a: Heliolisk|flinch
+|move|p2b: Politoed|Ice Beam|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|65/199 brn
+|-damage|p1a: Rillaboom|65/199 brn
+|move|p1a: Rillaboom|Wood Hammer|p2a: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Heliolisk|0 fnt
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|split|p1
+|-damage|p1a: Rillaboom|33/199 brn|[from] Recoil
+|-damage|p1a: Rillaboom|33/199 brn|[from] Recoil
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Rillaboom|45/199 brn|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|45/199 brn|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Rillaboom|33/199 brn|[from] brn
+|-damage|p1a: Rillaboom|33/199 brn|[from] brn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798276013
+|move|p1b: Lopunny|U-turn|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|139/171
+|-damage|p2b: Politoed|139/171
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1a: Rillaboom
+|debug|rain water boost
+|-resisted|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798276027
+|move|p1b: Lopunny|Protect|p1b: Lopunny
+|-singleturn|p1b: Lopunny|Protect
+|debug|BP: 100
+|move|p2b: Politoed|Weather Ball|p1b: Lopunny
+|-activate|p1b: Lopunny|move: Protect
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798276045
+|move|p1b: Lopunny|U-turn|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|110/171
+|-damage|p2b: Politoed|110/171
+|move|p2b: Politoed|Muddy Water|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|87/153
+|-damage|p1b: Lopunny|87/153
+|
+|split|p1
+|-heal|p1b: Lopunny|96/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|96/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798276059
+|move|p1b: Lopunny|Protect|p1b: Lopunny
+|-singleturn|p1b: Lopunny|Protect
+|move|p2b: Politoed|Ice Beam|p1b: Lopunny
+|-activate|p1b: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1b: Lopunny|105/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|105/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798276074
+|move|p1b: Lopunny|U-turn|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|80/171
+|-damage|p2b: Politoed|80/171
+|-enditem|p2b: Politoed|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Politoed|122/171|[from] item: Sitrus Berry
+|-heal|p2b: Politoed|122/171|[from] item: Sitrus Berry
+|move|p2b: Politoed|Ice Beam|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|61/153
+|-damage|p1b: Lopunny|61/153
+|
+|split|p1
+|-heal|p1b: Lopunny|70/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|70/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798276083
+|move|p1b: Lopunny|U-turn|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|92/171
+|-damage|p2b: Politoed|92/171
+|move|p2b: Politoed|Ice Beam|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|28/153
+|-damage|p1b: Lopunny|28/153
+|-status|p1b: Lopunny|frz
+|
+|split|p1
+|-heal|p1b: Lopunny|37/153 frz|[from] item: Leftovers
+|-heal|p1b: Lopunny|37/153 frz|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798276087
+|cant|p1b: Lopunny|frz
+|move|p2b: Politoed|Ice Beam|p1b: Lopunny
+|split|p1
+|-damage|p1b: Lopunny|0 fnt
+|-damage|p1b: Lopunny|0 fnt
+|faint|p1b: Lopunny
+|
+|win|p2

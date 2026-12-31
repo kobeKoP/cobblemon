@@ -1,0 +1,215 @@
+|t:|1798353972
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Castform, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Golisopod, L50, M|
+|poke|p2|Kommo-o, L50, M|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798353972
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798353974
+|move|p2a: Rillaboom|Fake Out|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|138/164
+|-damage|p1a: Hatterene|138/164
+|move|p1b: Rillaboom|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|167/199
+|-damage|p2a: Rillaboom|167/199
+|move|p2b: Pidgeot|Tailwind|p2b: Pidgeot
+|-sidestart|p2: p2|move: Tailwind
+|cant|p1a: Hatterene|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|148/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|148/164|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353976
+|move|p2b: Pidgeot|Hurricane|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|17/199
+|-damage|p1b: Rillaboom|17/199
+|move|p2a: Rillaboom|Wood Hammer|p1a: Hatterene
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Hatterene|0 fnt
+|-damage|p1a: Hatterene|0 fnt
+|faint|p1a: Hatterene
+|split|p2
+|-damage|p2a: Rillaboom|130/199|[from] Recoil
+|-damage|p2a: Rillaboom|130/199|[from] Recoil
+|move|p1b: Rillaboom|Wood Hammer|p2b: Pidgeot
+|debug|grassy terrain boost
+|-resisted|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|48/158
+|-damage|p2b: Pidgeot|48/158
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt|[from] Recoil
+|-damage|p1b: Rillaboom|0 fnt|[from] Recoil
+|faint|p1b: Rillaboom
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|142/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|142/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353976
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353977
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p2b: Pidgeot|Hurricane|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|68/162
+|-damage|p1a: Pyroar|68/162
+|move|p1a: Pyroar|Heat Wave|p2a: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Pidgeot|0 fnt
+|-damage|p2b: Pidgeot|0 fnt
+|faint|p2a: Rillaboom
+|faint|p2b: Pidgeot
+|
+|split|p1
+|-heal|p1a: Pyroar|78/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|78/162|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353977
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|turn|4
+|
+|t:|1798353978
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p2a: Golisopod|Protect|p2a: Golisopod
+|-singleturn|p2a: Golisopod|Protect
+|move|p1a: Pyroar|Heat Wave|p2a: Golisopod|[spread] p2b
+|-activate|p2a: Golisopod|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Ampharos|130/197
+|-damage|p2b: Ampharos|130/197
+|move|p1b: Raichu|Focus Blast|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|42/197
+|-damage|p2b: Ampharos|42/197
+|move|p2b: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|split|p2
+|-heal|p2b: Ampharos|54/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|54/197|[from] Grassy Terrain
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353980
+|move|p1b: Raichu|Focus Blast|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|move|p2a: Golisopod|Leech Life|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|49/167
+|-damage|p1b: Raichu|49/167
+|
+|split|p1
+|-heal|p1b: Raichu|59/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|59/167|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353980
+|move|p2a: Golisopod|Sucker Punch|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|win|p2

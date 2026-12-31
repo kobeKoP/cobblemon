@@ -1,0 +1,295 @@
+|t:|1798353911
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kommo-o, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pidgeot, L50, F|
+|poke|p1|Glalie, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Meganium, L50, M|
+|teampreview|4
+|
+|t:|1798353911
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Pidgeot|Pidgeot, L50, F|158/158
+|switch|p1a: Pidgeot|Pidgeot, L50, F|158/158
+|split|p1
+|switch|p1b: Kommo-o|Kommo-o, L50, F|177/177
+|switch|p1b: Kommo-o|Kommo-o, L50, F|177/177
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353914
+|move|p2b: Rillaboom|Grassy Glide|p1a: Pidgeot
+|debug|grassy terrain boost
+|-resisted|p1a: Pidgeot
+|split|p1
+|-damage|p1a: Pidgeot|105/158
+|-damage|p1a: Pidgeot|105/158
+|move|p2a: Sneasler|Close Combat|p1a: Pidgeot
+|split|p1
+|-damage|p1a: Pidgeot|0 fnt
+|-damage|p1a: Pidgeot|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Pidgeot
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1b: Kommo-o|Clanging Scales|p2b: Rillaboom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|55/156
+|-damage|p2a: Sneasler|55/156
+|split|p2
+|-damage|p2b: Rillaboom|82/199
+|-damage|p2b: Rillaboom|82/199
+|-unboost|p1b: Kommo-o|def|1
+|split|p1
+|-damage|p1b: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|160/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Sneasler|64/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|64/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Rillaboom|94/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|94/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kommo-o|171/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|171/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353915
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|turn|2
+|
+|t:|1798353916
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|move|p1b: Kommo-o|Clanging Scales|p2b: Rillaboom|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|-unboost|p1b: Kommo-o|def|1
+|split|p1
+|-damage|p1b: Kommo-o|154/177|[from] item: Life Orb
+|-damage|p1b: Kommo-o|154/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Sneasler|73/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|73/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kommo-o|165/177|[from] Grassy Terrain
+|-heal|p1b: Kommo-o|165/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353916
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|turn|3
+|
+|t:|1798353918
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p2a: Sneasler|Close Combat|p1b: Kommo-o
+|split|p1
+|-damage|p1b: Kommo-o|0 fnt
+|-damage|p1b: Kommo-o|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Kommo-o
+|move|p2b: Houndoom|Dark Pulse|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|103/197
+|-damage|p1a: Ampharos|103/197
+|cant|p1a: Ampharos|flinch
+|
+|split|p2
+|-heal|p2a: Sneasler|82/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|82/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|115/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|115/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353918
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|turn|4
+|
+|t:|1798353921
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|51/156
+|-damage|p2a: Sneasler|51/156
+|cant|p2a: Sneasler|flinch
+|move|p2b: Houndoom|Dark Pulse|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|74/167
+|-damage|p1b: Raichu|74/167
+|move|p1a: Ampharos|Thunderbolt|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|split|p1
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|127/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|127/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353921
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|5
+|
+|t:|1798353922
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|17/157
+|-damage|p2a: Toxapex|17/157
+|move|p2a: Toxapex|Toxic|p1a: Ampharos
+|-status|p1a: Ampharos|tox
+|
+|split|p1
+|-heal|p1b: Raichu|94/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|94/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|139/197 tox|[from] Grassy Terrain
+|-heal|p1a: Ampharos|139/197 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|26/157|[from] Grassy Terrain
+|-heal|p2a: Toxapex|26/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Toxapex|35/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|35/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Ampharos|127/197 tox|[from] psn
+|-damage|p1a: Ampharos|127/197 tox|[from] psn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353923
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|21/150
+|-damage|p2b: Houndoom|21/150
+|-status|p2b: Houndoom|par
+|move|p2b: Houndoom|Dark Pulse|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|7/167
+|-damage|p1b: Raichu|7/167
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|44/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|44/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Ampharos|103/197 tox|[from] psn
+|-damage|p1a: Ampharos|103/197 tox|[from] psn
+|upkeep
+|turn|7
+|
+|t:|1798353925
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|split|p1
+|-damage|p1a: Ampharos|67/197 tox|[from] psn
+|-damage|p1a: Ampharos|67/197 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353925
+|move|p1b: Raichu|Focus Blast|p2b: Houndoom
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, M|[silent]
+|
+|win|p1

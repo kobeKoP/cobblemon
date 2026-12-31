@@ -1,0 +1,1157 @@
+|t:|1798279421
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, M|
+|teampreview|4
+|
+|t:|1798279421
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-fail|p2b: Gliscor|unboost|Attack|[from] ability: Hyper Cutter|[of] p2b: Gliscor
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798279425
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p1a: Salamence|Draco Meteor|p2a: Salamence
+|-supereffective|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|0 fnt
+|-damage|p2a: Salamence|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2a: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798279425
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279430
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Indeedee|Psychic|p1a: Salamence
+|debug|psychic terrain boost
+|split|p1
+|-damage|p1a: Salamence|98/171
+|-damage|p1a: Salamence|98/171
+|move|p2a: Toxapex|Toxic|p1a: Salamence
+|-status|p1a: Salamence|tox
+|
+|split|p1
+|-damage|p1a: Salamence|88/171 tox|[from] psn
+|-damage|p1a: Salamence|88/171 tox|[from] psn
+|upkeep
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279433
+|move|p1a: Salamence|Draco Meteor|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|113/177
+|-damage|p2b: Indeedee|113/177
+|-unboost|p1a: Salamence|spa|2
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|move|p2a: Toxapex|Infestation|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|166/207
+|-damage|p1b: Kingambit|166/207
+|-activate|p1b: Kingambit|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-damage|p1a: Salamence|68/171 tox|[from] psn
+|-damage|p1a: Salamence|68/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Kingambit|141/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|141/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798279433
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|switch|p2b: Gliscor|Gliscor, L50, M|182/182
+|-enditem|p2b: Gliscor|Psychic Seed
+|-boost|p2b: Gliscor|spd|1|[from] item: Psychic Seed
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279437
+|move|p2b: Gliscor|Protect|p2b: Gliscor
+|-singleturn|p2b: Gliscor|Protect
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1a: Salamence|Draco Meteor|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|
+|split|p1
+|-damage|p1a: Salamence|38/171 tox|[from] psn
+|-damage|p1a: Salamence|38/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Kingambit|116/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|116/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279441
+|move|p1a: Salamence|Protect|p1a: Salamence
+|-singleturn|p1a: Salamence|Protect
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Gliscor|Tailwind|p2b: Gliscor
+|-sidestart|p2: p2|move: Tailwind
+|
+|split|p1
+|-damage|p1a: Salamence|0 fnt|[from] psn
+|-damage|p1a: Salamence|0 fnt|[from] psn
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|split|p1
+|-damage|p1b: Kingambit|91/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|91/207|[from] move: Infestation|[partiallytrapped]
+|-sideend|p1: p1|move: Tailwind
+|-fieldend|move: Psychic Terrain
+|upkeep
+|
+|t:|1798279441
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279447
+|move|p2b: Gliscor|Protect|p2b: Gliscor
+|-singleturn|p2b: Gliscor|Protect
+|move|p1a: Sneasler|Fake Out|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|139/157
+|-damage|p2a: Toxapex|139/157
+|cant|p2a: Toxapex|flinch
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Gliscor
+|-activate|p2b: Gliscor|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|148/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|148/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Kingambit|66/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Kingambit|66/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279451
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|118/182
+|-damage|p2b: Gliscor|118/182
+|move|p2b: Gliscor|High Horsepower|p1b: Kingambit
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|0 fnt
+|-damage|p1b: Kingambit|0 fnt
+|faint|p1b: Kingambit
+|move|p2a: Toxapex|Infestation|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|upkeep
+|
+|t:|1798279451
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279454
+|move|p1a: Sneasler|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Sneasler
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p2b: Gliscor|Acrobatics|p1a: Sneasler
+|debug|BP doubled for no item
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Toxapex|Toxic|p2b: Gliscor
+|-status|p2b: Gliscor|tox
+|
+|split|p2
+|-damage|p2b: Gliscor|107/182 tox|[from] psn
+|-damage|p2b: Gliscor|107/182 tox|[from] psn
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279464
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Gliscor|Tailwind|p2b: Gliscor
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Toxapex|Infestation|p2b: Gliscor
+|-resisted|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|105/182 tox
+|-damage|p2b: Gliscor|105/182 tox
+|-activate|p2b: Gliscor|move: Infestation|[of] p1b: Toxapex
+|
+|split|p2
+|-damage|p2b: Gliscor|83/182 tox|[from] psn
+|-damage|p2b: Gliscor|83/182 tox|[from] psn
+|split|p2
+|-damage|p2b: Gliscor|61/182 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Gliscor|61/182 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279484
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2b: Gliscor|High Horsepower|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p2
+|-damage|p2b: Gliscor|28/182 tox|[from] psn
+|-damage|p2b: Gliscor|28/182 tox|[from] psn
+|split|p2
+|-damage|p2b: Gliscor|6/182 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Gliscor|6/182 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279512
+|move|p2b: Gliscor|High Horsepower|p1b: Toxapex|[miss]
+|-miss|p2b: Gliscor|p1b: Toxapex
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|155/157
+|-damage|p1b: Toxapex|155/157
+|-activate|p1b: Toxapex|move: Infestation|[of] p2a: Toxapex
+|move|p1b: Toxapex|Infestation|p2b: Gliscor
+|debug|Negating (sp)def boost/penalty.
+|-resisted|p2b: Gliscor
+|-crit|p2b: Gliscor
+|split|p2
+|-damage|p2b: Gliscor|1/182 tox
+|-damage|p2b: Gliscor|1/182 tox
+|
+|split|p1
+|-heal|p1b: Toxapex|157/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|157/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Gliscor|0 fnt|[from] psn
+|-damage|p2b: Gliscor|0 fnt|[from] psn
+|faint|p2b: Gliscor
+|split|p1
+|-damage|p1b: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279526
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|147/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|147/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279543
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|137/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|137/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279559
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|127/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|127/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|108/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|108/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279577
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|117/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|117/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|98/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|98/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279595
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|107/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|107/157|[from] item: Leftovers
+|-end|p1b: Toxapex|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279614
+|move|p1b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 11%
+|-fail|p1b: Toxapex
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|105/157
+|-damage|p1b: Toxapex|105/157
+|-activate|p1b: Toxapex|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|114/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|114/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|95/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|95/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|18
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279630
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|104/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|104/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|85/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|85/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|19
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279649
+|move|p1b: Toxapex|Infestation|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|155/157
+|-damage|p2a: Toxapex|155/157
+|-activate|p2a: Toxapex|move: Infestation|[of] p1b: Toxapex
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|83/157
+|-damage|p1b: Toxapex|83/157
+|
+|split|p2
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|157/157|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|92/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|92/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|138/157|[from] move: Infestation|[partiallytrapped]
+|split|p1
+|-damage|p1b: Toxapex|73/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|73/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|20
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279666
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|82/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|82/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|147/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|147/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|63/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|63/157|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2a: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|128/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|21
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279685
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Toxapex|Infestation|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p1
+|-heal|p1b: Toxapex|72/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|72/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|137/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|137/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|53/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|53/157|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2a: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|118/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|22
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279704
+|move|p1b: Toxapex|Infestation|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|116/157
+|-damage|p2a: Toxapex|116/157
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|51/157
+|-damage|p1b: Toxapex|51/157
+|
+|split|p1
+|-heal|p1b: Toxapex|60/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|60/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|125/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|125/157|[from] item: Leftovers
+|-end|p1b: Toxapex|Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2a: Toxapex|106/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|106/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|23
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279719
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|split|p1
+|-heal|p1b: Toxapex|69/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|69/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|115/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|115/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|96/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|96/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|24
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279738
+|move|p1b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Toxapex
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|67/157
+|-damage|p1b: Toxapex|67/157
+|-activate|p1b: Toxapex|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|76/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|76/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|105/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|105/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|57/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|57/157|[from] move: Infestation|[partiallytrapped]
+|-end|p2a: Toxapex|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|25
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279755
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Toxic|p2a: Toxapex
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2a: Toxapex
+|debug|move failed because it did nothing
+|
+|split|p2
+|-heal|p2a: Toxapex|114/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|114/157|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|66/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|66/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|47/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|47/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|26
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279775
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Toxapex|Wide Guard||[still]
+|-fail|p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|56/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|56/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|123/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|123/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|37/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|37/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|27
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279795
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Infestation|p2a: Toxapex
+|-resisted|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|121/157
+|-damage|p2a: Toxapex|121/157
+|-activate|p2a: Toxapex|move: Infestation|[of] p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|46/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|46/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|130/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|130/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|27/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|27/157|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2a: Toxapex|111/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|111/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|28
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279813
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|120/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|120/157|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|36/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|36/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|101/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|101/157|[from] move: Infestation|[partiallytrapped]
+|-end|p1b: Toxapex|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|29
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279828
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|45/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|45/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|110/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|110/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|91/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|91/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|30
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279842
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|100/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|100/157|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|54/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|54/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|81/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|81/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|31
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279855
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|52/157
+|-damage|p1b: Toxapex|52/157
+|-activate|p1b: Toxapex|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|61/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|61/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|90/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|90/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Toxapex|71/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Toxapex|71/157|[from] move: Infestation|[partiallytrapped]
+|split|p1
+|-damage|p1b: Toxapex|42/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|42/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|32
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279861
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Toxapex|Wide Guard||[still]
+|-fail|p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|51/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|51/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|80/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|80/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|32/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|32/157|[from] move: Infestation|[partiallytrapped]
+|-end|p2a: Toxapex|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|33
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279865
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|-crit|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|29/157
+|-damage|p1b: Toxapex|29/157
+|
+|split|p1
+|-heal|p1b: Toxapex|38/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|38/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|89/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|89/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|19/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|19/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|34
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279868
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|17/157
+|-damage|p1b: Toxapex|17/157
+|
+|split|p2
+|-heal|p2a: Toxapex|98/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|98/157|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Toxapex|26/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|26/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|7/157|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|7/157|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|35
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279869
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Toxapex|Infestation|p1b: Toxapex
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|5/157
+|-damage|p1b: Toxapex|5/157
+|
+|split|p1
+|-heal|p1b: Toxapex|14/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|14/157|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Toxapex|107/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|107/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Toxapex|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Toxapex|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Toxapex
+|
+|win|p2

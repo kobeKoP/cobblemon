@@ -1,0 +1,242 @@
+|t:|1798278841
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Dragonite, L50, M|
+|teampreview|4
+|
+|t:|1798278841
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|switch|p2b: Dragonite|Dragonite, L50, M|167/167
+|turn|1
+|
+|t:|1798278846
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Armarouge|Psychic|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|move|p2b: Dragonite|Tailwind|p2b: Dragonite
+|-sidestart|p2: p2|move: Tailwind
+|
+|upkeep
+|turn|2
+|
+|t:|1798278851
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Dragonite|Dragon Pulse|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|55/160
+|-damage|p1b: Armarouge|55/160
+|move|p1b: Armarouge|Psychic|p2a: Kingambit
+|-immune|p2a: Kingambit
+|
+|upkeep
+|turn|3
+|
+|t:|1798278855
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1a: Dragonite|Heat Wave|p2a: Kingambit|[spread] 
+|-activate|p2a: Kingambit|move: Protect
+|-miss|p1a: Dragonite|p2b: Dragonite
+|move|p2b: Dragonite|Dragon Pulse|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798278855
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|switch|p1b: Furfrou|Furfrou, L50, M|182/182
+|turn|4
+|
+|t:|1798278862
+|move|p1b: Furfrou|Thunder Wave|p2b: Dragonite
+|-status|p2b: Dragonite|par
+|move|p1a: Dragonite|Heat Wave|p2a: Kingambit|[spread] p2a
+|-miss|p1a: Dragonite|p2b: Dragonite
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|97/207
+|-damage|p2a: Kingambit|97/207
+|move|p2b: Dragonite|Dragon Pulse|p1a: Dragonite
+|-supereffective|p1a: Dragonite
+|-crit|p1a: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Dragonite|49/167
+|-damage|p1a: Dragonite|49/167
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|124/182
+|-damage|p1b: Furfrou|124/182
+|
+|split|p1
+|-heal|p1b: Furfrou|135/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|135/182|[from] item: Leftovers
+|-sideend|p2: p2|move: Tailwind
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798278865
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Kingambit|Sucker Punch||[still]
+|-fail|p2a: Kingambit
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Dragonite|Dragon Pulse|p1a: Dragonite
+|-supereffective|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|146/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|146/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798278865
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798278868
+|move|p2a: Kingambit|Sucker Punch|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|63/162
+|-damage|p1a: Pyroar|63/162
+|move|p1a: Pyroar|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Dragonite|156/167 par
+|-damage|p2b: Dragonite|156/167 par
+|debug|move failed because it did nothing
+|faint|p2a: Kingambit
+|move|p1b: Furfrou|Snarl|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|143/167 par
+|-damage|p2b: Dragonite|143/167 par
+|-unboost|p2b: Dragonite|spa|1
+|cant|p2b: Dragonite|par
+|
+|split|p1
+|-heal|p1b: Furfrou|157/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|157/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798278868
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|turn|7
+|
+|t:|1798278870
+|move|p2a: Sneasler|Fake Out|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|27/162
+|-damage|p1a: Pyroar|27/162
+|cant|p1a: Pyroar|flinch
+|move|p1b: Furfrou|Snarl|p2b: Dragonite|[spread] p2b
+|-miss|p1b: Furfrou|p2a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Dragonite|134/167 par
+|-damage|p2b: Dragonite|134/167 par
+|-unboost|p2b: Dragonite|spa|1
+|move|p2b: Dragonite|Dragon Pulse|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|split|p1
+|-heal|p1b: Furfrou|168/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|168/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278871
+|move|p1b: Furfrou|Thunder Wave|p2a: Sneasler
+|-status|p2a: Sneasler|par
+|move|p2a: Sneasler|Close Combat|p1b: Furfrou
+|-supereffective|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|0 fnt
+|-damage|p1b: Furfrou|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Furfrou
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|win|p2

@@ -1,0 +1,197 @@
+|t:|1798279317
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798279317
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|switch|p1b: Gliscor|Gliscor, L50, M|182/182
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, M|202/202
+|turn|1
+|
+|t:|1798279320
+|move|p2a: Sneasler|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|116/156
+|-damage|p1a: Sneasler|116/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Gliscor|High Horsepower|p2a: Sneasler
+|-supereffective|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|move|p2b: Avalugg|Rock Slide|p1a: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|72/156
+|-damage|p1a: Sneasler|72/156
+|split|p1
+|-damage|p1b: Gliscor|139/182
+|-damage|p1b: Gliscor|139/182
+|
+|upkeep
+|
+|t:|1798279320
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798279323
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Pyroar|Heat Wave|p1b: Gliscor|[spread] p1b
+|-activate|p1a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Gliscor|67/182
+|-damage|p1b: Gliscor|67/182
+|move|p1b: Gliscor|High Horsepower|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Avalugg|Rock Slide|p1a: Sneasler|[spread] p1b
+|-activate|p1a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1b: Gliscor|19/182
+|-damage|p1b: Gliscor|19/182
+|
+|upkeep
+|
+|t:|1798279323
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798279326
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1a: Sneasler|Close Combat|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p1b: Gliscor|High Horsepower|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Avalugg|Rock Slide|p1a: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Sneasler
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|33/156
+|-damage|p1a: Sneasler|33/156
+|split|p1
+|-damage|p1b: Gliscor|0 fnt
+|-damage|p1b: Gliscor|0 fnt
+|faint|p1b: Gliscor
+|
+|upkeep
+|
+|t:|1798279326
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|
+|t:|1798279329
+|move|p2b: Avalugg|Protect|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Protect
+|move|p1a: Sneasler|Close Combat|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|50/197
+|-damage|p2a: Ampharos|50/197
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2a: Ampharos|Dragon Pulse|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Toxapex|Toxic|p2a: Ampharos
+|-status|p2a: Ampharos|tox
+|
+|split|p2
+|-damage|p2a: Ampharos|38/197 tox|[from] psn
+|-damage|p2a: Ampharos|38/197 tox|[from] psn
+|upkeep
+|
+|t:|1798279329
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|150/150
+|switch|p1a: Houndoom|Houndoom, L50, M|150/150
+|turn|5
+|
+|t:|1798279334
+|detailschange|p1a: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1a: Houndoom|Houndoom|Houndoominite
+|move|p2b: Avalugg|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Avalugg
+|move|p1a: Houndoom|Heat Wave|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-crit|p2b: Avalugg
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|-ability|p2b: Avalugg|Sturdy
+|split|p2
+|-damage|p2b: Avalugg|1/202
+|-damage|p2b: Avalugg|1/202
+|faint|p2a: Ampharos
+|move|p1b: Toxapex|Toxic|p2b: Avalugg
+|-status|p2b: Avalugg|tox
+|
+|split|p2
+|-damage|p2b: Avalugg|0 fnt|[from] psn
+|-damage|p2b: Avalugg|0 fnt|[from] psn
+|faint|p2b: Avalugg
+|
+|win|p1

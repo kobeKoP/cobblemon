@@ -1,0 +1,220 @@
+|t:|1798353159
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Kommo-o, L50, M|
+|poke|p1|Sandaconda, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798353159
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798353161
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|split|p2
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798353161
+|split|p1
+|switch|p1b: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1b: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Tyranitar
+|turn|2
+|
+|t:|1798353162
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p1b: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Basculegion|Aqua Jet|p1b: Tyranitar
+|-supereffective|p1b: Tyranitar
+|split|p1
+|-damage|p1b: Tyranitar|99/193
+|-damage|p1b: Tyranitar|99/193
+|split|p2
+|-damage|p2a: Basculegion|93/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|93/196|[from] item: Life Orb
+|move|p1b: Tyranitar|Knock Off|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|-enditem|p2a: Basculegion|Life Orb|[from] move: Knock Off|[of] p1b: Tyranitar
+|faint|p2a: Basculegion
+|move|p2b: Armarouge|Psychic|p1a: Kingambit
+|-immune|p1a: Kingambit
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p2
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|-damage|p2b: Armarouge|150/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798353163
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798353164
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Tyranitar|Knock Off|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Floette|Moonblast|p1b: Tyranitar
+|-supereffective|p1b: Tyranitar
+|-crit|p1b: Tyranitar
+|split|p1
+|-damage|p1b: Tyranitar|0 fnt
+|-damage|p1b: Tyranitar|0 fnt
+|faint|p1b: Tyranitar
+|detailschange|p1: Tyranitar|Tyranitar, L50, M|[silent]
+|move|p1a: Kingambit|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|-crit|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2b: Armarouge|140/160|[from] Sandstorm
+|-damage|p2b: Armarouge|140/160|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|upkeep
+|
+|t:|1798353164
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353166
+|move|p1b: Sneasler|Fake Out|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|126/162
+|-damage|p2a: Pyroar|126/162
+|move|p1a: Kingambit|Sucker Punch|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|6/160
+|-damage|p2b: Armarouge|6/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2a: Pyroar|flinch
+|move|p2b: Armarouge|Armor Cannon|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Kingambit
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pyroar|116/162|[from] Sandstorm
+|-damage|p2a: Pyroar|116/162|[from] Sandstorm
+|split|p2
+|-damage|p2b: Armarouge|0 fnt|[from] Sandstorm
+|-damage|p2b: Armarouge|0 fnt|[from] Sandstorm
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|faint|p2b: Armarouge
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353166
+|move|p2a: Pyroar|Fire Blast|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|44/156
+|-damage|p1b: Sneasler|44/156
+|move|p1b: Sneasler|Close Combat|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|faint|p2a: Pyroar
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|
+|win|p1

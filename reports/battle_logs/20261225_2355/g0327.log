@@ -1,0 +1,266 @@
+|t:|1798239847
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|teampreview|4
+|
+|t:|1798239847
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, F|150/150
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1a: Armarouge|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798239849
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2b: Incineroar|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|141/160
+|-damage|p1a: Armarouge|141/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|
+|upkeep
+|turn|2
+|
+|t:|1798239850
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|move|p1b: Lycanroc|Close Combat|p2a: Avalugg
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p2a: Avalugg
+|-crit|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|-unboost|p1b: Lycanroc|def|1
+|-unboost|p1b: Lycanroc|spd|1
+|move|p2b: Incineroar|Throat Chop|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|32/150
+|-damage|p1b: Lycanroc|32/150
+|-start|p1b: Lycanroc|Throat Chop|[silent]
+|move|p2a: Avalugg|Rock Slide|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Dragonite
+|debug|Multiscale weaken
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Dragonite|104/167
+|-damage|p1a: Dragonite|104/167
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|upkeep
+|
+|t:|1798239850
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239851
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p1b: Pyroar|Hyper Voice|p2b: Incineroar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Avalugg
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|split|p2
+|-damage|p2b: Incineroar|145/202
+|-damage|p2b: Incineroar|145/202
+|faint|p2a: Avalugg
+|move|p1a: Dragonite|Dragon Pulse|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|51/202
+|-damage|p2b: Incineroar|51/202
+|move|p2b: Incineroar|Throat Chop|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|90/162
+|-damage|p1b: Pyroar|90/162
+|-start|p1b: Pyroar|Throat Chop|[silent]
+|
+|upkeep
+|
+|t:|1798239851
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|switch|p2a: Ampharos|Ampharos, L50, M|175/175
+|turn|4
+|
+|t:|1798239852
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, M|141/160
+|switch|p1b: Armarouge|Armarouge, L50, M|141/160
+|-enditem|p2b: Incineroar|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Incineroar|101/202|[from] item: Sitrus Berry
+|-heal|p2b: Incineroar|101/202|[from] item: Sitrus Berry
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Incineroar|Throat Chop|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|25/160
+|-damage|p1b: Armarouge|25/160
+|-start|p1b: Armarouge|Throat Chop|[silent]
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|move|p2a: Ampharos|Agility|p2a: Ampharos
+|-boost|p2a: Ampharos|spe|2
+|
+|upkeep
+|turn|5
+|
+|t:|1798239853
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1a: Dragonite|Dragon Pulse|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Incineroar|Flare Blitz|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|
+|-end|p1b: Armarouge|Throat Chop|[silent]
+|upkeep
+|turn|6
+|
+|t:|1798239854
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|22/202
+|-damage|p2b: Incineroar|22/202
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|split|p1
+|-damage|p1b: Armarouge|9/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|9/160|[from] item: Life Orb
+|move|p2a: Ampharos|Dragon Pulse|p1a: Dragonite
+|-activate|p1a: Dragonite|move: Protect
+|move|p2b: Incineroar|Throat Chop|p1a: Dragonite
+|-activate|p1a: Dragonite|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798239855
+|move|p1a: Dragonite|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Dragonite
+|move|p1b: Armarouge|Armor Cannon|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|0 fnt
+|-damage|p2b: Incineroar|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Incineroar
+|split|p1
+|-damage|p1b: Armarouge|0 fnt|[from] item: Life Orb
+|-damage|p1b: Armarouge|0 fnt|[from] item: Life Orb
+|faint|p1b: Armarouge
+|move|p2a: Ampharos|Dragon Pulse|p1a: Dragonite
+|-supereffective|p1a: Dragonite
+|debug|ModifyDamage handler suppressed by Mold Breaker
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798239855
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|90/162
+|switch|p1a: Pyroar|Pyroar, L50, F|90/162
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-ability|p1a: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239857
+|move|p1a: Pyroar|Hyper Voice|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|124/175
+|-damage|p2a: Ampharos|124/175
+|split|p2
+|-damage|p2b: Sneasler|84/156
+|-damage|p2b: Sneasler|84/156
+|move|p2a: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

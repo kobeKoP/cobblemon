@@ -1,0 +1,236 @@
+|t:|1798353893
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kommo-o, L50, F|
+|poke|p1|Sandaconda, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, M|
+|teampreview|4
+|
+|t:|1798353893
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353894
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1a: Rillaboom|Grassy Glide|p2b: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Raichu|53/167
+|-damage|p2b: Raichu|53/167
+|move|p1b: Raichu|Zap Cannon|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|36/160
+|-damage|p2a: Armarouge|36/160
+|-status|p2a: Armarouge|par
+|move|p2a: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Raichu|63/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|63/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Armarouge|46/160 par|[from] Grassy Terrain
+|-heal|p2a: Armarouge|46/160 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353894
+|split|p1
+|switch|p1a: Kommo-o|Kommo-o, L50, F|177/177
+|switch|p1a: Kommo-o|Kommo-o, L50, F|177/177
+|turn|2
+|
+|t:|1798353896
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Kommo-o
+|split|p1
+|-damage|p1a: Kommo-o|164/177
+|-damage|p1a: Kommo-o|164/177
+|move|p1b: Raichu|Focus Blast|p2a: Armarouge
+|-resisted|p2a: Armarouge
+|-crit|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|cant|p1a: Kommo-o|flinch
+|
+|split|p2
+|-heal|p2b: Raichu|73/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|73/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Kommo-o|175/177|[from] Grassy Terrain
+|-heal|p1a: Kommo-o|175/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353896
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|turn|3
+|
+|t:|1798353897
+|move|p1a: Kommo-o|Protect|p1a: Kommo-o
+|-singleturn|p1a: Kommo-o|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Ampharos|Dragon Pulse|p1a: Kommo-o
+|-activate|p1a: Kommo-o|move: Protect
+|
+|split|p1
+|-heal|p1a: Kommo-o|177/177|[from] Grassy Terrain
+|-heal|p1a: Kommo-o|177/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353897
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798353898
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p1a: Kommo-o|Clanging Scales|p2b: Basculegion|[spread] p2a
+|-activate|p2b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|103/197
+|-damage|p2a: Ampharos|103/197
+|-unboost|p1a: Kommo-o|def|1
+|split|p1
+|-damage|p1a: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p1a: Kommo-o|160/177|[from] item: Life Orb
+|move|p2a: Ampharos|Dragon Pulse|p1a: Kommo-o
+|-supereffective|p1a: Kommo-o
+|split|p1
+|-damage|p1a: Kommo-o|48/177
+|-damage|p1a: Kommo-o|48/177
+|
+|split|p1
+|-heal|p1a: Kommo-o|59/177|[from] Grassy Terrain
+|-heal|p1a: Kommo-o|59/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|115/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|115/197|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353900
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|move|p2b: Basculegion|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Basculegion
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Basculegion
+|move|p2a: Ampharos|Dragon Pulse|p1a: Ampharos
+|-crit|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|104/197
+|-damage|p1a: Ampharos|104/197
+|
+|split|p2
+|-heal|p2a: Ampharos|127/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|127/197|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|116/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|116/197|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353900
+|move|p1b: Raichu|Zap Cannon|p2a: Ampharos
+|-resisted|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|63/197
+|-damage|p2a: Ampharos|63/197
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|move|p2a: Ampharos|Thunderbolt|p1a: Ampharos
+|-resisted|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|65/197
+|-damage|p1a: Ampharos|65/197
+|move|p1a: Ampharos|Thunderbolt|p2a: Ampharos
+|-resisted|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|4/197
+|-damage|p2a: Ampharos|4/197
+|
+|upkeep
+|turn|7
+|
+|t:|1798353901
+|move|p1b: Raichu|Focus Blast|p2a: Ampharos
+|-crit|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|
+|win|p1

@@ -1,0 +1,276 @@
+|t:|1798239831
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798239831
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|split|p2
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p2a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Dragonite|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239832
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Dragon Pulse|p2a: Avalugg
+|-ability|p2a: Avalugg|Sturdy
+|split|p2
+|-damage|p2a: Avalugg|1/202
+|-damage|p2a: Avalugg|1/202
+|move|p2b: Luxray|Ice Fang|p1b: Dragonite
+|-supereffective|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|92/167
+|-damage|p1b: Dragonite|92/167
+|split|p2
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2b: Luxray
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Luxray|34/187
+|-damage|p2b: Luxray|34/187
+|split|p1
+|-damage|p1a: Rillaboom|154/199|[from] Recoil
+|-damage|p1a: Rillaboom|154/199|[from] Recoil
+|move|p2a: Avalugg|Rock Slide|p1b: Dragonite|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Dragonite
+|split|p1
+|-damage|p1a: Rillaboom|94/199
+|-damage|p1a: Rillaboom|94/199
+|split|p1
+|-damage|p1b: Dragonite|0 fnt
+|-damage|p1b: Dragonite|0 fnt
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|
+|split|p2
+|-heal|p2b: Luxray|45/187|[from] Grassy Terrain
+|-heal|p2b: Luxray|45/187|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|106/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|106/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239832
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|turn|2
+|
+|t:|1798239833
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|move|p2a: Avalugg|Protect|p2a: Avalugg
+|-singleturn|p2a: Avalugg|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2b: Luxray|Ice Fang|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|139/160
+|-damage|p1a: Armarouge|139/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|split|p2
+|-damage|p2b: Luxray|27/187|[from] item: Life Orb
+|-damage|p2b: Luxray|27/187|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1a: Armarouge|149/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|149/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Luxray|38/187|[from] Grassy Terrain
+|-heal|p2b: Luxray|38/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|25/202|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798239834
+|move|p2a: Avalugg|Protect|p2a: Avalugg
+|debug|Success chance: 33%
+|-singleturn|p2a: Avalugg|Protect
+|move|p1b: Kingambit|Sucker Punch|p2b: Luxray
+|-crit|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|faint|p2b: Luxray
+|move|p1a: Armarouge|Psychic|p2a: Avalugg
+|-activate|p2a: Avalugg|move: Protect
+|
+|split|p1
+|-heal|p1a: Armarouge|159/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|159/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Avalugg|37/202|[from] Grassy Terrain
+|-heal|p2a: Avalugg|37/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239834
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|switch|p2b: Ampharos|Ampharos, L50, M|175/175
+|turn|4
+|
+|t:|1798239835
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p2a: Avalugg|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p2a: Avalugg
+|move|p1a: Armarouge|Psychic|p2a: Avalugg
+|split|p2
+|-damage|p2a: Avalugg|0 fnt
+|-damage|p2a: Avalugg|0 fnt
+|faint|p2a: Avalugg
+|move|p2b: Ampharos|Thunderbolt|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|24/160
+|-damage|p1a: Armarouge|24/160
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|94/175
+|-damage|p2b: Ampharos|94/175
+|
+|split|p1
+|-heal|p1a: Armarouge|34/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|34/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|104/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|104/175|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239835
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|switch|p2a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239836
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Pyroar|Heat Wave|p1b: Kingambit|[spread] p1b
+|-miss|p2a: Pyroar|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|63/207
+|-damage|p1b: Kingambit|63/207
+|-status|p1b: Kingambit|brn
+|move|p1a: Armarouge|Psychic|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|13/175
+|-damage|p2b: Ampharos|13/175
+|move|p2b: Ampharos|Agility|p2b: Ampharos
+|-boost|p2b: Ampharos|spe|2
+|
+|split|p1
+|-heal|p1a: Armarouge|44/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|44/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|23/175|[from] Grassy Terrain
+|-heal|p2b: Ampharos|23/175|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|75/207 brn|[from] Grassy Terrain
+|-heal|p1b: Kingambit|75/207 brn|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Kingambit|63/207 brn|[from] brn
+|-damage|p1b: Kingambit|63/207 brn|[from] brn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798239837
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Pyroar|Heat Wave|p1a: Armarouge|[spread] p1a
+|-miss|p2a: Pyroar|p1b: Kingambit
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|8/160
+|-damage|p1a: Armarouge|8/160
+|move|p1a: Armarouge|Psychic|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|26/162
+|-damage|p2a: Pyroar|26/162
+|
+|split|p1
+|-damage|p1b: Kingambit|51/207 brn|[from] brn
+|-damage|p1b: Kingambit|51/207 brn|[from] brn
+|upkeep
+|turn|7
+|
+|t:|1798239837
+|move|p1b: Kingambit|Sucker Punch|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p1a: Armarouge|Psychic|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|0 fnt
+|-damage|p2b: Ampharos|0 fnt
+|faint|p2b: Ampharos
+|detailschange|p2: Ampharos|Ampharos, L50, M|[silent]
+|
+|win|p1

@@ -1,0 +1,330 @@
+|t:|1798275959
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Pidgeot, L50, M|
+|poke|p2|Politoed, L50, F|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798275959
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|switch|p1b: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Politoed|Politoed, L50, F|171/171
+|switch|p2b: Politoed|Politoed, L50, F|171/171
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Politoed|atk|1
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Politoed
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275962
+|detailschange|p1b: Salamence|Salamence-Mega, L50, F
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Politoed|Protect|p2b: Politoed
+|-singleturn|p2b: Politoed|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Politoed
+|-activate|p2b: Politoed|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Salamence
+|debug|rain water boost
+|-resisted|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|113/171
+|-damage|p1b: Salamence|113/171
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] Recoil
+|-damage|p2a: Basculegion|177/196|[from] Recoil
+|move|p1b: Salamence|Draco Meteor|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|27/196
+|-damage|p2a: Basculegion|27/196
+|-unboost|p1b: Salamence|spa|2
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Basculegion|39/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|39/196|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798275965
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|move|p1b: Salamence|Hyper Voice|p2b: Politoed|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Heliolisk
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Heliolisk|116/138
+|-damage|p2a: Heliolisk|116/138
+|split|p2
+|-damage|p2b: Politoed|131/171
+|-damage|p2b: Politoed|131/171
+|move|p2b: Politoed|Ice Beam|p1b: Salamence
+|-supereffective|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p1a: Rillaboom|Wood Hammer|p2b: Politoed
+|debug|grassy terrain boost
+|-supereffective|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|0 fnt
+|-damage|p2b: Politoed|0 fnt
+|faint|p2b: Politoed
+|split|p1
+|-damage|p1a: Rillaboom|156/199|[from] Recoil
+|-damage|p1a: Rillaboom|156/199|[from] Recoil
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Heliolisk|133/138|[from] ability: Dry Skin
+|-heal|p2a: Heliolisk|133/138|[from] ability: Dry Skin
+|split|p2
+|-heal|p2a: Heliolisk|138/138|[from] Grassy Terrain
+|-heal|p2a: Heliolisk|138/138|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|168/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|168/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275965
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|turn|3
+|
+|t:|1798275968
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p1b: Lopunny|Fake Out|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|150/172
+|-damage|p2b: Scovillain|150/172
+|-status|p1b: Lopunny|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|move|p2a: Heliolisk|Hyper Voice|p1b: Lopunny|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Rillaboom|78/199
+|-damage|p1a: Rillaboom|78/199
+|split|p1
+|-damage|p1b: Lopunny|89/153 brn
+|-damage|p1b: Lopunny|89/153 brn
+|split|p2
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2a: Heliolisk
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Heliolisk|0 fnt
+|-damage|p2a: Heliolisk|0 fnt
+|faint|p2a: Heliolisk
+|split|p1
+|-damage|p1a: Rillaboom|37/199|[from] Recoil
+|-damage|p1a: Rillaboom|37/199|[from] Recoil
+|cant|p2b: Scovillain|flinch
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|98/153 brn|[from] Grassy Terrain
+|-heal|p1b: Lopunny|98/153 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Lopunny|107/153 brn|[from] item: Leftovers
+|-heal|p1b: Lopunny|107/153 brn|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Rillaboom|49/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|49/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|160/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|160/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Lopunny|98/153 brn|[from] brn
+|-damage|p1b: Lopunny|98/153 brn|[from] brn
+|upkeep
+|
+|t:|1798275968
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|39/196
+|switch|p2a: Basculegion|Basculegion, L50, M|39/196
+|turn|4
+|
+|t:|1798275972
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|move|p2a: Basculegion|Aqua Jet|p1b: Rampardos
+|debug|rain water boost
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Scovillain|Overheat|p1a: Rillaboom
+|debug|rain fire suppress
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Scovillain|spa|2
+|faint|p1a: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2b: Scovillain|170/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|170/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275972
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|98/153 brn
+|switch|p1a: Lopunny|Lopunny, L50, F|98/153 brn
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798275985
+|move|p1a: Lopunny|Fake Out|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|159/172
+|-damage|p2b: Scovillain|159/172
+|cant|p2b: Scovillain|flinch
+|
+|-weather|none
+|split|p1
+|-heal|p1a: Lopunny|107/153 brn|[from] Grassy Terrain
+|-heal|p1a: Lopunny|107/153 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Lopunny|116/153 brn|[from] item: Leftovers
+|-heal|p1a: Lopunny|116/153 brn|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Scovillain|169/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|169/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Lopunny|107/153 brn|[from] brn
+|-damage|p1a: Lopunny|107/153 brn|[from] brn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275997
+|move|p1a: Lopunny|U-turn|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|157/172
+|-damage|p2b: Scovillain|157/172
+|move|p2b: Scovillain|Overheat|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|58/153 brn
+|-damage|p1a: Lopunny|58/153 brn
+|-unboost|p2b: Scovillain|spa|2
+|
+|split|p1
+|-heal|p1a: Lopunny|67/153 brn|[from] item: Leftovers
+|-heal|p1a: Lopunny|67/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Lopunny|58/153 brn|[from] brn
+|-damage|p1a: Lopunny|58/153 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798276008
+|move|p1a: Lopunny|U-turn|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|145/172
+|-damage|p2b: Scovillain|145/172
+|move|p2b: Scovillain|Overheat|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|27/153 brn
+|-damage|p1a: Lopunny|27/153 brn
+|-unboost|p2b: Scovillain|spa|2
+|
+|split|p1
+|-heal|p1a: Lopunny|36/153 brn|[from] item: Leftovers
+|-heal|p1a: Lopunny|36/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Lopunny|27/153 brn|[from] brn
+|-damage|p1a: Lopunny|27/153 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798276015
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2b: Scovillain|Overheat|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1a: Lopunny|36/153 brn|[from] item: Leftovers
+|-heal|p1a: Lopunny|36/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Lopunny|27/153 brn|[from] brn
+|-damage|p1a: Lopunny|27/153 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798276024
+|move|p1a: Lopunny|U-turn|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|133/172
+|-damage|p2b: Scovillain|133/172
+|move|p2b: Scovillain|Overheat|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Lopunny
+|
+|win|p2

@@ -1,0 +1,261 @@
+|t:|1798353839
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Gliscor, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, M|
+|teampreview|4
+|
+|t:|1798353839
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Gliscor|Gliscor, L50, M|182/182
+|switch|p1a: Gliscor|Gliscor, L50, M|182/182
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|turn|1
+|
+|t:|1798353841
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p1a: Gliscor|High Horsepower|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|109/181
+|-damage|p2a: Floette|109/181
+|
+|upkeep
+|turn|2
+|
+|t:|1798353843
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p1b: Sneasler|Dire Claw|p2a: Floette
+|-supereffective|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p1a: Gliscor|Tailwind|p1a: Gliscor
+|-sidestart|p1: p1|move: Tailwind
+|
+|upkeep
+|
+|t:|1798353843
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|3
+|
+|t:|1798353845
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p1b: Houndoom|Heat Wave|p2a: Alcremie|[spread] p2b
+|-miss|p1b: Houndoom|p2a: Alcremie
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|118/160
+|-damage|p2b: Armarouge|118/160
+|move|p1a: Gliscor|High Horsepower|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-crit|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Houndoom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Gliscor|136/182
+|-damage|p1a: Gliscor|136/182
+|split|p1
+|-damage|p1b: Houndoom|108/150
+|-damage|p1b: Houndoom|108/150
+|
+|upkeep
+|
+|t:|1798353845
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|turn|4
+|
+|t:|1798353847
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|move|p2b: Sneasler|Fake Out|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|139/157
+|-damage|p1b: Toxapex|139/157
+|move|p1a: Gliscor|High Horsepower|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Gliscor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|split|p1
+|-damage|p1a: Gliscor|85/182
+|-damage|p1a: Gliscor|85/182
+|split|p1
+|-damage|p1b: Toxapex|127/157
+|-damage|p1b: Toxapex|127/157
+|
+|split|p1
+|-heal|p1b: Toxapex|136/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|136/157|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353847
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1a: Gliscor|High Horsepower|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|move|p1b: Toxapex|Toxic|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|
+|split|p1
+|-heal|p1b: Toxapex|145/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|145/157|[from] item: Leftovers
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353848
+|move|p1a: Gliscor|High Horsepower|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|102/172
+|-damage|p2a: Alcremie|102/172
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Gliscor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Toxapex
+|-crit|p1b: Toxapex
+|split|p1
+|-damage|p1a: Gliscor|39/182
+|-damage|p1a: Gliscor|39/182
+|split|p1
+|-damage|p1b: Toxapex|127/157
+|-damage|p1b: Toxapex|127/157
+|move|p1b: Toxapex|Toxic|p2a: Alcremie
+|-status|p2a: Alcremie|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|136/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|136/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Alcremie|92/172 tox|[from] psn
+|-damage|p2a: Alcremie|92/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353848
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p1a: Gliscor|High Horsepower|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|29/172 tox
+|-damage|p2a: Alcremie|29/172 tox
+|-enditem|p2a: Alcremie|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Alcremie|72/172 tox|[from] item: Sitrus Berry
+|-heal|p2a: Alcremie|72/172 tox|[from] item: Sitrus Berry
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Gliscor|[spread] 
+|-activate|p1a: Gliscor|move: Wide Guard
+|-activate|p1b: Toxapex|move: Wide Guard
+|
+|split|p1
+|-heal|p1b: Toxapex|145/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|145/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Alcremie|52/172 tox|[from] psn
+|-damage|p2a: Alcremie|52/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353848
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p1a: Gliscor|High Horsepower|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|
+|win|p1

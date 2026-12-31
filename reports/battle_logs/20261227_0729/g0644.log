@@ -1,0 +1,203 @@
+|t:|1798354055
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Lopunny, L50, F|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798354055
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Basculegion|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798354058
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p1a: Raichu|Fake Out|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|162/171
+|-damage|p2b: Salamence|162/171
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|cant|p2b: Salamence|flinch
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798354060
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p1a: Raichu|Zap Cannon|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|45/171
+|-damage|p2b: Salamence|45/171
+|-status|p2b: Salamence|par
+|cant|p2b: Salamence|par
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798354060
+|split|p1
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Pelipper
+|turn|3
+|
+|t:|1798354061
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|move|p1a: Raichu|Zap Cannon|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|move|p1b: Pelipper|Hurricane|p2a: Rampardos
+|-resisted|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|130/204
+|-damage|p2a: Rampardos|130/204
+|-start|p2a: Rampardos|confusion
+|
+|-weather|RainDance|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rampardos|142/204|[from] Grassy Terrain
+|-heal|p2a: Rampardos|142/204|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798354061
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|turn|4
+|
+|t:|1798354062
+|move|p2b: Lopunny|Fake Out|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|139/167
+|-damage|p1a: Raichu|139/167
+|cant|p1a: Raichu|flinch
+|debug|BP: 100
+|move|p1b: Pelipper|Weather Ball|p2a: Rampardos
+|debug|rain water boost
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Raichu|149/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|149/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798354062
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|turn|5
+|
+|t:|1798354064
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2b: Lopunny|U-turn|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p1b: Pelipper|Hurricane|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Raichu|159/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|159/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798354065
+|move|p1a: Raichu|Focus Blast|p2b: Lopunny
+|-supereffective|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|19/153
+|-damage|p2b: Lopunny|19/153
+|move|p2b: Lopunny|U-turn|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|129/167
+|-damage|p1a: Raichu|129/167
+|debug|BP: 100
+|move|p1b: Pelipper|Weather Ball|p2b: Lopunny
+|debug|rain water boost
+|split|p2
+|-damage|p2b: Lopunny|0 fnt
+|-damage|p2b: Lopunny|0 fnt
+|faint|p2b: Lopunny
+|
+|win|p1

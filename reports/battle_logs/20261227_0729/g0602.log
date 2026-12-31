@@ -1,0 +1,246 @@
+|t:|1798353981
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798353981
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kommo-o|Kommo-o, L50, F|177/177
+|switch|p2b: Kommo-o|Kommo-o, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353984
+|move|p1a: Sneasler|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|167/199
+|-damage|p2a: Rillaboom|167/199
+|move|p1b: Rillaboom|Fake Out|p2b: Kommo-o
+|split|p2
+|-damage|p2b: Kommo-o|156/177
+|-damage|p2b: Kommo-o|156/177
+|cant|p2a: Rillaboom|flinch
+|cant|p2b: Kommo-o|flinch
+|
+|split|p2
+|-heal|p2b: Kommo-o|167/177|[from] Grassy Terrain
+|-heal|p2b: Kommo-o|167/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|179/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353986
+|move|p2a: Rillaboom|Grassy Glide|p1a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|94/156
+|-damage|p1a: Sneasler|94/156
+|move|p1a: Sneasler|Dire Claw|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|move|p1b: Rillaboom|Wood Hammer|p2b: Kommo-o
+|debug|grassy terrain boost
+|-resisted|p2b: Kommo-o
+|split|p2
+|-damage|p2b: Kommo-o|89/177
+|-damage|p2b: Kommo-o|89/177
+|split|p1
+|-damage|p1b: Rillaboom|173/199|[from] Recoil
+|-damage|p1b: Rillaboom|173/199|[from] Recoil
+|move|p2b: Kommo-o|Clanging Scales|p1b: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|split|p1
+|-damage|p1b: Rillaboom|47/199
+|-damage|p1b: Rillaboom|47/199
+|faint|p1a: Sneasler
+|-unboost|p2b: Kommo-o|def|1
+|split|p2
+|-damage|p2b: Kommo-o|72/177|[from] item: Life Orb
+|-damage|p2b: Kommo-o|72/177|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1b: Rillaboom|59/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|59/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kommo-o|83/177|[from] Grassy Terrain
+|-heal|p2b: Kommo-o|83/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353986
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|turn|3
+|
+|t:|1798353988
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2b: Kommo-o|Protect|p2b: Kommo-o
+|-singleturn|p2b: Kommo-o|Protect
+|move|p2a: Raichu|Fake Out|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|181/197
+|-damage|p1b: Ampharos|181/197
+|move|p1a: Armarouge|Psychic|p2b: Kommo-o
+|-activate|p2b: Kommo-o|move: Protect
+|
+|split|p2
+|-heal|p2b: Kommo-o|94/177|[from] Grassy Terrain
+|-heal|p2b: Kommo-o|94/177|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|193/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|193/197|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353989
+|move|p2a: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|18/160
+|-damage|p1a: Armarouge|18/160
+|-status|p1a: Armarouge|par
+|move|p2b: Kommo-o|Clanging Scales|p1b: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|split|p1
+|-damage|p1b: Ampharos|84/197
+|-damage|p1b: Ampharos|84/197
+|faint|p1a: Armarouge
+|-unboost|p2b: Kommo-o|def|1
+|split|p2
+|-damage|p2b: Kommo-o|77/177|[from] item: Life Orb
+|-damage|p2b: Kommo-o|77/177|[from] item: Life Orb
+|move|p1b: Ampharos|Dragon Pulse|p2b: Kommo-o
+|-supereffective|p2b: Kommo-o
+|split|p2
+|-damage|p2b: Kommo-o|0 fnt
+|-damage|p2b: Kommo-o|0 fnt
+|faint|p2b: Kommo-o
+|
+|split|p1
+|-heal|p1b: Ampharos|96/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|96/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353989
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|59/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|59/199
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|5
+|
+|t:|1798353991
+|move|p1a: Rillaboom|Grassy Glide|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|38/167
+|-damage|p2a: Raichu|38/167
+|move|p2a: Raichu|Focus Blast|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p2b: Ampharos|Dragon Pulse|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|41/197
+|-damage|p1b: Ampharos|41/197
+|move|p1b: Ampharos|Dragon Pulse|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|split|p1
+|-heal|p1b: Ampharos|53/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|53/197|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353991
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p2b: Ampharos|Dragon Pulse|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353992
+|move|p2b: Ampharos|Dragon Pulse|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|
+|win|p2

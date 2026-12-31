@@ -1,0 +1,274 @@
+|t:|1798353009
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798353009
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353011
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|132/156
+|-damage|p2b: Sneasler|132/156
+|cant|p2b: Sneasler|flinch
+|move|p2a: Rillaboom|Wood Hammer|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|split|p2
+|-damage|p2a: Rillaboom|144/199|[from] Recoil
+|-damage|p2a: Rillaboom|144/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Sneasler|141/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|141/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|156/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|156/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353011
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|2
+|
+|t:|1798353013
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p1b: Basculegion|Protect|p1b: Basculegion
+|-singleturn|p1b: Basculegion|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|-activate|p1b: Basculegion|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2b: Sneasler|150/156|[from] Grassy Terrain
+|-heal|p2b: Sneasler|150/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|168/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|168/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353015
+|split|p2
+|switch|p2b: Absol|Absol, L50, M|140/140
+|switch|p2b: Absol|Absol, L50, M|140/140
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|switch|p1b: Garbodor|Garbodor, L50, M|187/187
+|move|p2a: Rillaboom|Grassy Glide|p1b: Garbodor
+|debug|grassy terrain boost
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|135/187
+|-damage|p1b: Garbodor|135/187
+|move|p1a: Armarouge|Psychic|p2b: Absol
+|-immune|p2b: Absol
+|
+|split|p2
+|-heal|p2a: Rillaboom|180/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|180/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Garbodor|146/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|146/187|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798353016
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|150/156
+|switch|p2a: Sneasler|Sneasler, L50, F|150/156
+|move|p2b: Absol|Night Slash|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-crit|p1a: Armarouge
+|-enditem|p1a: Armarouge|Focus Sash
+|split|p1
+|-damage|p1a: Armarouge|1/160
+|-damage|p1a: Armarouge|1/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Armor Cannon|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Sneasler
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2b: Absol
+|-supereffective|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|56/140
+|-damage|p2b: Absol|56/140
+|split|p1
+|-heal|p1b: Garbodor|187/187|[from] drain|[of] p2b: Absol
+|-heal|p1b: Garbodor|187/187|[from] drain|[of] p2b: Absol
+|
+|split|p1
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|11/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Absol|64/140|[from] Grassy Terrain
+|-heal|p2b: Absol|64/140|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353017
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|180/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|180/199
+|turn|5
+|
+|t:|1798353018
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Absol|Night Slash|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p2a: Rillaboom|High Horsepower|p1b: Garbodor
+|-supereffective|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|37/187
+|-damage|p1b: Garbodor|37/187
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2b: Absol
+|-supereffective|p2b: Absol
+|split|p2
+|-damage|p2b: Absol|0 fnt
+|-damage|p2b: Absol|0 fnt
+|split|p1
+|-heal|p1b: Garbodor|69/187|[from] drain|[of] p2b: Absol
+|-heal|p1b: Garbodor|69/187|[from] drain|[of] p2b: Absol
+|faint|p2b: Absol
+|
+|split|p1
+|-heal|p1a: Armarouge|21/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|21/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|192/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|192/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Garbodor|80/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|80/187|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353018
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|6
+|
+|t:|1798353019
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|-crit|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p2b: Floette|Dazzling Gleam|p1b: Garbodor|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|split|p1
+|-damage|p1b: Garbodor|48/187
+|-damage|p1b: Garbodor|48/187
+|faint|p1a: Armarouge
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2b: Floette
+|-supereffective|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|49/181
+|-damage|p2b: Floette|49/181
+|
+|upkeep
+|
+|t:|1798353019
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353020
+|move|p1a: Basculegion|Aqua Jet|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|
+|win|p1

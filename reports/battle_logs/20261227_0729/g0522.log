@@ -1,0 +1,257 @@
+|t:|1798353800
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Gliscor, L50, F|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798353800
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|switch|p1a: Salamence|Salamence, L50, M|171/171
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Gliscor|Gliscor, L50, F|182/182
+|switch|p2b: Gliscor|Gliscor, L50, F|182/182
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Salamence|atk|1
+|-fail|p2b: Gliscor|unboost|Attack|[from] ability: Hyper Cutter|[of] p2b: Gliscor
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Salamence|atk|1
+|-unboost|p1b: Sneasler|atk|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|turn|1
+|
+|t:|1798353802
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|detailschange|p1a: Salamence|Salamence-Mega, L50, M
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Sneasler|Fake Out|p2b: Indeedee
+|-activate|p2b: Indeedee|move: Psychic Terrain
+|move|p2a: Salamence|Draco Meteor|p1a: Salamence
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|-unboost|p2a: Salamence|spa|2
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353802
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|turn|2
+|
+|t:|1798353804
+|split|p2
+|switch|p2a: Gliscor|Gliscor, L50, F|182/182
+|switch|p2a: Gliscor|Gliscor, L50, F|182/182
+|-enditem|p2a: Gliscor|Psychic Seed
+|-boost|p2a: Gliscor|spd|1|[from] item: Psychic Seed
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2b: Indeedee|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|15/177
+|-damage|p2b: Indeedee|15/177
+|split|p1
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|
+|upkeep
+|turn|3
+|
+|t:|1798353805
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, F|171/171
+|switch|p2b: Salamence|Salamence-Mega, L50, F|171/171
+|move|p1b: Sneasler|Dire Claw|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|107/171
+|-damage|p2b: Salamence|107/171
+|-status|p2b: Salamence|par
+|move|p2a: Gliscor|Acrobatics|p1b: Sneasler
+|debug|BP doubled for no item
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|43/171 par
+|-damage|p2b: Salamence|43/171 par
+|
+|upkeep
+|
+|t:|1798353805
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|
+|t:|1798353807
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2a: Gliscor|High Horsepower|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|57/207
+|-damage|p1a: Kingambit|57/207
+|cant|p2b: Salamence|par
+|move|p1b: Toxapex|Toxic|p2a: Gliscor
+|-status|p2a: Gliscor|tox
+|
+|split|p2
+|-damage|p2a: Gliscor|171/182 tox|[from] psn
+|-damage|p2a: Gliscor|171/182 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798353808
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p1b: Toxapex|Wide Guard|p1b: Toxapex
+|-singleturn|p1b: Toxapex|Wide Guard
+|move|p2a: Gliscor|High Horsepower|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p2b: Salamence|Draco Meteor|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|82/157
+|-damage|p1b: Toxapex|82/157
+|-unboost|p2b: Salamence|spa|2
+|
+|split|p1
+|-heal|p1b: Toxapex|91/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|91/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Gliscor|149/182 tox|[from] psn
+|-damage|p2a: Gliscor|149/182 tox|[from] psn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353810
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|15/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|15/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2a: Gliscor|High Horsepower|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|faint|p1a: Kingambit
+|move|p1b: Toxapex|Infestation|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|3/177
+|-damage|p2b: Indeedee|3/177
+|-activate|p2b: Indeedee|move: Infestation|[of] p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|65/157|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1b: Toxapex|65/157|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|
+|split|p1
+|-heal|p1b: Toxapex|74/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|74/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Gliscor|116/182 tox|[from] psn
+|-damage|p2a: Gliscor|116/182 tox|[from] psn
+|split|p2
+|-damage|p2b: Indeedee|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Indeedee|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p2b: Indeedee
+|upkeep
+|
+|t:|1798353810
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, F|43/171 par
+|switch|p2b: Salamence|Salamence-Mega, L50, F|43/171 par
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353811
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Gliscor|High Horsepower|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|cant|p2b: Salamence|par
+|
+|split|p1
+|-heal|p1b: Toxapex|83/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|83/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Gliscor|72/182 tox|[from] psn
+|-damage|p2a: Gliscor|72/182 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353811
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|move|p1b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Toxapex
+|move|p2a: Gliscor|High Horsepower|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|win|p2

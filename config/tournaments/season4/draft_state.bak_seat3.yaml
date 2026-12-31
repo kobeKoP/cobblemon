@@ -1,0 +1,13 @@
+# Live draft state. Update after every pick, then run:  cobbledraft draft
+# Seats are 1-based in the order of round 1 (wheel spin result).
+my_seat: 3
+players: [Seat1, Seat2, Me, Seat4, Seat5, Seat6, Seat7]
+picks:
+  # seat number: [CSV names in pick order]
+  1: [Sneasler]
+  2: [Kingambit]
+  3: []
+  4: []
+  5: []
+  6: []
+  7: []

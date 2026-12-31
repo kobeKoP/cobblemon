@@ -1,0 +1,200 @@
+|t:|1798275340
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, M|
+|poke|p1|Incineroar, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798275340
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|switch|p1b: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-ability|p1b: Salamence|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Kingambit|atk|1
+|-ability|p2b: Kingambit|Defiant|boost
+|-boost|p2b: Kingambit|atk|2
+|turn|1
+|
+|t:|1798275341
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|switch|p2a: Ampharos|Ampharos, L50, F|175/175
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|detailschange|p1b: Salamence|Salamence-Mega, L50, M
+|-mega|p1b: Salamence|Salamence|Salamencite
+|move|p2b: Kingambit|Sucker Punch||[still]
+|-fail|p2b: Kingambit
+|move|p1b: Salamence|Tailwind|p1b: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|
+|upkeep
+|turn|2
+|
+|t:|1798275342
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|detailschange|p2a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2a: Ampharos|Ampharos|Ampharosite
+|-ability|p2a: Ampharos|Mold Breaker
+|move|p1b: Salamence|Draco Meteor|p2a: Ampharos|[miss]
+|-miss|p1b: Salamence|p2a: Ampharos
+|move|p2a: Ampharos|Dragon Pulse|p1b: Salamence
+|-supereffective|p1b: Salamence
+|split|p1
+|-damage|p1b: Salamence|0 fnt
+|-damage|p1b: Salamence|0 fnt
+|faint|p1b: Salamence
+|detailschange|p1: Salamence|Salamence, L50, M|[silent]
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|72/157
+|-damage|p1a: Toxapex|72/157
+|
+|split|p1
+|-heal|p1a: Toxapex|81/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|81/157|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275342
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275343
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1b: Indeedee|Psychic|p2a: Ampharos
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Ampharos|112/175
+|-damage|p2a: Ampharos|112/175
+|move|p1a: Toxapex|Toxic|p2a: Ampharos
+|-status|p2a: Ampharos|tox
+|move|p2a: Ampharos|Thunderbolt|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|-crit|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|split|p2
+|-damage|p2a: Ampharos|102/175 tox|[from] psn
+|-damage|p2a: Ampharos|102/175 tox|[from] psn
+|upkeep
+|
+|t:|1798275343
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798275344
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p1b: Indeedee|Psychic|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|split|p2
+|-damage|p2a: Ampharos|82/175 tox|[from] psn
+|-damage|p2a: Ampharos|82/175 tox|[from] psn
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798275345
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|debug|Success chance: 33%
+|-singleturn|p2a: Ampharos|Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|56/207
+|-damage|p2b: Kingambit|56/207
+|split|p1
+|-damage|p1a: Basculegion|146/196|[from] Recoil
+|-damage|p1a: Basculegion|146/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|127/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|127/196|[from] item: Life Orb
+|move|p1b: Indeedee|Psychic|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|-crit|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|split|p2
+|-damage|p2a: Ampharos|52/175 tox|[from] psn
+|-damage|p2a: Ampharos|52/175 tox|[from] psn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|
+|t:|1798275345
+|move|p2a: Ampharos|Protect||[still]
+|debug|Success chance: 11%
+|-fail|p2a: Ampharos
+|move|p2b: Kingambit|Sucker Punch|p1b: Indeedee
+|-supereffective|p1b: Indeedee
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|22/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2b: Kingambit|22/207|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|
+|win|p2

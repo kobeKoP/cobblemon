@@ -1,0 +1,217 @@
+|t:|1798240043
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Alakazam, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Glalie, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798240043
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|switch|p2a: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798240043
+|move|p2b: Rampardos|Protect|p2b: Rampardos
+|-singleturn|p2b: Rampardos|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Rampardos
+|-activate|p2b: Rampardos|move: Protect
+|move|p2a: Sneasler|Close Combat|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Rampardos
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|upkeep
+|
+|t:|1798240043
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|switch|p1b: Alakazam|Alakazam, L50, F|143/143
+|turn|2
+|
+|t:|1798240044
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, F
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Sheer Force|Trace|[from] ability: Trace|[of] p2b: Rampardos
+|move|p2b: Rampardos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Rampardos
+|move|p1a: Rillaboom|Grassy Glide|p2b: Rampardos
+|debug|grassy terrain boost
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|move|p2a: Sneasler|Dire Claw|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|29/143
+|-damage|p1b: Alakazam|29/143
+|-status|p1b: Alakazam|slp
+|cant|p1b: Alakazam|slp
+|
+|split|p1
+|-heal|p1b: Alakazam|37/143 slp|[from] Grassy Terrain
+|-heal|p1b: Alakazam|37/143 slp|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240044
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|3
+|
+|t:|1798240045
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, M|216/216
+|move|p2a: Sneasler|Dire Claw|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, F|[silent]
+|move|p2b: Armarouge|Psychic|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|128/216
+|-damage|p1a: Stunfisk|128/216
+|
+|split|p1
+|-heal|p1a: Stunfisk|141/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|141/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240045
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|
+|t:|1798240046
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1b: Rillaboom|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|134/160
+|-damage|p2b: Armarouge|134/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|flinch
+|move|p1a: Stunfisk|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p1
+|-heal|p1a: Stunfisk|154/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|154/216|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240046
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|turn|5
+|
+|t:|1798240048
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|Static|Trace|[from] ability: Trace|[of] p1a: Stunfisk
+|move|p1a: Stunfisk|Protect|p1a: Stunfisk
+|-singleturn|p1a: Stunfisk|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2b: Alakazam
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Alakazam|11/143
+|-damage|p2b: Alakazam|11/143
+|move|p2a: Sneasler|Dire Claw|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|31/199
+|-damage|p1b: Rillaboom|31/199
+|move|p2b: Alakazam|Psychic|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|split|p2
+|-heal|p2b: Alakazam|19/143|[from] Grassy Terrain
+|-heal|p2b: Alakazam|19/143|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Stunfisk|167/216|[from] Grassy Terrain
+|-heal|p1a: Stunfisk|167/216|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798240052
+|move|p2a: Sneasler|Close Combat|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|32/216
+|-damage|p1a: Stunfisk|32/216
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p1a: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1a: Stunfisk|86/216|[from] item: Sitrus Berry
+|-heal|p1a: Stunfisk|86/216|[from] item: Sitrus Berry
+|move|p2b: Alakazam|Psyshock|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|faint|p1a: Stunfisk
+|
+|win|p2

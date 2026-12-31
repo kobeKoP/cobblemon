@@ -1,0 +1,260 @@
+|t:|1798239423
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Castform, L50, M|
+|teampreview|4
+|
+|t:|1798239423
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-ability|p1b: Pyroar|Unnerve
+|turn|1
+|
+|t:|1798239424
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1a: Basculegion|Aqua Jet|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|71/167
+|-damage|p2a: Raichu|71/167
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p1b: Pyroar|Dark Pulse|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|78/196
+|-damage|p2b: Basculegion|78/196
+|move|p2a: Raichu|Focus Blast|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2b: Basculegion|Last Respects|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|59/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|59/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239424
+|split|p1
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|turn|2
+|
+|t:|1798239425
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|detailschange|p1b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p1b: Golisopod|Golisopod|Golisopite
+|move|p1b: Golisopod|Sucker Punch|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|move|p1a: Ampharos|Thunderbolt|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|82/172
+|-damage|p2a: Alcremie|82/172
+|
+|upkeep
+|
+|t:|1798239425
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798239426
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p2b: Lopunny|Fake Out|p1b: Golisopod
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|176/182
+|-damage|p1b: Golisopod|176/182
+|move|p1a: Ampharos|Thunderbolt|p2a: Alcremie
+|-activate|p2a: Alcremie|move: Protect
+|cant|p1b: Golisopod|flinch
+|
+|upkeep
+|turn|4
+|
+|t:|1798239427
+|split|p2
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, F|71/167
+|switch|p2a: Raichu|Raichu-Mega-Y, L50, F|71/167
+|move|p2b: Lopunny|Protect|p2b: Lopunny
+|-singleturn|p2b: Lopunny|Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Raichu
+|-resisted|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|13/167
+|-damage|p2a: Raichu|13/167
+|move|p1b: Golisopod|Leech Life|p2b: Lopunny
+|-activate|p2b: Lopunny|move: Protect
+|
+|upkeep
+|turn|5
+|
+|t:|1798239429
+|move|p2b: Lopunny|Helping Hand|p2a: Raichu
+|-singleturn|p2a: Raichu|Helping Hand|[of] p2b: Lopunny
+|move|p2a: Raichu|Zap Cannon|p1b: Golisopod
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1b: Golisopod|32/182
+|-damage|p1b: Golisopod|32/182
+|-status|p1b: Golisopod|par
+|move|p1a: Ampharos|Thunderbolt|p2a: Raichu
+|-resisted|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|move|p1b: Golisopod|Leech Life|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|71/153
+|-damage|p2b: Lopunny|71/153
+|split|p1
+|-heal|p1b: Golisopod|73/182 par|[from] drain|[of] p2b: Lopunny
+|-heal|p1b: Golisopod|73/182 par|[from] drain|[of] p2b: Lopunny
+|
+|split|p2
+|-heal|p2b: Lopunny|80/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|80/153|[from] item: Leftovers
+|upkeep
+|
+|t:|1798239429
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|82/172
+|switch|p2a: Alcremie|Alcremie, L50, F|82/172
+|turn|6
+|
+|t:|1798239430
+|move|p2b: Lopunny|Protect|p2b: Lopunny
+|-singleturn|p2b: Lopunny|Protect
+|move|p2a: Alcremie|Protect|p2a: Alcremie
+|-singleturn|p2a: Alcremie|Protect
+|move|p1a: Ampharos|Thunderbolt|p2b: Lopunny
+|-activate|p2b: Lopunny|move: Protect
+|cant|p1b: Golisopod|par
+|
+|split|p2
+|-heal|p2b: Lopunny|89/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|89/153|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798239431
+|move|p2b: Lopunny|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Lopunny
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Golisopod|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Ampharos|157/197
+|-damage|p1a: Ampharos|157/197
+|split|p1
+|-damage|p1b: Golisopod|55/182 par
+|-damage|p1b: Golisopod|55/182 par
+|move|p1a: Ampharos|Thunderbolt|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|1/153
+|-damage|p2b: Lopunny|1/153
+|move|p1b: Golisopod|Leech Life|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|0 fnt
+|-damage|p2b: Lopunny|0 fnt
+|split|p1
+|-heal|p1b: Golisopod|56/182 par|[from] drain|[of] p2b: Lopunny
+|-heal|p1b: Golisopod|56/182 par|[from] drain|[of] p2b: Lopunny
+|faint|p2b: Lopunny
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239432
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Golisopod|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Golisopod
+|split|p1
+|-damage|p1a: Ampharos|112/197
+|-damage|p1a: Ampharos|112/197
+|split|p1
+|-damage|p1b: Golisopod|39/182 par
+|-damage|p1b: Golisopod|39/182 par
+|move|p1a: Ampharos|Thunderbolt|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|1/172
+|-damage|p2a: Alcremie|1/172
+|move|p1b: Golisopod|Iron Head|p2a: Alcremie
+|-supereffective|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|split|p1
+|-damage|p1b: Golisopod|9/182 par|[from] item: Rocky Helmet|[of] p2a: Alcremie
+|-damage|p1b: Golisopod|9/182 par|[from] item: Rocky Helmet|[of] p2a: Alcremie
+|faint|p2a: Alcremie
+|
+|win|p1

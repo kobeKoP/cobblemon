@@ -1,0 +1,42 @@
+{
+ "roster": [
+  "Sneasler",
+  "Rillaboom",
+  "Kingambit",
+  "Mega Floette",
+  "Armarouge",
+  "Avalugg-Hisui",
+  "Skarmory",
+  "Pyroar",
+  "Chimecho",
+  "Absol"
+ ],
+ "alternatives": [
+  [
+   "Sneasler",
+   "Kingambit",
+   "Rillaboom",
+   "Armarouge",
+   "Lycanroc-Midday",
+   "Farfetchd",
+   "Furfrou",
+   "Pinsir",
+   "Mega Dragonite",
+   "Glalie"
+  ],
+  [
+   "Sneasler",
+   "Kingambit",
+   "Rillaboom",
+   "Armarouge",
+   "Lycanroc-Midday",
+   "Farfetchd",
+   "Furfrou",
+   "Pyroar",
+   "Pinsir",
+   "Mega Dragonite"
+  ]
+ ],
+ "mean_bo": 0.9712112611083985,
+ "worst_bo": 0.8683817773437501
+}

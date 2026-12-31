@@ -1,0 +1,323 @@
+|t:|1798278956
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798278956
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798278959
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|37/160
+|-damage|p2b: Armarouge|37/160
+|-status|p2b: Armarouge|par
+|cant|p2b: Armarouge|par
+|
+|split|p2
+|-heal|p2b: Armarouge|47/160 par|[from] Grassy Terrain
+|-heal|p2b: Armarouge|47/160 par|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278961
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|move|p1b: Raichu|Zap Cannon|p2a: Raichu
+|-resisted|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|95/167
+|-damage|p2a: Raichu|95/167
+|debug|natural status immunity
+|debug|immune to status
+|debug|move failed because it did nothing
+|move|p1a: Rillaboom|Wood Hammer|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|split|p1
+|-damage|p1a: Rillaboom|168/199|[from] Recoil
+|-damage|p1a: Rillaboom|168/199|[from] Recoil
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Armarouge|57/160 par|[from] Grassy Terrain
+|-heal|p2b: Armarouge|57/160 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278961
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278964
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Armarouge|[spread] p2b
+|-activate|p2a: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|upkeep
+|
+|t:|1798278964
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278967
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Basculegion|[spread] p2a
+|-activate|p2b: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|118/182
+|-damage|p2a: Furfrou|118/182
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|move|p2a: Furfrou|Thunder Wave|p1a: Pyroar
+|-status|p1a: Pyroar|par
+|
+|split|p2
+|-heal|p2a: Furfrou|129/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|129/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|140/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|140/182|[from] item: Leftovers
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278969
+|split|p1
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|switch|p1a: Furfrou|Furfrou, L50, F|182/182
+|move|p1b: Raichu|Zap Cannon|p2b: Basculegion
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Basculegion
+|move|p2a: Furfrou|Snarl|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Furfrou|171/182
+|-damage|p1a: Furfrou|171/182
+|split|p1
+|-damage|p1b: Raichu|155/167
+|-damage|p1b: Raichu|155/167
+|-unboost|p1a: Furfrou|spa|1
+|-unboost|p1b: Raichu|spa|1
+|
+|split|p1
+|-heal|p1b: Raichu|165/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|165/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|151/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|151/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Furfrou|182/182|[from] Grassy Terrain
+|-heal|p1a: Furfrou|182/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|162/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|162/182|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278971
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p1a: Furfrou|Thunder Wave|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2a: Furfrou|173/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|173/182|[from] item: Leftovers
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278973
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|debug|Success chance: 33%
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Furfrou|Protect|p1a: Furfrou
+|-singleturn|p1a: Furfrou|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2a: Furfrou|182/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278975
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-supereffective|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|70/182
+|-damage|p2a: Furfrou|70/182
+|-unboost|p2a: Furfrou|spd|1
+|move|p2a: Furfrou|Thunder Wave|p1a: Furfrou
+|-status|p1a: Furfrou|par
+|move|p1a: Furfrou|Thunder Wave|p2a: Furfrou
+|-status|p2a: Furfrou|par
+|
+|split|p2
+|-heal|p2a: Furfrou|81/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|81/182 par|[from] item: Leftovers
+|upkeep
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278976
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|cant|p1a: Furfrou|par
+|move|p1b: Raichu|Focus Blast|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2a: Furfrou|92/182 par|[from] item: Leftovers
+|-heal|p2a: Furfrou|92/182 par|[from] item: Leftovers
+|upkeep
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798278976
+|move|p1b: Raichu|Zap Cannon|p2a: Furfrou
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Furfrou
+|
+|win|p1

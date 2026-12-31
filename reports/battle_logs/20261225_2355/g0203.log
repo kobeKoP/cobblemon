@@ -1,0 +1,257 @@
+|t:|1798239630
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Hippowdon, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, F|
+|teampreview|4
+|
+|t:|1798239630
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Absol|Absol, L50, F|140/140
+|switch|p2b: Absol|Absol, L50, F|140/140
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239631
+|split|p2
+|switch|p2b: Skarmory|Skarmory, L50, M|171/171
+|switch|p2b: Skarmory|Skarmory, L50, M|171/171
+|move|p1a: Sneasler|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|170/199
+|-damage|p2a: Rillaboom|170/199
+|cant|p2a: Rillaboom|flinch
+|move|p1b: Sylveon|Hyper Voice|p2b: Skarmory|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Skarmory
+|split|p2
+|-damage|p2a: Rillaboom|58/199
+|-damage|p2a: Rillaboom|58/199
+|split|p2
+|-damage|p2b: Skarmory|129/171
+|-damage|p2b: Skarmory|129/171
+|
+|split|p2
+|-heal|p2a: Rillaboom|70/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|70/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798239631
+|move|p2a: Rillaboom|Grassy Glide|p1a: Sneasler
+|debug|grassy terrain boost
+|-resisted|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|95/156
+|-damage|p1a: Sneasler|95/156
+|move|p1a: Sneasler|Close Combat|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|faint|p2a: Rillaboom
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p1b: Sylveon|Hyper Beam|p2b: Skarmory
+|-resisted|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|45/171
+|-damage|p2b: Skarmory|45/171
+|-mustrecharge|p1b: Sylveon
+|move|p2b: Skarmory|Brave Bird|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2b: Skarmory|14/171|[from] Recoil
+|-damage|p2b: Skarmory|14/171|[from] Recoil
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239632
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Absol|Absol, L50, F|140/140
+|switch|p2a: Absol|Absol, L50, F|140/140
+|turn|3
+|
+|t:|1798239632
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Absol|Night Slash|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|cant|p1b: Sylveon|recharge
+|move|p2b: Skarmory|Roost|p2b: Skarmory
+|split|p2
+|-heal|p2b: Skarmory|100/171
+|-heal|p2b: Skarmory|100/171
+|-singleturn|p2b: Skarmory|move: Roost
+|
+|split|p2
+|-heal|p2b: Skarmory|110/171|[from] Grassy Terrain
+|-heal|p2b: Skarmory|110/171|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239633
+|split|p1
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|switch|p1a: Charizard|Charizard, L50, M|185/185
+|move|p2a: Absol|Stone Edge|p1a: Charizard
+|-supereffective|p1a: Charizard
+|-crit|p1a: Charizard
+|split|p1
+|-damage|p1a: Charizard|0 fnt
+|-damage|p1a: Charizard|0 fnt
+|faint|p1a: Charizard
+|move|p1b: Sylveon|Hyper Voice|p2a: Absol|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Absol
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Skarmory
+|split|p2
+|-damage|p2a: Absol|0 fnt
+|-damage|p2a: Absol|0 fnt
+|split|p2
+|-damage|p2b: Skarmory|71/171
+|-damage|p2b: Skarmory|71/171
+|faint|p2a: Absol
+|move|p2b: Skarmory|Tailwind|p2b: Skarmory
+|-sidestart|p2: p2|move: Tailwind
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239633
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|5
+|
+|t:|1798239634
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2a: Floette|Dazzling Gleam|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|91/196
+|-damage|p1a: Basculegion|91/196
+|split|p1
+|-damage|p1b: Sylveon|123/189
+|-damage|p1b: Sylveon|123/189
+|move|p2b: Skarmory|Brave Bird|p1b: Sylveon
+|split|p1
+|-damage|p1b: Sylveon|50/189
+|-damage|p1b: Sylveon|50/189
+|split|p2
+|-damage|p2b: Skarmory|47/171|[from] Recoil
+|-damage|p2b: Skarmory|47/171|[from] Recoil
+|move|p1a: Basculegion|Wave Crash|p2b: Skarmory
+|split|p2
+|-damage|p2b: Skarmory|0 fnt
+|-damage|p2b: Skarmory|0 fnt
+|split|p1
+|-damage|p1a: Basculegion|59/196|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|-damage|p1a: Basculegion|59/196|[from] item: Rocky Helmet|[of] p2b: Skarmory
+|faint|p2b: Skarmory
+|split|p1
+|-damage|p1a: Basculegion|43/196|[from] Recoil
+|-damage|p1a: Basculegion|43/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|24/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|24/196|[from] item: Life Orb
+|move|p1b: Sylveon|Hyper Voice|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|66/181
+|-damage|p2a: Floette|66/181
+|
+|split|p2
+|-heal|p2a: Floette|77/181|[from] Grassy Terrain
+|-heal|p2a: Floette|77/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Basculegion|36/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|36/196|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Sylveon|61/189|[from] Grassy Terrain
+|-heal|p1b: Sylveon|61/189|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239637
+|move|p1a: Basculegion|Aqua Jet|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|22/181
+|-damage|p2a: Floette|22/181
+|split|p1
+|-damage|p1a: Basculegion|17/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|17/196|[from] item: Life Orb
+|move|p2a: Floette|Dazzling Gleam|p1a: Basculegion|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|split|p1
+|-damage|p1b: Sylveon|0 fnt
+|-damage|p1b: Sylveon|0 fnt
+|faint|p1a: Basculegion
+|faint|p1b: Sylveon
+|
+|win|p2

@@ -1,0 +1,194 @@
+|t:|1798353893
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Glalie, L50, M|
+|teampreview|4
+|
+|t:|1798353893
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353896
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|134/156
+|-damage|p1a: Sneasler|134/156
+|cant|p1a: Sneasler|flinch
+|move|p1b: Lycanroc|Rock Slide|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|-crit|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|16/160
+|-damage|p2a: Armarouge|16/160
+|split|p2
+|-damage|p2b: Raichu|94/167
+|-damage|p2b: Raichu|94/167
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|
+|split|p2
+|-heal|p2a: Armarouge|26/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|26/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|104/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|104/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Sneasler|143/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|143/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353898
+|move|p2a: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p2b: Raichu|Zap Cannon|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|33/160
+|-damage|p1b: Lycanroc|33/160
+|-status|p1b: Lycanroc|par
+|cant|p1b: Lycanroc|par
+|
+|split|p2
+|-heal|p2a: Armarouge|36/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|36/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|114/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|114/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Lycanroc|43/160 par|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|43/160 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353898
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|switch|p1a: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|
+|t:|1798353899
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p2a: Armarouge|Psychic|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|move|p2b: Raichu|Focus Blast|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Armarouge|46/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|46/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|124/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|124/167|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353899
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|switch|p1b: Houndoom|Houndoom, L50, M|150/150
+|turn|4
+|
+|t:|1798353902
+|detailschange|p1b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p1b: Houndoom|Houndoom|Houndoominite
+|move|p2a: Armarouge|Psychic|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|35/157
+|-damage|p1a: Toxapex|35/157
+|move|p2b: Raichu|Focus Blast|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|detailschange|p1: Houndoom|Houndoom, L50, M|[silent]
+|move|p1a: Toxapex|Toxic|p2b: Raichu
+|-status|p2b: Raichu|tox
+|
+|split|p2
+|-heal|p2a: Armarouge|56/160|[from] Grassy Terrain
+|-heal|p2a: Armarouge|56/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|134/167 tox|[from] Grassy Terrain
+|-heal|p2b: Raichu|134/167 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Toxapex|44/157|[from] Grassy Terrain
+|-heal|p1a: Toxapex|44/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Toxapex|53/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|53/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Raichu|124/167 tox|[from] psn
+|-damage|p2b: Raichu|124/167 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353902
+|move|p2a: Armarouge|Psychic|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

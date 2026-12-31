@@ -1,0 +1,234 @@
+|t:|1798275985
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Politoed, L50, M|
+|poke|p1|Scovillain, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Vaporeon, L50, M|
+|poke|p1|Meganium, L50, F|
+|poke|p1|Heliolisk, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798275985
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Scovillain|Scovillain, L50, M|172/172
+|switch|p1a: Scovillain|Scovillain, L50, M|172/172
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|turn|1
+|
+|t:|1798275988
+|detailschange|p1a: Scovillain|Scovillain-Mega, L50, M
+|-mega|p1a: Scovillain|Scovillain|Scovillainite
+|move|p2b: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p2a: Sneasler|Dire Claw|p1a: Scovillain
+|-supereffective|p1a: Scovillain
+|split|p1
+|-damage|p1a: Scovillain|14/172
+|-damage|p1a: Scovillain|14/172
+|-status|p2a: Sneasler|brn|[from] ability: Spicy Spray|[of] p1a: Scovillain
+|move|p1a: Scovillain|Overheat|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|-unboost|p1a: Scovillain|spa|2
+|faint|p2b: Rillaboom
+|
+|split|p1
+|-heal|p1a: Scovillain|24/172|[from] Grassy Terrain
+|-heal|p1a: Scovillain|24/172|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Sneasler|147/156 brn|[from] brn
+|-damage|p2a: Sneasler|147/156 brn|[from] brn
+|upkeep
+|
+|t:|1798275989
+|split|p1
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|switch|p1b: Politoed|Politoed, L50, M|171/171
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Politoed
+|turn|2
+|
+|t:|1798275992
+|move|p1a: Scovillain|Rage Powder|p1a: Scovillain
+|-singleturn|p1a: Scovillain|move: Rage Powder
+|move|p2a: Sneasler|Dire Claw|p1a: Scovillain
+|debug|Rage Powder redirected target of move
+|-supereffective|p1a: Scovillain
+|split|p1
+|-damage|p1a: Scovillain|0 fnt
+|-damage|p1a: Scovillain|0 fnt
+|faint|p1a: Scovillain
+|detailschange|p1: Scovillain|Scovillain, L50, M|[silent]
+|move|p1b: Politoed|Muddy Water|p2b: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|split|p2
+|-damage|p2a: Sneasler|57/156 brn
+|-damage|p2a: Sneasler|57/156 brn
+|split|p2
+|-damage|p2b: Kingambit|122/207
+|-damage|p2b: Kingambit|122/207
+|-unboost|p2a: Sneasler|accuracy|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Politoed
+|split|p1
+|-damage|p1b: Politoed|57/171
+|-damage|p1b: Politoed|57/171
+|-enditem|p1b: Politoed|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Politoed|99/171|[from] item: Sitrus Berry
+|-heal|p1b: Politoed|99/171|[from] item: Sitrus Berry
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Politoed|109/171|[from] Grassy Terrain
+|-heal|p1b: Politoed|109/171|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|134/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|134/207|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|upkeep
+|
+|t:|1798275992
+|split|p1
+|switch|p1a: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p1a: Heliolisk|Heliolisk, L50, M|138/138
+|turn|3
+|
+|t:|1798275995
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Heliolisk|Hyper Voice|p2b: Kingambit|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|94/207
+|-damage|p2b: Kingambit|94/207
+|split|p1
+|-damage|p1a: Heliolisk|125/138|[from] item: Life Orb
+|-damage|p1a: Heliolisk|125/138|[from] item: Life Orb
+|debug|BP: 100
+|move|p1b: Politoed|Weather Ball|p2b: Kingambit
+|debug|rain water boost
+|split|p2
+|-damage|p2b: Kingambit|0 fnt
+|-damage|p2b: Kingambit|0 fnt
+|faint|p2b: Kingambit
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Heliolisk|138/138|[from] ability: Dry Skin
+|-heal|p1a: Heliolisk|138/138|[from] ability: Dry Skin
+|split|p2
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Politoed|119/171|[from] Grassy Terrain
+|-heal|p1b: Politoed|119/171|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|upkeep
+|
+|t:|1798275995
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Heliolisk|atk|1
+|-unboost|p1b: Politoed|atk|1
+|turn|4
+|
+|t:|1798275997
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1a: Heliolisk|Protect|p1a: Heliolisk
+|-singleturn|p1a: Heliolisk|Protect
+|move|p2a: Sneasler|Close Combat|p1a: Heliolisk
+|-activate|p1a: Heliolisk|move: Protect
+|move|p2b: Salamence|Draco Meteor|p1b: Politoed
+|split|p1
+|-damage|p1b: Politoed|0 fnt
+|-damage|p1b: Politoed|0 fnt
+|-unboost|p2b: Salamence|spa|2
+|faint|p1b: Politoed
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|-heal|p2a: Sneasler|66/156 brn|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|-damage|p2a: Sneasler|57/156 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798276005
+|move|p2a: Sneasler|Close Combat|p1a: Heliolisk
+|-supereffective|p1a: Heliolisk
+|split|p1
+|-damage|p1a: Heliolisk|0 fnt
+|-damage|p1a: Heliolisk|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1a: Heliolisk
+|
+|win|p2

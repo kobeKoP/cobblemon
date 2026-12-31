@@ -1,0 +1,309 @@
+|t:|1798279159
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p1|Rampardos, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798279159
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|switch|p1a: Rampardos|Rampardos, L50, F|204/204
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|turn|1
+|
+|t:|1798279162
+|move|p2b: Avalugg|Wide Guard|p2b: Avalugg
+|-singleturn|p2b: Avalugg|Wide Guard
+|move|p1b: Indeedee|Follow Me|p1b: Indeedee
+|-singleturn|p1b: Indeedee|move: Follow Me
+|move|p2a: Basculegion|Wave Crash|p1b: Indeedee
+|debug|Follow Me redirected target of move
+|split|p1
+|-damage|p1b: Indeedee|0 fnt
+|-damage|p1b: Indeedee|0 fnt
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Indeedee
+|faint|p1b: Indeedee
+|split|p2
+|-damage|p2a: Basculegion|106/196|[from] Recoil
+|-damage|p2a: Basculegion|106/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|87/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|87/196|[from] item: Life Orb
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] 
+|-activate|p2a: Basculegion|move: Wide Guard
+|-activate|p2b: Avalugg|move: Wide Guard
+|
+|upkeep
+|
+|t:|1798279162
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|switch|p1b: Dragonite|Dragonite, L50, F|167/167
+|turn|2
+|
+|t:|1798279165
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|75/202
+|-damage|p2b: Avalugg|75/202
+|move|p2b: Avalugg|Mountain Gale|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|
+|upkeep
+|turn|3
+|
+|t:|1798279168
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p1a: Rampardos|Rock Slide|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Avalugg
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|faint|p2a: Basculegion
+|faint|p2b: Avalugg
+|
+|upkeep
+|
+|t:|1798279169
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|4
+|
+|t:|1798279173
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2b: Raichu|Fake Out|p1b: Dragonite
+|-hint|Psychic Terrain doesn't affect airborne Pokémon.
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1b: Dragonite|161/167
+|-damage|p1b: Dragonite|161/167
+|cant|p1b: Dragonite|flinch
+|move|p2a: Toxapex|Toxic|p1b: Dragonite
+|-status|p1b: Dragonite|tox
+|
+|split|p1
+|-damage|p1b: Dragonite|151/167 tox|[from] psn
+|-damage|p1b: Dragonite|151/167 tox|[from] psn
+|upkeep
+|turn|5
+|
+|t:|1798279176
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1b: Dragonite|Dragon Pulse|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p2a: Toxapex|Toxic|p1a: Ampharos
+|-status|p1a: Ampharos|tox
+|
+|split|p1
+|-damage|p1b: Dragonite|131/167 tox|[from] psn
+|-damage|p1b: Dragonite|131/167 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|
+|t:|1798279181
+|move|p1b: Dragonite|Dragon Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|56/167
+|-damage|p2b: Raichu|56/167
+|move|p2b: Raichu|Zap Cannon|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|46/167 tox
+|-damage|p1b: Dragonite|46/167 tox
+|debug|move failed because it did nothing
+|move|p1a: Ampharos|Dragon Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Toxapex|Infestation|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|44/167 tox
+|-damage|p1b: Dragonite|44/167 tox
+|-activate|p1b: Dragonite|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-damage|p1b: Dragonite|14/167 tox|[from] psn
+|-damage|p1b: Dragonite|14/167 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|161/197 tox|[from] psn
+|-damage|p1a: Ampharos|161/197 tox|[from] psn
+|split|p1
+|-damage|p1b: Dragonite|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Dragonite|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|
+|t:|1798279181
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|switch|p1b: Rampardos|Rampardos, L50, F|204/204
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798279188
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Rampardos|Head Smash|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|-status|p1b: Rampardos|psn
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p1
+|-damage|p1b: Rampardos|179/204 psn|[from] psn
+|-damage|p1b: Rampardos|179/204 psn|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|125/197 tox|[from] psn
+|-damage|p1a: Ampharos|125/197 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279195
+|move|p1b: Rampardos|Head Smash|p2a: Toxapex|[miss]
+|-miss|p1b: Rampardos|p2a: Toxapex
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-supereffective|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|17/157
+|-damage|p2a: Toxapex|17/157
+|move|p2a: Toxapex|Infestation|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|119/197 tox
+|-damage|p1a: Ampharos|119/197 tox
+|-activate|p1a: Ampharos|move: Infestation|[of] p2a: Toxapex
+|
+|split|p2
+|-heal|p2a: Toxapex|26/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|26/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rampardos|154/204 psn|[from] psn
+|-damage|p1b: Rampardos|154/204 psn|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|71/197 tox|[from] psn
+|-damage|p1a: Ampharos|71/197 tox|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|47/197 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Ampharos|47/197 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279201
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Rampardos|Fire Punch|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Toxapex
+|-activate|p2a: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2a: Toxapex|35/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|35/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rampardos|129/204 psn|[from] psn
+|-damage|p1b: Rampardos|129/204 psn|[from] psn
+|split|p1
+|-damage|p1a: Ampharos|0 fnt|[from] psn
+|-damage|p1a: Ampharos|0 fnt|[from] psn
+|faint|p1a: Ampharos
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798279205
+|move|p1b: Rampardos|Rock Slide|p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|0 fnt
+|-damage|p2a: Toxapex|0 fnt
+|faint|p2a: Toxapex
+|
+|win|p1

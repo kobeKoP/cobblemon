@@ -1,0 +1,240 @@
+|t:|1798278958
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Camerupt, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798278958
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798278961
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|switch|p2a: Raichu|Raichu, L50, F|167/167
+|move|p1b: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|129/160
+|-damage|p2b: Armarouge|129/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|flinch
+|move|p1a: Rillaboom|Wood Hammer|p2a: Raichu
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|faint|p2a: Raichu
+|split|p1
+|-damage|p1a: Rillaboom|144/199|[from] Recoil
+|-damage|p1a: Rillaboom|144/199|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Armarouge|139/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|139/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|156/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|156/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278961
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798278964
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Lopunny|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|135/199
+|-damage|p1a: Rillaboom|135/199
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|cant|p1a: Rillaboom|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|149/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|149/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|147/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|147/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798278967
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p2a: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|97/199
+|-damage|p1a: Rillaboom|97/199
+|
+|t:|1798278967
+|split|p2
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177|[from] U-turn
+|switch|p2a: Camerupt|Camerupt, L50, F|177/177|[from] U-turn
+|move|p1a: Rillaboom|High Horsepower|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p1
+|-heal|p1a: Rillaboom|109/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|109/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278967
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|175/175
+|switch|p1b: Ampharos|Ampharos, L50, M|175/175
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|turn|4
+|
+|t:|1798278971
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|detailschange|p1b: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1b: Ampharos|Ampharos|Ampharosite
+|-ability|p1b: Ampharos|Mold Breaker
+|move|p2b: Lopunny|Fake Out|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|153/175
+|-damage|p1b: Ampharos|153/175
+|cant|p1b: Ampharos|flinch
+|move|p2a: Camerupt|Earth Power|p1b: Ampharos
+|-supereffective|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|1/175
+|-damage|p1b: Ampharos|1/175
+|
+|split|p1
+|-heal|p1b: Ampharos|11/175|[from] Grassy Terrain
+|-heal|p1b: Ampharos|11/175|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798278973
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|109/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|109/199
+|move|p2b: Lopunny|U-turn|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|detailschange|p1: Ampharos|Ampharos, L50, M|[silent]
+|move|p2a: Camerupt|Earth Power|p1a: Rillaboom
+|-resisted|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|60/199
+|-damage|p1a: Rillaboom|60/199
+|
+|split|p1
+|-heal|p1a: Rillaboom|72/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|72/199|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798278973
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798278975
+|move|p1b: Pyroar|Fire Blast|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|62/153
+|-damage|p2b: Lopunny|62/153
+|move|p2b: Lopunny|U-turn|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|20/199
+|-damage|p1a: Rillaboom|20/199
+|move|p1a: Rillaboom|Wood Hammer|p2a: Camerupt
+|split|p2
+|-damage|p2a: Camerupt|0 fnt
+|-damage|p2a: Camerupt|0 fnt
+|faint|p2a: Camerupt
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|-damage|p1a: Rillaboom|0 fnt|[from] Recoil
+|faint|p1a: Rillaboom
+|
+|split|p2
+|-heal|p2b: Lopunny|71/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|71/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278976
+|move|p1b: Pyroar|Fire Blast|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|0 fnt
+|-damage|p2b: Lopunny|0 fnt
+|faint|p2b: Lopunny
+|
+|win|p1

@@ -1,0 +1,128 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Cobblemon Draft Lab",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "cobbledraft.api.server:app",
+        "--port",
+        "8000"
+      ],
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/app",
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "justMyCode": true,
+      "preLaunchTask": "Build web app",
+      "serverReadyAction": {
+        "pattern": "Uvicorn running on (https?://\\S+)",
+        "uriFormat": "http://localhost:8000",
+        "action": "openExternally"
+      }
+    },
+    {
+      "name": "Big team simulation (light CPU)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "cobbledraft.cli",
+      "args": [
+        "teams"
+      ],
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/app",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1",
+        "SIM_WORKERS": "6"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "Big team simulation (overnight, 16 cores)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "cobbledraft.cli",
+      "args": [
+        "teams"
+      ],
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/app",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1",
+        "SIM_WORKERS": "16"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "AI audit (light CPU)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "cobbledraft.cli",
+      "args": [
+        "audit-ai",
+        "--games",
+        "16",
+        "--stability-games",
+        "16"
+      ],
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/app",
+      "console": "integratedTerminal",
+      "env": {
+        "PYTHONIOENCODING": "utf-8",
+        "PYTHONUNBUFFERED": "1",
+        "SIM_WORKERS": "6"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "API (dev, auto-reload)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "cobbledraft.api.server:app",
+        "--port",
+        "8000",
+        "--reload",
+        "--reload-dir",
+        "cobbledraft"
+      ],
+      "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/app",
+      "env": {
+        "PYTHONIOENCODING": "utf-8"
+      },
+      "justMyCode": true
+    },
+    {
+      "name": "Web (dev, hot reload)",
+      "type": "node-terminal",
+      "request": "launch",
+      "command": "npm run dev",
+      "cwd": "${workspaceFolder}/web",
+      "serverReadyAction": {
+        "pattern": "Local:\\s+(https?://\\S+)",
+        "uriFormat": "%s",
+        "action": "openExternally"
+      }
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Cobblemon Draft Lab (dev, hot reload)",
+      "configurations": [
+        "API (dev, auto-reload)",
+        "Web (dev, hot reload)"
+      ],
+      "stopAll": true
+    }
+  ]
+}

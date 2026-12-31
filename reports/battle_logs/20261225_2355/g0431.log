@@ -1,0 +1,249 @@
+|t:|1798240076
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798240076
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798240077
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|switch|p2b: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|182/199
+|-damage|p2a: Rillaboom|182/199
+|cant|p2a: Rillaboom|flinch
+|move|p1a: Basculegion|Wave Crash|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|54/207
+|-damage|p2b: Kingambit|54/207
+|split|p1
+|-damage|p1a: Basculegion|146/196|[from] Recoil
+|-damage|p1a: Basculegion|146/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|127/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|127/196|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1a: Basculegion|139/196|[from] Grassy Terrain
+|-heal|p1a: Basculegion|139/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|66/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|66/207|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240078
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Rillaboom
+|-resisted|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|159/199
+|-damage|p2a: Rillaboom|159/199
+|split|p1
+|-damage|p1a: Basculegion|120/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|120/196|[from] item: Life Orb
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Raichu|Focus Blast|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|
+|split|p2
+|-heal|p2a: Rillaboom|171/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|171/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|78/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|78/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240078
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798240079
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|move|p1a: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Rillaboom
+|move|p1b: Raichu|Focus Blast|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|110/197
+|-damage|p2b: Ampharos|110/197
+|
+|split|p2
+|-heal|p2b: Ampharos|122/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|122/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798240079
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798240080
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p2a: Pyroar|Hyper Voice|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|87/162
+|-damage|p1a: Pyroar|87/162
+|split|p1
+|-damage|p1b: Raichu|104/167
+|-damage|p1b: Raichu|104/167
+|move|p1a: Pyroar|Fire Blast|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|move|p1b: Raichu|Focus Blast|p2b: Ampharos
+|-activate|p2b: Ampharos|move: Protect
+|
+|split|p1
+|-heal|p1a: Pyroar|97/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|97/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|114/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|114/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|134/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|134/197|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798240081
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|move|p2a: Pyroar|Hyper Voice|p1b: Raichu|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Toxapex|121/157
+|-damage|p1a: Toxapex|121/157
+|split|p1
+|-damage|p1b: Raichu|44/167
+|-damage|p1b: Raichu|44/167
+|move|p1b: Raichu|Focus Blast|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Ampharos|Thunderbolt|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|split|p1
+|-heal|p1b: Raichu|54/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|54/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Ampharos|146/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|146/197|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798240081
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|78/207
+|switch|p2a: Kingambit|Kingambit, L50, F|78/207
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|97/162
+|switch|p1a: Pyroar|Pyroar, L50, M|97/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798240081
+|move|p2a: Kingambit|Sucker Punch|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Pyroar|Heat Wave|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Ampharos|80/197
+|-damage|p2b: Ampharos|80/197
+|faint|p2a: Kingambit
+|move|p2b: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|win|p2

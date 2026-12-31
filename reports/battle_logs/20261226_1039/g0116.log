@@ -1,0 +1,217 @@
+|t:|1798278433
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Sylveon, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Hippowdon, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798278433
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|switch|p1b: Sylveon|Sylveon, L50, M|189/189
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798278436
+|split|p1
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|switch|p1b: Houndoom|Houndoom, L50, F|151/151
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|11/156
+|-damage|p1a: Sneasler|11/156
+|-status|p1a: Sneasler|par
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|192/196|[from] Recoil
+|-damage|p2a: Basculegion|192/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|173/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|173/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798278436
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|2
+|
+|t:|1798278440
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|switch|p2a: Kingambit|Kingambit, L50, F|207/207
+|move|p1a: Lopunny|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|139/167
+|-damage|p2b: Raichu|139/167
+|cant|p2b: Raichu|flinch
+|move|p1b: Houndoom|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|69/207
+|-damage|p2a: Kingambit|69/207
+|split|p2
+|-damage|p2b: Raichu|66/167
+|-damage|p2b: Raichu|66/167
+|
+|upkeep
+|turn|3
+|
+|t:|1798278444
+|move|p2b: Raichu|Focus Blast|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|-enditem|p1b: Houndoom|Focus Sash
+|split|p1
+|-damage|p1b: Houndoom|1/151
+|-damage|p1b: Houndoom|1/151
+|move|p1b: Houndoom|Heat Wave|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Kingambit
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Lopunny|U-turn|p2: Kingambit|[notarget]
+|-fail|p1a: Lopunny
+|
+|upkeep
+|
+|t:|1798278444
+|split|p2
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|switch|p2b: Alcremie|Alcremie, L50, F|172/172
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|173/196
+|switch|p2a: Basculegion|Basculegion, L50, M|173/196
+|turn|4
+|
+|t:|1798278447
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|switch|p1a: Sylveon|Sylveon, L50, M|189/189
+|move|p1b: Houndoom|Protect|p1b: Houndoom
+|-singleturn|p1b: Houndoom|Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|split|p2
+|-damage|p2a: Basculegion|111/196|[from] Recoil
+|-damage|p2a: Basculegion|111/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|92/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|92/196|[from] item: Life Orb
+|move|p2b: Alcremie|Dazzling Gleam|p1b: Houndoom
+|-activate|p1b: Houndoom|move: Protect
+|
+|upkeep
+|
+|t:|1798278447
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|5
+|
+|t:|1798278451
+|move|p1b: Houndoom|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Houndoom
+|move|p2b: Alcremie|Protect|p2b: Alcremie
+|-singleturn|p2b: Alcremie|Protect
+|move|p1a: Lopunny|Fake Out|p2b: Alcremie
+|-activate|p2b: Alcremie|move: Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Houndoom
+|-supereffective|p1b: Houndoom
+|split|p1
+|-damage|p1b: Houndoom|0 fnt
+|-damage|p1b: Houndoom|0 fnt
+|faint|p1b: Houndoom
+|split|p2
+|-damage|p2a: Basculegion|73/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|73/196|[from] item: Life Orb
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278453
+|move|p2b: Alcremie|Helping Hand|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Helping Hand|[of] p2b: Alcremie
+|move|p1a: Lopunny|U-turn|p2a: Basculegion
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|57/196
+|-damage|p2a: Basculegion|57/196
+|move|p2a: Basculegion|Wave Crash|p1a: Lopunny
+|debug|Boosting from Helping Hand: 1.5
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|faint|p1a: Lopunny
+|split|p2
+|-damage|p2a: Basculegion|7/196|[from] Recoil
+|-damage|p2a: Basculegion|7/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p2a: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p2a: Basculegion
+|
+|win|p2

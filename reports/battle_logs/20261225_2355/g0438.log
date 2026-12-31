@@ -1,0 +1,260 @@
+|t:|1798240090
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Alakazam, L50, F|
+|teampreview|4
+|
+|t:|1798240090
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|switch|p1b: Kingambit|Kingambit, L50, M|207/207
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798240091
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Rillaboom|Fake Out|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|169/199
+|-damage|p1a: Rillaboom|169/199
+|cant|p1a: Rillaboom|flinch
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|
+|split|p1
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798240093
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p2a: Rillaboom|Wood Hammer|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|
+|upkeep
+|
+|t:|1798240093
+|split|p1
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1a: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|turn|3
+|
+|t:|1798240094
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Rillaboom|Grassy Glide|p1a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p1a: Lycanroc
+|-enditem|p1a: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1a: Lycanroc|1/160
+|-damage|p1a: Lycanroc|1/160
+|move|p1a: Lycanroc|Stone Edge|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|-enditem|p2b: Armarouge|Focus Sash
+|split|p2
+|-damage|p2b: Armarouge|1/160
+|-damage|p2b: Armarouge|1/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2b: Armarouge|Armor Cannon|p1b: Pyroar
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|84/162
+|-damage|p1b: Pyroar|84/162
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1b: Pyroar|94/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|94/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Lycanroc|11/160|[from] Grassy Terrain
+|-heal|p1a: Lycanroc|11/160|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798240095
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p2a: Rillaboom|Grassy Glide|p1a: Kingambit
+|debug|grassy terrain boost
+|-resisted|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|171/207
+|-damage|p1a: Kingambit|171/207
+|move|p1b: Pyroar|Heat Wave|p2a: Rillaboom|[spread] 
+|-activate|p2a: Rillaboom|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|
+|split|p1
+|-heal|p1b: Pyroar|104/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|104/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|21/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Kingambit|183/207|[from] Grassy Terrain
+|-heal|p1a: Kingambit|183/207|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798240096
+|move|p2b: Armarouge|Wide Guard|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Wide Guard
+|move|p1b: Pyroar|Heat Wave|p2a: Rillaboom|[spread] 
+|-activate|p2a: Rillaboom|move: Wide Guard
+|-activate|p2b: Armarouge|move: Wide Guard
+|move|p2a: Rillaboom|Wood Hammer|p1b: Pyroar
+|debug|grassy terrain boost
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|split|p2
+|-damage|p2a: Rillaboom|165/199|[from] Recoil
+|-damage|p2a: Rillaboom|165/199|[from] Recoil
+|move|p1a: Kingambit|Iron Head|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Armarouge
+|
+|split|p2
+|-heal|p2a: Rillaboom|177/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|177/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Kingambit|195/207|[from] Grassy Terrain
+|-heal|p1a: Kingambit|195/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798240096
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|11/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|11/160
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|switch|p2b: Ampharos|Ampharos, L50, M|197/197
+|turn|6
+|
+|t:|1798240098
+|move|p1b: Lycanroc|Rock Slide|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Rillaboom|120/199
+|-damage|p2a: Rillaboom|120/199
+|split|p2
+|-damage|p2b: Ampharos|146/197
+|-damage|p2b: Ampharos|146/197
+|move|p2a: Rillaboom|High Horsepower|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|99/207
+|-damage|p1a: Kingambit|99/207
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|55/197
+|-damage|p2b: Ampharos|55/197
+|move|p2b: Ampharos|Dragon Pulse|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798240098
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2a: Rillaboom|High Horsepower|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p2b: Ampharos|Dragon Pulse|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798240099
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2a: Rillaboom|High Horsepower|p1a: Kingambit
+|-supereffective|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|faint|p1a: Kingambit
+|
+|win|p2

@@ -1,0 +1,298 @@
+|t:|1798276060
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p2|Politoed, L50, F|
+|poke|p2|Scovillain, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, F|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798276060
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|switch|p2b: Scovillain|Scovillain, L50, M|172/172
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798276062
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, M
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p1b: Sneasler|Dire Claw|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|
+|upkeep
+|
+|t:|1798276062
+|split|p2
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2a: Heliolisk|Heliolisk, L50, M|138/138
+|turn|2
+|
+|t:|1798276065
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|move|p2a: Heliolisk|Hyper Voice|p1a: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Pyroar|65/162
+|-damage|p1a: Pyroar|65/162
+|split|p1
+|-damage|p1b: Sneasler|66/156
+|-damage|p1b: Sneasler|66/156
+|split|p2
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|-damage|p2a: Heliolisk|125/138|[from] item: Life Orb
+|move|p1b: Sneasler|Close Combat|p2a: Heliolisk
+|-supereffective|p2a: Heliolisk
+|split|p2
+|-damage|p2a: Heliolisk|0 fnt
+|-damage|p2a: Heliolisk|0 fnt
+|-unboost|p1b: Sneasler|def|1
+|-unboost|p1b: Sneasler|spd|1
+|faint|p2a: Heliolisk
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|move|p2b: Scovillain|Overheat|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|-unboost|p2b: Scovillain|spa|2
+|faint|p1b: Sneasler
+|
+|split|p1
+|-heal|p1a: Pyroar|75/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|75/162|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798276066
+|split|p2
+|switch|p2a: Politoed|Politoed, L50, F|171/171
+|switch|p2a: Politoed|Politoed, L50, F|171/171
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Politoed
+|turn|3
+|
+|t:|1798276070
+|move|p1b: Rillaboom|Fake Out|p2a: Politoed
+|split|p2
+|-damage|p2a: Politoed|137/171
+|-damage|p2a: Politoed|137/171
+|move|p1a: Pyroar|Hyper Voice|p2a: Politoed|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Politoed|86/171
+|-damage|p2a: Politoed|86/171
+|split|p2
+|-damage|p2b: Scovillain|123/172
+|-damage|p2b: Scovillain|123/172
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p1a: Pyroar
+|cant|p2a: Politoed|flinch
+|move|p2b: Scovillain|Overheat|p1b: Rillaboom|[miss]
+|-miss|p2b: Scovillain|p1b: Rillaboom
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Pyroar|85/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|85/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Politoed|96/171|[from] Grassy Terrain
+|-heal|p2a: Politoed|96/171|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|133/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|133/172|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798276073
+|move|p2a: Politoed|Protect|p2a: Politoed
+|-singleturn|p2a: Politoed|Protect
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|move|p1b: Rillaboom|Grassy Glide|p2a: Politoed
+|debug|natural status immunity
+|-activate|p2a: Politoed|move: Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Scovillain|[spread] p2b
+|-activate|p2a: Politoed|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Scovillain|81/172
+|-damage|p2b: Scovillain|81/172
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p1a: Pyroar
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1a: Pyroar|95/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|95/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Politoed|106/171|[from] Grassy Terrain
+|-heal|p2a: Politoed|106/171|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|91/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|91/172|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798276076
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1b: Rillaboom|Fake Out||[still]
+|-hint|Fake Out only works on your first turn out.
+|-fail|p1b: Rillaboom
+|move|p1a: Pyroar|Hyper Voice|p2a: Politoed|[spread] p2a
+|-activate|p2b: Scovillain|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Politoed|54/171
+|-damage|p2a: Politoed|54/171
+|move|p2a: Politoed|Muddy Water|p1b: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-supereffective|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-resisted|p1b: Rillaboom
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|split|p1
+|-damage|p1b: Rillaboom|146/199
+|-damage|p1b: Rillaboom|146/199
+|-unboost|p1b: Rillaboom|accuracy|1
+|-enditem|p2a: Politoed|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Politoed|96/171|[from] item: Sitrus Berry
+|-heal|p2a: Politoed|96/171|[from] item: Sitrus Berry
+|faint|p1a: Pyroar
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-heal|p2a: Politoed|106/171|[from] Grassy Terrain
+|-heal|p2a: Politoed|106/171|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|158/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|158/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Scovillain|101/172|[from] Grassy Terrain
+|-heal|p2b: Scovillain|101/172|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798276076
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|switch|p1a: Ampharos|Ampharos, L50, F|175/175
+|turn|6
+|
+|t:|1798276080
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, F
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2a: Politoed|Ice Beam|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|24/199
+|-damage|p1b: Rillaboom|24/199
+|move|p1b: Rillaboom|High Horsepower|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|39/172
+|-damage|p2b: Scovillain|39/172
+|-status|p1b: Rillaboom|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|move|p2b: Scovillain|Overheat|p1b: Rillaboom
+|debug|rain fire suppress
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|-unboost|p2b: Scovillain|spa|2
+|faint|p1b: Rillaboom
+|move|p1a: Ampharos|Thunderbolt|p2a: Politoed
+|-supereffective|p2a: Politoed
+|split|p2
+|-damage|p2a: Politoed|0 fnt
+|-damage|p2a: Politoed|0 fnt
+|faint|p2a: Politoed
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798276083
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Ampharos|Thunderbolt|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798276086
+|move|p1a: Ampharos|Thunderbolt|p2b: Scovillain
+|-resisted|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|0 fnt
+|-damage|p2b: Scovillain|0 fnt
+|-status|p1a: Ampharos|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|faint|p2b: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, M|[silent]
+|
+|win|p1

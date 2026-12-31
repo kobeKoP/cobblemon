@@ -1,0 +1,248 @@
+|t:|1798239677
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Charizard, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Sylveon, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Houndoom, L50, M|
+|poke|p1|Hippowdon, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Skarmory, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798239677
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|switch|p1a: Sylveon|Sylveon, L50, F|189/189
+|split|p1
+|switch|p1b: Hippowdon|Hippowdon, L50, F|215/215
+|switch|p1b: Hippowdon|Hippowdon, L50, F|215/215
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, M|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2b: Rillaboom
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1b: Hippowdon
+|turn|1
+|
+|t:|1798239678
+|move|p2a: Sneasler|Dire Claw|p1a: Sylveon
+|-supereffective|p1a: Sylveon
+|split|p1
+|-damage|p1a: Sylveon|0 fnt
+|-damage|p1a: Sylveon|0 fnt
+|faint|p1a: Sylveon
+|move|p2b: Rillaboom|Wood Hammer|p1b: Hippowdon
+|debug|grassy terrain boost
+|-supereffective|p1b: Hippowdon
+|split|p1
+|-damage|p1b: Hippowdon|0 fnt
+|-damage|p1b: Hippowdon|0 fnt
+|faint|p1b: Hippowdon
+|split|p2
+|-damage|p2b: Rillaboom|128/199|[from] Recoil
+|-damage|p2b: Rillaboom|128/199|[from] Recoil
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|-damage|p2a: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Rillaboom|116/199|[from] Sandstorm
+|-damage|p2b: Rillaboom|116/199|[from] Sandstorm
+|split|p2
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Rillaboom|128/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|128/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239678
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|switch|p1a: Houndoom|Houndoom, L50, M|151/151
+|split|p1
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|switch|p1b: Charizard|Charizard, L50, M|185/185
+|turn|2
+|
+|t:|1798239679
+|detailschange|p1b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p1b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p1b: Charizard
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p1a: Houndoom|Protect|p1a: Houndoom
+|-singleturn|p1a: Houndoom|Protect
+|move|p1b: Charizard|Heat Wave|p2b: Rillaboom|[spread] p2b
+|-activate|p2a: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt
+|-damage|p2b: Rillaboom|0 fnt
+|faint|p2b: Rillaboom
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239679
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|3
+|
+|t:|1798239680
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1a: Houndoom|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1a: Houndoom
+|move|p2a: Sneasler|Close Combat|p1a: Houndoom
+|-supereffective|p1a: Houndoom
+|-enditem|p1a: Houndoom|Focus Sash
+|split|p1
+|-damage|p1a: Houndoom|1/151
+|-damage|p1a: Houndoom|1/151
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p2b: Floette|Moonblast|p1b: Charizard
+|-resisted|p1b: Charizard
+|split|p1
+|-damage|p1b: Charizard|134/185
+|-damage|p1b: Charizard|134/185
+|debug|BP: 100
+|move|p1b: Charizard|Weather Ball|p2a: Sneasler
+|debug|Sunny Day fire boost
+|-crit|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|faint|p2a: Sneasler
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Houndoom|10/151|[from] Grassy Terrain
+|-heal|p1a: Houndoom|10/151|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239680
+|split|p2
+|switch|p2a: Skarmory|Skarmory, L50, M|171/171
+|switch|p2a: Skarmory|Skarmory, L50, M|171/171
+|turn|4
+|
+|t:|1798239681
+|move|p1a: Houndoom|Snarl|p2a: Skarmory|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Floette
+|split|p2
+|-damage|p2a: Skarmory|140/171
+|-damage|p2a: Skarmory|140/171
+|split|p2
+|-damage|p2b: Floette|169/181
+|-damage|p2b: Floette|169/181
+|-unboost|p2a: Skarmory|spa|1
+|-unboost|p2b: Floette|spa|1
+|move|p2b: Floette|Dazzling Gleam|p1a: Houndoom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Charizard
+|split|p1
+|-damage|p1a: Houndoom|0 fnt
+|-damage|p1a: Houndoom|0 fnt
+|split|p1
+|-damage|p1b: Charizard|111/185
+|-damage|p1b: Charizard|111/185
+|faint|p1a: Houndoom
+|move|p1b: Charizard|Heat Wave|p2a: Skarmory|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p2a: Skarmory
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p2
+|-damage|p2a: Skarmory|0 fnt
+|-damage|p2a: Skarmory|0 fnt
+|split|p2
+|-damage|p2b: Floette|73/181
+|-damage|p2b: Floette|73/181
+|faint|p2a: Skarmory
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2b: Floette|84/181|[from] Grassy Terrain
+|-heal|p2b: Floette|84/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239683
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|debug|BP: 100
+|move|p1b: Charizard|Weather Ball|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2b: Floette|95/181|[from] Grassy Terrain
+|-heal|p2b: Floette|95/181|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239685
+|move|p2b: Floette|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Floette
+|debug|BP: 100
+|move|p1b: Charizard|Weather Ball|p2b: Floette
+|debug|Sunny Day fire boost
+|-crit|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|0 fnt
+|-damage|p2b: Floette|0 fnt
+|faint|p2b: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|win|p1

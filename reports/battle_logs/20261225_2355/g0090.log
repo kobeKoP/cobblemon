@@ -1,0 +1,270 @@
+|t:|1798239445
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, F|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798239445
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239446
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|switch|p2a: Ampharos|Ampharos, L50, M|197/197
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2b: Raichu|Fake Out|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Ampharos
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Ampharos|107/197
+|-damage|p2a: Ampharos|107/197
+|
+|split|p2
+|-heal|p2a: Ampharos|119/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|119/197|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239447
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|74/167
+|-damage|p1b: Raichu|74/167
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|79/167
+|-damage|p2b: Raichu|79/167
+|move|p1a: Rillaboom|Wood Hammer|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|89/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|89/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|84/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|131/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|131/197|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798239448
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|debug|Success chance: 33%
+|-singleturn|p2a: Ampharos|Protect
+|move|p2b: Raichu|Focus Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p1a: Rillaboom|High Horsepower|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|99/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|99/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|143/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|143/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239448
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798239449
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Ampharos|[miss]
+|-miss|p1b: Pyroar|p2a: Ampharos
+|move|p2a: Ampharos|Thunderbolt|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|21/162
+|-damage|p1b: Pyroar|21/162
+|
+|split|p1
+|-heal|p1b: Pyroar|31/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|31/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|109/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|109/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|155/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|155/197|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798239450
+|move|p2b: Raichu|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Raichu
+|move|p1b: Pyroar|Fire Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|move|p1a: Rillaboom|Wood Hammer|p2a: Ampharos
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|split|p1
+|-damage|p1a: Rillaboom|148/199|[from] Recoil
+|-damage|p1a: Rillaboom|148/199|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Pyroar|41/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|41/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|160/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|160/199|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239450
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|6
+|
+|t:|1798239451
+|split|p1
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1b: Indeedee
+|move|p2b: Basculegion|Protect|p2b: Basculegion
+|-singleturn|p2b: Basculegion|Protect
+|move|p2a: Pyroar|Heat Wave|p1a: Rillaboom|[spread] p1a
+|-miss|p2a: Pyroar|p1b: Indeedee
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|4/199
+|-damage|p1a: Rillaboom|4/199
+|move|p1a: Rillaboom|Wood Hammer|p2b: Basculegion
+|-activate|p2b: Basculegion|move: Protect
+|
+|upkeep
+|turn|7
+|
+|t:|1798239452
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|41/162
+|switch|p1b: Pyroar|Pyroar, L50, F|41/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p2a: Pyroar|Heat Wave|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|-crit|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1a: Rillaboom
+|faint|p1b: Pyroar
+|move|p2b: Basculegion|Wave Crash|p1: Rillaboom|[notarget]
+|-fail|p2b: Basculegion
+|
+|upkeep
+|
+|t:|1798239452
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239453
+|move|p2a: Pyroar|Heat Wave|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|95/177
+|-damage|p1a: Indeedee|95/177
+|move|p2b: Basculegion|Wave Crash|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|0 fnt
+|-damage|p1a: Indeedee|0 fnt
+|split|p2
+|-damage|p2b: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|-damage|p2b: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1a: Indeedee
+|faint|p1a: Indeedee
+|split|p2
+|-damage|p2b: Basculegion|133/196|[from] Recoil
+|-damage|p2b: Basculegion|133/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|114/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|114/196|[from] item: Life Orb
+|
+|win|p2

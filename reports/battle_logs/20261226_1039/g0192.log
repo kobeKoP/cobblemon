@@ -1,0 +1,368 @@
+|t:|1798278760
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Charizard, L50, F|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, F|
+|poke|p2|Lopunny, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798278760
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|switch|p2b: Houndoom|Houndoom, L50, M|151/151
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798278763
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1b: Lycanroc|Rock Slide|p2b: Houndoom|[spread] p2b
+|-activate|p2a: Sylveon|move: Protect
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Houndoom
+|-enditem|p2b: Houndoom|Focus Sash
+|split|p2
+|-damage|p2b: Houndoom|1/151
+|-damage|p2b: Houndoom|1/151
+|move|p2b: Houndoom|Heat Wave|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|-crit|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Lycanroc
+|-crit|p1b: Lycanroc
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Lycanroc|86/150
+|-damage|p1b: Lycanroc|86/150
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Lycanroc|95/150|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|95/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Houndoom|10/151|[from] Grassy Terrain
+|-heal|p2b: Houndoom|10/151|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278763
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|turn|2
+|
+|t:|1798278766
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Sylveon|Detect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Sylveon
+|move|p1b: Lycanroc|Rock Slide|p2b: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Houndoom
+|split|p2
+|-damage|p2a: Sylveon|117/189
+|-damage|p2a: Sylveon|117/189
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Houndoom
+|
+|split|p1
+|-heal|p1b: Lycanroc|104/150|[from] Grassy Terrain
+|-heal|p1b: Lycanroc|104/150|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sylveon|128/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|128/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278766
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798278771
+|move|p2b: Lopunny|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|139/160
+|-damage|p1a: Armarouge|139/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|move|p1b: Lycanroc|Rock Slide|p2b: Lopunny|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-crit|p2b: Lopunny
+|split|p2
+|-damage|p2a: Sylveon|56/189
+|-damage|p2a: Sylveon|56/189
+|split|p2
+|-damage|p2b: Lopunny|77/153
+|-damage|p2b: Lopunny|77/153
+|move|p2a: Sylveon|Hyper Voice|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Armarouge|88/160
+|-damage|p1a: Armarouge|88/160
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|
+|split|p1
+|-heal|p1a: Armarouge|98/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|98/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|86/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|86/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sylveon|67/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|67/189|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278771
+|split|p1
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|switch|p1b: Dragonite|Dragonite, L50, M|167/167
+|turn|4
+|
+|t:|1798278773
+|detailschange|p1b: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1b: Dragonite|Dragonite|Dragoninite
+|move|p1a: Armarouge|Psychic|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|0 fnt
+|-damage|p2a: Sylveon|0 fnt
+|faint|p2a: Sylveon
+|split|p1
+|-damage|p1a: Armarouge|82/160|[from] item: Life Orb
+|-damage|p1a: Armarouge|82/160|[from] item: Life Orb
+|move|p1b: Dragonite|Tailwind|p1b: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Lopunny|U-turn|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|47/160
+|-damage|p1a: Armarouge|47/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|
+|t:|1798278773
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, F|185/185|[from] U-turn
+|switch|p2b: Charizard|Charizard, L50, F|185/185|[from] U-turn
+|
+|split|p1
+|-heal|p1a: Armarouge|57/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|57/160|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278773
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|86/153
+|switch|p2a: Lopunny|Lopunny, L50, M|86/153
+|turn|5
+|
+|t:|1798278776
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p2a: Lopunny|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|15/160
+|-damage|p1a: Armarouge|15/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|move|p1b: Dragonite|Dragon Pulse|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|97/185
+|-damage|p2b: Charizard|97/185
+|move|p2b: Charizard|Heat Wave|p1a: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Armarouge
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1b: Dragonite
+|debug|Multiscale weaken
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|split|p1
+|-damage|p1b: Dragonite|141/167
+|-damage|p1b: Dragonite|141/167
+|faint|p1a: Armarouge
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Lopunny|95/153|[from] Grassy Terrain
+|-heal|p2a: Lopunny|95/153|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278786
+|move|p1b: Dragonite|Protect|p1b: Dragonite
+|-singleturn|p1b: Dragonite|Protect
+|move|p2a: Lopunny|U-turn|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|debug|BP: 100
+|move|p2b: Charizard|Weather Ball|p1b: Dragonite
+|-activate|p1b: Dragonite|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798278797
+|move|p2b: Charizard|Protect|p2b: Charizard
+|-singleturn|p2b: Charizard|Protect
+|move|p1b: Dragonite|Dragon Pulse|p2b: Charizard
+|-activate|p2b: Charizard|move: Protect
+|move|p2a: Lopunny|U-turn|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|131/167
+|-damage|p1b: Dragonite|131/167
+|
+|-weather|SunnyDay|[upkeep]
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798278808
+|move|p1b: Dragonite|Dragon Pulse|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|18/185
+|-damage|p2b: Charizard|18/185
+|move|p2a: Lopunny|U-turn|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|121/167
+|-damage|p1b: Dragonite|121/167
+|debug|BP: 100
+|move|p2b: Charizard|Weather Ball|p1b: Dragonite
+|debug|Sunny Day fire boost
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|49/167
+|-damage|p1b: Dragonite|49/167
+|
+|-weather|SunnyDay|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798278815
+|move|p1b: Dragonite|Dragon Pulse|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, F|[silent]
+|move|p2a: Lopunny|U-turn|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|38/167
+|-damage|p1b: Dragonite|38/167
+|
+|-weather|none
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798278816
+|move|p1b: Dragonite|Dragon Pulse|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|43/153
+|-damage|p2a: Lopunny|43/153
+|move|p2a: Lopunny|U-turn|p1b: Dragonite
+|-resisted|p1b: Dragonite
+|split|p1
+|-damage|p1b: Dragonite|28/167
+|-damage|p1b: Dragonite|28/167
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798278817
+|move|p1b: Dragonite|Dragon Pulse|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|faint|p2a: Lopunny
+|
+|win|p1

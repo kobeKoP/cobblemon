@@ -1,0 +1,251 @@
+|t:|1798275363
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Lycanroc, L50, F|
+|poke|p2|Furfrou, L50, M|
+|teampreview|4
+|
+|t:|1798275363
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275364
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, F|150/150
+|move|p1b: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|129/160
+|-damage|p2b: Armarouge|129/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p1a: Rillaboom|Grassy Glide|p2a: Lycanroc
+|debug|grassy terrain boost
+|-supereffective|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/150
+|-damage|p2a: Lycanroc|1/150
+|cant|p2b: Armarouge|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|139/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|139/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275364
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|split|p2
+|-heal|p2b: Armarouge|149/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|149/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lycanroc|19/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|19/150|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275365
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|turn|3
+|
+|t:|1798275365
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|move|p2b: Armarouge|Armor Cannon|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|93/181
+|-damage|p1a: Floette|93/181
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p2a: Lycanroc|Rock Slide|p1b: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Floette|36/181
+|-damage|p1a: Floette|36/181
+|split|p1
+|-damage|p1b: Alcremie|123/172
+|-damage|p1b: Alcremie|123/172
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Lycanroc|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|-crit|p2b: Armarouge
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|split|p2
+|-damage|p2b: Armarouge|95/160
+|-damage|p2b: Armarouge|95/160
+|faint|p2a: Lycanroc
+|
+|split|p2
+|-heal|p2b: Armarouge|105/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|105/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|47/181|[from] Grassy Terrain
+|-heal|p1a: Floette|47/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|133/172|[from] Grassy Terrain
+|-heal|p1b: Alcremie|133/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275365
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798275366
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2b: Armarouge|Psychic|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p2a: Basculegion|Wave Crash|p1b: Alcremie
+|-activate|p1b: Alcremie|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|115/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|115/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|143/172|[from] Grassy Terrain
+|-heal|p1b: Alcremie|143/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275366
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|turn|5
+|
+|t:|1798275367
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|30/160
+|-damage|p2b: Armarouge|30/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p2b: Armarouge|Armor Cannon|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|faint|p1a: Rillaboom
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Basculegion|[spread] p2b
+|-activate|p2a: Basculegion|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p1
+|-heal|p1b: Alcremie|153/172|[from] Grassy Terrain
+|-heal|p1b: Alcremie|153/172|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798275367
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|switch|p2b: Ampharos|Ampharos, L50, F|175/175
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798275369
+|detailschange|p2b: Ampharos|Ampharos-Mega, L50, F
+|-mega|p2b: Ampharos|Ampharos|Ampharosite
+|-ability|p2b: Ampharos|Mold Breaker
+|move|p2a: Basculegion|Wave Crash|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|faint|p1b: Alcremie
+|split|p2
+|-damage|p2a: Basculegion|114/196|[from] Recoil
+|-damage|p2a: Basculegion|114/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|95/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|95/196|[from] item: Life Orb
+|
+|win|p2

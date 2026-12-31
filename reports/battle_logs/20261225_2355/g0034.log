@@ -1,0 +1,258 @@
+|t:|1798239373
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Absol, L50, M|
+|teampreview|4
+|
+|t:|1798239373
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239374
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom|[miss]
+|-miss|p1b: Pyroar|p2a: Rillaboom
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|42/162
+|-damage|p1b: Pyroar|42/162
+|
+|split|p1
+|-heal|p1b: Pyroar|52/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|52/162|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239375
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|104/197
+|-damage|p1b: Ampharos|104/197
+|
+|split|p1
+|-heal|p1b: Ampharos|116/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|116/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239375
+|split|p1
+|switch|p1a: Golisopod|Golisopod, L50, F|182/182
+|switch|p1a: Golisopod|Golisopod, L50, F|182/182
+|turn|3
+|
+|t:|1798239376
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|detailschange|p1a: Golisopod|Golisopod-Mega, L50, F
+|-mega|p1a: Golisopod|Golisopod|Golisopite
+|move|p2b: Kingambit|Kowtow Cleave|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|26/197
+|-damage|p1b: Ampharos|26/197
+|move|p1b: Ampharos|Thunderbolt|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|17/162
+|-damage|p2a: Pyroar|17/162
+|move|p1a: Golisopod|Leech Life|p2a: Pyroar
+|-resisted|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|
+|split|p1
+|-heal|p1b: Ampharos|38/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|38/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239376
+|split|p2
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2a: Floette|Floette-Eternal, L50, F|181/181
+|turn|4
+|
+|t:|1798239377
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|52/162
+|switch|p1b: Pyroar|Pyroar, L50, M|52/162
+|-ability|p1b: Pyroar|Unnerve
+|detailschange|p2a: Floette|Floette-Mega, L50, F
+|-mega|p2a: Floette|Floette|Floettite
+|-ability|p2a: Floette|Fairy Aura
+|move|p2a: Floette|Dazzling Gleam|p1b: Pyroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Golisopod
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Golisopod|151/182
+|-damage|p1a: Golisopod|151/182
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|94/182
+|-damage|p1a: Golisopod|94/182
+|move|p1a: Golisopod|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|17/181
+|-damage|p2a: Floette|17/181
+|
+|split|p2
+|-heal|p2a: Floette|28/181|[from] Grassy Terrain
+|-heal|p2a: Floette|28/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Golisopod|105/182|[from] Grassy Terrain
+|-heal|p1a: Golisopod|105/182|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239377
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|38/197
+|switch|p1b: Ampharos|Ampharos, L50, F|38/197
+|turn|5
+|
+|t:|1798239378
+|move|p2a: Floette|Protect|p2a: Floette
+|-singleturn|p2a: Floette|Protect
+|move|p2b: Kingambit|Sucker Punch|p1b: Ampharos
+|-crit|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|move|p1a: Golisopod|Leech Life|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|128/207
+|-damage|p2b: Kingambit|128/207
+|split|p1
+|-heal|p1a: Golisopod|145/182|[from] drain|[of] p2b: Kingambit
+|-heal|p1a: Golisopod|145/182|[from] drain|[of] p2b: Kingambit
+|
+|split|p2
+|-heal|p2a: Floette|39/181|[from] Grassy Terrain
+|-heal|p2a: Floette|39/181|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|140/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|140/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Golisopod|156/182|[from] Grassy Terrain
+|-heal|p1a: Golisopod|156/182|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239379
+|move|p2b: Kingambit|Sucker Punch|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|111/182
+|-damage|p1a: Golisopod|111/182
+|move|p2a: Floette|Dazzling Gleam|p1a: Golisopod
+|-resisted|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|66/182
+|-damage|p1a: Golisopod|66/182
+|move|p1a: Golisopod|Iron Head|p2a: Floette
+|-supereffective|p2a: Floette
+|-crit|p2a: Floette
+|split|p2
+|-damage|p2a: Floette|0 fnt
+|-damage|p2a: Floette|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Floette
+|detailschange|p2: Floette|Floette-Eternal, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239379
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239382
+|move|p2a: Rillaboom|Fake Out|p1a: Golisopod
+|-resisted|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|57/182
+|-damage|p1a: Golisopod|57/182
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Golisopod
+|-crit|p1a: Golisopod
+|split|p1
+|-damage|p1a: Golisopod|0 fnt
+|-damage|p1a: Golisopod|0 fnt
+|faint|p1a: Golisopod
+|detailschange|p1: Golisopod|Golisopod, L50, F|[silent]
+|
+|win|p2

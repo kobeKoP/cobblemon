@@ -1,0 +1,277 @@
+|t:|1798239394
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p1|Stunfisk, L50, F|
+|poke|p2|Pelipper, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Garbodor, L50, F|
+|teampreview|4
+|
+|t:|1798239394
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|switch|p1a: Kingambit|Kingambit, L50, M|207/207
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|216/216
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|turn|1
+|
+|t:|1798239395
+|move|p1a: Kingambit|Protect|p1a: Kingambit
+|-singleturn|p1a: Kingambit|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|60/216
+|-damage|p1b: Stunfisk|60/216
+|-status|p2a: Basculegion|par|[from] ability: Static|[of] p1b: Stunfisk
+|-enditem|p1b: Stunfisk|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Stunfisk|114/216|[from] item: Sitrus Berry
+|-heal|p1b: Stunfisk|114/216|[from] item: Sitrus Berry
+|split|p2
+|-damage|p2a: Basculegion|177/196 par|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196 par|[from] item: Life Orb
+|move|p2b: Armarouge|Armor Cannon|p1a: Kingambit
+|-activate|p1a: Kingambit|move: Protect
+|move|p1b: Stunfisk|Earth Power|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|10/160
+|-damage|p2b: Armarouge|10/160
+|-unboost|p2b: Armarouge|spd|1
+|
+|upkeep
+|turn|2
+|
+|t:|1798239396
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|cant|p2a: Basculegion|par
+|move|p1b: Stunfisk|Thunderbolt|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|124/181
+|-damage|p2b: Floette|124/181
+|
+|upkeep
+|turn|3
+|
+|t:|1798239397
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|10/160
+|switch|p2a: Armarouge|Armarouge, L50, M|10/160
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p2b: Floette|Dazzling Gleam|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1a: Kingambit|120/207
+|-damage|p1a: Kingambit|120/207
+|split|p1
+|-damage|p1b: Armarouge|117/160
+|-damage|p1b: Armarouge|117/160
+|
+|upkeep
+|turn|4
+|
+|t:|1798239398
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Kingambit|Sucker Punch||[still]
+|-fail|p1a: Kingambit
+|move|p1b: Armarouge|Armor Cannon|p2b: Floette
+|split|p2
+|-damage|p2b: Floette|34/181
+|-damage|p2b: Floette|34/181
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|move|p2b: Floette|Moonblast|p1a: Kingambit
+|split|p1
+|-damage|p1a: Kingambit|0 fnt
+|-damage|p1a: Kingambit|0 fnt
+|faint|p1a: Kingambit
+|
+|upkeep
+|
+|t:|1798239398
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239399
+|move|p2b: Floette|Protect|p2b: Floette
+|-singleturn|p2b: Floette|Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Floette|[spread] p2a
+|-activate|p2b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|move|p1b: Armarouge|Psychic|p2b: Floette
+|-activate|p2b: Floette|move: Protect
+|
+|upkeep
+|
+|t:|1798239399
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|177/196 par
+|switch|p2a: Basculegion|Basculegion, L50, M|177/196 par
+|turn|6
+|
+|t:|1798239399
+|move|p2b: Floette|Protect|p2b: Floette
+|debug|Success chance: 33%
+|-singleturn|p2b: Floette|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|split|p2
+|-damage|p2a: Basculegion|158/196 par|[from] item: Life Orb
+|-damage|p2a: Basculegion|158/196 par|[from] item: Life Orb
+|move|p1a: Pyroar|Heat Wave|p2b: Floette|[spread] p2a
+|-activate|p2b: Floette|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|120/196 par
+|-damage|p2a: Basculegion|120/196 par
+|
+|upkeep
+|
+|t:|1798239399
+|split|p1
+|switch|p1b: Stunfisk|Stunfisk, L50, F|114/216
+|switch|p1b: Stunfisk|Stunfisk, L50, F|114/216
+|turn|7
+|
+|t:|1798239400
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|move|p1b: Stunfisk|Protect|p1b: Stunfisk
+|-singleturn|p1b: Stunfisk|Protect
+|cant|p2a: Basculegion|par
+|move|p1a: Pyroar|Heat Wave|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|82/196 par
+|-damage|p2a: Basculegion|82/196 par
+|split|p2
+|-damage|p2b: Garbodor|138/187
+|-damage|p2b: Garbodor|138/187
+|
+|upkeep
+|turn|8
+|
+|t:|1798239401
+|move|p1b: Stunfisk|Protect|p1b: Stunfisk
+|debug|Success chance: 33%
+|-singleturn|p1b: Stunfisk|Protect
+|move|p2a: Basculegion|Aqua Jet|p1b: Stunfisk
+|-activate|p1b: Stunfisk|move: Protect
+|move|p1a: Pyroar|Heat Wave|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Basculegion|49/196 par
+|-damage|p2a: Basculegion|49/196 par
+|split|p2
+|-damage|p2b: Garbodor|87/187
+|-damage|p2b: Garbodor|87/187
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Drain Punch|p1a: Pyroar
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|82/162
+|-damage|p1a: Pyroar|82/162
+|split|p2
+|-heal|p2b: Garbodor|127/187|[from] drain|[of] p1a: Pyroar
+|-heal|p2b: Garbodor|127/187|[from] drain|[of] p1a: Pyroar
+|
+|upkeep
+|turn|9
+|
+|t:|1798239402
+|move|p1a: Pyroar|Heat Wave|p2a: Basculegion|[spread] p2b
+|-miss|p1a: Pyroar|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Garbodor|75/187
+|-damage|p2b: Garbodor|75/187
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Pyroar
+|-crit|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Pyroar
+|move|p2a: Basculegion|Wave Crash|p1b: Stunfisk
+|-supereffective|p1b: Stunfisk
+|split|p1
+|-damage|p1b: Stunfisk|0 fnt
+|-damage|p1b: Stunfisk|0 fnt
+|faint|p1b: Stunfisk
+|split|p2
+|-damage|p2a: Basculegion|11/196 par|[from] Recoil
+|-damage|p2a: Basculegion|11/196 par|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|0 fnt|[from] item: Life Orb
+|-damage|p2a: Basculegion|0 fnt|[from] item: Life Orb
+|faint|p2a: Basculegion
+|
+|win|p2

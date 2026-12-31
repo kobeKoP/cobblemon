@@ -1,0 +1,203 @@
+|t:|1798275668
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Glalie, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Lopunny, L50, F|
+|teampreview|4
+|
+|t:|1798275668
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|switch|p2a: Salamence|Salamence, L50, M|171/171
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275671
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2a: Salamence|Salamence-Mega, L50, M
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1b: Raichu|Zap Cannon|p2a: Salamence
+|split|p2
+|-damage|p2a: Salamence|44/171
+|-damage|p2a: Salamence|44/171
+|-status|p2a: Salamence|par
+|move|p1a: Rillaboom|Wood Hammer|p2b: Rampardos
+|debug|grassy terrain boost
+|-supereffective|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|split|p1
+|-damage|p1a: Rillaboom|132/199|[from] Recoil
+|-damage|p1a: Rillaboom|132/199|[from] Recoil
+|move|p2a: Salamence|Hyper Voice|p1a: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Raichu
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Raichu|123/167
+|-damage|p1b: Raichu|123/167
+|faint|p1a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Raichu|133/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|133/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798275671
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|switch|p2b: Lopunny|Lopunny, L50, F|153/153
+|turn|2
+|
+|t:|1798275674
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|move|p2b: Lopunny|Fake Out|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|105/167
+|-damage|p1b: Raichu|105/167
+|cant|p1b: Raichu|flinch
+|move|p1a: Armarouge|Armor Cannon|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|38/153
+|-damage|p2b: Lopunny|38/153
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1b: Raichu|115/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|115/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|47/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|47/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|56/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|56/153|[from] item: Leftovers
+|upkeep
+|turn|3
+|
+|t:|1798275678
+|move|p2b: Lopunny|Protect|p2b: Lopunny
+|-singleturn|p2b: Lopunny|Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|30/160
+|-damage|p2a: Armarouge|30/160
+|-status|p2a: Armarouge|par
+|move|p1a: Armarouge|Armor Cannon|p2b: Lopunny
+|-activate|p2b: Lopunny|move: Protect
+|cant|p2a: Armarouge|par
+|
+|split|p1
+|-heal|p1b: Raichu|125/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|125/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|65/153|[from] Grassy Terrain
+|-heal|p2b: Lopunny|65/153|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Lopunny|74/153|[from] item: Leftovers
+|-heal|p2b: Lopunny|74/153|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Armarouge|40/160 par|[from] Grassy Terrain
+|-heal|p2a: Armarouge|40/160 par|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798275680
+|move|p2b: Lopunny|Helping Hand|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Helping Hand|[of] p2b: Lopunny
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Lopunny
+|split|p2
+|-damage|p2b: Lopunny|0 fnt
+|-damage|p2b: Lopunny|0 fnt
+|faint|p2b: Lopunny
+|
+|split|p1
+|-heal|p1b: Raichu|135/167|[from] Grassy Terrain
+|-heal|p1b: Raichu|135/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Armarouge|50/160 par|[from] Grassy Terrain
+|-heal|p2a: Armarouge|50/160 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275680
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, M|44/171 par
+|switch|p2b: Salamence|Salamence-Mega, L50, M|44/171 par
+|turn|5
+|
+|t:|1798275683
+|move|p1b: Raichu|Zap Cannon|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Armarouge
+|move|p1a: Armarouge|Armor Cannon|p2b: Salamence
+|-resisted|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|
+|win|p1

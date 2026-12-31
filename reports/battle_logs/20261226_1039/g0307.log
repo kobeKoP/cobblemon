@@ -1,0 +1,524 @@
+|t:|1798279287
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Hatterene, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798279287
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798279292
+|move|p2a: Rillaboom|Fake Out|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|117/156
+|-damage|p1b: Sneasler|117/156
+|move|p1a: Rillaboom|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|168/199
+|-damage|p2a: Rillaboom|168/199
+|cant|p1b: Sneasler|flinch
+|move|p2b: Kingambit|Iron Head|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|split|p2
+|-heal|p2a: Rillaboom|180/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|180/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279292
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|switch|p1b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|2
+|
+|t:|1798279295
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|move|p1a: Rillaboom|Grassy Glide|p2a: Rillaboom
+|debug|grassy terrain boost
+|-resisted|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|132/199
+|-damage|p2a: Rillaboom|132/199
+|move|p1b: Pyroar|Fire Blast|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|upkeep
+|
+|t:|1798279295
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|switch|p2a: Toxapex|Toxapex, L50, F|157/157
+|turn|3
+|
+|t:|1798279299
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p1a: Rillaboom|High Horsepower|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p2a: Toxapex|Toxic|p1a: Rillaboom
+|-status|p1a: Rillaboom|tox
+|
+|split|p1
+|-damage|p1a: Rillaboom|187/199 tox|[from] psn
+|-damage|p1a: Rillaboom|187/199 tox|[from] psn
+|upkeep
+|turn|4
+|
+|t:|1798279302
+|split|p1
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|switch|p1a: Hatterene|Hatterene, L50, F|164/164
+|move|p1b: Pyroar|Fire Blast|p2b: Houndoom|[miss]
+|-miss|p1b: Pyroar|p2b: Houndoom
+|move|p2b: Houndoom|Heat Wave|p1a: Hatterene|[spread] p1b
+|-miss|p2b: Houndoom|p1a: Hatterene
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|109/162
+|-damage|p1b: Pyroar|109/162
+|move|p2a: Toxapex|Infestation|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|158/164
+|-damage|p1a: Hatterene|158/164
+|-activate|p1a: Hatterene|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-heal|p1b: Pyroar|119/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|119/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|164/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|164/164|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Hatterene|144/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|144/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|5
+|
+|t:|1798279307
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p1b: Pyroar|Fire Blast|p2b: Houndoom
+|-resisted|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|98/150
+|-damage|p2b: Houndoom|98/150
+|move|p2b: Houndoom|Dark Pulse|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|1/162
+|-damage|p1b: Pyroar|1/162
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Toxapex|[spread] 
+|-activate|p2a: Toxapex|move: Wide Guard
+|-activate|p2b: Houndoom|move: Wide Guard
+|
+|split|p1
+|-heal|p1b: Pyroar|11/162|[from] Grassy Terrain
+|-heal|p1b: Pyroar|11/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Houndoom|107/150|[from] Grassy Terrain
+|-heal|p2b: Houndoom|107/150|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Hatterene|154/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|154/164|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Hatterene|134/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|134/164|[from] move: Infestation|[partiallytrapped]
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798279311
+|move|p1a: Hatterene|Protect|p1a: Hatterene
+|-singleturn|p1a: Hatterene|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Houndoom
+|-resisted|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|58/150
+|-damage|p2b: Houndoom|58/150
+|move|p2b: Houndoom|Nasty Plot|p2b: Houndoom
+|-boost|p2b: Houndoom|spa|2
+|move|p2a: Toxapex|Toxic|p1b: Pyroar
+|-status|p1b: Pyroar|tox
+|
+|split|p1
+|-damage|p1b: Pyroar|1/162 tox|[from] psn
+|-damage|p1b: Pyroar|1/162 tox|[from] psn
+|split|p1
+|-damage|p1a: Hatterene|114/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|114/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|
+|t:|1798279313
+|move|p1a: Hatterene|Protect|p1a: Hatterene
+|debug|Success chance: 33%
+|-singleturn|p1a: Hatterene|Protect
+|move|p1b: Pyroar|Fire Blast|p2b: Houndoom
+|-resisted|p2b: Houndoom
+|split|p2
+|-damage|p2b: Houndoom|5/150
+|-damage|p2b: Houndoom|5/150
+|move|p2b: Houndoom|Heat Wave|p1a: Hatterene|[spread] p1b
+|-activate|p1a: Hatterene|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p2a: Toxapex|Infestation|p1a: Hatterene
+|-activate|p1a: Hatterene|move: Protect
+|
+|split|p1
+|-damage|p1a: Hatterene|94/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|94/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798279313
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|187/199 tox
+|switch|p1b: Rillaboom|Rillaboom, L50, M|187/199 tox
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|8
+|
+|t:|1798279316
+|move|p2b: Houndoom|Protect|p2b: Houndoom
+|-singleturn|p2b: Houndoom|Protect
+|move|p2a: Toxapex|Baneful Bunker|p2a: Toxapex
+|-singleturn|p2a: Toxapex|move: Protect
+|move|p1b: Rillaboom|Fake Out|p2b: Houndoom
+|-activate|p2b: Houndoom|move: Protect
+|move|p1a: Hatterene|Trick Room|p1a: Hatterene
+|-fieldstart|move: Trick Room|[of] p1a: Hatterene
+|
+|split|p1
+|-heal|p1a: Hatterene|104/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|104/164|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|199/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|199/199 tox|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Houndoom|14/150|[from] Grassy Terrain
+|-heal|p2b: Houndoom|14/150|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Rillaboom|187/199 tox|[from] psn
+|-damage|p1b: Rillaboom|187/199 tox|[from] psn
+|split|p1
+|-damage|p1a: Hatterene|84/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|84/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|9
+|
+|t:|1798279320
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|move|p2b: Houndoom|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Houndoom
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|110/207
+|-damage|p2a: Kingambit|110/207
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, M|[silent]
+|split|p1
+|-damage|p1a: Hatterene|68/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|68/164|[from] item: Life Orb
+|move|p1b: Rillaboom|High Horsepower|p2a: Kingambit
+|-supereffective|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|10/207
+|-damage|p2a: Kingambit|10/207
+|
+|split|p1
+|-heal|p1a: Hatterene|78/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|78/164|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|22/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|22/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|199/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|199/199 tox|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Rillaboom|175/199 tox|[from] psn
+|-damage|p1b: Rillaboom|175/199 tox|[from] psn
+|-end|p1a: Hatterene|Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798279320
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|10
+|
+|t:|1798279323
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p2a: Kingambit|Protect|p2a: Kingambit
+|-singleturn|p2a: Kingambit|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2a: Kingambit
+|-activate|p2a: Kingambit|move: Protect
+|move|p1a: Hatterene|Dazzling Gleam|p2a: Kingambit|[spread] 
+|-activate|p2a: Kingambit|move: Protect
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1a: Hatterene|88/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|88/164|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|34/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|34/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|187/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|187/199 tox|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Rillaboom|151/199 tox|[from] psn
+|-damage|p1b: Rillaboom|151/199 tox|[from] psn
+|upkeep
+|turn|11
+|
+|t:|1798279327
+|move|p1a: Hatterene|Protect|p1a: Hatterene
+|-singleturn|p1a: Hatterene|Protect
+|move|p2b: Toxapex|Infestation|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|135/199 tox
+|-damage|p1b: Rillaboom|135/199 tox
+|-activate|p1b: Rillaboom|move: Infestation|[of] p2b: Toxapex
+|move|p2a: Kingambit|Iron Head|p1a: Hatterene
+|-activate|p1a: Hatterene|move: Protect
+|move|p1b: Rillaboom|Wood Hammer|p2a: Kingambit
+|debug|grassy terrain boost
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|faint|p2a: Kingambit
+|split|p1
+|-damage|p1b: Rillaboom|124/199 tox|[from] Recoil
+|-damage|p1b: Rillaboom|124/199 tox|[from] Recoil
+|
+|split|p1
+|-heal|p1a: Hatterene|98/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|98/164|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|136/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|136/199 tox|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Rillaboom|88/199 tox|[from] psn
+|-damage|p1b: Rillaboom|88/199 tox|[from] psn
+|split|p1
+|-damage|p1b: Rillaboom|64/199 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Rillaboom|64/199 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798279334
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Hatterene|Expanding Force|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|move|p1b: Rillaboom|High Horsepower|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1a: Hatterene|108/164|[from] Grassy Terrain
+|-heal|p1a: Hatterene|108/164|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|76/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|76/199 tox|[from] Grassy Terrain
+|split|p1
+|-damage|p1b: Rillaboom|16/199 tox|[from] psn
+|-damage|p1b: Rillaboom|16/199 tox|[from] psn
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Rillaboom|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1b: Rillaboom
+|-fieldend|move: Trick Room
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798279341
+|move|p1a: Hatterene|Protect|p1a: Hatterene
+|-singleturn|p1a: Hatterene|Protect
+|move|p2b: Toxapex|Wide Guard||[still]
+|-fail|p2b: Toxapex
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798279347
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Hatterene|Protect||[still]
+|-fail|p1a: Hatterene
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798279354
+|move|p1a: Hatterene|Protect|p1a: Hatterene
+|-singleturn|p1a: Hatterene|Protect
+|move|p2b: Toxapex|Wide Guard||[still]
+|-fail|p2b: Toxapex
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798279361
+|move|p2b: Toxapex|Infestation|p1a: Hatterene
+|split|p1
+|-damage|p1a: Hatterene|102/164
+|-damage|p1a: Hatterene|102/164
+|-activate|p1a: Hatterene|move: Infestation|[of] p2b: Toxapex
+|move|p1a: Hatterene|Expanding Force|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|24/157
+|-damage|p2b: Toxapex|24/157
+|split|p1
+|-damage|p1a: Hatterene|86/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|86/164|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2b: Toxapex|33/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|33/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Hatterene|66/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|66/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798279364
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Hatterene|Trick Room|p1a: Hatterene
+|-fieldstart|move: Trick Room|[of] p1a: Hatterene
+|
+|split|p2
+|-heal|p2b: Toxapex|42/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|42/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Hatterene|46/164|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Hatterene|46/164|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|18
+|
+|t:|1798279367
+|move|p1a: Hatterene|Expanding Force|p2b: Toxapex
+|-supereffective|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|split|p1
+|-damage|p1a: Hatterene|30/164|[from] item: Life Orb
+|-damage|p1a: Hatterene|30/164|[from] item: Life Orb
+|
+|win|p1

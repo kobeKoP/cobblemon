@@ -1,0 +1,260 @@
+|t:|1798239983
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Camerupt, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798239983
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|1
+|
+|t:|1798239984
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|145/160
+|-damage|p1a: Armarouge|145/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1b: Raichu|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|147/167
+|-damage|p2b: Raichu|147/167
+|move|p2a: Basculegion|Last Respects|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|-crit|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239984
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|turn|2
+|
+|t:|1798239985
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p1a: Lopunny|Fake Out|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|119/167
+|-damage|p2b: Raichu|119/167
+|move|p2a: Basculegion|Aqua Jet|p1b: Raichu
+|-activate|p1b: Raichu|move: Protect
+|cant|p2b: Raichu|flinch
+|
+|upkeep
+|turn|3
+|
+|t:|1798239987
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p2b: Raichu|Focus Blast|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|move|p1b: Raichu|Focus Blast|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|32/167
+|-damage|p2b: Raichu|32/167
+|
+|upkeep
+|turn|4
+|
+|t:|1798239988
+|move|p2a: Basculegion|Aqua Jet|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|71/167
+|-damage|p1b: Raichu|71/167
+|split|p2
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|move|p1b: Raichu|Zap Cannon|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|move|p2b: Raichu|Focus Blast|p1a: Lopunny
+|-supereffective|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|11/153
+|-damage|p1a: Lopunny|11/153
+|move|p1a: Lopunny|U-turn|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|t:|1798239988
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196|[from] U-turn
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196|[from] U-turn
+|
+|upkeep
+|
+|t:|1798239988
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|switch|p2b: Toxapex|Toxapex, L50, M|157/157
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|switch|p2a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2a: Pyroar|Unnerve
+|turn|5
+|
+|t:|1798239989
+|move|p1a: Basculegion|Aqua Jet|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|1/162
+|-damage|p2a: Pyroar|1/162
+|split|p1
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|177/196|[from] item: Life Orb
+|move|p2a: Pyroar|Fire Blast|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|debug|move failed because it did nothing
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p2b: Toxapex|Toxic|p1a: Basculegion
+|-status|p1a: Basculegion|tox
+|
+|split|p1
+|-damage|p1a: Basculegion|165/196 tox|[from] psn
+|-damage|p1a: Basculegion|165/196 tox|[from] psn
+|upkeep
+|
+|t:|1798239989
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, M|11/153
+|switch|p1b: Lopunny|Lopunny, L50, M|11/153
+|turn|6
+|
+|t:|1798239990
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p1b: Lopunny|Fake Out|p2a: Pyroar
+|-crit|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Pyroar
+|move|p2b: Toxapex|Infestation|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|
+|split|p1
+|-heal|p1b: Lopunny|20/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|20/153|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Basculegion|141/196 tox|[from] psn
+|-damage|p1a: Basculegion|141/196 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239995
+|move|p1b: Lopunny|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Lopunny
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1b: Lopunny|29/153|[from] item: Leftovers
+|-heal|p1b: Lopunny|29/153|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Basculegion|105/196 tox|[from] psn
+|-damage|p1a: Basculegion|105/196 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798240000
+|move|p1b: Lopunny|Helping Hand|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Helping Hand|[of] p1b: Lopunny
+|move|p2b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Toxapex
+|move|p1a: Basculegion|Last Respects|p2b: Toxapex
+|debug|Boosting from Helping Hand: 1.5
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|split|p1
+|-damage|p1a: Basculegion|86/196 tox|[from] item: Life Orb
+|-damage|p1a: Basculegion|86/196 tox|[from] item: Life Orb
+|
+|win|p1

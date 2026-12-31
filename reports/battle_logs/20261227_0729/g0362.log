@@ -1,0 +1,168 @@
+|t:|1798353538
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Indeedee-F, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Alakazam, L50, M|
+|poke|p2|Salamence, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Pinsir, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798353538
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|switch|p1a: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|switch|p1b: Ampharos|Ampharos, L50, M|197/197
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|switch|p2b: Salamence|Salamence, L50, M|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Rampardos|atk|1
+|-unboost|p1b: Ampharos|atk|1
+|turn|1
+|
+|t:|1798353540
+|detailschange|p2b: Salamence|Salamence-Mega, L50, M
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p1a: Rampardos|Protect|p1a: Rampardos
+|-singleturn|p1a: Rampardos|Protect
+|move|p2b: Salamence|Draco Meteor|p1a: Rampardos
+|-activate|p1a: Rampardos|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|split|p2
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|-damage|p2a: Basculegion|131/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|112/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798353540
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|turn|2
+|
+|t:|1798353541
+|split|p1
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p1a: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p1a: Indeedee
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Adaptability|Trace|[from] ability: Trace|[of] p2a: Basculegion
+|move|p2a: Basculegion|Aqua Jet|p1a: Indeedee
+|-activate|p1a: Indeedee|move: Psychic Terrain
+|move|p1b: Alakazam|Psychic|p2a: Basculegion
+|debug|psychic terrain boost
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Salamence|Draco Meteor|p1a: Indeedee
+|split|p1
+|-damage|p1a: Indeedee|53/177
+|-damage|p1a: Indeedee|53/177
+|-unboost|p2b: Salamence|spa|2
+|
+|upkeep
+|
+|t:|1798353541
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, F|216/216
+|turn|3
+|
+|t:|1798353542
+|move|p1a: Indeedee|Helping Hand|p1b: Alakazam
+|-singleturn|p1b: Alakazam|Helping Hand|[of] p1a: Indeedee
+|move|p2a: Stunfisk|Protect|p2a: Stunfisk
+|-singleturn|p2a: Stunfisk|Protect
+|move|p1b: Alakazam|Expanding Force|p2b: Salamence|[spread] p2b
+|-activate|p2a: Stunfisk|move: Protect
+|debug|Boosting from Helping Hand: 1.5
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, M|[silent]
+|
+|upkeep
+|
+|t:|1798353542
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798353544
+|move|p1a: Indeedee|Helping Hand|p1b: Alakazam
+|-singleturn|p1b: Alakazam|Helping Hand|[of] p1a: Indeedee
+|move|p2b: Pyroar|Hyper Voice|p1b: Alakazam|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Indeedee|4/177
+|-damage|p1a: Indeedee|4/177
+|split|p1
+|-damage|p1b: Alakazam|85/143
+|-damage|p1b: Alakazam|85/143
+|move|p1b: Alakazam|Expanding Force|p2a: Stunfisk|[spread] p2a,p2b
+|debug|Boosting from Helping Hand: 1.5
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|debug|Boosting from Helping Hand: 1.5
+|debug|psychic terrain boost
+|debug|terrain buff
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Stunfisk|0 fnt
+|-damage|p2a: Stunfisk|0 fnt
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2a: Stunfisk
+|faint|p2b: Pyroar
+|
+|win|p1

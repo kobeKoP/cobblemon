@@ -1,0 +1,223 @@
+|t:|1798278641
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Charizard, L50, F|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Manectric, L50, F|
+|poke|p2|Stunfisk, L50, F|
+|teampreview|4
+|
+|t:|1798278641
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|switch|p2b: Hippowdon|Hippowdon, L50, M|215/215
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Hippowdon
+|turn|1
+|
+|t:|1798278645
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, F|185/185
+|switch|p2b: Charizard|Charizard, L50, F|185/185
+|move|p1b: Sneasler|Fake Out|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|153/189
+|-damage|p2a: Sylveon|153/189
+|move|p1a: Rillaboom|Wood Hammer|p2b: Charizard
+|debug|grassy terrain boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|131/185
+|-damage|p2b: Charizard|131/185
+|split|p1
+|-damage|p1a: Rillaboom|181/199|[from] Recoil
+|-damage|p1a: Rillaboom|181/199|[from] Recoil
+|cant|p2a: Sylveon|flinch
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|split|p2
+|-damage|p2b: Charizard|120/185|[from] Sandstorm
+|-damage|p2b: Charizard|120/185|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rillaboom|169/199|[from] Sandstorm
+|-damage|p1a: Rillaboom|169/199|[from] Sandstorm
+|split|p2
+|-damage|p2a: Sylveon|142/189|[from] Sandstorm
+|-damage|p2a: Sylveon|142/189|[from] Sandstorm
+|split|p1
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|181/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sylveon|153/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|153/189|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278648
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, F
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p1b: Sneasler|Dire Claw|p2a: Sylveon
+|-supereffective|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|0 fnt
+|-damage|p2a: Sylveon|0 fnt
+|faint|p2a: Sylveon
+|move|p2b: Charizard|Heat Wave|p1a: Dragonite|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Dragonite
+|debug|Multiscale weaken
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Dragonite|133/167
+|-damage|p1a: Dragonite|133/167
+|split|p1
+|-damage|p1b: Sneasler|3/156
+|-damage|p1b: Sneasler|3/156
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Sneasler|12/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|12/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278648
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|switch|p2a: Houndoom|Houndoom, L50, M|151/151
+|turn|3
+|
+|t:|1798278652
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Houndoom|Dark Pulse|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|76/167
+|-damage|p1a: Dragonite|76/167
+|cant|p1a: Dragonite|flinch
+|move|p2b: Charizard|Heat Wave|p1a: Dragonite|[spread] p1a
+|-activate|p1b: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|22/167
+|-damage|p1a: Dragonite|22/167
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Sneasler|21/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|21/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|4
+|
+|t:|1798278654
+|move|p2b: Charizard|Protect|p2b: Charizard
+|-singleturn|p2b: Charizard|Protect
+|move|p1b: Sneasler|Dire Claw|p2b: Charizard
+|-activate|p2b: Charizard|move: Protect
+|move|p2a: Houndoom|Heat Wave|p1a: Dragonite|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Dragonite
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, M|[silent]
+|faint|p1b: Sneasler
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798278655
+|split|p1
+|switch|p1b: Pinsir|Pinsir, L50, M|172/172
+|switch|p1b: Pinsir|Pinsir, L50, M|172/172
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|181/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|181/199
+|turn|5
+|
+|t:|1798278656
+|move|p1a: Rillaboom|Fake Out|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|86/185
+|-damage|p2b: Charizard|86/185
+|move|p2a: Houndoom|Heat Wave|p1b: Pinsir|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1a: Rillaboom
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Pinsir
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|split|p1
+|-damage|p1b: Pinsir|0 fnt
+|-damage|p1b: Pinsir|0 fnt
+|faint|p1a: Rillaboom
+|faint|p1b: Pinsir
+|
+|win|p2

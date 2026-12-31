@@ -1,0 +1,256 @@
+|t:|1798240027
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798240027
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|turn|1
+|
+|t:|1798240028
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|135/156
+|-damage|p2b: Sneasler|135/156
+|cant|p2b: Sneasler|flinch
+|move|p1a: Basculegion|Wave Crash|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|split|p1
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798240029
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|split|p1
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|move|p1b: Raichu|Zap Cannon|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|
+|upkeep
+|
+|t:|1798240029
+|split|p2
+|switch|p2a: Alakazam|Alakazam, L50, M|143/143
+|switch|p2a: Alakazam|Alakazam, L50, M|143/143
+|turn|3
+|
+|t:|1798240030
+|detailschange|p2a: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2a: Alakazam|Alakazam|Alakazite
+|-ability|p2a: Alakazam|No Guard|Trace|[from] ability: Trace|[of] p1b: Raichu
+|move|p2a: Alakazam|Protect|p2a: Alakazam
+|-singleturn|p2a: Alakazam|Protect
+|move|p1b: Raichu|Zap Cannon|p2a: Alakazam
+|-activate|p2a: Alakazam|move: Protect
+|move|p2b: Sneasler|Close Combat|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|7/167
+|-damage|p1b: Raichu|7/167
+|-unboost|p2b: Sneasler|def|1
+|-unboost|p2b: Sneasler|spd|1
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|move|p1a: Basculegion|Last Respects|p2a: Alakazam
+|-activate|p2a: Alakazam|move: Protect
+|
+|upkeep
+|turn|4
+|
+|t:|1798240032
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|move|p2b: Sneasler|Dire Claw|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|move|p2a: Alakazam|Psychic|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|90/160
+|-damage|p1a: Armarouge|90/160
+|
+|upkeep
+|
+|t:|1798240032
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|switch|p1b: Toxapex|Toxapex, L50, M|157/157
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240033
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p2a: Alakazam|Psychic|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|5/157
+|-damage|p1b: Toxapex|5/157
+|move|p1a: Armarouge|Psychic|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|move|p1b: Toxapex|Toxic|p2a: Alakazam
+|-status|p2a: Alakazam|tox
+|
+|split|p1
+|-heal|p1b: Toxapex|14/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|14/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Alakazam|135/143 tox|[from] psn
+|-damage|p2a: Alakazam|135/143 tox|[from] psn
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240034
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|debug|Success chance: 33%
+|-singleturn|p2b: Sneasler|Protect
+|move|p1b: Toxapex|Baneful Bunker|p1b: Toxapex
+|-singleturn|p1b: Toxapex|move: Protect
+|move|p2a: Alakazam|Expanding Force|p1b: Toxapex
+|-activate|p1b: Toxapex|move: Protect
+|move|p1a: Armarouge|Psychic|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|
+|split|p1
+|-heal|p1b: Toxapex|23/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|23/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Alakazam|119/143 tox|[from] psn
+|-damage|p2a: Alakazam|119/143 tox|[from] psn
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798240035
+|move|p1b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Toxapex
+|move|p2b: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|5/160
+|-damage|p1a: Armarouge|5/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1a: Armarouge|Psychic|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p2a: Alakazam|Expanding Force|p1b: Toxapex
+|-supereffective|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|0 fnt
+|-damage|p1b: Toxapex|0 fnt
+|faint|p1b: Toxapex
+|
+|split|p2
+|-damage|p2a: Alakazam|95/143 tox|[from] psn
+|-damage|p2a: Alakazam|95/143 tox|[from] psn
+|upkeep
+|
+|t:|1798240035
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|106/196
+|switch|p1b: Basculegion|Basculegion, L50, M|106/196
+|turn|8
+|
+|t:|1798240036
+|move|p1a: Armarouge|Armor Cannon|p2a: Alakazam
+|split|p2
+|-damage|p2a: Alakazam|0 fnt
+|-damage|p2a: Alakazam|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Alakazam
+|detailschange|p2: Alakazam|Alakazam, L50, M|[silent]
+|move|p1b: Basculegion|Last Respects|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|0 fnt
+|-damage|p2b: Rampardos|0 fnt
+|faint|p2b: Rampardos
+|split|p1
+|-damage|p1b: Basculegion|87/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|87/196|[from] item: Life Orb
+|
+|win|p1

@@ -1,0 +1,284 @@
+|t:|1798275382
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Gliscor, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Toxapex, L50, F|
+|teampreview|4
+|
+|t:|1798275382
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|switch|p2b: Indeedee|Indeedee-F, L50, F|177/177
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-fieldstart|move: Psychic Terrain|[from] ability: Psychic Surge|[of] p2b: Indeedee
+|turn|1
+|
+|t:|1798275383
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|switch|p2a: Houndoom|Houndoom, L50, F|150/150
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2a: Houndoom
+|-resisted|p2a: Houndoom
+|split|p2
+|-damage|p2a: Houndoom|36/150
+|-damage|p2a: Houndoom|36/150
+|split|p1
+|-damage|p1a: Rillaboom|161/199|[from] Recoil
+|-damage|p1a: Rillaboom|161/199|[from] Recoil
+|move|p2b: Indeedee|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|
+|upkeep
+|turn|2
+|
+|t:|1798275384
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|detailschange|p2a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p2a: Houndoom|Houndoom|Houndoominite
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p1b: Sneasler|Close Combat|p2a: Houndoom
+|-activate|p2a: Houndoom|move: Protect
+|move|p2b: Indeedee|Psychic|p1b: Sneasler
+|debug|psychic terrain boost
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|
+|upkeep
+|
+|t:|1798275384
+|split|p1
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|turn|3
+|
+|t:|1798275385
+|detailschange|p1b: Froslass|Froslass-Mega, L50, F
+|-mega|p1b: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1b: Froslass
+|move|p1b: Froslass|Blizzard|p2a: Houndoom|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Houndoom
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|split|p2
+|-damage|p2b: Indeedee|108/177
+|-damage|p2b: Indeedee|108/177
+|debug|move failed because it did nothing
+|faint|p2a: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, F|[silent]
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Indeedee
+|-supereffective|p2b: Indeedee
+|split|p2
+|-damage|p2b: Indeedee|0 fnt
+|-damage|p2b: Indeedee|0 fnt
+|split|p1
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|-damage|p1a: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Indeedee
+|faint|p2b: Indeedee
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798275385
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275386
+|move|p1b: Froslass|Protect|p1b: Froslass
+|-singleturn|p1b: Froslass|Protect
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1a: Kingambit|Kowtow Cleave|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|move|p2b: Toxapex|Toxic|p1b: Froslass
+|-activate|p1b: Froslass|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275387
+|move|p1b: Froslass|Aurora Veil|p1b: Froslass
+|-sidestart|p1: p1|move: Aurora Veil
+|move|p2a: Basculegion|Wave Crash|p1b: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Froslass|71/177
+|-damage|p1b: Froslass|71/177
+|split|p2
+|-damage|p2a: Basculegion|161/196|[from] Recoil
+|-damage|p2a: Basculegion|161/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|142/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|142/196|[from] item: Life Orb
+|move|p1a: Kingambit|Kowtow Cleave|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|move|p2b: Toxapex|Infestation|p1a: Kingambit
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Kingambit|168/207
+|-damage|p1a: Kingambit|168/207
+|-activate|p1a: Kingambit|move: Infestation|[of] p2b: Toxapex
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-damage|p1a: Kingambit|143/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Kingambit|143/207|[from] move: Infestation|[partiallytrapped]
+|-fieldend|move: Psychic Terrain
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275388
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|161/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|161/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|108/157
+|-damage|p2b: Toxapex|108/157
+|move|p2b: Toxapex|Toxic|p1b: Rillaboom
+|-status|p1b: Rillaboom|tox
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Rillaboom|173/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|173/199 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Kingambit|155/207|[from] Grassy Terrain
+|-heal|p1a: Kingambit|155/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Toxapex|117/157|[from] Grassy Terrain
+|-heal|p2b: Toxapex|117/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Toxapex|126/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|126/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rillaboom|161/199 tox|[from] psn
+|-damage|p1b: Rillaboom|161/199 tox|[from] psn
+|split|p1
+|-damage|p1a: Kingambit|130/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Kingambit|130/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275388
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1b: Rillaboom|Wood Hammer|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|debug|natural status immunity
+|debug|immune to status
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Rillaboom|173/199 tox|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|173/199 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Kingambit|142/207|[from] Grassy Terrain
+|-heal|p1a: Kingambit|142/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Toxapex|135/157|[from] Grassy Terrain
+|-heal|p2b: Toxapex|135/157|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Toxapex|144/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|144/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Rillaboom|149/199 tox|[from] psn
+|-damage|p1b: Rillaboom|149/199 tox|[from] psn
+|split|p1
+|-damage|p1a: Kingambit|117/207|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Kingambit|117/207|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275389
+|move|p2b: Toxapex|Baneful Bunker||[still]
+|debug|Success chance: 33%
+|-fail|p2b: Toxapex
+|move|p1b: Rillaboom|Wood Hammer|p2b: Toxapex
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Toxapex|30/157
+|-damage|p2b: Toxapex|30/157
+|split|p1
+|-damage|p1b: Rillaboom|111/199 tox|[from] Recoil
+|-damage|p1b: Rillaboom|111/199 tox|[from] Recoil
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

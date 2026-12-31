@@ -1,0 +1,271 @@
+|t:|1798353105
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798353105
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353107
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|181/199
+|-damage|p2a: Rillaboom|181/199
+|cant|p2a: Rillaboom|flinch
+|move|p2b: Pyroar|Fire Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|50/167
+|-damage|p1a: Raichu|50/167
+|move|p1b: Basculegion|Wave Crash|p2b: Pyroar
+|-supereffective|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|split|p1
+|-damage|p1b: Basculegion|143/196|[from] Recoil
+|-damage|p1b: Basculegion|143/196|[from] Recoil
+|split|p1
+|-damage|p1b: Basculegion|124/196|[from] item: Life Orb
+|-damage|p1b: Basculegion|124/196|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1a: Raichu|60/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|60/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Basculegion|136/196|[from] Grassy Terrain
+|-heal|p1b: Basculegion|136/196|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|193/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353107
+|split|p2
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p2b: Floette|Floette-Eternal, L50, F|181/181
+|turn|2
+|
+|t:|1798353109
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p2b: Floette|Floette-Mega, L50, F
+|-mega|p2b: Floette|Floette|Floettite
+|-ability|p2b: Floette|Fairy Aura
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2b: Floette|Dazzling Gleam|p1b: Armarouge|[spread] p1b
+|-activate|p1a: Raichu|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|118/160
+|-damage|p1b: Armarouge|118/160
+|move|p2a: Rillaboom|Wood Hammer|p1b: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|31/160
+|-damage|p1b: Armarouge|31/160
+|-ability|p1b: Armarouge|Weak Armor|boost
+|-unboost|p1b: Armarouge|def|1
+|-boost|p1b: Armarouge|spe|2
+|split|p2
+|-damage|p2a: Rillaboom|164/199|[from] Recoil
+|-damage|p2a: Rillaboom|164/199|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Armarouge|41/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|41/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Raichu|70/167|[from] Grassy Terrain
+|-heal|p1a: Raichu|70/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|176/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|176/199|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798353111
+|move|p1b: Armarouge|Protect|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1a: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|move|p2b: Floette|Dazzling Gleam|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1b: Armarouge|51/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|51/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|188/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|188/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353111
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|136/196
+|switch|p1a: Basculegion|Basculegion, L50, M|136/196
+|turn|4
+|
+|t:|1798353112
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p1b: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p2b: Floette|Moonblast|p1b: Armarouge
+|-resisted|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|upkeep
+|
+|t:|1798353112
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|turn|5
+|
+|t:|1798353114
+|move|p2a: Furfrou|Thunder Wave|p1b: Alcremie
+|-status|p1b: Alcremie|par
+|move|p2b: Floette|Moonblast|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|73/172 par
+|-damage|p1b: Alcremie|73/172 par
+|-enditem|p1b: Alcremie|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Alcremie|116/172 par|[from] item: Sitrus Berry
+|-heal|p1b: Alcremie|116/172 par|[from] item: Sitrus Berry
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|121/182
+|-damage|p2a: Furfrou|121/182
+|split|p2
+|-damage|p2b: Floette|142/181
+|-damage|p2b: Floette|142/181
+|
+|split|p2
+|-heal|p2a: Furfrou|132/182|[from] Grassy Terrain
+|-heal|p2a: Furfrou|132/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Furfrou|143/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|143/182|[from] item: Leftovers
+|split|p2
+|-heal|p2b: Floette|153/181|[from] Grassy Terrain
+|-heal|p2b: Floette|153/181|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alcremie|126/172 par|[from] Grassy Terrain
+|-heal|p1b: Alcremie|126/172 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798353116
+|move|p2a: Furfrou|Charm|p1b: Alcremie
+|-unboost|p1b: Alcremie|atk|2
+|move|p2b: Floette|Moonblast|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|18/172 par
+|-damage|p1b: Alcremie|18/172 par
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Floette|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Furfrou|85/182
+|-damage|p2a: Furfrou|85/182
+|split|p2
+|-damage|p2b: Floette|119/181
+|-damage|p2b: Floette|119/181
+|
+|split|p2
+|-heal|p2a: Furfrou|96/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|96/182|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798353116
+|move|p2a: Furfrou|Snarl|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|12/172 par
+|-damage|p1b: Alcremie|12/172 par
+|-unboost|p1b: Alcremie|spa|1
+|move|p2b: Floette|Dazzling Gleam|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|faint|p1b: Alcremie
+|
+|win|p2

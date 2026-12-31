@@ -1,0 +1,209 @@
+|t:|1798278188
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Tyranitar, L50, M|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798278188
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Sneasler|atk|1
+|-unboost|p1b: Armarouge|atk|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|turn|1
+|
+|t:|1798278192
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p1a: Sneasler|Fake Out|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|158/187
+|-damage|p2b: Luxray|158/187
+|move|p2a: Raichu|Zap Cannon|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|14/156
+|-damage|p1a: Sneasler|14/156
+|-status|p1a: Sneasler|par
+|move|p1b: Armarouge|Armor Cannon|p2a: Raichu
+|split|p2
+|-damage|p2a: Raichu|0 fnt
+|-damage|p2a: Raichu|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|split|p1
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|cant|p2b: Luxray|flinch
+|
+|upkeep
+|
+|t:|1798278192
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|turn|2
+|
+|t:|1798278194
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|move|p1a: Sneasler|Dire Claw|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|104/197
+|-damage|p2a: Ampharos|104/197
+|-status|p2a: Ampharos|slp
+|move|p1b: Armarouge|Armor Cannon|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|66/160
+|-damage|p2b: Armarouge|66/160
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|split|p1
+|-damage|p1b: Armarouge|128/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|128/160|[from] item: Life Orb
+|cant|p2a: Ampharos|slp
+|
+|upkeep
+|turn|3
+|
+|t:|1798278196
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Sneasler|Dire Claw|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|cant|p2a: Ampharos|slp
+|
+|upkeep
+|turn|4
+|
+|t:|1798278198
+|-curestatus|p2a: Ampharos|slp|[msg]
+|move|p2a: Ampharos|Protect|p2a: Ampharos
+|-singleturn|p2a: Ampharos|Protect
+|cant|p1a: Sneasler|par
+|move|p2b: Armarouge|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p1b: Armarouge|Psychic|p2a: Ampharos
+|-activate|p2a: Ampharos|move: Protect
+|
+|upkeep
+|
+|t:|1798278198
+|split|p1
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|switch|p1a: Tyranitar|Tyranitar, L50, M|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p1a: Tyranitar
+|turn|5
+|
+|t:|1798278201
+|detailschange|p1a: Tyranitar|Tyranitar-Mega, L50, M
+|-mega|p1a: Tyranitar|Tyranitar|Tyranitarite
+|move|p2a: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Ampharos
+|move|p1a: Tyranitar|Rock Slide|p2b: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2a: Ampharos|40/197
+|-damage|p2a: Ampharos|40/197
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|move|p1b: Armarouge|Psychic|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|split|p1
+|-damage|p1b: Armarouge|112/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|112/160|[from] item: Life Orb
+|
+|-weather|Sandstorm|[upkeep]
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1b: Armarouge|102/160|[from] Sandstorm
+|-damage|p1b: Armarouge|102/160|[from] Sandstorm
+|upkeep
+|
+|t:|1798278201
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|158/187
+|switch|p2b: Luxray|Luxray, L50, M|158/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Tyranitar|atk|1
+|-unboost|p1b: Armarouge|atk|1
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798278202
+|move|p1a: Tyranitar|Protect|p1a: Tyranitar
+|-singleturn|p1a: Tyranitar|Protect
+|move|p1b: Armarouge|Armor Cannon|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Luxray
+|split|p1
+|-damage|p1b: Armarouge|86/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|86/160|[from] item: Life Orb
+|
+|win|p1

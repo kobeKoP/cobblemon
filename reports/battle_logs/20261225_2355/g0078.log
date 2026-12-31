@@ -1,0 +1,345 @@
+|t:|1798239423
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Castform, L50, F|
+|poke|p2|Golisopod, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798239423
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|switch|p1a: Raichu|Raichu, L50, F|167/167
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Basculegion|atk|1
+|turn|1
+|
+|t:|1798239425
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|detailschange|p1a: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1a: Raichu|Raichu|Raichunite Y
+|move|p1a: Raichu|Fake Out|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|149/162
+|-damage|p2b: Pyroar|149/162
+|move|p1b: Basculegion|Last Respects|p2b: Pyroar
+|-immune|p2b: Pyroar
+|move|p2a: Basculegion|Last Respects|p1b: Basculegion
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|
+|upkeep
+|
+|t:|1798239425
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|switch|p1b: Lopunny|Lopunny, L50, F|153/153
+|turn|2
+|
+|t:|1798239426
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|switch|p2b: Luxray|Luxray, L50, F|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Raichu|atk|1
+|-unboost|p1b: Lopunny|atk|1
+|move|p1b: Lopunny|Fake Out|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|171/187
+|-damage|p2b: Luxray|171/187
+|move|p1a: Raichu|Zap Cannon|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798239426
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, F|182/182
+|switch|p2a: Golisopod|Golisopod, L50, F|182/182
+|turn|3
+|
+|t:|1798239427
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, F
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p2a: Golisopod|Protect|p2a: Golisopod
+|-singleturn|p2a: Golisopod|Protect
+|move|p1a: Raichu|Zap Cannon|p2a: Golisopod
+|-activate|p2a: Golisopod|move: Protect
+|move|p1b: Lopunny|U-turn|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|155/187
+|-damage|p2b: Luxray|155/187
+|
+|t:|1798239427
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172|[from] U-turn
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172|[from] U-turn
+|move|p2b: Luxray|Superpower|p1b: Alcremie
+|-resisted|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|146/172
+|-damage|p1b: Alcremie|146/172
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|split|p2
+|-damage|p2b: Luxray|124/187|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2b: Luxray|124/187|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|
+|upkeep
+|turn|4
+|
+|t:|1798239428
+|move|p1a: Raichu|Protect|p1a: Raichu
+|-singleturn|p1a: Raichu|Protect
+|move|p2a: Golisopod|Sucker Punch||[still]
+|-fail|p2a: Golisopod
+|move|p2b: Luxray|Superpower|p1a: Raichu
+|-activate|p1a: Raichu|move: Protect
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Luxray|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Golisopod
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Golisopod|166/182
+|-damage|p2a: Golisopod|166/182
+|split|p2
+|-damage|p2b: Luxray|79/187
+|-damage|p2b: Luxray|79/187
+|
+|upkeep
+|turn|5
+|
+|t:|1798239429
+|move|p1a: Raichu|Zap Cannon|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|76/182
+|-damage|p2a: Golisopod|76/182
+|-status|p2a: Golisopod|par
+|-activate|p2a: Golisopod|ability: Emergency Exit
+|
+|t:|1798239429
+|split|p2
+|switch|p2a: Pyroar|Pyroar, L50, M|149/162
+|switch|p2a: Pyroar|Pyroar, L50, M|149/162
+|-ability|p2a: Pyroar|Unnerve
+|move|p2b: Luxray|Superpower|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|116/167
+|-damage|p1a: Raichu|116/167
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|move|p1b: Alcremie|Dazzling Gleam|p2b: Luxray|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Pyroar
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Pyroar|120/162
+|-damage|p2a: Pyroar|120/162
+|split|p2
+|-damage|p2b: Luxray|31/187
+|-damage|p2b: Luxray|31/187
+|
+|upkeep
+|turn|6
+|
+|t:|1798239430
+|move|p1b: Alcremie|Protect|p1b: Alcremie
+|-singleturn|p1b: Alcremie|Protect
+|move|p2a: Pyroar|Fire Blast|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|8/167
+|-damage|p1a: Raichu|8/167
+|move|p1a: Raichu|Focus Blast|p2a: Pyroar
+|-supereffective|p2a: Pyroar
+|split|p2
+|-damage|p2a: Pyroar|0 fnt
+|-damage|p2a: Pyroar|0 fnt
+|faint|p2a: Pyroar
+|move|p2b: Luxray|Superpower|p1a: Raichu
+|split|p1
+|-damage|p1a: Raichu|0 fnt
+|-damage|p1a: Raichu|0 fnt
+|-unboost|p2b: Luxray|atk|1
+|-unboost|p2b: Luxray|def|1
+|faint|p1a: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|
+|upkeep
+|
+|t:|1798239430
+|split|p2
+|switch|p2a: Golisopod|Golisopod-Mega, L50, F|76/182 par
+|switch|p2a: Golisopod|Golisopod-Mega, L50, F|76/182 par
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|7
+|
+|t:|1798239431
+|move|p1a: Lopunny|Fake Out|p2b: Luxray
+|split|p2
+|-damage|p2b: Luxray|0 fnt
+|-damage|p2b: Luxray|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Luxray
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|52/182 par
+|-damage|p2a: Golisopod|52/182 par
+|move|p2a: Golisopod|Iron Head|p1b: Alcremie
+|-supereffective|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|split|p2
+|-damage|p2a: Golisopod|22/182 par|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2a: Golisopod|22/182 par|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|faint|p1b: Alcremie
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239434
+|move|p1a: Lopunny|U-turn|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|15/182 par
+|-damage|p2a: Golisopod|15/182 par
+|move|p2a: Golisopod|Leech Life|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|66/153
+|-damage|p1a: Lopunny|66/153
+|split|p2
+|-heal|p2a: Golisopod|59/182 par|[from] drain|[of] p1a: Lopunny
+|-heal|p2a: Golisopod|59/182 par|[from] drain|[of] p1a: Lopunny
+|
+|split|p1
+|-heal|p1a: Lopunny|75/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|75/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239437
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p2a: Golisopod|Leech Life|p1a: Lopunny
+|-activate|p1a: Lopunny|move: Protect
+|
+|split|p1
+|-heal|p1a: Lopunny|84/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|84/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239441
+|move|p1a: Lopunny|U-turn|p2a: Golisopod
+|-resisted|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|52/182 par
+|-damage|p2a: Golisopod|52/182 par
+|move|p2a: Golisopod|Leech Life|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|2/153
+|-damage|p1a: Lopunny|2/153
+|split|p2
+|-heal|p2a: Golisopod|93/182 par|[from] drain|[of] p1a: Lopunny
+|-heal|p2a: Golisopod|93/182 par|[from] drain|[of] p1a: Lopunny
+|
+|split|p1
+|-heal|p1a: Lopunny|11/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|11/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239443
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|cant|p2a: Golisopod|par
+|
+|split|p1
+|-heal|p1a: Lopunny|20/153|[from] item: Leftovers
+|-heal|p1a: Lopunny|20/153|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239445
+|move|p2a: Golisopod|Sucker Punch|p1a: Lopunny
+|split|p1
+|-damage|p1a: Lopunny|0 fnt
+|-damage|p1a: Lopunny|0 fnt
+|faint|p1a: Lopunny
+|
+|win|p2

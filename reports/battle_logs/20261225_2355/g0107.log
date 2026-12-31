@@ -1,0 +1,176 @@
+|t:|1798239474
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Pelipper, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p1|Castform, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Golisopod, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Luxray, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798239474
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|-weather|RainDance|[from] ability: Drizzle|[of] p1b: Pelipper
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Pelipper|atk|1
+|turn|1
+|
+|t:|1798239475
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|switch|p1b: Alcremie|Alcremie, L50, F|172/172
+|split|p2
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|switch|p2b: Golisopod|Golisopod, L50, F|182/182
+|move|p1a: Basculegion|Wave Crash|p2b: Golisopod
+|debug|rain water boost
+|-resisted|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|113/182
+|-damage|p2b: Golisopod|113/182
+|split|p1
+|-damage|p1a: Basculegion|173/196|[from] Recoil
+|-damage|p1a: Basculegion|173/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|154/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|154/196|[from] item: Life Orb
+|move|p2a: Basculegion|Wave Crash|p1b: Alcremie
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|faint|p1b: Alcremie
+|split|p2
+|-damage|p2a: Basculegion|107/196|[from] Recoil
+|-damage|p2a: Basculegion|107/196|[from] Recoil
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239475
+|split|p1
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|switch|p1b: Pelipper|Pelipper, L50, M|135/135
+|turn|2
+|
+|t:|1798239476
+|detailschange|p2b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p2b: Golisopod|Golisopod|Golisopite
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p2a: Basculegion|Last Respects|p1a: Basculegion
+|-activate|p1a: Basculegion|move: Protect
+|move|p1b: Pelipper|Hurricane|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|41/182
+|-damage|p2b: Golisopod|41/182
+|-start|p2b: Golisopod|confusion
+|-activate|p2b: Golisopod|ability: Emergency Exit
+|
+|t:|1798239476
+|split|p2
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|switch|p2b: Luxray|Luxray, L50, M|187/187
+|-ability|p2b: Luxray|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Pelipper|atk|1
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|turn|3
+|
+|t:|1798239477
+|split|p1
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1b: Floette|Floette-Eternal, L50, F|181/181
+|move|p2a: Basculegion|Last Respects|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2b: Luxray|Supercell Slam|p1b: Floette
+|split|p1
+|-damage|p1b: Floette|86/181
+|-damage|p1b: Floette|86/181
+|split|p2
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|-damage|p2b: Luxray|169/187|[from] item: Life Orb
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239477
+|split|p1
+|switch|p1a: Pelipper|Pelipper, L50, M|135/135
+|switch|p1a: Pelipper|Pelipper, L50, M|135/135
+|turn|4
+|
+|t:|1798239478
+|detailschange|p1b: Floette|Floette-Mega, L50, F
+|-mega|p1b: Floette|Floette|Floettite
+|-ability|p1b: Floette|Fairy Aura
+|move|p2a: Basculegion|Wave Crash|p1b: Floette
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Floette|0 fnt
+|-damage|p1b: Floette|0 fnt
+|faint|p1b: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|79/196|[from] Recoil
+|-damage|p2a: Basculegion|79/196|[from] Recoil
+|move|p1a: Pelipper|Tailwind|p1a: Pelipper
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Luxray|Supercell Slam|p1a: Pelipper
+|-supereffective|p1a: Pelipper
+|split|p1
+|-damage|p1a: Pelipper|0 fnt
+|-damage|p1a: Pelipper|0 fnt
+|faint|p1a: Pelipper
+|split|p2
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|-damage|p2b: Luxray|151/187|[from] item: Life Orb
+|
+|win|p2

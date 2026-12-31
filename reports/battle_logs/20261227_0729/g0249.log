@@ -1,0 +1,416 @@
+|t:|1798353348
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lycanroc, L50, F|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Dragonite, L50, M|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Houndoom, L50, F|
+|poke|p2|Hippowdon, L50, F|
+|poke|p2|Manectric, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798353348
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|split|p2
+|switch|p2b: Hippowdon|Hippowdon, L50, F|215/215
+|switch|p2b: Hippowdon|Hippowdon, L50, F|215/215
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Hippowdon
+|turn|1
+|
+|t:|1798353349
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|-singleturn|p2b: Hippowdon|Protect
+|move|p1b: Sneasler|Fake Out|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|148/189
+|-damage|p2a: Sylveon|148/189
+|move|p1a: Rillaboom|Wood Hammer|p2b: Hippowdon
+|-activate|p2b: Hippowdon|move: Protect
+|cant|p2a: Sylveon|flinch
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p1a: Rillaboom|187/199|[from] Sandstorm
+|split|p2
+|-damage|p2a: Sylveon|137/189|[from] Sandstorm
+|-damage|p2a: Sylveon|137/189|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sylveon|148/189|[from] Grassy Terrain
+|-heal|p2a: Sylveon|148/189|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353351
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|debug|Success chance: 33%
+|-singleturn|p2b: Hippowdon|Protect
+|move|p1b: Sneasler|Dire Claw|p2a: Sylveon
+|-supereffective|p2a: Sylveon
+|split|p2
+|-damage|p2a: Sylveon|0 fnt
+|-damage|p2a: Sylveon|0 fnt
+|faint|p2a: Sylveon
+|move|p1a: Rillaboom|Wood Hammer|p2b: Hippowdon
+|-activate|p2b: Hippowdon|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p1
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|-damage|p1b: Sneasler|147/156|[from] Sandstorm
+|split|p1
+|-damage|p1a: Rillaboom|187/199|[from] Sandstorm
+|-damage|p1a: Rillaboom|187/199|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p1b: Sneasler|156/156|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|199/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353351
+|split|p2
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|switch|p2a: Charizard|Charizard, L50, M|185/185
+|turn|3
+|
+|t:|1798353352
+|detailschange|p2a: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2a: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2a: Charizard
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p2a: Charizard|Heat Wave|p1b: Sneasler|[spread] p1a
+|-activate|p1b: Sneasler|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p2b: Hippowdon|High Horsepower|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353352
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|switch|p1a: Dragonite|Dragonite, L50, M|167/167
+|turn|4
+|
+|t:|1798353354
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, M
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p1b: Sneasler|Dire Claw|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|85/185
+|-damage|p2a: Charizard|85/185
+|move|p1a: Dragonite|Dragon Pulse|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|6/185
+|-damage|p2a: Charizard|6/185
+|debug|BP: 100
+|move|p2a: Charizard|Weather Ball|p1b: Sneasler
+|debug|Sunny Day fire boost
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p2b: Hippowdon|High Horsepower|p1a: Dragonite
+|-immune|p1a: Dragonite
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353354
+|split|p1
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|turn|5
+|
+|t:|1798353355
+|move|p1b: Pinsir|Feint|p2a: Charizard
+|split|p2
+|-damage|p2a: Charizard|0 fnt
+|-damage|p2a: Charizard|0 fnt
+|faint|p2a: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|-ability|p1b: Pinsir|Moxie|boost
+|-boost|p1b: Pinsir|atk|1
+|move|p1a: Dragonite|Tailwind|p1a: Dragonite
+|-sidestart|p1: p1|move: Tailwind
+|move|p2b: Hippowdon|Stone Edge|p1b: Pinsir
+|-supereffective|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|84/172
+|-damage|p1b: Pinsir|84/172
+|
+|-weather|SunnyDay|[upkeep]
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Pinsir|94/172|[from] Grassy Terrain
+|-heal|p1b: Pinsir|94/172|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Pinsir|104/172|[from] item: Leftovers
+|-heal|p1b: Pinsir|104/172|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353355
+|split|p2
+|switch|p2a: Houndoom|Houndoom, L50, F|151/151
+|switch|p2a: Houndoom|Houndoom, L50, F|151/151
+|turn|6
+|
+|t:|1798353357
+|move|p2a: Houndoom|Protect|p2a: Houndoom
+|-singleturn|p2a: Houndoom|Protect
+|move|p1a: Dragonite|Dragon Pulse|p2a: Houndoom
+|-activate|p2a: Houndoom|move: Protect
+|move|p1b: Pinsir|X-Scissor|p2a: Houndoom
+|-activate|p2a: Houndoom|move: Protect
+|move|p2b: Hippowdon|Stone Edge|p1b: Pinsir
+|-supereffective|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|12/172
+|-damage|p1b: Pinsir|12/172
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Pinsir|22/172|[from] item: Leftovers
+|-heal|p1b: Pinsir|22/172|[from] item: Leftovers
+|upkeep
+|turn|7
+|
+|t:|1798353359
+|move|p2a: Houndoom|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Houndoom
+|move|p1a: Dragonite|Dragon Pulse|p2a: Houndoom
+|-crit|p2a: Houndoom
+|-enditem|p2a: Houndoom|Focus Sash
+|split|p2
+|-damage|p2a: Houndoom|1/151
+|-damage|p2a: Houndoom|1/151
+|move|p1b: Pinsir|Rock Slide|p2b: Hippowdon|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Houndoom
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Hippowdon
+|split|p2
+|-damage|p2a: Houndoom|0 fnt
+|-damage|p2a: Houndoom|0 fnt
+|split|p2
+|-damage|p2b: Hippowdon|192/215
+|-damage|p2b: Hippowdon|192/215
+|faint|p2a: Houndoom
+|-ability|p1b: Pinsir|Moxie|boost
+|-boost|p1b: Pinsir|atk|1
+|move|p2b: Hippowdon|High Horsepower|p1b: Pinsir
+|-resisted|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|0 fnt
+|-damage|p1b: Pinsir|0 fnt
+|faint|p1b: Pinsir
+|
+|-weather|none
+|split|p2
+|-heal|p2b: Hippowdon|205/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|205/215|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798353362
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Hippowdon|Protect||[still]
+|-fail|p2b: Hippowdon
+|
+|split|p2
+|-heal|p2b: Hippowdon|215/215|[from] item: Leftovers
+|-heal|p2b: Hippowdon|215/215|[from] item: Leftovers
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798353366
+|move|p1a: Dragonite|Heat Wave|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|150/215
+|-damage|p2b: Hippowdon|150/215
+|-status|p2b: Hippowdon|brn
+|move|p2b: Hippowdon|High Horsepower|p1a: Dragonite
+|-immune|p1a: Dragonite
+|
+|split|p2
+|-heal|p2b: Hippowdon|163/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|163/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|150/215 brn|[from] brn
+|-damage|p2b: Hippowdon|150/215 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798353367
+|move|p1a: Dragonite|Dragon Pulse|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn
+|-damage|p2b: Hippowdon|56/215 brn
+|move|p2b: Hippowdon|Yawn|p1a: Dragonite
+|-start|p1a: Dragonite|move: Yawn|[of] p2b: Hippowdon
+|
+|split|p2
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798353367
+|move|p2b: Hippowdon|Protect|p2b: Hippowdon
+|-singleturn|p2b: Hippowdon|Protect
+|move|p1a: Dragonite|Dragon Pulse|p2b: Hippowdon
+|-activate|p2b: Hippowdon|move: Protect
+|
+|split|p2
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-end|p1a: Dragonite|move: Yawn|[silent]
+|-status|p1a: Dragonite|slp
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798353368
+|cant|p1a: Dragonite|slp
+|move|p2b: Hippowdon|Yawn||[still]
+|-fail|p2b: Hippowdon
+|
+|split|p2
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798353369
+|cant|p1a: Dragonite|slp
+|move|p2b: Hippowdon|Yawn||[still]
+|-fail|p2b: Hippowdon
+|
+|split|p2
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798353369
+|cant|p1a: Dragonite|slp
+|move|p2b: Hippowdon|Yawn||[still]
+|-fail|p2b: Hippowdon
+|
+|split|p2
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|-heal|p2b: Hippowdon|69/215 brn|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|-damage|p2b: Hippowdon|56/215 brn|[from] brn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798353370
+|-curestatus|p1a: Dragonite|slp|[msg]
+|move|p1a: Dragonite|Dragon Pulse|p2b: Hippowdon
+|split|p2
+|-damage|p2b: Hippowdon|0 fnt
+|-damage|p2b: Hippowdon|0 fnt
+|faint|p2b: Hippowdon
+|
+|win|p1

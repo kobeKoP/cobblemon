@@ -1,0 +1,332 @@
+|t:|1798275496
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Garbodor, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798275496
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|switch|p2a: Armarouge|Armarouge, L50, M|160/160
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275499
+|split|p1
+|switch|p1a: Garbodor|Garbodor, L50, M|187/187
+|switch|p1a: Garbodor|Garbodor, L50, M|187/187
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|move|p1b: Armarouge|Armor Cannon|p2b: Pyroar
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|82/162
+|-damage|p2b: Pyroar|82/162
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|move|p2a: Armarouge|Armor Cannon|p1a: Garbodor
+|split|p1
+|-damage|p1a: Garbodor|91/187
+|-damage|p1a: Garbodor|91/187
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|
+|split|p2
+|-heal|p2b: Pyroar|92/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|92/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|102/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|102/187|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275502
+|move|p2a: Armarouge|Wide Guard|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Wide Guard
+|move|p2b: Pyroar|Dark Pulse|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|-enditem|p1b: Armarouge|Focus Sash
+|split|p1
+|-damage|p1b: Armarouge|1/160
+|-damage|p1b: Armarouge|1/160
+|move|p1b: Armarouge|Psychic|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|move|p1a: Garbodor|Toxic|p2a: Armarouge
+|-status|p2a: Armarouge|tox
+|
+|split|p1
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|11/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Garbodor|113/187|[from] Grassy Terrain
+|-heal|p1a: Garbodor|113/187|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|upkeep
+|
+|t:|1798275502
+|split|p2
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|switch|p2b: Kingambit|Kingambit, L50, M|207/207
+|turn|3
+|debug|natural status immunity
+|
+|t:|1798275505
+|split|p1
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|switch|p1a: Froslass|Froslass, L50, F|177/177
+|move|p2b: Kingambit|Sucker Punch|p1b: Armarouge
+|-supereffective|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|move|p2a: Armarouge|Armor Cannon|p1a: Froslass
+|-supereffective|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|0 fnt
+|-damage|p1a: Froslass|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1a: Froslass
+|
+|split|p2
+|-heal|p2a: Armarouge|160/160 tox|[from] Grassy Terrain
+|-heal|p2a: Armarouge|160/160 tox|[from] Grassy Terrain
+|split|p2
+|-damage|p2a: Armarouge|140/160 tox|[from] psn
+|-damage|p2a: Armarouge|140/160 tox|[from] psn
+|upkeep
+|
+|t:|1798275505
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Garbodor|Garbodor, L50, M|113/187
+|switch|p1b: Garbodor|Garbodor, L50, M|113/187
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275508
+|move|p1a: Rillaboom|Fake Out|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|86/160 tox
+|-damage|p2a: Armarouge|86/160 tox
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|move|p2b: Kingambit|Sucker Punch|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|25/187
+|-damage|p1b: Garbodor|25/187
+|split|p2
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|-damage|p2b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|cant|p2a: Armarouge|flinch
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Gunk Shot|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Armarouge
+|
+|split|p1
+|-heal|p1b: Garbodor|36/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|36/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|185/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|185/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275508
+|split|p2
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|switch|p2a: Toxapex|Toxapex, L50, M|157/157
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275511
+|move|p1a: Rillaboom|High Horsepower|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|split|p2
+|-damage|p2b: Kingambit|77/207
+|-damage|p2b: Kingambit|77/207
+|debug|Adding Stench flinch
+|move|p1b: Garbodor|Drain Punch|p2b: Kingambit
+|-supereffective|p2b: Kingambit
+|-enditem|p2b: Kingambit|Chople Berry|[eat]
+|debug|-50% reduction
+|-enditem|p2b: Kingambit|Chople Berry|[weaken]
+|split|p2
+|-damage|p2b: Kingambit|27/207
+|-damage|p2b: Kingambit|27/207
+|split|p1
+|-heal|p1b: Garbodor|61/187|[from] drain|[of] p2b: Kingambit
+|-heal|p1b: Garbodor|61/187|[from] drain|[of] p2b: Kingambit
+|move|p2b: Kingambit|Kowtow Cleave|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|111/199
+|-damage|p1a: Rillaboom|111/199
+|move|p2a: Toxapex|Toxic|p1a: Rillaboom
+|-status|p1a: Rillaboom|tox
+|
+|split|p1
+|-heal|p1a: Rillaboom|123/199 tox|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|123/199 tox|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Garbodor|72/187|[from] Grassy Terrain
+|-heal|p1b: Garbodor|72/187|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Kingambit|39/207|[from] Grassy Terrain
+|-heal|p2b: Kingambit|39/207|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Rillaboom|111/199 tox|[from] psn
+|-damage|p1a: Rillaboom|111/199 tox|[from] psn
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275515
+|move|p2b: Kingambit|Protect|p2b: Kingambit
+|-singleturn|p2b: Kingambit|Protect
+|move|p1a: Rillaboom|Wood Hammer|p2b: Kingambit
+|-activate|p2b: Kingambit|move: Protect
+|move|p1b: Garbodor|Toxic|p2a: Toxapex
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2a: Toxapex
+|debug|move failed because it did nothing
+|move|p2a: Toxapex|Infestation|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|99/199 tox
+|-damage|p1a: Rillaboom|99/199 tox
+|-activate|p1a: Rillaboom|move: Infestation|[of] p2a: Toxapex
+|
+|split|p1
+|-damage|p1a: Rillaboom|75/199 tox|[from] psn
+|-damage|p1a: Rillaboom|75/199 tox|[from] psn
+|split|p1
+|-damage|p1a: Rillaboom|51/199 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Rillaboom|51/199 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275517
+|move|p2b: Kingambit|Sucker Punch|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|faint|p1a: Rillaboom
+|move|p1b: Garbodor|Toxic|p2a: Toxapex
+|debug|natural status immunity
+|debug|immune to status
+|-immune|p2a: Toxapex
+|debug|move failed because it did nothing
+|move|p2a: Toxapex|Infestation|p1b: Garbodor
+|-resisted|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|70/187
+|-damage|p1b: Garbodor|70/187
+|-activate|p1b: Garbodor|move: Infestation|[of] p2a: Toxapex
+|split|p2
+|-damage|p2a: Toxapex|131/157|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|-damage|p2a: Toxapex|131/157|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|
+|split|p2
+|-heal|p2a: Toxapex|140/157|[from] item: Leftovers
+|-heal|p2a: Toxapex|140/157|[from] item: Leftovers
+|split|p1
+|-damage|p1b: Garbodor|47/187|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Garbodor|47/187|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275524
+|move|p2a: Toxapex|Wide Guard|p2a: Toxapex
+|-singleturn|p2a: Toxapex|Wide Guard
+|move|p2b: Kingambit|Sucker Punch|p1b: Garbodor
+|split|p1
+|-damage|p1b: Garbodor|0 fnt
+|-damage|p1b: Garbodor|0 fnt
+|split|p2
+|-damage|p2b: Kingambit|5/207|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|-damage|p2b: Kingambit|5/207|[from] item: Rocky Helmet|[of] p1b: Garbodor
+|faint|p1b: Garbodor
+|
+|win|p2

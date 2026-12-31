@@ -1,0 +1,52 @@
+1. tactical test suite
+  greedy     109/120
+  lite_v1    112/120
+  lite       109/120
+  search     109/120
+  pro        109/120
+2. strength ladder (mirror matches)
+  speed (games/s): random 26.88, greedy 50.92, lite_v1 7.81, lite 3.08, search 
+2.15, pro 1.19
+  ladder 6/60 jobs (2s)
+  ladder 12/60 jobs (14s)
+  ladder 18/60 jobs (46s)
+  ladder 24/60 jobs (60s)
+  ladder 30/60 jobs (75s)
+  ladder 36/60 jobs (102s)
+  ladder 42/60 jobs (122s)
+  ladder 48/60 jobs (169s)
+  ladder 54/60 jobs (262s)
+  ladder 60/60 jobs (317s)
+  pro        Elo 1738
+  search     Elo 1688
+  lite_v1    Elo 1620
+  lite       Elo 1608
+  greedy     Elo 1401
+  random     Elo 944
+3. ranking stability lite vs pro over 10 rosters
+  4/45 pairings done
+  8/45 pairings done
+  12/45 pairings done
+  16/45 pairings done
+  20/45 pairings done
+  24/45 pairings done
+  28/45 pairings done
+  32/45 pairings done
+  36/45 pairings done
+  40/45 pairings done
+  44/45 pairings done
+  45/45 pairings done
+  4/45 pairings done
+  8/45 pairings done
+  12/45 pairings done
+  16/45 pairings done
+  20/45 pairings done
+  24/45 pairings done
+  28/45 pairings done
+  32/45 pairings done
+  36/45 pairings done
+  40/45 pairings done
+  44/45 pairings done
+  45/45 pairings done
+  Spearman 0.82, same #1: True, top-3 overlap 2/3
+report: C:\Cobblemon\reports\20261223_1644_ai_audit.md

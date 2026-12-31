@@ -1,0 +1,336 @@
+|t:|1798353657
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Garbodor, L50, F|
+|poke|p2|Avalugg-Hisui, L50, M|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798353657
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|switch|p2b: Garbodor|Garbodor, L50, F|187/187
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353659
+|move|p1b: Kingambit|Sucker Punch|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|108/187
+|-damage|p2b: Garbodor|108/187
+|split|p1
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|-damage|p1b: Kingambit|173/207|[from] item: Rocky Helmet|[of] p2b: Garbodor
+|move|p2a: Sneasler|Dire Claw|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|78/160
+|-damage|p1a: Armarouge|78/160
+|-status|p1a: Armarouge|par
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|par
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Armarouge
+|
+|upkeep
+|
+|t:|1798353659
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353661
+|move|p2a: Sneasler|Protect|p2a: Sneasler
+|-singleturn|p2a: Sneasler|Protect
+|move|p2b: Garbodor|Protect|p2b: Garbodor
+|-singleturn|p2b: Garbodor|Protect
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p1a: Ampharos|Thunderbolt|p2a: Sneasler
+|-activate|p2a: Sneasler|move: Protect
+|
+|upkeep
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353664
+|move|p2a: Sneasler|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Sneasler
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2b: Garbodor|Toxic|p1a: Ampharos
+|-status|p1a: Ampharos|tox
+|move|p1a: Ampharos|Thunderbolt|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|44/156
+|-damage|p2a: Sneasler|44/156
+|
+|split|p1
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|-damage|p1a: Ampharos|185/197 tox|[from] psn
+|upkeep
+|turn|4
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353665
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|debug|Adding Stench flinch
+|move|p2b: Garbodor|Gunk Shot|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|109/197 tox
+|-damage|p1a: Ampharos|109/197 tox
+|debug|move failed because it did nothing
+|move|p1a: Ampharos|Thunderbolt|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|23/187
+|-damage|p2b: Garbodor|23/187
+|
+|split|p1
+|-damage|p1a: Ampharos|85/197 tox|[from] psn
+|-damage|p1a: Ampharos|85/197 tox|[from] psn
+|upkeep
+|turn|5
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353667
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|44/156
+|switch|p2b: Sneasler|Sneasler, L50, M|44/156
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p1b: Kingambit|Sucker Punch||[still]
+|-fail|p1b: Kingambit
+|move|p2a: Froslass|Shadow Ball|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|7/197 tox
+|-damage|p1a: Ampharos|7/197 tox
+|move|p1a: Ampharos|Thunderbolt|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|69/177
+|-damage|p2a: Froslass|69/177
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-damage|p1a: Ampharos|0 fnt|[from] psn
+|-damage|p1a: Ampharos|0 fnt|[from] psn
+|faint|p1a: Ampharos
+|upkeep
+|
+|t:|1798353667
+|split|p1
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|switch|p1a: Luxray|Luxray, L50, F|187/187
+|-ability|p1a: Luxray|Intimidate|boost
+|-unboost|p2a: Froslass|atk|1
+|-unboost|p2b: Sneasler|atk|1
+|-enditem|p2b: Sneasler|White Herb
+|-clearnegativeboost|p2b: Sneasler|[silent]
+|turn|6
+|
+|t:|1798353669
+|move|p2b: Sneasler|Protect|p2b: Sneasler
+|-singleturn|p2b: Sneasler|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Froslass
+|-supereffective|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|0 fnt
+|-damage|p2a: Froslass|0 fnt
+|faint|p2a: Froslass
+|detailschange|p2: Froslass|Froslass, L50, F|[silent]
+|move|p1a: Luxray|Volt Switch|p2b: Sneasler
+|-activate|p2b: Sneasler|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798353669
+|split|p2
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|switch|p2a: Alcremie|Alcremie, L50, F|172/172
+|turn|7
+|
+|t:|1798353670
+|move|p1b: Kingambit|Sucker Punch|p2b: Sneasler
+|-resisted|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p1a: Luxray|Volt Switch|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|129/172
+|-damage|p2a: Alcremie|129/172
+|split|p1
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|-damage|p1a: Luxray|169/187|[from] item: Life Orb
+|move|p2a: Alcremie|Dazzling Gleam|p1a: Luxray|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|123/187
+|-damage|p1a: Luxray|123/187
+|split|p1
+|-damage|p1b: Kingambit|127/207
+|-damage|p1b: Kingambit|127/207
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798353670
+|split|p2
+|switch|p2b: Garbodor|Garbodor, L50, F|23/187
+|switch|p2b: Garbodor|Garbodor, L50, F|23/187
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353671
+|move|p1a: Luxray|Volt Switch|p2b: Garbodor
+|split|p2
+|-damage|p2b: Garbodor|0 fnt
+|-damage|p2b: Garbodor|0 fnt
+|faint|p2b: Garbodor
+|split|p1
+|-damage|p1a: Luxray|105/187|[from] item: Life Orb
+|-damage|p1a: Luxray|105/187|[from] item: Life Orb
+|move|p2a: Alcremie|Dazzling Gleam|p1b: Kingambit|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Luxray|59/187
+|-damage|p1a: Luxray|59/187
+|split|p1
+|-damage|p1b: Kingambit|84/207
+|-damage|p1b: Kingambit|84/207
+|move|p1b: Kingambit|Iron Head|p2a: Alcremie
+|-supereffective|p2a: Alcremie
+|split|p2
+|-damage|p2a: Alcremie|0 fnt
+|-damage|p2a: Alcremie|0 fnt
+|faint|p2a: Alcremie
+|
+|win|p1

@@ -1,0 +1,1304 @@
+|t:|1798275660
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Furfrou, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Incineroar, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Avalugg-Hisui, L50, F|
+|poke|p2|Ampharos, L50, F|
+|teampreview|4
+|
+|t:|1798275660
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|switch|p2b: Incineroar|Incineroar, L50, F|202/202
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1a: Rillaboom|atk|1
+|-unboost|p1b: Raichu|atk|1
+|turn|1
+|
+|t:|1798275666
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2a: Sneasler
+|split|p2
+|-damage|p2a: Sneasler|141/156
+|-damage|p2a: Sneasler|141/156
+|cant|p2a: Sneasler|flinch
+|move|p1a: Rillaboom|High Horsepower|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|82/160
+|-damage|p2b: Armarouge|82/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|
+|split|p2
+|-heal|p2b: Armarouge|92/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|92/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Sneasler|150/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|150/156|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275669
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Sneasler|Close Combat|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|
+|split|p2
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|-heal|p2a: Sneasler|156/156|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|102/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|102/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275669
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|turn|3
+|
+|t:|1798275672
+|split|p2
+|switch|p2a: Incineroar|Incineroar, L50, F|202/202
+|switch|p2a: Incineroar|Incineroar, L50, F|202/202
+|-ability|p2a: Incineroar|Intimidate|boost
+|-unboost|p1a: Armarouge|atk|1
+|-unboost|p1b: Rillaboom|atk|1
+|split|p1
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|switch|p1b: Furfrou|Furfrou, L50, F|182/182
+|move|p2b: Armarouge|Armor Cannon|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|52/182
+|-damage|p1b: Furfrou|52/182
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|move|p1a: Armarouge|Psychic|p2a: Incineroar
+|-immune|p2a: Incineroar
+|
+|split|p2
+|-heal|p2b: Armarouge|112/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|112/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|63/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|63/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|74/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|74/182|[from] item: Leftovers
+|upkeep
+|turn|4
+|
+|t:|1798275675
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Incineroar|Fake Out|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|141/160
+|-damage|p1a: Armarouge|141/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|cant|p1a: Armarouge|flinch
+|move|p2b: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1a: Armarouge|151/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|151/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|122/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|122/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|85/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|85/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|96/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|96/182|[from] item: Leftovers
+|upkeep
+|turn|5
+|
+|t:|1798275678
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Furfrou|Thunder Wave|p2a: Incineroar
+|-status|p2a: Incineroar|par
+|move|p2a: Incineroar|Throat Chop|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|160/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|132/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|132/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|107/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|107/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|118/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|118/182|[from] item: Leftovers
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798275682
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|move|p2a: Incineroar|Throat Chop|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|141/199
+|-damage|p1a: Rillaboom|141/199
+|-start|p1a: Rillaboom|Throat Chop|[silent]
+|
+|split|p2
+|-heal|p2b: Armarouge|142/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|142/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|129/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|129/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|140/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|140/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|153/199|[from] Grassy Terrain
+|upkeep
+|turn|7
+|
+|t:|1798275685
+|move|p1a: Rillaboom|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|91/160
+|-damage|p2b: Armarouge|91/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|flinch
+|move|p1b: Furfrou|Thunder Wave|p2b: Armarouge
+|-status|p2b: Armarouge|par
+|move|p2a: Incineroar|Flare Blitz|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|73/182
+|-damage|p1b: Furfrou|73/182
+|split|p2
+|-damage|p2a: Incineroar|180/202 par|[from] Recoil
+|-damage|p2a: Incineroar|180/202 par|[from] Recoil
+|
+|split|p2
+|-heal|p2b: Armarouge|101/160 par|[from] Grassy Terrain
+|-heal|p2b: Armarouge|101/160 par|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|84/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|84/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|95/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|95/182|[from] item: Leftovers
+|split|p1
+|-heal|p1a: Rillaboom|165/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|165/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Incineroar|192/202 par|[from] Grassy Terrain
+|-heal|p2a: Incineroar|192/202 par|[from] Grassy Terrain
+|-end|p1a: Rillaboom|Throat Chop|[silent]
+|upkeep
+|turn|8
+|
+|t:|1798275688
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p1a: Rillaboom|High Horsepower|p2b: Sneasler
+|-supereffective|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|move|p2a: Incineroar|Flare Blitz|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Rillaboom
+|split|p2
+|-damage|p2a: Incineroar|138/202 par|[from] Recoil
+|-damage|p2a: Incineroar|138/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|106/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|106/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|117/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|117/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Incineroar|150/202 par|[from] Grassy Terrain
+|-heal|p2a: Incineroar|150/202 par|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275688
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275693
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p1b: Furfrou|Charm|p2a: Incineroar
+|-unboost|p2a: Incineroar|atk|2
+|move|p2b: Ampharos|Thunderbolt|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p2a: Incineroar|Throat Chop|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|128/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|128/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|139/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|139/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Incineroar|162/202 par|[from] Grassy Terrain
+|-heal|p2a: Incineroar|162/202 par|[from] Grassy Terrain
+|upkeep
+|turn|10
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275698
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Ampharos|Protect|p2b: Ampharos
+|-singleturn|p2b: Ampharos|Protect
+|move|p1a: Armarouge|Armor Cannon|p2a: Incineroar
+|-resisted|p2a: Incineroar
+|split|p2
+|-damage|p2a: Incineroar|81/202 par
+|-damage|p2a: Incineroar|81/202 par
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|-enditem|p2a: Incineroar|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Incineroar|131/202 par|[from] item: Sitrus Berry
+|-heal|p2a: Incineroar|131/202 par|[from] item: Sitrus Berry
+|split|p1
+|-damage|p1a: Armarouge|144/160|[from] item: Life Orb
+|-damage|p1a: Armarouge|144/160|[from] item: Life Orb
+|move|p2a: Incineroar|Throat Chop|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|66/160
+|-damage|p1a: Armarouge|66/160
+|-start|p1a: Armarouge|Throat Chop|[silent]
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|
+|split|p1
+|-heal|p1a: Armarouge|76/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|76/160|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|150/182|[from] Grassy Terrain
+|-heal|p1b: Furfrou|150/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Furfrou|161/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|161/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Incineroar|143/202 par|[from] Grassy Terrain
+|-heal|p2a: Incineroar|143/202 par|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|11
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275702
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, M|101/160 par
+|switch|p2a: Armarouge|Armarouge, L50, M|101/160 par
+|move|p1a: Armarouge|Armor Cannon|p2b: Ampharos
+|split|p2
+|-damage|p2b: Ampharos|18/197
+|-damage|p2b: Ampharos|18/197
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|split|p1
+|-damage|p1a: Armarouge|60/160|[from] item: Life Orb
+|-damage|p1a: Armarouge|60/160|[from] item: Life Orb
+|move|p1b: Furfrou|Snarl|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Armarouge|73/160 par
+|-damage|p2a: Armarouge|73/160 par
+|split|p2
+|-damage|p2b: Ampharos|6/197
+|-damage|p2b: Ampharos|6/197
+|-unboost|p2a: Armarouge|spa|1
+|-unboost|p2b: Ampharos|spa|1
+|move|p2b: Ampharos|Dragon Pulse|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|split|p1
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|172/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275704
+|split|p2
+|switch|p2b: Incineroar|Incineroar, L50, F|143/202 par
+|switch|p2b: Incineroar|Incineroar, L50, F|143/202 par
+|-ability|p2b: Incineroar|Intimidate|boost
+|-unboost|p1b: Furfrou|atk|1
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|13
+|
+|t:|1798275706
+|cant|p2a: Armarouge|par
+|cant|p2b: Incineroar|par
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|2
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|14
+|
+|t:|1798275708
+|move|p1b: Furfrou|Snarl|p2b: Incineroar|[spread] p2a
+|-miss|p1b: Furfrou|p2b: Incineroar
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|45/160 par
+|-damage|p2a: Armarouge|45/160 par
+|-unboost|p2a: Armarouge|spa|1
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|112/182
+|-damage|p1b: Furfrou|112/182
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|93/182
+|-damage|p1b: Furfrou|93/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|104/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|104/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|15
+|
+|t:|1798275709
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|115/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|115/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|16
+|
+|t:|1798275711
+|move|p1b: Furfrou|Snarl|p2a: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2a: Armarouge|7/160 par
+|-damage|p2a: Armarouge|7/160 par
+|split|p2
+|-damage|p2b: Incineroar|138/202 par
+|-damage|p2b: Incineroar|138/202 par
+|-unboost|p2a: Armarouge|spa|1
+|-unboost|p2b: Incineroar|spa|1
+|cant|p2a: Armarouge|par
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|82/182
+|-damage|p1b: Furfrou|82/182
+|split|p2
+|-damage|p2b: Incineroar|127/202 par|[from] Recoil
+|-damage|p2b: Incineroar|127/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|93/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|93/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|17
+|
+|t:|1798275713
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Armarouge|Armor Cannon|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|104/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|104/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|18
+|
+|t:|1798275715
+|move|p1b: Furfrou|Snarl|p2a: Armarouge|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Armarouge
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|split|p2
+|-damage|p2b: Incineroar|122/202 par
+|-damage|p2b: Incineroar|122/202 par
+|-unboost|p2b: Incineroar|spa|1
+|faint|p2a: Armarouge
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|115/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|115/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275715
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|6/197
+|switch|p2a: Ampharos|Ampharos, L50, F|6/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|19
+|debug|natural status immunity
+|
+|t:|1798275743
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2a: Ampharos|Thunderbolt|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|126/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|126/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|20
+|debug|natural status immunity
+|
+|t:|1798275779
+|move|p1b: Furfrou|Snarl|p2a: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|split|p2
+|-damage|p2b: Incineroar|117/202 par
+|-damage|p2b: Incineroar|117/202 par
+|-unboost|p2b: Incineroar|spa|1
+|faint|p2a: Ampharos
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|98/182
+|-damage|p1b: Furfrou|98/182
+|split|p2
+|-damage|p2b: Incineroar|108/202 par|[from] Recoil
+|-damage|p2b: Incineroar|108/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|109/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|109/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|21
+|
+|t:|1798275805
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|120/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|120/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|22
+|
+|t:|1798275834
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|2
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|98/182
+|-damage|p1b: Furfrou|98/182
+|split|p2
+|-damage|p2b: Incineroar|101/202 par|[from] Recoil
+|-damage|p2b: Incineroar|101/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|109/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|109/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|23
+|
+|t:|1798275860
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|2
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|debug|Negating (sp)atk boost/penalty.
+|-crit|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|6/182
+|-damage|p1b: Furfrou|6/182
+|split|p2
+|-damage|p2b: Incineroar|67/202 par|[from] Recoil
+|-damage|p2b: Incineroar|67/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|17/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|17/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|24
+|
+|t:|1798275882
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|60/202 par
+|-damage|p2b: Incineroar|60/202 par
+|-unboost|p2b: Incineroar|spa|1
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|1
+|-unboost|p1b: Furfrou|spa|1
+|
+|split|p1
+|-heal|p1b: Furfrou|28/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|28/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|25
+|
+|t:|1798275903
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|56/202 par
+|-damage|p2b: Incineroar|56/202 par
+|-unboost|p2b: Incineroar|spa|1
+|move|p2b: Incineroar|Flare Blitz|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|13/182
+|-damage|p1b: Furfrou|13/182
+|split|p2
+|-damage|p2b: Incineroar|51/202 par|[from] Recoil
+|-damage|p2b: Incineroar|51/202 par|[from] Recoil
+|
+|split|p1
+|-heal|p1b: Furfrou|24/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|24/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|26
+|
+|t:|1798275925
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|35/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|35/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|27
+|
+|t:|1798275946
+|move|p1b: Furfrou|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Furfrou
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|23/182
+|-damage|p1b: Furfrou|23/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|34/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|34/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|28
+|
+|t:|1798275964
+|move|p1b: Furfrou|Thunder Wave|p2b: Incineroar
+|-fail|p2b: Incineroar|par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|45/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|45/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|29
+|
+|t:|1798275983
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|46/202 par
+|-damage|p2b: Incineroar|46/202 par
+|-unboost|p2b: Incineroar|spa|1
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|35/182
+|-damage|p1b: Furfrou|35/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|46/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|46/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|30
+|
+|t:|1798276000
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|57/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|57/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|31
+|
+|t:|1798276022
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|41/202 par
+|-damage|p2b: Incineroar|41/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|68/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|68/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|32
+|
+|t:|1798276044
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|36/202 par
+|-damage|p2b: Incineroar|36/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|79/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|79/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|33
+|
+|t:|1798276066
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|31/202 par
+|-damage|p2b: Incineroar|31/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|90/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|90/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|34
+|
+|t:|1798276090
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|27/202 par
+|-damage|p2b: Incineroar|27/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|101/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|101/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|35
+|
+|t:|1798276108
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|22/202 par
+|-damage|p2b: Incineroar|22/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|112/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|112/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|36
+|
+|t:|1798276123
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|123/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|123/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|37
+|
+|t:|1798276140
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|17/202 par
+|-damage|p2b: Incineroar|17/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|1
+|-unboost|p1b: Furfrou|spa|1
+|
+|split|p1
+|-heal|p1b: Furfrou|134/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|134/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|38
+|
+|t:|1798276155
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|145/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|145/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|39
+|
+|t:|1798276172
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|14/202 par
+|-damage|p2b: Incineroar|14/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|132/182
+|-damage|p1b: Furfrou|132/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|143/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|143/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|40
+|
+|t:|1798276182
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|154/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|154/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|41
+|
+|t:|1798276194
+|move|p1b: Furfrou|Snarl|p2b: Incineroar|[miss]
+|-miss|p1b: Furfrou|p2b: Incineroar
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|1
+|-unboost|p1b: Furfrou|spa|1
+|
+|split|p1
+|-heal|p1b: Furfrou|165/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|165/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|42
+|
+|t:|1798276210
+|move|p1b: Furfrou|Protect|p1b: Furfrou
+|-singleturn|p1b: Furfrou|Protect
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-activate|p1b: Furfrou|move: Protect
+|
+|split|p1
+|-heal|p1b: Furfrou|176/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|176/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|43
+|
+|t:|1798276223
+|move|p1b: Furfrou|Snarl|p2b: Incineroar|[miss]
+|-miss|p1b: Furfrou|p2b: Incineroar
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|44
+|
+|t:|1798276237
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|11/202 par
+|-damage|p2b: Incineroar|11/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|1
+|-unboost|p1b: Furfrou|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|45
+|
+|t:|1798276249
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|9/202 par
+|-damage|p2b: Incineroar|9/202 par
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|46
+|
+|t:|1798276257
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|7/202 par
+|-damage|p2b: Incineroar|7/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|1
+|-unboost|p1b: Furfrou|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|47
+|
+|t:|1798276263
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|5/202 par
+|-damage|p2b: Incineroar|5/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|0
+|-unboost|p1b: Furfrou|spa|1
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|48
+|
+|t:|1798276269
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|0
+|-unboost|p1b: Furfrou|spa|0
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|49
+|
+|t:|1798276274
+|move|p1b: Furfrou|Thunder Wave|p2b: Incineroar
+|-fail|p2b: Incineroar|par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|170/182
+|-damage|p1b: Furfrou|170/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|50
+|
+|t:|1798276279
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|51
+|
+|t:|1798276284
+|move|p1b: Furfrou|Thunder Wave|p2b: Incineroar
+|-fail|p2b: Incineroar|par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|170/182
+|-damage|p1b: Furfrou|170/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|181/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|52
+|
+|t:|1798276289
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|0
+|-unboost|p1b: Furfrou|spa|0
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|53
+|
+|t:|1798276296
+|cant|p2b: Incineroar|par
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|54
+|
+|t:|1798276302
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|3/202 par
+|-damage|p2b: Incineroar|3/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|0
+|-unboost|p1b: Furfrou|spa|0
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|55
+|
+|t:|1798276305
+|move|p1b: Furfrou|Thunder Wave|p2b: Incineroar
+|-fail|p2b: Incineroar|par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Throat Chop|p1b: Furfrou
+|split|p1
+|-damage|p1b: Furfrou|172/182
+|-damage|p1b: Furfrou|172/182
+|-start|p1b: Furfrou|Throat Chop|[silent]
+|
+|split|p1
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|-heal|p1b: Furfrou|182/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|56
+|
+|t:|1798276308
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|-end|p1b: Furfrou|Throat Chop|[silent]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|57
+|
+|t:|1798276312
+|move|p1b: Furfrou|Charm|p2b: Incineroar
+|-unboost|p2b: Incineroar|atk|0
+|debug|move failed because it did nothing
+|cant|p2b: Incineroar|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|58
+|
+|t:|1798276316
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|1/202 par
+|-damage|p2b: Incineroar|1/202 par
+|debug|move failed because it did nothing
+|move|p2b: Incineroar|Parting Shot|p1b: Furfrou
+|-unboost|p1b: Furfrou|atk|0
+|-unboost|p1b: Furfrou|spa|0
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|59
+|
+|t:|1798276318
+|move|p1b: Furfrou|Snarl|p2b: Incineroar
+|-resisted|p2b: Incineroar
+|split|p2
+|-damage|p2b: Incineroar|0 fnt
+|-damage|p2b: Incineroar|0 fnt
+|faint|p2b: Incineroar
+|
+|win|p1

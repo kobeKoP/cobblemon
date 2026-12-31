@@ -1,0 +1,243 @@
+|t:|1798239637
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Skarmory, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Charizard, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Sylveon, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Hippowdon, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798239637
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p1
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|switch|p1b: Skarmory|Skarmory, L50, F|171/171
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|switch|p2b: Sylveon|Sylveon, L50, F|189/189
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239639
+|split|p2
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|switch|p2b: Charizard|Charizard, L50, M|185/185
+|move|p2a: Basculegion|Wave Crash|p1b: Skarmory
+|split|p1
+|-damage|p1b: Skarmory|31/171
+|-damage|p1b: Skarmory|31/171
+|split|p2
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|-damage|p2a: Basculegion|164/196|[from] item: Rocky Helmet|[of] p1b: Skarmory
+|split|p2
+|-damage|p2a: Basculegion|118/196|[from] Recoil
+|-damage|p2a: Basculegion|118/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|99/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|99/196|[from] item: Life Orb
+|move|p1a: Rillaboom|Wood Hammer|p2b: Charizard
+|debug|grassy terrain boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|129/185
+|-damage|p2b: Charizard|129/185
+|split|p1
+|-damage|p1a: Rillaboom|181/199|[from] Recoil
+|-damage|p1a: Rillaboom|181/199|[from] Recoil
+|move|p1b: Skarmory|Tailwind|p1b: Skarmory
+|-sidestart|p1: p1|move: Tailwind
+|
+|split|p1
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|193/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Basculegion|111/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|111/196|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|turn|2
+|
+|t:|1798239640
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|detailschange|p2b: Charizard|Charizard-Mega-Y, L50, M
+|-mega|p2b: Charizard|Charizard|Charizardite Y
+|-weather|SunnyDay|[from] ability: Drought|[of] p2b: Charizard
+|move|p1b: Skarmory|Brave Bird|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|29/196
+|-damage|p2a: Basculegion|29/196
+|split|p1
+|-damage|p1b: Skarmory|4/171|[from] Recoil
+|-damage|p1b: Skarmory|4/171|[from] Recoil
+|move|p2a: Basculegion|Last Respects|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|101/197
+|-damage|p1a: Ampharos|101/197
+|split|p2
+|-damage|p2a: Basculegion|10/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|10/196|[from] item: Life Orb
+|move|p2b: Charizard|Heat Wave|p1b: Skarmory|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Skarmory
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|split|p1
+|-damage|p1b: Skarmory|0 fnt
+|-damage|p1b: Skarmory|0 fnt
+|faint|p1a: Ampharos
+|faint|p1b: Skarmory
+|
+|-weather|SunnyDay|[upkeep]
+|split|p2
+|-heal|p2a: Basculegion|22/196|[from] Grassy Terrain
+|-heal|p2a: Basculegion|22/196|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239640
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|193/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|193/199
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239641
+|move|p1b: Rillaboom|Fake Out|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|96/185
+|-damage|p2b: Charizard|96/185
+|move|p1a: Pyroar|Heat Wave|p2b: Charizard|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|split|p2
+|-damage|p2b: Charizard|56/185
+|-damage|p2b: Charizard|56/185
+|faint|p2a: Basculegion
+|cant|p2b: Charizard|flinch
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1b: Rillaboom|199/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|199/199|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798239641
+|split|p2
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|switch|p2a: Sylveon|Sylveon, L50, F|189/189
+|turn|4
+|
+|t:|1798239641
+|move|p2a: Sylveon|Detect|p2a: Sylveon
+|-singleturn|p2a: Sylveon|Protect
+|move|p1a: Pyroar|Heat Wave|p2a: Sylveon|[spread] p2b
+|-activate|p2a: Sylveon|move: Protect
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2b: Charizard|14/185
+|-damage|p2b: Charizard|14/185
+|move|p1b: Rillaboom|Wood Hammer|p2a: Sylveon
+|-activate|p2a: Sylveon|move: Protect
+|move|p2b: Charizard|Heat Wave|p1b: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p1a: Pyroar
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1a: Pyroar|81/162
+|-damage|p1a: Pyroar|81/162
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|
+|-weather|SunnyDay|[upkeep]
+|split|p1
+|-heal|p1a: Pyroar|91/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|91/162|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239642
+|move|p1a: Pyroar|Heat Wave|p2a: Sylveon|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|debug|Spread modifier: 0.75
+|debug|Sunny Day fire boost
+|-resisted|p2b: Charizard
+|split|p2
+|-damage|p2a: Sylveon|116/189
+|-damage|p2a: Sylveon|116/189
+|split|p2
+|-damage|p2b: Charizard|0 fnt
+|-damage|p2b: Charizard|0 fnt
+|faint|p2b: Charizard
+|detailschange|p2: Charizard|Charizard, L50, M|[silent]
+|move|p2a: Sylveon|Hyper Beam|p1a: Pyroar
+|-resisted|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|-mustrecharge|p2a: Sylveon
+|faint|p1a: Pyroar
+|
+|win|p2

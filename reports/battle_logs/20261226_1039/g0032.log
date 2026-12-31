@@ -1,0 +1,178 @@
+|t:|1798278098
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pyroar, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|teampreview|4
+|
+|t:|1798278098
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2b: Stunfisk|Stunfisk, L50, M|216/216
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798278102
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p2b: Stunfisk|Protect|p2b: Stunfisk
+|-singleturn|p2b: Stunfisk|Protect
+|move|p1b: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|182/199
+|-damage|p2a: Rillaboom|182/199
+|cant|p2a: Rillaboom|flinch
+|move|p1a: Basculegion|Wave Crash|p2b: Stunfisk
+|-activate|p2b: Stunfisk|move: Protect
+|
+|split|p2
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|194/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798278105
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|switch|p1a: Armarouge|Armarouge, L50, F|160/160
+|move|p1b: Raichu|Protect|p1b: Raichu
+|-singleturn|p1b: Raichu|Protect
+|move|p2a: Rillaboom|Wood Hammer|p1a: Armarouge
+|debug|grassy terrain boost
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|67/160
+|-damage|p1a: Armarouge|67/160
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|split|p2
+|-damage|p2a: Rillaboom|163/199|[from] Recoil
+|-damage|p2a: Rillaboom|163/199|[from] Recoil
+|move|p2b: Stunfisk|Thunderbolt|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|split|p2
+|-heal|p2a: Rillaboom|175/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|175/199|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278106
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|3
+|
+|t:|1798278108
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|switch|p1a: Ampharos|Ampharos, L50, M|197/197
+|move|p2a: Rillaboom|Grassy Glide|p1a: Ampharos
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Ampharos|91/197
+|-damage|p1a: Ampharos|91/197
+|move|p1b: Raichu|Focus Blast|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|77/199
+|-damage|p2a: Rillaboom|77/199
+|move|p2b: Stunfisk|Earth Power|p1b: Raichu
+|-supereffective|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, M|[silent]
+|
+|split|p2
+|-heal|p2a: Rillaboom|89/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|89/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|103/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|103/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798278108
+|split|p1
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|switch|p1b: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798278111
+|move|p2b: Stunfisk|Protect|p2b: Stunfisk
+|-singleturn|p2b: Stunfisk|Protect
+|move|p2a: Rillaboom|Grassy Glide|p1b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1b: Basculegion
+|split|p1
+|-damage|p1b: Basculegion|0 fnt
+|-damage|p1b: Basculegion|0 fnt
+|faint|p1b: Basculegion
+|move|p1a: Ampharos|Dragon Pulse|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|19/199
+|-damage|p2a: Rillaboom|19/199
+|
+|split|p2
+|-heal|p2a: Rillaboom|31/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|31/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Ampharos|115/197|[from] Grassy Terrain
+|-heal|p1a: Ampharos|115/197|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798278111
+|move|p2a: Rillaboom|Wood Hammer|p1a: Ampharos
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1a: Ampharos|0 fnt
+|-damage|p1a: Ampharos|0 fnt
+|faint|p1a: Ampharos
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt|[from] Recoil
+|-damage|p2a: Rillaboom|0 fnt|[from] Recoil
+|faint|p2a: Rillaboom
+|
+|win|p2

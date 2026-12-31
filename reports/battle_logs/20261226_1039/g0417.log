@@ -1,0 +1,281 @@
+|t:|1798279990
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Politoed, L50, F|
+|poke|p2|Scovillain, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, F|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Heliolisk, L50, M|
+|teampreview|4
+|
+|t:|1798279990
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|switch|p2b: Scovillain|Scovillain, L50, F|172/172
+|turn|1
+|
+|t:|1798279992
+|detailschange|p2b: Scovillain|Scovillain-Mega, L50, F
+|-mega|p2b: Scovillain|Scovillain|Scovillainite
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|-singleturn|p2b: Scovillain|Protect
+|move|p1a: Sneasler|Fake Out|p2b: Scovillain
+|-activate|p2b: Scovillain|move: Protect
+|move|p2a: Basculegion|Wave Crash|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|split|p2
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|-damage|p2a: Basculegion|145/196|[from] Recoil
+|move|p1b: Ampharos|Thunderbolt|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|upkeep
+|
+|t:|1798279993
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|split|p2
+|switch|p2a: Politoed|Politoed, L50, F|171/171
+|switch|p2a: Politoed|Politoed, L50, F|171/171
+|-ability|p1a: Pyroar|Unnerve
+|-weather|RainDance|[from] ability: Drizzle|[of] p2a: Politoed
+|turn|2
+|
+|t:|1798279997
+|move|p2b: Scovillain|Protect|p2b: Scovillain
+|debug|Success chance: 33%
+|-singleturn|p2b: Scovillain|Protect
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p1a: Pyroar|Hyper Voice|p2b: Scovillain|[spread] p2a
+|-activate|p2b: Scovillain|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Politoed|119/171
+|-damage|p2a: Politoed|119/171
+|move|p2a: Politoed|Muddy Water|p1a: Pyroar|[spread] p1a
+|-activate|p1b: Ampharos|move: Protect
+|debug|Spread modifier: 0.75
+|debug|rain water boost
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798279997
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|turn|3
+|
+|t:|1798280001
+|move|p1a: Toxapex|Wide Guard|p1a: Toxapex
+|-singleturn|p1a: Toxapex|Wide Guard
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|move|p2a: Politoed|Muddy Water|p1b: Ampharos|[spread] 
+|-activate|p1a: Toxapex|move: Wide Guard
+|-activate|p1b: Ampharos|move: Wide Guard
+|move|p1b: Ampharos|Thunderbolt|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|-resisted|p2b: Scovillain
+|split|p2
+|-damage|p2b: Scovillain|127/172
+|-damage|p2b: Scovillain|127/172
+|-status|p1b: Ampharos|brn|[from] ability: Spicy Spray|[of] p2b: Scovillain
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-damage|p1b: Ampharos|185/197 brn|[from] brn
+|-damage|p1b: Ampharos|185/197 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798280006
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|debug|BP: 100
+|move|p2a: Politoed|Weather Ball|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|move|p1a: Toxapex|Toxic|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|-status|p2b: Scovillain|tox
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2b: Scovillain|117/172 tox|[from] psn
+|-damage|p2b: Scovillain|117/172 tox|[from] psn
+|split|p1
+|-damage|p1b: Ampharos|173/197 brn|[from] brn
+|-damage|p1b: Ampharos|173/197 brn|[from] brn
+|upkeep
+|turn|5
+|
+|t:|1798280010
+|move|p1b: Ampharos|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p1b: Ampharos
+|move|p2b: Scovillain|Rage Powder|p2b: Scovillain
+|-singleturn|p2b: Scovillain|move: Rage Powder
+|debug|BP: 100
+|move|p2a: Politoed|Weather Ball|p1b: Ampharos
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Ampharos|37/197 brn
+|-damage|p1b: Ampharos|37/197 brn
+|move|p1a: Toxapex|Toxic|p2b: Scovillain
+|debug|Rage Powder redirected target of move
+|-fail|p2b: Scovillain|tox
+|debug|move failed because it did nothing
+|
+|-weather|RainDance|[upkeep]
+|split|p2
+|-damage|p2b: Scovillain|97/172 tox|[from] psn
+|-damage|p2b: Scovillain|97/172 tox|[from] psn
+|split|p1
+|-damage|p1b: Ampharos|25/197 brn|[from] brn
+|-damage|p1b: Ampharos|25/197 brn|[from] brn
+|upkeep
+|turn|6
+|
+|t:|1798280013
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|debug|BP: 100
+|move|p2a: Politoed|Weather Ball|p1b: Ampharos
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|faint|p1b: Ampharos
+|move|p2b: Scovillain|Leech Seed|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|
+|-weather|none
+|split|p2
+|-damage|p2b: Scovillain|67/172 tox|[from] psn
+|-damage|p2b: Scovillain|67/172 tox|[from] psn
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798280015
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, M|138/138
+|debug|BP: 50
+|move|p2a: Politoed|Weather Ball|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|138/157
+|-damage|p1a: Toxapex|138/157
+|move|p1a: Toxapex|Infestation|p2b: Heliolisk
+|split|p2
+|-damage|p2b: Heliolisk|132/138
+|-damage|p2b: Heliolisk|132/138
+|-activate|p2b: Heliolisk|move: Infestation|[of] p1a: Toxapex
+|
+|split|p1
+|-heal|p1a: Toxapex|147/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|147/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Heliolisk|115/138|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Heliolisk|115/138|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798280017
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p2b: Heliolisk|Thunderbolt|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|move|p2a: Politoed|Muddy Water|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|
+|split|p1
+|-heal|p1a: Toxapex|156/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|156/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Heliolisk|98/138|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Heliolisk|98/138|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798280018
+|move|p2b: Heliolisk|Thunderbolt|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|23/157
+|-damage|p1a: Toxapex|23/157
+|split|p2
+|-damage|p2b: Heliolisk|85/138|[from] item: Life Orb
+|-damage|p2b: Heliolisk|85/138|[from] item: Life Orb
+|move|p2a: Politoed|Muddy Water|p1a: Toxapex
+|-resisted|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

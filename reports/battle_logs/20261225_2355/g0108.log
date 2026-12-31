@@ -1,0 +1,203 @@
+|t:|1798239477
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Golisopod, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pyroar, L50, M|
+|poke|p2|Pelipper, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Floette-Eternal, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Alcremie, L50, F|
+|poke|p2|Castform, L50, M|
+|teampreview|4
+|
+|t:|1798239477
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|switch|p1b: Luxray|Luxray, L50, F|187/187
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pelipper|Pelipper, L50, M|135/135
+|switch|p2b: Pelipper|Pelipper, L50, M|135/135
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Pelipper
+|-ability|p1b: Luxray|Intimidate|boost
+|-unboost|p2a: Basculegion|atk|1
+|-unboost|p2b: Pelipper|atk|1
+|turn|1
+|
+|t:|1798239478
+|move|p2a: Basculegion|Aqua Jet|p1b: Luxray
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Luxray|112/187
+|-damage|p1b: Luxray|112/187
+|split|p2
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|177/196|[from] item: Life Orb
+|move|p1a: Basculegion|Wave Crash|p2b: Pelipper
+|debug|rain water boost
+|-resisted|p2b: Pelipper
+|split|p2
+|-damage|p2b: Pelipper|11/135
+|-damage|p2b: Pelipper|11/135
+|-enditem|p2b: Pelipper|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2b: Pelipper|44/135|[from] item: Sitrus Berry
+|-heal|p2b: Pelipper|44/135|[from] item: Sitrus Berry
+|split|p1
+|-damage|p1a: Basculegion|155/196|[from] Recoil
+|-damage|p1a: Basculegion|155/196|[from] Recoil
+|debug|BP: 100
+|move|p2b: Pelipper|Weather Ball|p1b: Luxray
+|debug|rain water boost
+|split|p1
+|-damage|p1b: Luxray|0 fnt
+|-damage|p1b: Luxray|0 fnt
+|faint|p1b: Luxray
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239478
+|split|p1
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|switch|p1b: Golisopod|Golisopod, L50, F|182/182
+|turn|2
+|
+|t:|1798239479
+|detailschange|p1b: Golisopod|Golisopod-Mega, L50, F
+|-mega|p1b: Golisopod|Golisopod|Golisopite
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Golisopod|Sucker Punch|p2b: Pelipper
+|-crit|p2b: Pelipper
+|split|p2
+|-damage|p2b: Pelipper|0 fnt
+|-damage|p2b: Pelipper|0 fnt
+|faint|p2b: Pelipper
+|move|p1a: Basculegion|Last Respects|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239479
+|split|p2
+|switch|p2b: Castform|Castform, L50, M|146/146
+|switch|p2b: Castform|Castform, L50, M|146/146
+|-formechange|p2b: Castform|Castform-Rainy|[msg]|[from] ability: Forecast
+|turn|3
+|
+|t:|1798239480
+|move|p1a: Basculegion|Aqua Jet|p2b: Castform
+|debug|rain water boost
+|-resisted|p2b: Castform
+|split|p2
+|-damage|p2b: Castform|82/146
+|-damage|p2b: Castform|82/146
+|move|p2a: Basculegion|Aqua Jet|p1a: Basculegion
+|debug|rain water boost
+|-resisted|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|111/196
+|-damage|p1a: Basculegion|111/196
+|split|p2
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|158/196|[from] item: Life Orb
+|move|p1b: Golisopod|Sucker Punch||[still]
+|-fail|p1b: Golisopod
+|move|p2b: Castform|Thunder|p1a: Basculegion
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|
+|t:|1798239480
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|switch|p1a: Pyroar|Pyroar, L50, M|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|4
+|
+|t:|1798239481
+|move|p2a: Basculegion|Aqua Jet|p1a: Pyroar
+|debug|rain water boost
+|-supereffective|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|139/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|139/196|[from] item: Life Orb
+|move|p2b: Castform|Thunder|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|142/182
+|-damage|p1b: Golisopod|142/182
+|-status|p1b: Golisopod|par
+|cant|p1b: Golisopod|par
+|
+|-weather|RainDance|[upkeep]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798239481
+|cant|p1b: Golisopod|par
+|move|p2b: Castform|Thunder|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|103/182 par
+|-damage|p1b: Golisopod|103/182 par
+|debug|move failed because it did nothing
+|move|p2a: Basculegion|Wave Crash|p1b: Golisopod
+|debug|Negating (sp)atk boost/penalty.
+|debug|rain water boost
+|-crit|p1b: Golisopod
+|split|p1
+|-damage|p1b: Golisopod|0 fnt
+|-damage|p1b: Golisopod|0 fnt
+|faint|p1b: Golisopod
+|detailschange|p1: Golisopod|Golisopod, L50, F|[silent]
+|split|p2
+|-damage|p2a: Basculegion|105/196|[from] Recoil
+|-damage|p2a: Basculegion|105/196|[from] Recoil
+|split|p2
+|-damage|p2a: Basculegion|86/196|[from] item: Life Orb
+|-damage|p2a: Basculegion|86/196|[from] item: Life Orb
+|
+|win|p2

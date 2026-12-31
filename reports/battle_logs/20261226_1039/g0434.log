@@ -1,0 +1,269 @@
+|t:|1798280057
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Lopunny, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Politoed, L50, F|
+|poke|p2|Scovillain, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Vaporeon, L50, M|
+|poke|p2|Meganium, L50, M|
+|poke|p2|Heliolisk, L50, F|
+|teampreview|4
+|
+|t:|1798280057
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2a: Scovillain|Scovillain, L50, F|172/172
+|switch|p2a: Scovillain|Scovillain, L50, F|172/172
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|
+|t:|1798280060
+|detailschange|p2a: Scovillain|Scovillain-Mega, L50, F
+|-mega|p2a: Scovillain|Scovillain|Scovillainite
+|move|p1a: Sneasler|Fake Out|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|144/172
+|-damage|p2a: Scovillain|144/172
+|-status|p1a: Sneasler|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|move|p2b: Basculegion|Aqua Jet|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|78/156 brn
+|-damage|p1a: Sneasler|78/156 brn
+|move|p1b: Rillaboom|Grassy Glide|p2b: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p2b: Basculegion
+|split|p2
+|-damage|p2b: Basculegion|0 fnt
+|-damage|p2b: Basculegion|0 fnt
+|faint|p2b: Basculegion
+|cant|p2a: Scovillain|flinch
+|
+|split|p1
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|-heal|p1a: Sneasler|87/156 brn|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Scovillain|154/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|154/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|-damage|p1a: Sneasler|78/156 brn|[from] brn
+|upkeep
+|
+|t:|1798280060
+|split|p2
+|switch|p2b: Heliolisk|Heliolisk, L50, F|138/138
+|switch|p2b: Heliolisk|Heliolisk, L50, F|138/138
+|turn|2
+|
+|t:|1798280062
+|move|p2b: Heliolisk|Protect|p2b: Heliolisk
+|-singleturn|p2b: Heliolisk|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2b: Heliolisk
+|-activate|p2b: Heliolisk|move: Protect
+|move|p1a: Sneasler|Close Combat|p2b: Heliolisk
+|-activate|p2b: Heliolisk|move: Protect
+|move|p2a: Scovillain|Overheat|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|-unboost|p2a: Scovillain|spa|2
+|faint|p1a: Sneasler
+|
+|split|p2
+|-heal|p2a: Scovillain|164/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|164/172|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798280063
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|switch|p1a: Lopunny|Lopunny, L50, F|153/153
+|turn|3
+|
+|t:|1798280066
+|move|p2b: Heliolisk|Protect|p2b: Heliolisk
+|debug|Success chance: 33%
+|-singleturn|p2b: Heliolisk|Protect
+|move|p1a: Lopunny|Fake Out|p2a: Scovillain
+|split|p2
+|-damage|p2a: Scovillain|145/172
+|-damage|p2a: Scovillain|145/172
+|-status|p1a: Lopunny|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|move|p1b: Rillaboom|High Horsepower|p2b: Heliolisk
+|-activate|p2b: Heliolisk|move: Protect
+|cant|p2a: Scovillain|flinch
+|
+|split|p2
+|-heal|p2a: Scovillain|155/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|155/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Lopunny|144/153 brn|[from] brn
+|-damage|p1a: Lopunny|144/153 brn|[from] brn
+|upkeep
+|turn|4
+|
+|t:|1798280069
+|move|p2b: Heliolisk|Protect|p2b: Heliolisk
+|debug|Success chance: 11%
+|-singleturn|p2b: Heliolisk|Protect
+|move|p1a: Lopunny|Protect|p1a: Lopunny
+|-singleturn|p1a: Lopunny|Protect
+|move|p1b: Rillaboom|High Horsepower|p2b: Heliolisk
+|-activate|p2b: Heliolisk|move: Protect
+|move|p2a: Scovillain|Overheat|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|55/199
+|-damage|p1b: Rillaboom|55/199
+|-unboost|p2a: Scovillain|spa|2
+|
+|split|p1
+|-heal|p1a: Lopunny|153/153 brn|[from] Grassy Terrain
+|-heal|p1a: Lopunny|153/153 brn|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|67/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|67/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Scovillain|165/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|165/172|[from] Grassy Terrain
+|split|p1
+|-damage|p1a: Lopunny|144/153 brn|[from] brn
+|-damage|p1a: Lopunny|144/153 brn|[from] brn
+|upkeep
+|turn|5
+|
+|t:|1798280073
+|move|p2b: Heliolisk|Protect||[still]
+|debug|Success chance: 4%
+|-fail|p2b: Heliolisk
+|move|p1a: Lopunny|U-turn|p2b: Heliolisk
+|split|p2
+|-damage|p2b: Heliolisk|119/138
+|-damage|p2b: Heliolisk|119/138
+|
+|t:|1798280073
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171|[from] U-turn
+|switch|p1a: Salamence|Salamence, L50, F|171/171|[from] U-turn
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Scovillain|atk|1
+|-unboost|p2b: Heliolisk|atk|1
+|move|p1b: Rillaboom|High Horsepower|p2b: Heliolisk
+|-supereffective|p2b: Heliolisk
+|split|p2
+|-damage|p2b: Heliolisk|0 fnt
+|-damage|p2b: Heliolisk|0 fnt
+|faint|p2b: Heliolisk
+|move|p2a: Scovillain|Overheat|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|-unboost|p2a: Scovillain|spa|2
+|faint|p1b: Rillaboom
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Scovillain|172/172|[from] Grassy Terrain
+|-heal|p2a: Scovillain|172/172|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798280073
+|split|p2
+|switch|p2b: Politoed|Politoed, L50, F|171/171
+|switch|p2b: Politoed|Politoed, L50, F|171/171
+|split|p1
+|switch|p1b: Lopunny|Lopunny, L50, F|144/153 brn
+|switch|p1b: Lopunny|Lopunny, L50, F|144/153 brn
+|-weather|RainDance|[from] ability: Drizzle|[of] p2b: Politoed
+|turn|6
+|
+|t:|1798280077
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p1b: Lopunny|Fake Out|p2b: Politoed
+|split|p2
+|-damage|p2b: Politoed|159/171
+|-damage|p2b: Politoed|159/171
+|move|p2a: Scovillain|Rage Powder|p2a: Scovillain
+|-singleturn|p2a: Scovillain|move: Rage Powder
+|move|p1a: Salamence|Hyper Voice|p2b: Politoed|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Scovillain
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Scovillain|32/172
+|-damage|p2a: Scovillain|32/172
+|split|p2
+|-damage|p2b: Politoed|86/171
+|-damage|p2b: Politoed|86/171
+|-status|p1a: Salamence|brn|[from] ability: Spicy Spray|[of] p2a: Scovillain
+|cant|p2b: Politoed|flinch
+|
+|-weather|RainDance|[upkeep]
+|split|p1
+|-heal|p1b: Lopunny|153/153 brn|[from] item: Leftovers
+|-heal|p1b: Lopunny|153/153 brn|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|161/171 brn|[from] brn
+|-damage|p1a: Salamence|161/171 brn|[from] brn
+|split|p1
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|-damage|p1b: Lopunny|144/153 brn|[from] brn
+|upkeep
+|turn|7
+|
+|t:|1798280080
+|move|p1b: Lopunny|Helping Hand|p1a: Salamence
+|-singleturn|p1a: Salamence|Helping Hand|[of] p1b: Lopunny
+|move|p1a: Salamence|Hyper Voice|p2a: Scovillain|[spread] p2a,p2b
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Scovillain
+|debug|Boosting from Helping Hand: 1.5
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Scovillain|0 fnt
+|-damage|p2a: Scovillain|0 fnt
+|split|p2
+|-damage|p2b: Politoed|0 fnt
+|-damage|p2b: Politoed|0 fnt
+|faint|p2a: Scovillain
+|detailschange|p2: Scovillain|Scovillain, L50, F|[silent]
+|faint|p2b: Politoed
+|
+|win|p1

@@ -1,0 +1,295 @@
+|t:|1798353211
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Kingambit, L50, M|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Tyranitar, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, F|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pidgeot, L50, F|
+|teampreview|4
+|
+|t:|1798353211
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|switch|p2a: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|switch|p2b: Pidgeot|Pidgeot, L50, F|158/158
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|turn|1
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353214
+|move|p2a: Sneasler|Fake Out|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|166/199
+|-damage|p1b: Rillaboom|166/199
+|move|p1a: Sneasler|Close Combat|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|10/158
+|-damage|p2b: Pidgeot|10/158
+|-unboost|p1a: Sneasler|def|1
+|-unboost|p1a: Sneasler|spd|1
+|-enditem|p1a: Sneasler|White Herb
+|-clearnegativeboost|p1a: Sneasler|[silent]
+|move|p2b: Pidgeot|Hurricane|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|4/156
+|-damage|p1a: Sneasler|4/156
+|-start|p1a: Sneasler|confusion
+|cant|p1b: Rillaboom|flinch
+|
+|split|p1
+|-heal|p1a: Sneasler|13/156|[from] Grassy Terrain
+|-heal|p1a: Sneasler|13/156|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Rillaboom|178/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|178/199|[from] Grassy Terrain
+|upkeep
+|turn|2
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353215
+|-activate|p1a: Sneasler|confusion
+|split|p1
+|-damage|p1a: Sneasler|0 fnt|[from] confusion
+|-damage|p1a: Sneasler|0 fnt|[from] confusion
+|faint|p1a: Sneasler
+|move|p2a: Sneasler|Dire Claw|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p2b: Pidgeot|Heat Wave|p1: Sneasler|[notarget]
+|-fail|p2b: Pidgeot
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353215
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353216
+|split|p2
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|switch|p2b: Ampharos|Ampharos, L50, F|197/197
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p1b: Pyroar|Heat Wave|p2b: Ampharos|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|90/156
+|-damage|p2a: Sneasler|90/156
+|split|p2
+|-damage|p2b: Ampharos|131/197
+|-damage|p2b: Ampharos|131/197
+|move|p2a: Sneasler|Close Combat|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|-unboost|p2a: Sneasler|def|1
+|-unboost|p2a: Sneasler|spd|1
+|faint|p1b: Pyroar
+|-enditem|p2a: Sneasler|White Herb
+|-clearnegativeboost|p2a: Sneasler|[silent]
+|move|p1a: Floette|Dazzling Gleam|p2a: Sneasler|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Sneasler|0 fnt
+|-damage|p2a: Sneasler|0 fnt
+|split|p2
+|-damage|p2b: Ampharos|49/197
+|-damage|p2b: Ampharos|49/197
+|faint|p2a: Sneasler
+|
+|split|p2
+|-heal|p2b: Ampharos|61/197|[from] Grassy Terrain
+|-heal|p2b: Ampharos|61/197|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353216
+|split|p2
+|switch|p2a: Pidgeot|Pidgeot, L50, F|10/158
+|switch|p2a: Pidgeot|Pidgeot, L50, F|10/158
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|4
+|
+|t:|1798353217
+|split|p2
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|switch|p2b: Tyranitar|Tyranitar, L50, F|193/193
+|-weather|Sandstorm|[from] ability: Sand Stream|[of] p2b: Tyranitar
+|move|p2a: Pidgeot|Tailwind|p2a: Pidgeot
+|-sidestart|p2: p2|move: Tailwind
+|move|p1a: Floette|Moonblast|p2b: Tyranitar
+|-supereffective|p2b: Tyranitar
+|split|p2
+|-damage|p2b: Tyranitar|17/193
+|-damage|p2b: Tyranitar|17/193
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pidgeot|1/158|[from] Sandstorm
+|-damage|p2a: Pidgeot|1/158|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Floette|170/181|[from] Sandstorm
+|-damage|p1a: Floette|170/181|[from] Sandstorm
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2b: Tyranitar|29/193|[from] Grassy Terrain
+|-heal|p2b: Tyranitar|29/193|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|181/181|[from] Grassy Terrain
+|-heal|p1a: Floette|181/181|[from] Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353218
+|detailschange|p2b: Tyranitar|Tyranitar-Mega, L50, F
+|-mega|p2b: Tyranitar|Tyranitar|Tyranitarite
+|move|p2b: Tyranitar|Protect|p2b: Tyranitar
+|-singleturn|p2b: Tyranitar|Protect
+|move|p1a: Floette|Protect|p1a: Floette
+|-singleturn|p1a: Floette|Protect
+|move|p2a: Pidgeot|Hurricane|p1a: Floette
+|-activate|p1a: Floette|move: Protect
+|
+|-weather|Sandstorm|[upkeep]
+|split|p2
+|-damage|p2a: Pidgeot|0 fnt|[from] Sandstorm
+|-damage|p2a: Pidgeot|0 fnt|[from] Sandstorm
+|debug|natural status immunity
+|debug|weather immunity
+|split|p1
+|-damage|p1a: Floette|170/181|[from] Sandstorm
+|-damage|p1a: Floette|170/181|[from] Sandstorm
+|faint|p2a: Pidgeot
+|split|p2
+|-heal|p2b: Tyranitar|41/193|[from] Grassy Terrain
+|-heal|p2b: Tyranitar|41/193|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Floette|181/181|[from] Grassy Terrain
+|-heal|p1a: Floette|181/181|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798353218
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|61/197
+|switch|p2a: Ampharos|Ampharos, L50, F|61/197
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353220
+|move|p2b: Tyranitar|Rock Slide|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|118/181
+|-damage|p1a: Floette|118/181
+|move|p2a: Ampharos|Thunderbolt|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|42/181
+|-damage|p1a: Floette|42/181
+|move|p1a: Floette|Dazzling Gleam|p2b: Tyranitar|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-supereffective|p2b: Tyranitar
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|split|p2
+|-damage|p2b: Tyranitar|0 fnt
+|-damage|p2b: Tyranitar|0 fnt
+|faint|p2a: Ampharos
+|faint|p2b: Tyranitar
+|detailschange|p2: Tyranitar|Tyranitar, L50, F|[silent]
+|
+|win|p1

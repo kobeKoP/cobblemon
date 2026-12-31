@@ -1,0 +1,162 @@
+|t:|1798238990
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, M|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Pinsir, L50, M|
+|poke|p2|Indeedee-F, L50, F|
+|poke|p2|Sneasler, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798238991
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|switch|p1b: Raichu|Raichu, L50, M|167/167
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|switch|p2b: Sneasler|Sneasler, L50, F|156/156
+|turn|1
+|
+|t:|1798238992
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|move|p1b: Raichu|Fake Out|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|133/156
+|-damage|p2b: Sneasler|133/156
+|cant|p2b: Sneasler|flinch
+|move|p1a: Basculegion|Wave Crash|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|-enditem|p2a: Armarouge|Focus Sash
+|split|p2
+|-damage|p2a: Armarouge|1/160
+|-damage|p2a: Armarouge|1/160
+|-ability|p2a: Armarouge|Weak Armor|boost
+|-unboost|p2a: Armarouge|def|1
+|-boost|p2a: Armarouge|spe|2
+|split|p1
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|-damage|p1a: Basculegion|144/196|[from] Recoil
+|split|p1
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|125/196|[from] item: Life Orb
+|
+|upkeep
+|turn|2
+|
+|t:|1798238992
+|move|p2a: Armarouge|Protect|p2a: Armarouge
+|-singleturn|p2a: Armarouge|Protect
+|move|p1a: Basculegion|Aqua Jet|p2a: Armarouge
+|-activate|p2a: Armarouge|move: Protect
+|move|p1b: Raichu|Zap Cannon|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|debug|move failed because it did nothing
+|faint|p2b: Sneasler
+|
+|upkeep
+|
+|t:|1798238992
+|split|p2
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|switch|p2b: Alakazam|Alakazam, L50, M|143/143
+|turn|3
+|
+|t:|1798238993
+|detailschange|p2b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2b: Alakazam|Alakazam|Alakazite
+|-ability|p2b: Alakazam|No Guard|Trace|[from] ability: Trace|[of] p1b: Raichu
+|move|p1a: Basculegion|Aqua Jet|p2a: Armarouge
+|-supereffective|p2a: Armarouge
+|split|p2
+|-damage|p2a: Armarouge|0 fnt
+|-damage|p2a: Armarouge|0 fnt
+|faint|p2a: Armarouge
+|split|p1
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|106/196|[from] item: Life Orb
+|move|p1b: Raichu|Zap Cannon|p2b: Alakazam
+|split|p2
+|-damage|p2b: Alakazam|41/143
+|-damage|p2b: Alakazam|41/143
+|-status|p2b: Alakazam|par
+|move|p2b: Alakazam|Psychic|p1b: Raichu
+|split|p1
+|-damage|p1b: Raichu|32/167
+|-damage|p1b: Raichu|32/167
+|
+|upkeep
+|
+|t:|1798238993
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|turn|4
+|
+|t:|1798238994
+|move|p1a: Basculegion|Protect|p1a: Basculegion
+|-singleturn|p1a: Basculegion|Protect
+|move|p1b: Raichu|Focus Blast|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|cant|p2b: Alakazam|par
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798238994
+|move|p1a: Basculegion|Aqua Jet|p2b: Alakazam
+|split|p2
+|-damage|p2b: Alakazam|0 fnt
+|-damage|p2b: Alakazam|0 fnt
+|faint|p2b: Alakazam
+|detailschange|p2: Alakazam|Alakazam, L50, M|[silent]
+|split|p1
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|-damage|p1a: Basculegion|87/196|[from] item: Life Orb
+|
+|win|p1

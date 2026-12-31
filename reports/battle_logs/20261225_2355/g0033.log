@@ -1,0 +1,350 @@
+|t:|1798239372
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Floette-Eternal, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p1|Absol, L50, M|
+|poke|p2|Golisopod, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Luxray, L50, F|
+|poke|p2|Ampharos, L50, F|
+|poke|p2|Pyroar, L50, M|
+|teampreview|4
+|
+|t:|1798239372
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|switch|p1b: Kingambit|Kingambit, L50, F|207/207
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|switch|p2b: Pyroar|Pyroar, L50, M|162/162
+|-ability|p2b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798239373
+|split|p2
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|switch|p2a: Golisopod|Golisopod, L50, M|182/182
+|move|p1a: Rillaboom|Fake Out|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|125/162
+|-damage|p2b: Pyroar|125/162
+|cant|p2b: Pyroar|flinch
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Golisopod
+|split|p2
+|-damage|p2a: Golisopod|118/182
+|-damage|p2a: Golisopod|118/182
+|
+|split|p2
+|-heal|p2b: Pyroar|135/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|135/162|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Golisopod|129/182|[from] Grassy Terrain
+|-heal|p2a: Golisopod|129/182|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798239374
+|detailschange|p2a: Golisopod|Golisopod-Mega, L50, M
+|-mega|p2a: Golisopod|Golisopod|Golisopite
+|move|p1b: Kingambit|Sucker Punch|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|44/162
+|-damage|p2b: Pyroar|44/162
+|move|p2b: Pyroar|Fire Blast|p1a: Rillaboom
+|-supereffective|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|0 fnt
+|-damage|p1a: Rillaboom|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Rillaboom
+|move|p2a: Golisopod|Leech Life|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|129/207
+|-damage|p1b: Kingambit|129/207
+|split|p2
+|-heal|p2a: Golisopod|168/182|[from] drain|[of] p1b: Kingambit
+|-heal|p2a: Golisopod|168/182|[from] drain|[of] p1b: Kingambit
+|
+|split|p2
+|-heal|p2b: Pyroar|54/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|54/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|141/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|141/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Golisopod|179/182|[from] Grassy Terrain
+|-heal|p2a: Golisopod|179/182|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239374
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|switch|p1a: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1a: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798239375
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2a: Golisopod|Protect|p2a: Golisopod
+|-singleturn|p2a: Golisopod|Protect
+|move|p2b: Pyroar|Fire Blast|p1b: Kingambit
+|-activate|p1b: Kingambit|move: Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Pyroar|[spread] p2b
+|-activate|p2a: Golisopod|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2b: Pyroar|11/162
+|-damage|p2b: Pyroar|11/162
+|
+|split|p2
+|-heal|p2b: Pyroar|21/162|[from] Grassy Terrain
+|-heal|p2b: Pyroar|21/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|153/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|153/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Golisopod|182/182|[from] Grassy Terrain
+|-heal|p2a: Golisopod|182/182|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239375
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|move|p1a: Pyroar|Heat Wave|p2a: Basculegion|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Basculegion
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Pyroar
+|split|p2
+|-damage|p2a: Basculegion|160/196
+|-damage|p2a: Basculegion|160/196
+|split|p2
+|-damage|p2b: Pyroar|0 fnt
+|-damage|p2b: Pyroar|0 fnt
+|faint|p2b: Pyroar
+|move|p1b: Kingambit|Kowtow Cleave|p2a: Basculegion
+|-supereffective|p2a: Basculegion
+|split|p2
+|-damage|p2a: Basculegion|0 fnt
+|-damage|p2a: Basculegion|0 fnt
+|faint|p2a: Basculegion
+|
+|split|p1
+|-heal|p1b: Kingambit|165/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|165/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239376
+|split|p2
+|switch|p2b: Golisopod|Golisopod-Mega, L50, M|182/182
+|switch|p2b: Golisopod|Golisopod-Mega, L50, M|182/182
+|split|p2
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|switch|p2a: Ampharos|Ampharos, L50, F|197/197
+|turn|5
+|
+|t:|1798239377
+|move|p2b: Golisopod|Protect|p2b: Golisopod
+|-singleturn|p2b: Golisopod|Protect
+|move|p1b: Kingambit|Sucker Punch|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|122/197
+|-damage|p2a: Ampharos|122/197
+|move|p1a: Pyroar|Heat Wave|p2b: Golisopod|[spread] p2a
+|-activate|p2b: Golisopod|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Ampharos|59/197
+|-damage|p2a: Ampharos|59/197
+|move|p2a: Ampharos|Thunderbolt|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|32/162
+|-damage|p1a: Pyroar|32/162
+|
+|split|p1
+|-heal|p1a: Pyroar|42/162|[from] Grassy Terrain
+|-heal|p1a: Pyroar|42/162|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Kingambit|177/207|[from] Grassy Terrain
+|-heal|p1b: Kingambit|177/207|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Ampharos|71/197|[from] Grassy Terrain
+|-heal|p2a: Ampharos|71/197|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798239377
+|split|p1
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|switch|p1a: Floette|Floette-Eternal, L50, F|181/181
+|move|p1b: Kingambit|Sucker Punch|p2a: Ampharos
+|split|p2
+|-damage|p2a: Ampharos|0 fnt
+|-damage|p2a: Ampharos|0 fnt
+|faint|p2a: Ampharos
+|move|p2b: Golisopod|Iron Head|p1a: Floette
+|-supereffective|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|1/181
+|-damage|p1a: Floette|1/181
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239378
+|detailschange|p1a: Floette|Floette-Mega, L50, F
+|-mega|p1a: Floette|Floette|Floettite
+|-ability|p1a: Floette|Fairy Aura
+|move|p2b: Golisopod|Sucker Punch|p1a: Floette
+|-resisted|p1a: Floette
+|split|p1
+|-damage|p1a: Floette|0 fnt
+|-damage|p1a: Floette|0 fnt
+|faint|p1a: Floette
+|detailschange|p1: Floette|Floette-Eternal, L50, F|[silent]
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|130/182
+|-damage|p2b: Golisopod|130/182
+|
+|upkeep
+|
+|t:|1798239378
+|split|p1
+|switch|p1a: Pyroar|Pyroar, L50, F|42/162
+|switch|p1a: Pyroar|Pyroar, L50, F|42/162
+|-ability|p1a: Pyroar|Unnerve
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798239382
+|move|p1b: Kingambit|Protect|p1b: Kingambit
+|-singleturn|p1b: Kingambit|Protect
+|move|p2b: Golisopod|Protect|p2b: Golisopod
+|-singleturn|p2b: Golisopod|Protect
+|move|p1a: Pyroar|Heat Wave|p2b: Golisopod
+|-activate|p2b: Golisopod|move: Protect
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798239385
+|move|p2b: Golisopod|Sucker Punch|p1a: Pyroar
+|-crit|p1a: Pyroar
+|split|p1
+|-damage|p1a: Pyroar|0 fnt
+|-damage|p1a: Pyroar|0 fnt
+|faint|p1a: Pyroar
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|73/182
+|-damage|p2b: Golisopod|73/182
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|
+|t:|1798239387
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|15/182
+|-damage|p2b: Golisopod|15/182
+|move|p2b: Golisopod|Leech Life|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|99/207
+|-damage|p1b: Kingambit|99/207
+|split|p2
+|-heal|p2b: Golisopod|54/182|[from] drain|[of] p1b: Kingambit
+|-heal|p2b: Golisopod|54/182|[from] drain|[of] p1b: Kingambit
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|
+|t:|1798239389
+|move|p1b: Kingambit|Kowtow Cleave|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|2/182
+|-damage|p2b: Golisopod|2/182
+|move|p2b: Golisopod|Leech Life|p1b: Kingambit
+|split|p1
+|-damage|p1b: Kingambit|26/207
+|-damage|p1b: Kingambit|26/207
+|split|p2
+|-heal|p2b: Golisopod|39/182|[from] drain|[of] p1b: Kingambit
+|-heal|p2b: Golisopod|39/182|[from] drain|[of] p1b: Kingambit
+|
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|
+|t:|1798239390
+|move|p1b: Kingambit|Sucker Punch|p2b: Golisopod
+|split|p2
+|-damage|p2b: Golisopod|0 fnt
+|-damage|p2b: Golisopod|0 fnt
+|faint|p2b: Golisopod
+|detailschange|p2: Golisopod|Golisopod, L50, M|[silent]
+|
+|win|p1

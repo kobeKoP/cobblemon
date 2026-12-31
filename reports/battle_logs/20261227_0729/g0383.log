@@ -1,0 +1,206 @@
+|t:|1798353567
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Glalie, L50, M|
+|poke|p1|Stunfisk, L50, M|
+|poke|p1|Alakazam, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Rampardos, L50, F|
+|poke|p2|Glalie, L50, M|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Alakazam, L50, M|
+|teampreview|4
+|
+|t:|1798353567
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|switch|p1a: Sneasler|Sneasler, L50, M|156/156
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353569
+|move|p1a: Sneasler|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|168/199
+|-damage|p2a: Rillaboom|168/199
+|cant|p2a: Rillaboom|flinch
+|move|p2b: Armarouge|Psychic|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|44/204
+|-damage|p1b: Rampardos|44/204
+|move|p1b: Rampardos|Fire Punch|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|faint|p2a: Rillaboom
+|
+|split|p1
+|-heal|p1b: Rampardos|56/204|[from] Grassy Terrain
+|-heal|p1b: Rampardos|56/204|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353569
+|split|p2
+|switch|p2a: Alakazam|Alakazam, L50, M|143/143
+|switch|p2a: Alakazam|Alakazam, L50, M|143/143
+|turn|2
+|
+|t:|1798353570
+|detailschange|p2a: Alakazam|Alakazam-Mega, L50, M
+|-mega|p2a: Alakazam|Alakazam|Alakazite
+|-ability|p2a: Alakazam|Sheer Force|Trace|[from] ability: Trace|[of] p1b: Rampardos
+|move|p1a: Sneasler|Protect|p1a: Sneasler
+|-singleturn|p1a: Sneasler|Protect
+|move|p2a: Alakazam|Psyshock|p1a: Sneasler
+|-activate|p1a: Sneasler|move: Protect
+|move|p2b: Armarouge|Psychic|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|
+|upkeep
+|
+|t:|1798353570
+|split|p1
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|switch|p1b: Alakazam|Alakazam, L50, M|143/143
+|turn|3
+|
+|t:|1798353572
+|detailschange|p1b: Alakazam|Alakazam-Mega, L50, M
+|-mega|p1b: Alakazam|Alakazam|Alakazite
+|-ability|p1b: Alakazam|Sheer Force|Trace|[from] ability: Trace|[of] p2a: Alakazam
+|move|p1b: Alakazam|Protect|p1b: Alakazam
+|-singleturn|p1b: Alakazam|Protect
+|move|p2a: Alakazam|Psychic|p1a: Sneasler
+|-supereffective|p1a: Sneasler
+|split|p1
+|-damage|p1a: Sneasler|0 fnt
+|-damage|p1a: Sneasler|0 fnt
+|faint|p1a: Sneasler
+|move|p2b: Armarouge|Armor Cannon|p1b: Alakazam
+|-activate|p1b: Alakazam|move: Protect
+|
+|upkeep
+|
+|t:|1798353572
+|split|p1
+|switch|p1a: Glalie|Glalie, L50, M|187/187
+|switch|p1a: Glalie|Glalie, L50, M|187/187
+|turn|4
+|
+|t:|1798353574
+|move|p1a: Glalie|Frost Breath|p2a: Alakazam
+|-crit|p2a: Alakazam
+|split|p2
+|-damage|p2a: Alakazam|97/143
+|-damage|p2a: Alakazam|97/143
+|move|p1b: Alakazam|Psychic|p2b: Armarouge
+|-resisted|p2b: Armarouge
+|-crit|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|28/160
+|-damage|p2b: Armarouge|28/160
+|move|p2a: Alakazam|Psychic|p1a: Glalie
+|split|p1
+|-damage|p1a: Glalie|9/187
+|-damage|p1a: Glalie|9/187
+|move|p2b: Armarouge|Armor Cannon|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|19/143
+|-damage|p1b: Alakazam|19/143
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1a: Glalie|20/187|[from] Grassy Terrain
+|-heal|p1a: Glalie|20/187|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Alakazam|27/143|[from] Grassy Terrain
+|-heal|p1b: Alakazam|27/143|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Alakazam|105/143|[from] Grassy Terrain
+|-heal|p2a: Alakazam|105/143|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|38/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|38/160|[from] Grassy Terrain
+|-ability|p1a: Glalie|Moody|boost
+|-boost|p1a: Glalie|atk|2
+|-unboost|p1a: Glalie|spa|1
+|upkeep
+|turn|5
+|
+|t:|1798353575
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Glalie|Frost Breath|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Alakazam|Psyshock|p1a: Glalie
+|-crit|p1a: Glalie
+|split|p1
+|-damage|p1a: Glalie|0 fnt
+|-damage|p1a: Glalie|0 fnt
+|faint|p1a: Glalie
+|move|p1b: Alakazam|Psychic|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p1
+|-heal|p1b: Alakazam|35/143|[from] Grassy Terrain
+|-heal|p1b: Alakazam|35/143|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Alakazam|113/143|[from] Grassy Terrain
+|-heal|p2a: Alakazam|113/143|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Armarouge|48/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|48/160|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798353576
+|move|p2a: Alakazam|Psyshock|p1b: Alakazam
+|-resisted|p1b: Alakazam
+|split|p1
+|-damage|p1b: Alakazam|0 fnt
+|-damage|p1b: Alakazam|0 fnt
+|faint|p1b: Alakazam
+|detailschange|p1: Alakazam|Alakazam, L50, M|[silent]
+|
+|win|p2

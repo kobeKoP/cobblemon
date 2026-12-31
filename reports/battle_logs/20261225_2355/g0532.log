@@ -1,0 +1,430 @@
+|t:|1798275349
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Froslass, L50, F|
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p1|Alcremie, L50, F|
+|poke|p2|Incineroar, L50, M|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Glalie, L50, M|
+|poke|p2|Furfrou, L50, F|
+|teampreview|4
+|
+|t:|1798275349
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|switch|p1b: Sneasler|Sneasler, L50, M|156/156
+|split|p2
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|switch|p2a: Basculegion|Basculegion, L50, M|196/196
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798275350
+|move|p2a: Basculegion|Protect|p2a: Basculegion
+|-singleturn|p2a: Basculegion|Protect
+|move|p1b: Sneasler|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|131/160
+|-damage|p2b: Armarouge|131/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|move|p1a: Rillaboom|Grassy Glide|p2a: Basculegion
+|-activate|p2a: Basculegion|move: Protect
+|cant|p2b: Armarouge|flinch
+|
+|split|p2
+|-heal|p2b: Armarouge|141/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|141/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798275351
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|move|p1b: Sneasler|Protect|p1b: Sneasler
+|-singleturn|p1b: Sneasler|Protect
+|move|p1a: Rillaboom|Grassy Glide|p2a: Kingambit
+|debug|grassy terrain boost
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|174/207
+|-damage|p2a: Kingambit|174/207
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-activate|p1b: Sneasler|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|151/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|151/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|186/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|186/207|[from] Grassy Terrain
+|upkeep
+|turn|3
+|
+|t:|1798275352
+|move|p2a: Kingambit|Sucker Punch|p1a: Rillaboom
+|split|p1
+|-damage|p1a: Rillaboom|127/199
+|-damage|p1a: Rillaboom|127/199
+|move|p2b: Armarouge|Psychic|p1b: Sneasler
+|-supereffective|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|faint|p1b: Sneasler
+|move|p1a: Rillaboom|High Horsepower|p2b: Armarouge
+|-supereffective|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|split|p1
+|-heal|p1a: Rillaboom|139/199|[from] Grassy Terrain
+|-heal|p1a: Rillaboom|139/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|198/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|198/207|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798275352
+|split|p1
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|switch|p1b: Froslass|Froslass, L50, F|177/177
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|switch|p2b: Furfrou|Furfrou, L50, F|182/182
+|turn|4
+|
+|t:|1798275353
+|split|p1
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|switch|p1a: Alcremie|Alcremie, L50, F|172/172
+|detailschange|p1b: Froslass|Froslass-Mega, L50, F
+|-mega|p1b: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1b: Froslass
+|move|p1b: Froslass|Protect|p1b: Froslass
+|-singleturn|p1b: Froslass|Protect
+|move|p2b: Furfrou|Thunder Wave|p1a: Alcremie
+|-status|p1a: Alcremie|par
+|move|p2a: Kingambit|Iron Head|p1b: Froslass
+|-activate|p1b: Froslass|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Kingambit|207/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|207/207|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798275355
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Froslass|Aurora Veil|p1b: Froslass
+|-sidestart|p1: p1|move: Aurora Veil
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Froslass
+|-supereffective|p1b: Froslass
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Froslass|69/177
+|-damage|p1b: Froslass|69/177
+|move|p1a: Alcremie|Dazzling Gleam|p2a: Kingambit|[spread] p2a
+|-activate|p2b: Furfrou|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|159/207
+|-damage|p2a: Kingambit|159/207
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1b: Froslass|80/177|[from] Grassy Terrain
+|-heal|p1b: Froslass|80/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|171/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|171/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|turn|6
+|
+|t:|1798275356
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|139/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|139/199
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1b: Rillaboom
+|move|p2b: Furfrou|Snarl|p1b: Rillaboom|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Alcremie
+|debug|Aurora Veil weaken
+|debug|Spread modifier: 0.75
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Alcremie|169/172 par
+|-damage|p1a: Alcremie|169/172 par
+|split|p1
+|-damage|p1b: Rillaboom|130/199
+|-damage|p1b: Rillaboom|130/199
+|-unboost|p1a: Alcremie|spa|1
+|-unboost|p1b: Rillaboom|spa|1
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Rillaboom
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Rillaboom|68/199
+|-damage|p1b: Rillaboom|68/199
+|move|p1a: Alcremie|Dazzling Gleam|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|141/207
+|-damage|p2a: Kingambit|141/207
+|split|p2
+|-damage|p2b: Furfrou|149/182
+|-damage|p2b: Furfrou|149/182
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2b: Furfrou|160/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|160/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|171/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|171/182|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Rillaboom|80/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|80/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|153/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|153/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|172/172 par|[from] Grassy Terrain
+|-heal|p1a: Alcremie|172/172 par|[from] Grassy Terrain
+|upkeep
+|turn|7
+|
+|t:|1798275358
+|move|p1a: Alcremie|Helping Hand|p1b: Rillaboom
+|-singleturn|p1b: Rillaboom|Helping Hand|[of] p1a: Alcremie
+|move|p1b: Rillaboom|Fake Out|p2a: Kingambit
+|debug|Boosting from Helping Hand: 1.5
+|-resisted|p2a: Kingambit
+|split|p2
+|-damage|p2a: Kingambit|138/207
+|-damage|p2a: Kingambit|138/207
+|move|p2b: Furfrou|Snarl|p1a: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Alcremie
+|debug|Aurora Veil weaken
+|debug|Spread modifier: 0.75
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Alcremie|169/172 par
+|-damage|p1a: Alcremie|169/172 par
+|split|p1
+|-damage|p1b: Rillaboom|70/199
+|-damage|p1b: Rillaboom|70/199
+|-unboost|p1a: Alcremie|spa|1
+|-unboost|p1b: Rillaboom|spa|1
+|cant|p2a: Kingambit|flinch
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2b: Furfrou|182/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|182/182|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Rillaboom|82/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|82/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|150/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|150/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|172/172 par|[from] Grassy Terrain
+|-heal|p1a: Alcremie|172/172 par|[from] Grassy Terrain
+|upkeep
+|turn|8
+|
+|t:|1798275359
+|cant|p1a: Alcremie|par
+|move|p2b: Furfrou|Protect|p2b: Furfrou
+|-singleturn|p2b: Furfrou|Protect
+|move|p1b: Rillaboom|Grassy Glide|p2b: Furfrou
+|-activate|p2b: Furfrou|move: Protect
+|move|p2a: Kingambit|Kowtow Cleave|p1b: Rillaboom
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1b: Rillaboom|14/199
+|-damage|p1b: Rillaboom|14/199
+|
+|-weather|none
+|split|p1
+|-heal|p1b: Rillaboom|26/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|26/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|162/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|162/207|[from] Grassy Terrain
+|upkeep
+|turn|9
+|
+|t:|1798275361
+|move|p1a: Alcremie|Helping Hand|p1b: Rillaboom
+|-singleturn|p1b: Rillaboom|Helping Hand|[of] p1a: Alcremie
+|move|p1b: Rillaboom|Grassy Glide|p2b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|debug|grassy terrain boost
+|split|p2
+|-damage|p2b: Furfrou|85/182
+|-damage|p2b: Furfrou|85/182
+|move|p2b: Furfrou|Snarl|p1a: Alcremie|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Alcremie
+|debug|Aurora Veil weaken
+|debug|Spread modifier: 0.75
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Alcremie|169/172 par
+|-damage|p1a: Alcremie|169/172 par
+|split|p1
+|-damage|p1b: Rillaboom|16/199
+|-damage|p1b: Rillaboom|16/199
+|-unboost|p1a: Alcremie|spa|1
+|-unboost|p1b: Rillaboom|spa|1
+|move|p2a: Kingambit|Iron Head|p1a: Alcremie
+|-supereffective|p1a: Alcremie
+|debug|Aurora Veil weaken
+|split|p1
+|-damage|p1a: Alcremie|76/172 par
+|-damage|p1a: Alcremie|76/172 par
+|split|p2
+|-damage|p2a: Kingambit|128/207|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|-damage|p2a: Kingambit|128/207|[from] item: Rocky Helmet|[of] p1a: Alcremie
+|
+|split|p2
+|-heal|p2b: Furfrou|96/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|96/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|107/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|107/182|[from] item: Leftovers
+|split|p1
+|-heal|p1b: Rillaboom|28/199|[from] Grassy Terrain
+|-heal|p1b: Rillaboom|28/199|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Kingambit|140/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|140/207|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Alcremie|86/172 par|[from] Grassy Terrain
+|-heal|p1a: Alcremie|86/172 par|[from] Grassy Terrain
+|-sideend|p1: p1|move: Aurora Veil
+|upkeep
+|turn|10
+|
+|t:|1798275361
+|split|p1
+|switch|p1a: Froslass|Froslass-Mega, L50, F|80/177
+|switch|p1a: Froslass|Froslass-Mega, L50, F|80/177
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p1a: Froslass
+|move|p2a: Kingambit|Sucker Punch|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|move|p2b: Furfrou|Snarl|p1a: Froslass
+|-supereffective|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|48/177
+|-damage|p1a: Froslass|48/177
+|-unboost|p1a: Froslass|spa|1
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1a: Froslass|59/177|[from] Grassy Terrain
+|-heal|p1a: Froslass|59/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|118/182|[from] Grassy Terrain
+|-heal|p2b: Furfrou|118/182|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Furfrou|129/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|129/182|[from] item: Leftovers
+|split|p2
+|-heal|p2a: Kingambit|152/207|[from] Grassy Terrain
+|-heal|p2a: Kingambit|152/207|[from] Grassy Terrain
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798275361
+|split|p1
+|switch|p1b: Alcremie|Alcremie, L50, F|86/172 par
+|switch|p1b: Alcremie|Alcremie, L50, F|86/172 par
+|turn|11
+|
+|t:|1798275363
+|split|p2
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|switch|p2b: Basculegion|Basculegion, L50, M|196/196
+|move|p2a: Kingambit|Sucker Punch|p1a: Froslass
+|-supereffective|p1a: Froslass
+|split|p1
+|-damage|p1a: Froslass|0 fnt
+|-damage|p1a: Froslass|0 fnt
+|faint|p1a: Froslass
+|detailschange|p1: Froslass|Froslass, L50, F|[silent]
+|move|p1b: Alcremie|Dazzling Gleam|p2a: Kingambit|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|107/207
+|-damage|p2a: Kingambit|107/207
+|split|p2
+|-damage|p2b: Basculegion|144/196
+|-damage|p2b: Basculegion|144/196
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|turn|12
+|
+|t:|1798275363
+|move|p2b: Basculegion|Wave Crash|p1b: Alcremie
+|split|p1
+|-damage|p1b: Alcremie|0 fnt
+|-damage|p1b: Alcremie|0 fnt
+|split|p2
+|-damage|p2b: Basculegion|112/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|-damage|p2b: Basculegion|112/196|[from] item: Rocky Helmet|[of] p1b: Alcremie
+|faint|p1b: Alcremie
+|split|p2
+|-damage|p2b: Basculegion|84/196|[from] Recoil
+|-damage|p2b: Basculegion|84/196|[from] Recoil
+|split|p2
+|-damage|p2b: Basculegion|65/196|[from] item: Life Orb
+|-damage|p2b: Basculegion|65/196|[from] item: Life Orb
+|
+|win|p2

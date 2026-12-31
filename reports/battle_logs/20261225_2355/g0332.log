@@ -1,0 +1,270 @@
+|t:|1798239861
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Salamence, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Lopunny, L50, M|
+|poke|p1|Camerupt, L50, F|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Raichu, L50, F|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pyroar, L50, F|
+|teampreview|4
+|
+|t:|1798239861
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|switch|p1b: Camerupt|Camerupt, L50, F|177/177
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|switch|p2b: Raichu|Raichu, L50, F|167/167
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Raichu|atk|1
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798239863
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2a: Rillaboom|Fake Out|p1b: Camerupt
+|split|p1
+|-damage|p1b: Camerupt|153/177
+|-damage|p1b: Camerupt|153/177
+|move|p2b: Raichu|Zap Cannon|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|45/171
+|-damage|p1a: Salamence|45/171
+|-status|p1a: Salamence|par
+|move|p1a: Salamence|Hyper Voice|p2b: Raichu|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Rillaboom
+|debug|Spread modifier: 0.75
+|-resisted|p2b: Raichu
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|split|p2
+|-damage|p2b: Raichu|119/167
+|-damage|p2b: Raichu|119/167
+|faint|p2a: Rillaboom
+|cant|p1b: Camerupt|flinch
+|
+|split|p2
+|-heal|p2b: Raichu|129/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|129/167|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p1
+|-heal|p1b: Camerupt|164/177|[from] Grassy Terrain
+|-heal|p1b: Camerupt|164/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239863
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p2a: Lycanroc|Lycanroc, L50, M|150/150
+|turn|2
+|
+|t:|1798239864
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Lycanroc|Rock Slide|p1a: Salamence|[spread] p1a
+|-miss|p2a: Lycanroc|p1b: Camerupt
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|0 fnt
+|-damage|p1a: Salamence|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|move|p1b: Camerupt|Earth Power|p2b: Raichu
+|-activate|p2b: Raichu|move: Protect
+|
+|split|p2
+|-heal|p2b: Raichu|139/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|139/167|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Camerupt|175/177|[from] Grassy Terrain
+|-heal|p1b: Camerupt|175/177|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798239864
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|turn|3
+|
+|t:|1798239865
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|move|p2b: Raichu|Focus Blast|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|117/160
+|-damage|p1a: Armarouge|117/160
+|move|p2a: Lycanroc|Close Combat|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|82/160
+|-damage|p1a: Armarouge|82/160
+|-unboost|p2a: Lycanroc|def|1
+|-unboost|p2a: Lycanroc|spd|1
+|-ability|p1a: Armarouge|Weak Armor|boost
+|-unboost|p1a: Armarouge|def|1
+|-boost|p1a: Armarouge|spe|2
+|move|p1b: Camerupt|Earth Power|p2a: Lycanroc
+|-supereffective|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/150
+|-damage|p2a: Lycanroc|1/150
+|
+|split|p1
+|-heal|p1a: Armarouge|92/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|92/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|149/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|149/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|10/150|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Camerupt|177/177|[from] Grassy Terrain
+|-heal|p1b: Camerupt|177/177|[from] Grassy Terrain
+|upkeep
+|turn|4
+|
+|t:|1798239866
+|move|p1a: Armarouge|Protect|p1a: Armarouge
+|-singleturn|p1a: Armarouge|Protect
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|-activate|p1a: Armarouge|move: Protect
+|move|p1b: Camerupt|Earth Power|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|
+|split|p1
+|-heal|p1a: Armarouge|102/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|102/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Raichu|159/167|[from] Grassy Terrain
+|-heal|p2b: Raichu|159/167|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Lycanroc|19/150|[from] Grassy Terrain
+|-heal|p2a: Lycanroc|19/150|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798239867
+|move|p2a: Lycanroc|Protect||[still]
+|debug|Success chance: 33%
+|-fail|p2a: Lycanroc
+|move|p1a: Armarouge|Psychic|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|faint|p2a: Lycanroc
+|move|p2b: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Armarouge
+|move|p1b: Camerupt|Earth Power|p2b: Raichu
+|-supereffective|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, F|[silent]
+|
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798239867
+|split|p2
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|switch|p2b: Furfrou|Furfrou, L50, M|182/182
+|split|p1
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|switch|p1a: Lopunny|Lopunny, L50, M|153/153
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|6
+|
+|t:|1798239871
+|move|p1a: Lopunny|Fake Out|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|166/182
+|-damage|p2b: Furfrou|166/182
+|cant|p2b: Furfrou|flinch
+|move|p1b: Camerupt|Earth Power|p2b: Furfrou
+|split|p2
+|-damage|p2b: Furfrou|82/182
+|-damage|p2b: Furfrou|82/182
+|
+|split|p2
+|-heal|p2b: Furfrou|93/182|[from] item: Leftovers
+|-heal|p2b: Furfrou|93/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798239873
+|move|p1a: Lopunny|Helping Hand|p1b: Camerupt
+|-singleturn|p1b: Camerupt|Helping Hand|[of] p1a: Lopunny
+|move|p2b: Furfrou|Thunder Wave|p1a: Lopunny
+|-immune|p1a: Lopunny|[from] ability: Limber
+|debug|set status [par] interrupted
+|debug|move failed because it did nothing
+|move|p1b: Camerupt|Earth Power|p2b: Furfrou
+|debug|Boosting from Helping Hand: 1.5
+|split|p2
+|-damage|p2b: Furfrou|0 fnt
+|-damage|p2b: Furfrou|0 fnt
+|faint|p2b: Furfrou
+|
+|win|p1

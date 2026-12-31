@@ -1,0 +1,196 @@
+|t:|1798353937
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Rillaboom, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Furfrou, L50, M|
+|poke|p1|Pinsir, L50, F|
+|poke|p1|Dragonite, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Kommo-o, L50, F|
+|poke|p2|Sandaconda, L50, M|
+|poke|p2|Ampharos, L50, M|
+|poke|p2|Pidgeot, L50, M|
+|teampreview|4
+|
+|t:|1798353937
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2a: Kommo-o|Kommo-o, L50, F|177/177
+|switch|p2a: Kommo-o|Kommo-o, L50, F|177/177
+|split|p2
+|switch|p2b: Pidgeot|Pidgeot, L50, M|158/158
+|switch|p2b: Pidgeot|Pidgeot, L50, M|158/158
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p1a: Rillaboom
+|turn|1
+|
+|t:|1798353939
+|move|p2a: Kommo-o|Protect|p2a: Kommo-o
+|-singleturn|p2a: Kommo-o|Protect
+|move|p1a: Rillaboom|Fake Out|p2a: Kommo-o
+|-activate|p2a: Kommo-o|move: Protect
+|move|p2b: Pidgeot|Tailwind|p2b: Pidgeot
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Armarouge|Armor Cannon|p2b: Pidgeot
+|split|p2
+|-damage|p2b: Pidgeot|0 fnt
+|-damage|p2b: Pidgeot|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2b: Pidgeot
+|split|p1
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|-damage|p1b: Armarouge|144/160|[from] item: Life Orb
+|
+|split|p1
+|-heal|p1b: Armarouge|154/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|154/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353939
+|split|p2
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|switch|p2b: Raichu|Raichu, L50, M|167/167
+|turn|2
+|
+|t:|1798353941
+|split|p1
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|switch|p1a: Dragonite|Dragonite, L50, F|167/167
+|detailschange|p2b: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2b: Raichu|Raichu|Raichunite Y
+|move|p2b: Raichu|Protect|p2b: Raichu
+|-singleturn|p2b: Raichu|Protect
+|move|p2a: Kommo-o|Clanging Scales|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Dragonite
+|debug|Multiscale weaken
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Dragonite|80/167
+|-damage|p1a: Dragonite|80/167
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|-unboost|p2a: Kommo-o|def|1
+|split|p2
+|-damage|p2a: Kommo-o|160/177|[from] item: Life Orb
+|-damage|p2a: Kommo-o|160/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Kommo-o|171/177|[from] Grassy Terrain
+|-heal|p2a: Kommo-o|171/177|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353942
+|split|p1
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|switch|p1b: Pinsir|Pinsir, L50, F|172/172
+|turn|3
+|
+|t:|1798353944
+|detailschange|p1a: Dragonite|Dragonite-Mega, L50, F
+|-mega|p1a: Dragonite|Dragonite|Dragoninite
+|move|p1a: Dragonite|Protect|p1a: Dragonite
+|-singleturn|p1a: Dragonite|Protect
+|move|p2b: Raichu|Zap Cannon|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|82/172
+|-damage|p1b: Pinsir|82/172
+|-status|p1b: Pinsir|par
+|move|p2a: Kommo-o|Clanging Scales|p1b: Pinsir|[spread] p1b
+|-activate|p1a: Dragonite|move: Protect
+|debug|Spread modifier: 0.75
+|-crit|p1b: Pinsir
+|split|p1
+|-damage|p1b: Pinsir|0 fnt
+|-damage|p1b: Pinsir|0 fnt
+|faint|p1b: Pinsir
+|-unboost|p2a: Kommo-o|def|1
+|split|p2
+|-damage|p2a: Kommo-o|154/177|[from] item: Life Orb
+|-damage|p2a: Kommo-o|154/177|[from] item: Life Orb
+|
+|split|p2
+|-heal|p2a: Kommo-o|165/177|[from] Grassy Terrain
+|-heal|p2a: Kommo-o|165/177|[from] Grassy Terrain
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|upkeep
+|
+|t:|1798353944
+|split|p1
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p1b: Rillaboom|Rillaboom, L50, M|199/199
+|turn|4
+|
+|t:|1798353945
+|move|p1b: Rillaboom|Fake Out|p2a: Kommo-o
+|split|p2
+|-damage|p2a: Kommo-o|122/177
+|-damage|p2a: Kommo-o|122/177
+|move|p2b: Raichu|Zap Cannon|p1a: Dragonite
+|split|p1
+|-damage|p1a: Dragonite|0 fnt
+|-damage|p1a: Dragonite|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Dragonite
+|detailschange|p1: Dragonite|Dragonite, L50, F|[silent]
+|cant|p2a: Kommo-o|flinch
+|
+|split|p2
+|-heal|p2a: Kommo-o|133/177|[from] Grassy Terrain
+|-heal|p2a: Kommo-o|133/177|[from] Grassy Terrain
+|-sideend|p2: p2|move: Tailwind
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|5
+|
+|t:|1798353946
+|move|p2b: Raichu|Zap Cannon|p1b: Rillaboom
+|-resisted|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|133/199
+|-damage|p1b: Rillaboom|133/199
+|-status|p1b: Rillaboom|par
+|move|p2a: Kommo-o|Flamethrower|p1b: Rillaboom
+|-supereffective|p1b: Rillaboom
+|split|p1
+|-damage|p1b: Rillaboom|0 fnt
+|-damage|p1b: Rillaboom|0 fnt
+|faint|p1b: Rillaboom
+|split|p2
+|-damage|p2a: Kommo-o|116/177|[from] item: Life Orb
+|-damage|p2a: Kommo-o|116/177|[from] item: Life Orb
+|
+|win|p2

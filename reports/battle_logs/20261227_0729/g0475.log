@@ -1,0 +1,309 @@
+|t:|1798353706
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, M|
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Salamence, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Rampardos, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p2|Basculegion, L50, M|
+|poke|p2|Houndoom, L50, M|
+|poke|p2|Toxapex, L50, F|
+|poke|p2|Stunfisk, L50, M|
+|poke|p2|Meganium, L50, F|
+|poke|p2|Lycanroc-Midnight, L50, F|
+|teampreview|4
+|
+|t:|1798353706
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|switch|p1a: Salamence|Salamence, L50, F|171/171
+|split|p1
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|switch|p1b: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|switch|p2a: Stunfisk|Stunfisk, L50, M|216/216
+|split|p2
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2b: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|-ability|p1a: Salamence|Intimidate|boost
+|-unboost|p2a: Stunfisk|atk|1
+|-unboost|p2b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798353708
+|detailschange|p1a: Salamence|Salamence-Mega, L50, F
+|-mega|p1a: Salamence|Salamence|Salamencite
+|move|p2b: Lycanroc|Protect|p2b: Lycanroc
+|-singleturn|p2b: Lycanroc|Protect
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Rampardos|Rock Slide|p2b: Lycanroc|[spread] p2a
+|-activate|p2b: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|143/216
+|-damage|p2a: Stunfisk|143/216
+|move|p2a: Stunfisk|Earth Power|p1b: Rampardos
+|-supereffective|p1b: Rampardos
+|split|p1
+|-damage|p1b: Rampardos|0 fnt
+|-damage|p1b: Rampardos|0 fnt
+|faint|p1b: Rampardos
+|
+|upkeep
+|
+|t:|1798353708
+|split|p1
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p1b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|turn|2
+|
+|t:|1798353711
+|split|p2
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|switch|p2b: Houndoom|Houndoom, L50, M|150/150
+|move|p1a: Salamence|Hyper Voice|p2a: Stunfisk|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-resisted|p2a: Stunfisk
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Stunfisk|107/216
+|-damage|p2a: Stunfisk|107/216
+|split|p2
+|-damage|p2b: Houndoom|66/150
+|-damage|p2b: Houndoom|66/150
+|-enditem|p2a: Stunfisk|Sitrus Berry|[eat]
+|split|p2
+|-heal|p2a: Stunfisk|161/216|[from] item: Sitrus Berry
+|-heal|p2a: Stunfisk|161/216|[from] item: Sitrus Berry
+|move|p1b: Avalugg|Mountain Gale|p2a: Stunfisk
+|-supereffective|p2a: Stunfisk
+|split|p2
+|-damage|p2a: Stunfisk|0 fnt
+|-damage|p2a: Stunfisk|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Stunfisk
+|
+|upkeep
+|
+|t:|1798353711
+|split|p2
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|switch|p2a: Lycanroc|Lycanroc-Midnight, L50, F|160/160
+|turn|3
+|
+|t:|1798353712
+|detailschange|p2b: Houndoom|Houndoom-Mega, L50, M
+|-mega|p2b: Houndoom|Houndoom|Houndoominite
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p1a: Salamence|Hyper Voice|p2a: Lycanroc|[spread] p2b
+|-activate|p2a: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Houndoom|0 fnt
+|-damage|p2b: Houndoom|0 fnt
+|faint|p2b: Houndoom
+|detailschange|p2: Houndoom|Houndoom, L50, M|[silent]
+|move|p1b: Avalugg|Rock Slide|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|
+|upkeep
+|
+|t:|1798353712
+|split|p2
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|switch|p2b: Toxapex|Toxapex, L50, F|157/157
+|turn|4
+|
+|t:|1798353715
+|move|p1a: Salamence|Draco Meteor|p2a: Lycanroc
+|-enditem|p2a: Lycanroc|Focus Sash
+|split|p2
+|-damage|p2a: Lycanroc|1/160
+|-damage|p2a: Lycanroc|1/160
+|-unboost|p1a: Salamence|spa|2
+|move|p2a: Lycanroc|Rock Slide|p1b: Avalugg|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Salamence
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Avalugg
+|split|p1
+|-damage|p1a: Salamence|99/171
+|-damage|p1a: Salamence|99/171
+|split|p1
+|-damage|p1b: Avalugg|140/202
+|-damage|p1b: Avalugg|140/202
+|cant|p1b: Avalugg|flinch
+|move|p2b: Toxapex|Infestation|p1b: Avalugg
+|split|p1
+|-damage|p1b: Avalugg|129/202
+|-damage|p1b: Avalugg|129/202
+|-activate|p1b: Avalugg|move: Infestation|[of] p2b: Toxapex
+|
+|split|p1
+|-damage|p1b: Avalugg|104/202|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Avalugg|104/202|[from] move: Infestation|[partiallytrapped]
+|-sideend|p1: p1|move: Tailwind
+|upkeep
+|turn|5
+|
+|t:|1798353717
+|move|p2a: Lycanroc|Protect|p2a: Lycanroc
+|-singleturn|p2a: Lycanroc|Protect
+|move|p1a: Salamence|Draco Meteor|p2a: Lycanroc
+|-activate|p2a: Lycanroc|move: Protect
+|move|p2b: Toxapex|Toxic|p1a: Salamence
+|-status|p1a: Salamence|tox
+|move|p1b: Avalugg|Rock Slide|p2b: Toxapex|[spread] p2b
+|-activate|p2a: Lycanroc|move: Protect
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2b: Toxapex|124/157
+|-damage|p2b: Toxapex|124/157
+|
+|split|p2
+|-heal|p2b: Toxapex|133/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|133/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|89/171 tox|[from] psn
+|-damage|p1a: Salamence|89/171 tox|[from] psn
+|split|p1
+|-damage|p1b: Avalugg|79/202|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Avalugg|79/202|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|6
+|
+|t:|1798353719
+|move|p1a: Salamence|Draco Meteor|p2a: Lycanroc
+|split|p2
+|-damage|p2a: Lycanroc|0 fnt
+|-damage|p2a: Lycanroc|0 fnt
+|-unboost|p1a: Salamence|spa|2
+|faint|p2a: Lycanroc
+|move|p2b: Toxapex|Infestation|p1a: Salamence
+|-resisted|p1a: Salamence
+|split|p1
+|-damage|p1a: Salamence|86/171 tox
+|-damage|p1a: Salamence|86/171 tox
+|-activate|p1a: Salamence|move: Infestation|[of] p2b: Toxapex
+|move|p1b: Avalugg|Mountain Gale|p2b: Toxapex
+|-resisted|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|100/157
+|-damage|p2b: Toxapex|100/157
+|
+|split|p2
+|-heal|p2b: Toxapex|109/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|109/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|66/171 tox|[from] psn
+|-damage|p1a: Salamence|66/171 tox|[from] psn
+|split|p1
+|-damage|p1a: Salamence|45/171 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Salamence|45/171 tox|[from] move: Infestation|[partiallytrapped]
+|split|p1
+|-damage|p1b: Avalugg|54/202|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Avalugg|54/202|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|7
+|
+|t:|1798353720
+|move|p2b: Toxapex|Baneful Bunker|p2b: Toxapex
+|-singleturn|p2b: Toxapex|move: Protect
+|move|p1a: Salamence|Tailwind|p1a: Salamence
+|-sidestart|p1: p1|move: Tailwind
+|move|p1b: Avalugg|Rock Slide|p2b: Toxapex
+|-activate|p2b: Toxapex|move: Protect
+|
+|split|p2
+|-heal|p2b: Toxapex|118/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|118/157|[from] item: Leftovers
+|split|p1
+|-damage|p1a: Salamence|15/171 tox|[from] psn
+|-damage|p1a: Salamence|15/171 tox|[from] psn
+|split|p1
+|-damage|p1a: Salamence|0 fnt|[from] move: Infestation|[partiallytrapped]
+|-damage|p1a: Salamence|0 fnt|[from] move: Infestation|[partiallytrapped]
+|faint|p1a: Salamence
+|detailschange|p1: Salamence|Salamence, L50, F|[silent]
+|split|p1
+|-damage|p1b: Avalugg|29/202|[from] move: Infestation|[partiallytrapped]
+|-damage|p1b: Avalugg|29/202|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|
+|t:|1798353720
+|split|p1
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|switch|p1a: Kingambit|Kingambit, L50, F|207/207
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353722
+|move|p1a: Kingambit|Kowtow Cleave|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|69/157
+|-damage|p2b: Toxapex|69/157
+|move|p1b: Avalugg|Rock Slide|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|24/157
+|-damage|p2b: Toxapex|24/157
+|cant|p2b: Toxapex|flinch
+|
+|split|p2
+|-heal|p2b: Toxapex|33/157|[from] item: Leftovers
+|-heal|p2b: Toxapex|33/157|[from] item: Leftovers
+|-end|p1b: Avalugg|Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798353723
+|move|p1a: Kingambit|Sucker Punch|p2b: Toxapex
+|split|p2
+|-damage|p2b: Toxapex|0 fnt
+|-damage|p2b: Toxapex|0 fnt
+|faint|p2b: Toxapex
+|
+|win|p1

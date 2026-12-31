@@ -1,0 +1,226 @@
+|t:|1798275277
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Ampharos, L50, M|
+|poke|p1|Lycanroc, L50, M|
+|poke|p1|Glalie, L50, F|
+|poke|p1|Furfrou, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Lopunny, L50, M|
+|teampreview|4
+|
+|t:|1798275277
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|split|p2
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|switch|p2a: Salamence|Salamence, L50, F|171/171
+|split|p2
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|switch|p2b: Sneasler|Sneasler, L50, M|156/156
+|-ability|p2a: Salamence|Intimidate|boost
+|-unboost|p1a: Basculegion|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798275278
+|detailschange|p2a: Salamence|Salamence-Mega, L50, F
+|-mega|p2a: Salamence|Salamence|Salamencite
+|move|p1b: Lycanroc|Protect|p1b: Lycanroc
+|-singleturn|p1b: Lycanroc|Protect
+|move|p2a: Salamence|Draco Meteor|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|40/196
+|-damage|p1a: Basculegion|40/196
+|-unboost|p2a: Salamence|spa|2
+|move|p2b: Sneasler|Close Combat|p1b: Lycanroc
+|-activate|p1b: Lycanroc|move: Protect
+|move|p1a: Basculegion|Wave Crash|p2b: Sneasler
+|split|p2
+|-damage|p2b: Sneasler|0 fnt
+|-damage|p2b: Sneasler|0 fnt
+|faint|p2b: Sneasler
+|split|p1
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|-damage|p1a: Basculegion|0 fnt|[from] Recoil
+|faint|p1a: Basculegion
+|
+|upkeep
+|
+|t:|1798275278
+|split|p2
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|switch|p2b: Lopunny|Lopunny, L50, M|153/153
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|switch|p1a: Ampharos|Ampharos, L50, M|175/175
+|turn|2
+|
+|t:|1798275280
+|split|p1
+|switch|p1b: Glalie|Glalie, L50, F|187/187
+|switch|p1b: Glalie|Glalie, L50, F|187/187
+|detailschange|p1a: Ampharos|Ampharos-Mega, L50, M
+|-mega|p1a: Ampharos|Ampharos|Ampharosite
+|-ability|p1a: Ampharos|Mold Breaker
+|move|p2b: Lopunny|Fake Out|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|156/175
+|-damage|p1a: Ampharos|156/175
+|move|p2a: Salamence|Draco Meteor|p1a: Ampharos
+|-supereffective|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|40/175
+|-damage|p1a: Ampharos|40/175
+|-unboost|p2a: Salamence|spa|2
+|cant|p1a: Ampharos|flinch
+|
+|-ability|p1b: Glalie|Moody|boost
+|-boost|p1b: Glalie|spe|2
+|-unboost|p1b: Glalie|spd|1
+|upkeep
+|turn|3
+|
+|t:|1798275281
+|move|p2a: Salamence|Protect|p2a: Salamence
+|-singleturn|p2a: Salamence|Protect
+|move|p1b: Glalie|Frost Breath|p2a: Salamence
+|-activate|p2a: Salamence|move: Protect
+|move|p2b: Lopunny|U-turn|p1a: Ampharos
+|-crit|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|7/175
+|-damage|p1a: Ampharos|7/175
+|
+|t:|1798275281
+|split|p2
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204|[from] U-turn
+|switch|p2b: Rampardos|Rampardos, L50, M|204/204|[from] U-turn
+|move|p1a: Ampharos|Agility|p1a: Ampharos
+|-boost|p1a: Ampharos|spe|2
+|
+|-ability|p1b: Glalie|Moody|boost
+|-boost|p1b: Glalie|spe|2
+|-unboost|p1b: Glalie|atk|1
+|upkeep
+|turn|4
+|
+|t:|1798275281
+|split|p2
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|switch|p2a: Lopunny|Lopunny, L50, M|153/153
+|move|p1b: Glalie|Frost Breath|p2a: Lopunny
+|-crit|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|107/153
+|-damage|p2a: Lopunny|107/153
+|move|p1a: Ampharos|Thunderbolt|p2b: Rampardos
+|split|p2
+|-damage|p2b: Rampardos|24/204
+|-damage|p2b: Rampardos|24/204
+|-status|p2b: Rampardos|par
+|debug|Update handler suppressed by Mold Breaker
+|debug|Update handler suppressed by Mold Breaker
+|move|p2b: Rampardos|Rock Slide|p1b: Glalie|[spread] p1b
+|-miss|p2b: Rampardos|p1a: Ampharos
+|debug|Spread modifier: 0.75
+|-supereffective|p1b: Glalie
+|split|p1
+|-damage|p1b: Glalie|0 fnt
+|-damage|p1b: Glalie|0 fnt
+|faint|p1b: Glalie
+|
+|split|p2
+|-heal|p2a: Lopunny|116/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|116/153|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275281
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|switch|p1b: Lycanroc|Lycanroc, L50, M|150/150
+|turn|5
+|
+|t:|1798275282
+|move|p1a: Ampharos|Protect|p1a: Ampharos
+|-singleturn|p1a: Ampharos|Protect
+|debug|Update handler suppressed by Mold Breaker
+|debug|Update handler suppressed by Mold Breaker
+|move|p2a: Lopunny|Fake Out|p1a: Ampharos
+|-activate|p1a: Ampharos|move: Protect
+|move|p1b: Lycanroc|Rock Slide|p2a: Lopunny|[spread] p2a
+|-miss|p1b: Lycanroc|p2b: Rampardos
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Lopunny|68/153
+|-damage|p2a: Lopunny|68/153
+|move|p2b: Rampardos|Head Smash|p1b: Lycanroc
+|-enditem|p1b: Lycanroc|Focus Sash
+|split|p1
+|-damage|p1b: Lycanroc|1/150
+|-damage|p1b: Lycanroc|1/150
+|split|p2
+|-damage|p2b: Rampardos|0 fnt|[from] Recoil
+|-damage|p2b: Rampardos|0 fnt|[from] Recoil
+|faint|p2b: Rampardos
+|
+|split|p2
+|-heal|p2a: Lopunny|77/153|[from] item: Leftovers
+|-heal|p2a: Lopunny|77/153|[from] item: Leftovers
+|upkeep
+|
+|t:|1798275282
+|split|p2
+|switch|p2b: Salamence|Salamence-Mega, L50, F|171/171
+|switch|p2b: Salamence|Salamence-Mega, L50, F|171/171
+|turn|6
+|
+|t:|1798275283
+|move|p1a: Ampharos|Dragon Pulse|p2b: Salamence
+|-supereffective|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|debug|Update handler suppressed by Mold Breaker
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|debug|Update handler suppressed by Mold Breaker
+|move|p1b: Lycanroc|Close Combat|p2a: Lopunny
+|-supereffective|p2a: Lopunny
+|split|p2
+|-damage|p2a: Lopunny|0 fnt
+|-damage|p2a: Lopunny|0 fnt
+|-unboost|p1b: Lycanroc|def|1
+|-unboost|p1b: Lycanroc|spd|1
+|faint|p2a: Lopunny
+|
+|win|p1

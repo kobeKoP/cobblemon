@@ -1,0 +1,30 @@
+{
+ "roster": [
+  "Sneasler",
+  "Rillaboom",
+  "Kingambit",
+  "Mega Floette",
+  "Armarouge",
+  "Skarmory",
+  "Pyroar",
+  "Chimecho",
+  "Absol",
+  "Lopunny"
+ ],
+ "alternatives": [
+  [
+   "Sneasler",
+   "Rillaboom",
+   "Kingambit",
+   "Mega Floette",
+   "Armarouge",
+   "Avalugg-Hisui",
+   "Skarmory",
+   "Pyroar",
+   "Ampharos",
+   "Furfrou"
+  ]
+ ],
+ "mean_bo": 0.8685667438271605,
+ "worst_bo": 0.6533805941358025
+}

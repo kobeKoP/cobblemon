@@ -1,0 +1,186 @@
+|t:|1798275295
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Houndoom, L50, F|
+|poke|p1|Toxapex, L50, F|
+|poke|p1|Stunfisk, L50, F|
+|poke|p1|Meganium, L50, M|
+|poke|p1|Lycanroc-Midnight, L50, M|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Kingambit, L50, M|
+|poke|p2|Salamence, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Rampardos, L50, M|
+|poke|p2|Avalugg-Hisui, L50, F|
+|teampreview|4
+|
+|t:|1798275295
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Stunfisk|Stunfisk, L50, F|216/216
+|switch|p1a: Stunfisk|Stunfisk, L50, F|216/216
+|split|p1
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|switch|p1b: Lycanroc|Lycanroc-Midnight, L50, M|160/160
+|split|p2
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|switch|p2a: Rampardos|Rampardos, L50, M|204/204
+|split|p2
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|switch|p2b: Salamence|Salamence, L50, F|171/171
+|-ability|p2b: Salamence|Intimidate|boost
+|-unboost|p1a: Stunfisk|atk|1
+|-unboost|p1b: Lycanroc|atk|1
+|turn|1
+|
+|t:|1798275296
+|detailschange|p2b: Salamence|Salamence-Mega, L50, F
+|-mega|p2b: Salamence|Salamence|Salamencite
+|move|p2b: Salamence|Tailwind|p2b: Salamence
+|-sidestart|p2: p2|move: Tailwind
+|move|p1b: Lycanroc|Stone Edge|p2b: Salamence
+|debug|Negating (sp)atk boost/penalty.
+|-supereffective|p2b: Salamence
+|-crit|p2b: Salamence
+|split|p2
+|-damage|p2b: Salamence|0 fnt
+|-damage|p2b: Salamence|0 fnt
+|faint|p2b: Salamence
+|detailschange|p2: Salamence|Salamence, L50, F|[silent]
+|move|p2a: Rampardos|Rock Slide|p1b: Lycanroc|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Stunfisk
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Stunfisk|152/216
+|-damage|p1a: Stunfisk|152/216
+|split|p1
+|-damage|p1b: Lycanroc|14/160
+|-damage|p1b: Lycanroc|14/160
+|move|p1a: Stunfisk|Earth Power|p2a: Rampardos
+|-supereffective|p2a: Rampardos
+|split|p2
+|-damage|p2a: Rampardos|0 fnt
+|-damage|p2a: Rampardos|0 fnt
+|faint|p2a: Rampardos
+|
+|upkeep
+|
+|t:|1798275296
+|split|p2
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|switch|p2b: Avalugg|Avalugg-Hisui, L50, F|202/202
+|split|p2
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|switch|p2a: Kingambit|Kingambit, L50, M|207/207
+|turn|2
+|
+|t:|1798275298
+|move|p2a: Kingambit|Sucker Punch|p1b: Lycanroc
+|split|p1
+|-damage|p1b: Lycanroc|0 fnt
+|-damage|p1b: Lycanroc|0 fnt
+|faint|p1b: Lycanroc
+|move|p2b: Avalugg|Mountain Gale|p1a: Stunfisk
+|-supereffective|p1a: Stunfisk
+|split|p1
+|-damage|p1a: Stunfisk|0 fnt
+|-damage|p1a: Stunfisk|0 fnt
+|faint|p1a: Stunfisk
+|
+|upkeep
+|
+|t:|1798275298
+|split|p1
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|switch|p1b: Toxapex|Toxapex, L50, F|157/157
+|split|p1
+|switch|p1a: Houndoom|Houndoom, L50, F|150/150
+|switch|p1a: Houndoom|Houndoom, L50, F|150/150
+|turn|3
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798275299
+|detailschange|p1a: Houndoom|Houndoom-Mega, L50, F
+|-mega|p1a: Houndoom|Houndoom|Houndoominite
+|move|p2a: Kingambit|Sucker Punch|p1b: Toxapex
+|-crit|p1b: Toxapex
+|split|p1
+|-damage|p1b: Toxapex|94/157
+|-damage|p1b: Toxapex|94/157
+|move|p1a: Houndoom|Heat Wave|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|39/207
+|-damage|p2a: Kingambit|39/207
+|split|p2
+|-damage|p2b: Avalugg|52/202
+|-damage|p2b: Avalugg|52/202
+|-status|p2a: Kingambit|brn
+|move|p2b: Avalugg|Rock Slide|p1b: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-supereffective|p1a: Houndoom
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Houndoom|34/150
+|-damage|p1a: Houndoom|34/150
+|split|p1
+|-damage|p1b: Toxapex|61/157
+|-damage|p1b: Toxapex|61/157
+|move|p1b: Toxapex|Infestation|p2b: Avalugg
+|split|p2
+|-damage|p2b: Avalugg|39/202
+|-damage|p2b: Avalugg|39/202
+|-activate|p2b: Avalugg|move: Infestation|[of] p1b: Toxapex
+|
+|split|p1
+|-heal|p1b: Toxapex|70/157|[from] item: Leftovers
+|-heal|p1b: Toxapex|70/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Kingambit|27/207 brn|[from] brn
+|-damage|p2a: Kingambit|27/207 brn|[from] brn
+|split|p2
+|-damage|p2b: Avalugg|14/202|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Avalugg|14/202|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|4
+|
+|t:|1798275300
+|move|p1a: Houndoom|Heat Wave|p2b: Avalugg|[spread] p2a,p2b
+|debug|Spread modifier: 0.75
+|-supereffective|p2a: Kingambit
+|debug|Spread modifier: 0.75
+|split|p2
+|-damage|p2a: Kingambit|0 fnt
+|-damage|p2a: Kingambit|0 fnt
+|split|p2
+|-damage|p2b: Avalugg|0 fnt
+|-damage|p2b: Avalugg|0 fnt
+|debug|move failed because it did nothing
+|faint|p2a: Kingambit
+|faint|p2b: Avalugg
+|
+|win|p1

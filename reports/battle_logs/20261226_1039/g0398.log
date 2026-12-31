@@ -1,0 +1,434 @@
+|t:|1798279874
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Sneasler, L50, F|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Avalugg-Hisui, L50, F|
+|poke|p1|Ampharos, L50, F|
+|poke|p2|Raichu, L50, M|
+|poke|p2|Rillaboom, L50, M|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, F|
+|poke|p2|Pinsir, L50, M|
+|teampreview|4
+|
+|t:|1798279874
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|switch|p1a: Sneasler|Sneasler, L50, F|156/156
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, M|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|switch|p2b: Armarouge|Armarouge, L50, M|160/160
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Rillaboom|atk|1
+|-unboost|p2b: Armarouge|atk|1
+|turn|1
+|
+|t:|1798279879
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|move|p1b: Incineroar|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|142/160
+|-damage|p2b: Armarouge|142/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|flinch
+|move|p2a: Rillaboom|High Horsepower|p1a: Armarouge|[miss]
+|-miss|p2a: Rillaboom|p1a: Armarouge
+|
+|split|p2
+|-heal|p2b: Armarouge|152/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|152/160|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798279882
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1a: Armarouge|Armor Cannon|p2a: Rillaboom
+|-supereffective|p2a: Rillaboom
+|-crit|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|0 fnt
+|-damage|p2a: Rillaboom|0 fnt
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|faint|p2a: Rillaboom
+|move|p1b: Incineroar|Throat Chop|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279882
+|split|p2
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|switch|p2a: Raichu|Raichu, L50, M|167/167
+|turn|3
+|
+|t:|1798279886
+|detailschange|p2a: Raichu|Raichu-Mega-Y, L50, M
+|-mega|p2a: Raichu|Raichu|Raichunite Y
+|move|p2b: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|31/160
+|-damage|p1a: Armarouge|31/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|split|p2
+|-damage|p2b: Armarouge|144/160|[from] item: Life Orb
+|-damage|p2b: Armarouge|144/160|[from] item: Life Orb
+|move|p2a: Raichu|Zap Cannon|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|debug|move failed because it did nothing
+|faint|p1a: Armarouge
+|move|p1b: Incineroar|Parting Shot|p2a: Raichu
+|-unboost|p2a: Raichu|atk|1
+|-unboost|p2a: Raichu|spa|1
+|
+|t:|1798279886
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156|[from] Parting Shot
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156|[from] Parting Shot
+|
+|split|p2
+|-heal|p2b: Armarouge|154/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|154/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279886
+|split|p1
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|switch|p1a: Ampharos|Ampharos, L50, F|197/197
+|turn|4
+|
+|t:|1798279890
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|switch|p1b: Incineroar|Incineroar, L50, F|202/202
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Raichu|atk|1
+|-unboost|p2b: Armarouge|atk|1
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p2a: Raichu|Protect|p2a: Raichu
+|-singleturn|p2a: Raichu|Protect
+|move|p1a: Ampharos|Thunderbolt|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|
+|split|p2
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|-heal|p2b: Armarouge|160/160|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798279893
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|switch|p2a: Furfrou|Furfrou, L50, F|182/182
+|move|p1b: Incineroar|Fake Out|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|122/160
+|-damage|p2b: Armarouge|122/160
+|-ability|p2b: Armarouge|Weak Armor|boost
+|-unboost|p2b: Armarouge|def|1
+|-boost|p2b: Armarouge|spe|2
+|cant|p2b: Armarouge|flinch
+|move|p1a: Ampharos|Thunderbolt|p2b: Armarouge
+|split|p2
+|-damage|p2b: Armarouge|0 fnt
+|-damage|p2b: Armarouge|0 fnt
+|faint|p2b: Armarouge
+|
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798279893
+|split|p2
+|switch|p2b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|switch|p2b: Raichu|Raichu-Mega-Y, L50, M|167/167
+|turn|6
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279898
+|move|p2b: Raichu|Fake Out|p1a: Ampharos
+|split|p1
+|-damage|p1a: Ampharos|180/197
+|-damage|p1a: Ampharos|180/197
+|move|p2a: Furfrou|Snarl|p1b: Incineroar|[spread] p1a
+|-miss|p2a: Furfrou|p1b: Incineroar
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Ampharos|169/197
+|-damage|p1a: Ampharos|169/197
+|-unboost|p1a: Ampharos|spa|1
+|move|p1b: Incineroar|Flare Blitz|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|47/167
+|-damage|p2b: Raichu|47/167
+|-status|p2b: Raichu|brn
+|split|p1
+|-damage|p1b: Incineroar|162/202|[from] Recoil
+|-damage|p1b: Incineroar|162/202|[from] Recoil
+|cant|p1a: Ampharos|flinch
+|
+|split|p2
+|-damage|p2b: Raichu|37/167 brn|[from] brn
+|-damage|p2b: Raichu|37/167 brn|[from] brn
+|upkeep
+|turn|7
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279901
+|move|p2b: Raichu|Focus Blast|p1b: Incineroar
+|-supereffective|p1b: Incineroar
+|split|p1
+|-damage|p1b: Incineroar|4/202
+|-damage|p1b: Incineroar|4/202
+|-enditem|p1b: Incineroar|Sitrus Berry|[eat]
+|split|p1
+|-heal|p1b: Incineroar|54/202|[from] item: Sitrus Berry
+|-heal|p1b: Incineroar|54/202|[from] item: Sitrus Berry
+|move|p2a: Furfrou|Thunder Wave|p1b: Incineroar
+|-status|p1b: Incineroar|par
+|move|p1a: Ampharos|Thunderbolt|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|109/182
+|-damage|p2a: Furfrou|109/182
+|cant|p1b: Incineroar|par
+|
+|split|p2
+|-heal|p2a: Furfrou|120/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|120/182|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Raichu|27/167 brn|[from] brn
+|-damage|p2b: Raichu|27/167 brn|[from] brn
+|upkeep
+|turn|8
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279904
+|split|p1
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|switch|p1b: Sneasler|Sneasler, L50, F|156/156
+|move|p2b: Raichu|Zap Cannon|p1b: Sneasler
+|split|p1
+|-damage|p1b: Sneasler|12/156
+|-damage|p1b: Sneasler|12/156
+|-status|p1b: Sneasler|par
+|move|p2a: Furfrou|Snarl|p1a: Ampharos|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Sneasler
+|split|p1
+|-damage|p1a: Ampharos|158/197
+|-damage|p1a: Ampharos|158/197
+|split|p1
+|-damage|p1b: Sneasler|6/156 par
+|-damage|p1b: Sneasler|6/156 par
+|-unboost|p1a: Ampharos|spa|1
+|-unboost|p1b: Sneasler|spa|1
+|-enditem|p1b: Sneasler|White Herb
+|-clearnegativeboost|p1b: Sneasler|[silent]
+|move|p1a: Ampharos|Dragon Pulse|p2b: Raichu
+|split|p2
+|-damage|p2b: Raichu|0 fnt
+|-damage|p2b: Raichu|0 fnt
+|faint|p2b: Raichu
+|detailschange|p2: Raichu|Raichu, L50, M|[silent]
+|
+|split|p2
+|-heal|p2a: Furfrou|131/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|131/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|debug|natural status immunity
+|debug|natural status immunity
+|
+|t:|1798279905
+|cant|p1b: Sneasler|par
+|move|p2a: Furfrou|Snarl|p1b: Sneasler|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Sneasler
+|split|p1
+|-damage|p1a: Ampharos|146/197
+|-damage|p1a: Ampharos|146/197
+|split|p1
+|-damage|p1b: Sneasler|0 fnt
+|-damage|p1b: Sneasler|0 fnt
+|-unboost|p1a: Ampharos|spa|1
+|faint|p1b: Sneasler
+|move|p1a: Ampharos|Dragon Pulse|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|107/182
+|-damage|p2a: Furfrou|107/182
+|
+|split|p2
+|-heal|p2a: Furfrou|118/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|118/182|[from] item: Leftovers
+|upkeep
+|
+|t:|1798279905
+|split|p1
+|switch|p1b: Incineroar|Incineroar, L50, F|54/202 par
+|switch|p1b: Incineroar|Incineroar, L50, F|54/202 par
+|-ability|p1b: Incineroar|Intimidate|boost
+|-unboost|p2a: Furfrou|atk|1
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|10
+|debug|natural status immunity
+|
+|t:|1798279922
+|move|p1b: Incineroar|Fake Out|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|105/182
+|-damage|p2a: Furfrou|105/182
+|cant|p2a: Furfrou|flinch
+|move|p1a: Ampharos|Thunderbolt|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|62/182
+|-damage|p2a: Furfrou|62/182
+|
+|split|p2
+|-heal|p2a: Furfrou|73/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|73/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|11
+|debug|natural status immunity
+|
+|t:|1798279932
+|move|p2a: Furfrou|Protect|p2a: Furfrou
+|-singleturn|p2a: Furfrou|Protect
+|move|p1a: Ampharos|Thunderbolt|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|move|p1b: Incineroar|Flare Blitz|p2a: Furfrou
+|-activate|p2a: Furfrou|move: Protect
+|
+|split|p2
+|-heal|p2a: Furfrou|84/182|[from] item: Leftovers
+|-heal|p2a: Furfrou|84/182|[from] item: Leftovers
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|12
+|debug|natural status immunity
+|
+|t:|1798279943
+|move|p2a: Furfrou|Snarl|p1b: Incineroar|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Incineroar
+|split|p1
+|-damage|p1a: Ampharos|135/197
+|-damage|p1a: Ampharos|135/197
+|split|p1
+|-damage|p1b: Incineroar|49/202 par
+|-damage|p1b: Incineroar|49/202 par
+|-unboost|p1a: Ampharos|spa|1
+|-unboost|p1b: Incineroar|spa|1
+|move|p1a: Ampharos|Thunderbolt|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|47/182
+|-damage|p2a: Furfrou|47/182
+|-status|p2a: Furfrou|par
+|move|p1b: Incineroar|Flare Blitz|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|faint|p2a: Furfrou
+|split|p1
+|-damage|p1b: Incineroar|33/202 par|[from] Recoil
+|-damage|p1b: Incineroar|33/202 par|[from] Recoil
+|
+|win|p1

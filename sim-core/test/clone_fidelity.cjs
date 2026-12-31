@@ -1,0 +1,16 @@
+const { Battle } = require('pokemon-showdown');
+const { toPacked } = require('../src/runner.cjs');
+const FORMAT = 'gen9doublescustomgame@@@Standard NatDex,Adjust Level = 50,Item Clause = 1,Terastal Clause';
+const A = `Incineroar @ Sitrus Berry\nAbility: Intimidate\n- Fake Out\n- Flare Blitz\n- Parting Shot\n- Protect\n\nMagikarp\n- Splash`;
+const B = `Snorlax @ Leftovers\nAbility: Thick Fat\n- Body Slam\n- Protect\n\nMagikarp\n- Splash`;
+const b = new Battle({ formatid: FORMAT, seed: [1, 2, 3, 4] });
+b.setPlayer('p1', { name: 'p1', team: toPacked(A, FORMAT) }); b.setPlayer('p2', { name: 'p2', team: toPacked(B, FORMAT) });
+b.choose('p1', 'team 12'); b.choose('p2', 'team 12');
+b.choose('p1', 'move 1 1, move 1'); b.choose('p2', 'move 2, move 1');
+const inc = b.p1.active[0];
+console.log('orig activeMoveActions', inc.activeMoveActions, 'activeTurns', inc.activeTurns);
+const c = Battle.fromJSON(JSON.stringify(b.toJSON())); c.send = () => {};
+const ci = c.p1.active[0];
+console.log('clone activeMoveActions', ci.activeMoveActions, 'activeTurns', ci.activeTurns);
+c.choose('p1', 'move 1 1, move 1'); c.choose('p2', 'move 1 1, move 1');
+console.log(c.log.slice(-12).filter(l => /move|fail|hint|cant/.test(l)).join('\n'));

@@ -1,0 +1,28 @@
+     0s === iteration 1: optimising against 4 strong rosters + bot-drafted fields ===
+     1s generated 120 candidate rosters
+    44s static search gen 1: best 0.371 (159 rosters)
+    53s static search gen 2: best 0.371 (199 rosters)
+    63s static search gen 3: best 0.376 (238 rosters)
+    68s sim round 1 (lite, 12 games/opp, 10 kept): best mean Bo5 82.5%, worst 34.7%, game win 77.8% [69.1%-84.6%]
+    71s sim round 2 (lite, 30 games/opp, 4 kept): best mean Bo5 78.1%, worst 16.3%, game win 69.6% [63.9%-74.8%]
+   281s sim round 3 (lite, 50 games/opp, 2 kept): best mean Bo5 83.1%, worst 46.3%, game win 72.9% [68.6%-76.8%]
+   281s added: Sneasler, Mega Salamence, Rillaboom, Kingambit, Armarouge, Simipour, Glalie, Lopunny, Camerupt, Avalugg-Hisui
+   281s === final league ===
+   288s Ladder-meta 1 vs Ladder-meta 2: 42%
+   295s Ladder-meta 1 vs Ladder-meta 3: 20%
+   301s Ladder-meta 1 vs Ladder-meta 4: 2%
+   309s Ladder-meta 1 vs Iter1 best: 12%
+   316s Ladder-meta 2 vs Ladder-meta 3: 60%
+   321s Ladder-meta 2 vs Ladder-meta 4: 18%
+   327s Ladder-meta 2 vs Iter1 best: 28%
+   333s Ladder-meta 3 vs Ladder-meta 4: 18%
+   338s Ladder-meta 3 vs Iter1 best: 15%
+   345s Ladder-meta 4 vs Iter1 best: 50%
+   345s champion: Ladder-meta 4; checking it against bot-drafted fields
+Ladder-meta 4    Elo   1699  win 78.1%  CI 71%-84%
+Iter1 best       Elo   1665  win 73.8%  CI 66%-80%
+Ladder-meta 2    Elo   1436  win 40.6%  CI 33%-48%
+Ladder-meta 3    Elo   1419  win 38.1%  CI 31%-46%
+Ladder-meta 1    Elo   1281  win 19.4%  CI 14%-26%
+Champion (Ladder-meta 4): Mega Salamence, Sneasler, Kingambit, Rillaboom, Armarouge, Mega Ampharos, Avalugg-Hisui, Pyroar, Pinsir, Stunfisk
+report: C:\Cobblemon\reports\20261223_1455_champion_roster.md

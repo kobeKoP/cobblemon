@@ -1,0 +1,324 @@
+|t:|1798279751
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Kingambit, L50, F|
+|poke|p1|Rillaboom, L50, F|
+|poke|p1|Armarouge, L50, M|
+|poke|p1|Toxapex, L50, M|
+|poke|p1|Ampharos, L50, F|
+|poke|p1|Pyroar, L50, F|
+|poke|p2|Froslass, L50, F|
+|poke|p2|Sneasler, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, F|
+|poke|p2|Garbodor, L50, F|
+|poke|p2|Alcremie, L50, F|
+|teampreview|4
+|
+|t:|1798279751
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|switch|p1a: Armarouge|Armarouge, L50, M|160/160
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|switch|p2b: Armarouge|Armarouge, L50, F|160/160
+|-ability|p1b: Pyroar|Unnerve
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798279754
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|switch|p1b: Ampharos|Ampharos, L50, F|197/197
+|split|p2
+|switch|p2a: Garbodor|Garbodor, L50, F|187/187
+|switch|p2a: Garbodor|Garbodor, L50, F|187/187
+|move|p2b: Armarouge|Psychic|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|100/197
+|-damage|p1b: Ampharos|100/197
+|move|p1a: Armarouge|Armor Cannon|p2a: Garbodor
+|split|p2
+|-damage|p2a: Garbodor|93/187
+|-damage|p2a: Garbodor|93/187
+|-unboost|p1a: Armarouge|def|1
+|-unboost|p1a: Armarouge|spd|1
+|
+|split|p2
+|-heal|p2a: Garbodor|104/187|[from] Grassy Terrain
+|-heal|p2a: Garbodor|104/187|[from] Grassy Terrain
+|split|p1
+|-heal|p1b: Ampharos|112/197|[from] Grassy Terrain
+|-heal|p1b: Ampharos|112/197|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798279757
+|split|p1
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|switch|p1b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p1b: Pyroar|Unnerve
+|move|p1a: Armarouge|Psychic|p2a: Garbodor
+|-supereffective|p2a: Garbodor
+|split|p2
+|-damage|p2a: Garbodor|0 fnt
+|-damage|p2a: Garbodor|0 fnt
+|faint|p2a: Garbodor
+|move|p2b: Armarouge|Armor Cannon|p1a: Armarouge
+|-resisted|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|59/160
+|-damage|p1a: Armarouge|59/160
+|-unboost|p2b: Armarouge|def|1
+|-unboost|p2b: Armarouge|spd|1
+|
+|split|p1
+|-heal|p1a: Armarouge|69/160|[from] Grassy Terrain
+|-heal|p1a: Armarouge|69/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798279757
+|split|p2
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|switch|p2a: Froslass|Froslass, L50, F|177/177
+|turn|3
+|
+|t:|1798279760
+|detailschange|p2a: Froslass|Froslass-Mega, L50, F
+|-mega|p2a: Froslass|Froslass|Froslassite
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p2b: Armarouge|Protect|p2b: Armarouge
+|-singleturn|p2b: Armarouge|Protect
+|move|p1b: Pyroar|Dark Pulse|p2b: Armarouge
+|-activate|p2b: Armarouge|move: Protect
+|move|p2a: Froslass|Shadow Ball|p1a: Armarouge
+|-supereffective|p1a: Armarouge
+|split|p1
+|-damage|p1a: Armarouge|0 fnt
+|-damage|p1a: Armarouge|0 fnt
+|faint|p1a: Armarouge
+|
+|-weather|Snowscape|[upkeep]
+|upkeep
+|
+|t:|1798279760
+|split|p1
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|switch|p1a: Toxapex|Toxapex, L50, M|157/157
+|turn|4
+|
+|t:|1798279766
+|split|p2
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2b: Rillaboom|Rillaboom, L50, F|199/199
+|move|p2a: Froslass|Protect|p2a: Froslass
+|-singleturn|p2a: Froslass|Protect
+|move|p1b: Pyroar|Dark Pulse|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|147/199
+|-damage|p2b: Rillaboom|147/199
+|move|p1a: Toxapex|Infestation|p2b: Rillaboom
+|-supereffective|p2b: Rillaboom
+|split|p2
+|-damage|p2b: Rillaboom|133/199
+|-damage|p2b: Rillaboom|133/199
+|-activate|p2b: Rillaboom|move: Infestation|[of] p1a: Toxapex
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2b: Rillaboom|145/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|145/199|[from] Grassy Terrain
+|split|p2
+|-damage|p2b: Rillaboom|121/199|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Rillaboom|121/199|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|5
+|
+|t:|1798279771
+|move|p1b: Pyroar|Dark Pulse|p2a: Froslass
+|-supereffective|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|87/177
+|-damage|p2a: Froslass|87/177
+|move|p2a: Froslass|Blizzard|p1a: Toxapex|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Toxapex
+|debug|Spread modifier: 0.75
+|-resisted|p1b: Pyroar
+|split|p1
+|-damage|p1a: Toxapex|135/157
+|-damage|p1a: Toxapex|135/157
+|split|p1
+|-damage|p1b: Pyroar|114/162
+|-damage|p1b: Pyroar|114/162
+|move|p2b: Rillaboom|High Horsepower|p1b: Pyroar
+|-supereffective|p1b: Pyroar
+|split|p1
+|-damage|p1b: Pyroar|0 fnt
+|-damage|p1b: Pyroar|0 fnt
+|faint|p1b: Pyroar
+|move|p1a: Toxapex|Infestation|p2a: Froslass
+|-resisted|p2a: Froslass
+|split|p2
+|-damage|p2a: Froslass|84/177
+|-damage|p2a: Froslass|84/177
+|-activate|p2a: Froslass|move: Infestation|[of] p1a: Toxapex
+|
+|-weather|Snowscape|[upkeep]
+|split|p2
+|-heal|p2a: Froslass|95/177|[from] Grassy Terrain
+|-heal|p2a: Froslass|95/177|[from] Grassy Terrain
+|split|p2
+|-heal|p2b: Rillaboom|133/199|[from] Grassy Terrain
+|-heal|p2b: Rillaboom|133/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Toxapex|144/157|[from] Grassy Terrain
+|-heal|p1a: Toxapex|144/157|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Toxapex|153/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|153/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Froslass|73/177|[from] move: Infestation|[partiallytrapped]
+|-damage|p2a: Froslass|73/177|[from] move: Infestation|[partiallytrapped]
+|split|p2
+|-damage|p2b: Rillaboom|109/199|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Rillaboom|109/199|[from] move: Infestation|[partiallytrapped]
+|-fieldend|move: Grassy Terrain
+|upkeep
+|
+|t:|1798279771
+|split|p1
+|switch|p1b: Ampharos|Ampharos, L50, F|112/197
+|switch|p1b: Ampharos|Ampharos, L50, F|112/197
+|debug|natural status immunity
+|turn|6
+|
+|t:|1798279774
+|split|p2
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|switch|p2a: Armarouge|Armarouge, L50, F|160/160
+|move|p1b: Ampharos|Protect|p1b: Ampharos
+|-singleturn|p1b: Ampharos|Protect
+|move|p2b: Rillaboom|Wood Hammer|p1b: Ampharos
+|-activate|p1b: Ampharos|move: Protect
+|move|p1a: Toxapex|Toxic|p2a: Armarouge
+|-status|p2a: Armarouge|tox
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1a: Toxapex|157/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|157/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|-damage|p2a: Armarouge|150/160 tox|[from] psn
+|split|p2
+|-damage|p2b: Rillaboom|85/199|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Rillaboom|85/199|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|turn|7
+|
+|t:|1798279778
+|move|p2a: Armarouge|Armor Cannon|p1b: Ampharos
+|split|p1
+|-damage|p1b: Ampharos|0 fnt
+|-damage|p1b: Ampharos|0 fnt
+|-unboost|p2a: Armarouge|def|1
+|-unboost|p2a: Armarouge|spd|1
+|faint|p1b: Ampharos
+|move|p2b: Rillaboom|Wood Hammer|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|73/157
+|-damage|p1a: Toxapex|73/157
+|split|p2
+|-damage|p2b: Rillaboom|57/199|[from] Recoil
+|-damage|p2b: Rillaboom|57/199|[from] Recoil
+|move|p1a: Toxapex|Toxic|p2b: Rillaboom
+|-status|p2b: Rillaboom|tox
+|
+|-weather|none
+|split|p1
+|-heal|p1a: Toxapex|82/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|82/157|[from] item: Leftovers
+|split|p2
+|-damage|p2a: Armarouge|130/160 tox|[from] psn
+|-damage|p2a: Armarouge|130/160 tox|[from] psn
+|split|p2
+|-damage|p2b: Rillaboom|45/199 tox|[from] psn
+|-damage|p2b: Rillaboom|45/199 tox|[from] psn
+|split|p2
+|-damage|p2b: Rillaboom|21/199 tox|[from] move: Infestation|[partiallytrapped]
+|-damage|p2b: Rillaboom|21/199 tox|[from] move: Infestation|[partiallytrapped]
+|upkeep
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|8
+|
+|t:|1798279778
+|split|p2
+|switch|p2a: Froslass|Froslass-Mega, L50, F|73/177
+|switch|p2a: Froslass|Froslass-Mega, L50, F|73/177
+|-weather|Snowscape|[from] ability: Snow Warning|[of] p2a: Froslass
+|move|p1a: Toxapex|Baneful Bunker|p1a: Toxapex
+|-singleturn|p1a: Toxapex|move: Protect
+|move|p2b: Rillaboom|Wood Hammer|p1a: Toxapex
+|-activate|p1a: Toxapex|move: Protect
+|
+|-weather|Snowscape|[upkeep]
+|split|p1
+|-heal|p1a: Toxapex|91/157|[from] item: Leftovers
+|-heal|p1a: Toxapex|91/157|[from] item: Leftovers
+|split|p2
+|-damage|p2b: Rillaboom|0 fnt|[from] psn
+|-damage|p2b: Rillaboom|0 fnt|[from] psn
+|faint|p2b: Rillaboom
+|upkeep
+|
+|t:|1798279778
+|split|p2
+|switch|p2b: Armarouge|Armarouge, L50, F|130/160 tox
+|switch|p2b: Armarouge|Armarouge, L50, F|130/160 tox
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|debug|FoeMaybeTrapPokemon handler suppressed by Gastro Acid or Neutralizing Gas
+|turn|9
+|
+|t:|1798279784
+|move|p2a: Froslass|Shadow Ball|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|49/157
+|-damage|p1a: Toxapex|49/157
+|move|p2b: Armarouge|Psychic|p1a: Toxapex
+|-supereffective|p1a: Toxapex
+|split|p1
+|-damage|p1a: Toxapex|0 fnt
+|-damage|p1a: Toxapex|0 fnt
+|faint|p1a: Toxapex
+|
+|win|p2

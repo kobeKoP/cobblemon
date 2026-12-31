@@ -1,0 +1,193 @@
+|t:|1798353308
+|gametype|doubles
+|player|p1|p1||
+|player|p2|p2||
+|gen|9
+|tier|[Gen 9] Doubles Custom Game
+|rule|HP Percentage Mod: HP is shown in percentages
+|rule|Endless Battle Clause: Forcing endless battles is banned
+|rule|Species Clause: Limit one of each Pokémon
+|rule|OHKO Clause: OHKO moves are banned
+|rule|Evasion Clause: Evasion abilities, items, and moves are banned
+|rule|Evasion Abilities Clause: Evasion abilities are banned
+|rule|Evasion Items Clause: Evasion items are banned
+|rule|Evasion Moves Clause: Evasion moves are banned
+|rule|Sleep Clause Mod: Limit one foe put to sleep
+|rule|Item Clause: Limit 1 of each item
+|rule|Terastal Clause: You cannot Terastallize
+|raw|<div class="infobox"><details class="readmore" open><summary><strong>5 custom rules:</strong></summary> Standard NatDex, Picked Team Size = 4, Adjust Level = 50, Item Clause = 1, Terastal Clause</details></div>
+|clearpoke
+|poke|p1|Raichu, L50, F|
+|poke|p1|Basculegion, L50, M|
+|poke|p1|Incineroar, L50, F|
+|poke|p1|Armarouge, L50, F|
+|poke|p1|Luxray, L50, M|
+|poke|p1|Avalugg-Hisui, L50, M|
+|poke|p2|Rillaboom, L50, F|
+|poke|p2|Armarouge, L50, M|
+|poke|p2|Lycanroc, L50, M|
+|poke|p2|Furfrou, L50, M|
+|poke|p2|Pyroar, L50, F|
+|poke|p2|Dragonite, L50, F|
+|teampreview|4
+|
+|t:|1798353308
+|teamsize|p1|4
+|teamsize|p2|4
+|start
+|split|p1
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|switch|p1a: Avalugg|Avalugg-Hisui, L50, M|202/202
+|split|p1
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|switch|p1b: Raichu|Raichu, L50, F|167/167
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|199/199
+|split|p2
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|switch|p2b: Dragonite|Dragonite, L50, F|167/167
+|-fieldstart|move: Grassy Terrain|[from] ability: Grassy Surge|[of] p2a: Rillaboom
+|turn|1
+|
+|t:|1798353310
+|detailschange|p1b: Raichu|Raichu-Mega-Y, L50, F
+|-mega|p1b: Raichu|Raichu|Raichunite Y
+|detailschange|p2b: Dragonite|Dragonite-Mega, L50, F
+|-mega|p2b: Dragonite|Dragonite|Dragoninite
+|move|p1b: Raichu|Fake Out|p2a: Rillaboom
+|split|p2
+|-damage|p2a: Rillaboom|183/199
+|-damage|p2a: Rillaboom|183/199
+|move|p2b: Dragonite|Dragon Pulse|p1a: Avalugg
+|-ability|p1a: Avalugg|Sturdy
+|split|p1
+|-damage|p1a: Avalugg|1/202
+|-damage|p1a: Avalugg|1/202
+|cant|p2a: Rillaboom|flinch
+|move|p1a: Avalugg|Mountain Gale|p2b: Dragonite
+|-supereffective|p2b: Dragonite
+|debug|Multiscale weaken
+|split|p2
+|-damage|p2b: Dragonite|3/167
+|-damage|p2b: Dragonite|3/167
+|
+|debug|Pokemon semi-invuln or not grounded; Grassy Terrain skipped
+|split|p2
+|-heal|p2a: Rillaboom|195/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|195/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Avalugg|13/202|[from] Grassy Terrain
+|-heal|p1a: Avalugg|13/202|[from] Grassy Terrain
+|upkeep
+|turn|2
+|
+|t:|1798353312
+|move|p1a: Avalugg|Protect|p1a: Avalugg
+|-singleturn|p1a: Avalugg|Protect
+|move|p1b: Raichu|Focus Blast|p2b: Dragonite
+|-resisted|p2b: Dragonite
+|-crit|p2b: Dragonite
+|split|p2
+|-damage|p2b: Dragonite|0 fnt
+|-damage|p2b: Dragonite|0 fnt
+|faint|p2b: Dragonite
+|detailschange|p2: Dragonite|Dragonite, L50, F|[silent]
+|move|p2a: Rillaboom|Wood Hammer|p1b: Raichu
+|debug|grassy terrain boost
+|split|p1
+|-damage|p1b: Raichu|0 fnt
+|-damage|p1b: Raichu|0 fnt
+|faint|p1b: Raichu
+|detailschange|p1: Raichu|Raichu, L50, F|[silent]
+|split|p2
+|-damage|p2a: Rillaboom|140/199|[from] Recoil
+|-damage|p2a: Rillaboom|140/199|[from] Recoil
+|
+|split|p2
+|-heal|p2a: Rillaboom|152/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|152/199|[from] Grassy Terrain
+|split|p1
+|-heal|p1a: Avalugg|25/202|[from] Grassy Terrain
+|-heal|p1a: Avalugg|25/202|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353312
+|split|p1
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|switch|p1b: Armarouge|Armarouge, L50, F|160/160
+|split|p2
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|switch|p2b: Pyroar|Pyroar, L50, F|162/162
+|-ability|p2b: Pyroar|Unnerve
+|turn|3
+|
+|t:|1798353313
+|split|p2
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|switch|p2a: Furfrou|Furfrou, L50, M|182/182
+|move|p2b: Pyroar|Hyper Voice|p1b: Armarouge|[spread] p1a,p1b
+|debug|Spread modifier: 0.75
+|-resisted|p1a: Avalugg
+|-crit|p1a: Avalugg
+|debug|Spread modifier: 0.75
+|split|p1
+|-damage|p1a: Avalugg|0 fnt
+|-damage|p1a: Avalugg|0 fnt
+|split|p1
+|-damage|p1b: Armarouge|97/160
+|-damage|p1b: Armarouge|97/160
+|faint|p1a: Avalugg
+|move|p1b: Armarouge|Armor Cannon|p2a: Furfrou
+|-crit|p2a: Furfrou
+|split|p2
+|-damage|p2a: Furfrou|0 fnt
+|-damage|p2a: Furfrou|0 fnt
+|-unboost|p1b: Armarouge|def|1
+|-unboost|p1b: Armarouge|spd|1
+|faint|p2a: Furfrou
+|
+|split|p1
+|-heal|p1b: Armarouge|107/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|107/160|[from] Grassy Terrain
+|upkeep
+|
+|t:|1798353313
+|split|p2
+|switch|p2a: Rillaboom|Rillaboom, L50, F|152/199
+|switch|p2a: Rillaboom|Rillaboom, L50, F|152/199
+|split|p1
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|switch|p1a: Basculegion|Basculegion, L50, M|196/196
+|turn|4
+|
+|t:|1798353314
+|move|p1b: Armarouge|Wide Guard|p1b: Armarouge
+|-singleturn|p1b: Armarouge|Wide Guard
+|move|p2a: Rillaboom|Grassy Glide|p1a: Basculegion
+|debug|grassy terrain boost
+|-supereffective|p1a: Basculegion
+|split|p1
+|-damage|p1a: Basculegion|0 fnt
+|-damage|p1a: Basculegion|0 fnt
+|faint|p1a: Basculegion
+|move|p2b: Pyroar|Hyper Voice|p1b: Armarouge
+|-activate|p1b: Armarouge|move: Wide Guard
+|
+|split|p1
+|-heal|p1b: Armarouge|117/160|[from] Grassy Terrain
+|-heal|p1b: Armarouge|117/160|[from] Grassy Terrain
+|split|p2
+|-heal|p2a: Rillaboom|164/199|[from] Grassy Terrain
+|-heal|p2a: Rillaboom|164/199|[from] Grassy Terrain
+|upkeep
+|turn|5
+|
+|t:|1798353315
+|move|p2b: Pyroar|Hyper Voice|p1b: Armarouge
+|split|p1
+|-damage|p1b: Armarouge|0 fnt
+|-damage|p1b: Armarouge|0 fnt
+|faint|p1b: Armarouge
+|
+|win|p2
